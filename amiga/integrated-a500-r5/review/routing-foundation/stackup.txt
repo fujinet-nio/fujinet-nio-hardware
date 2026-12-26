@@ -1,0 +1,12 @@
+# layer thickness_mm relative_permittivity material
+# Finished 1 oz copper, PCBWay regular four-layer 1.6 mm / 70% copper basis.
+# Mask is a modelling assumption, not a fabricator-confirmed coating specification.
+F.Mask 0.020 3.8 soldermask_assumed
+F.Cu 0.035 1 copper
+dielectric1 0.1855 4.74 7628_RC46
+In1.Cu 0.035 1 copper
+dielectric2 1.030 4.6 FR4_core
+In2.Cu 0.035 1 copper
+dielectric3 0.1855 4.74 7628_RC46
+B.Cu 0.035 1 copper
+B.Mask 0.020 3.8 soldermask_assumed

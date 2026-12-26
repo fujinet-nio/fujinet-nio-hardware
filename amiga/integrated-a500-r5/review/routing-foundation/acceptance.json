@@ -1,0 +1,21 @@
+{
+  "decision": "Foundation ready for review; both R5 routes rejected for transfer",
+  "authoritative_unchanged": true,
+  "placement_and_group_preservation": true,
+  "schematic_pin_net_equivalence_after_name_map": true,
+  "fixture_connected": true,
+  "fixture_native_drc_violations": 0,
+  "r5_pns_connected": false,
+  "r5_krt_connected": false,
+  "r5_pns_new_drc": [
+    "track_dangling",
+    "track_dangling"
+  ],
+  "r5_krt_new_drc": [],
+  "r5_baseline_drc": {
+    "hole_clearance": 4,
+    "lib_footprint_mismatch": 1
+  },
+  "erc_findings_with_dispositions": 31,
+  "next_scope": "Interactive native PNS completion and review of the same pair; no broader routing or placement changes"
+}

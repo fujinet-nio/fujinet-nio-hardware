@@ -1,0 +1,22 @@
+{
+  "before_sha256": "f2df33c3d520e69f5f68ecdcea40328b32de4befd13413134960e389aaac0d34",
+  "after_sha256": "f2df33c3d520e69f5f68ecdcea40328b32de4befd13413134960e389aaac0d34",
+  "changed_nonrouting_sections": [],
+  "unselected_copper_unchanged": true,
+  "project_changed_keys": [],
+  "footprints": 214,
+  "groups": 53,
+  "true_unconnected_before": 736,
+  "true_unconnected_after": 736,
+  "pair": {
+    "lengths_mm": {
+      "/RP_DP": 0,
+      "/RP_DN": 0
+    },
+    "skew_mm": 0,
+    "widths_mm": [],
+    "layers": [],
+    "vias": 0,
+    "parallel_overlaps": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "Partial PNS copper only; not an end-to-end routed-pair acceptance",
+  "sample_pitch_mm": 0.1,
+  "normal_offsets_mm": [
+    -0.6,
+    0,
+    0.6
+  ],
+  "samples": 1716,
+  "missing_reference": [],
+  "plane_zones": 1,
+  "board_sha256": "4a69ada3d010252117859db5c137b73e1d3e46cc744d208ca111d8e38075bb35"
+}

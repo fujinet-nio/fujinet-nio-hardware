@@ -1,0 +1,38 @@
+> load integrated-a500-r5.kicad_pcb
+ok loaded: 0 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode dp
+ok
+> size 0 0
+ok
+> start 27.9 76 F.Cu /RP_DP
+ok start on /RP_DP, width 0.2000 gap 0.1500 via 0.600/0.300
+> fix 25.5 72
+ok fixed, continuing (+14 items)
+> fix 24 70
+ok fixed, continuing (+16 items)
+> fix 24 39
+ok fixed, continuing (+18 items)
+> move 26 37.5
+ok
+> move 30 37.5
+ok
+> move 38 37.5
+ok
+> fix 40 37.5
+FAIL fix: nothing fixed (head collides)
+> fix 41.5 39
+FAIL fix: nothing fixed (head collides)
+> fix 41.5 44
+FAIL fix: nothing fixed (head collides)
+> finish 41 47.575
+FAIL finish: nothing fixed (head collides)
+> abort
+ok
+> length /RP_DP
+ok length /RP_DP 13.1258 mm
+> length /RP_DN
+ok length /RP_DN 14.3542 mm
+> save routed.kicad_pcb
+ok saved routed.kicad_pcb (+48 -30 items)

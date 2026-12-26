@@ -1,0 +1,64 @@
+> load integrated-a500-r5.kicad_pcb
+ok loaded: 0 tracks, 214 footprints, rules yes
+> policy walk
+ok
+> mode dp
+ok
+> size 0 0
+ok
+> fixall off
+ok
+> start 41 47.575 F.Cu /RP_DP
+ok start on /RP_DP, width 0.2000 gap 0.1500 via 0.600/0.300
+> move 41.5 44
+ok
+> click 41.5 44
+ok click continuing (+6 items)
+> move 41.5 40
+ok
+> move 41.5 37.5
+ok
+> click 41.5 37.5
+ok click continuing (+2 items)
+> move 38 37.5
+ok
+> click 38 37.5
+ok click continuing (+10 items)
+> move 30 37.5
+ok
+> click 30 37.5
+ok click continuing (+2 items)
+> move 24 37.5
+ok
+> click 24 37.5
+ok click continuing (+2 items)
+> move 24 42
+ok
+> click 24 42
+FAIL click blocked or partial; inspect saved copper
+> move 24 55
+ok
+> click 24 55
+FAIL click blocked or partial; inspect saved copper
+> move 24 70
+ok
+> click 24 70
+FAIL click blocked or partial; inspect saved copper
+> move 26 72
+ok
+> click 26 72
+FAIL click blocked or partial; inspect saved copper
+> move 30 74.2
+ok
+> click 30 74.2
+FAIL click blocked or partial; inspect saved copper
+> click 27.9 76
+ok click complete (+0 items)
+> abort
+ok
+> length /RP_DP
+ok length /RP_DP 26.7487 mm
+> length /RP_DN
+ok length /RP_DN 27.3286 mm
+> save routed.kicad_pcb
+ok saved routed.kicad_pcb (+22 -0 items)

@@ -1,0 +1,26 @@
+[
+  [
+    "/ESP32-S3 module and microSD/ESP_USB_DM",
+    "/ESP32-S3 module and microSD/ESP_USB_DN"
+  ],
+  [
+    "/ESP_DM",
+    "/ESP_DN"
+  ],
+  [
+    "/RP2350B and support/RP_USB_DM",
+    "/RP2350B and support/RP_USB_DN"
+  ],
+  [
+    "/RP_DM",
+    "/RP_DN"
+  ],
+  [
+    "/USB routing and physical recovery/LINK_DM",
+    "/USB routing and physical recovery/LINK_DN"
+  ],
+  [
+    "/USB routing and physical recovery/PC_DM",
+    "/USB routing and physical recovery/PC_DN"
+  ]
+]

@@ -1,0 +1,803 @@
+{
+  "corridor_boxes_mm": [
+    [
+      23,
+      36.5,
+      25,
+      74
+    ],
+    [
+      23,
+      36.5,
+      43.4,
+      38.5
+    ],
+    [
+      40.4,
+      37.5,
+      43.4,
+      48.3
+    ],
+    [
+      23,
+      70,
+      33.2,
+      78.3
+    ]
+  ],
+  "areas": [
+    {
+      "name": "R5_RP_USB_OUTSIDE",
+      "purpose": "RP mux-to-resistor pair must remain within the corridor union",
+      "condition": "A.NetName == '/RP_DP' || A.NetName == '/RP_DN'"
+    },
+    {
+      "name": "R5_USB_TRUNK_PRIORITY",
+      "purpose": "Reserve the narrow trunk for USB; exclude foreign vias through its reference plane",
+      "condition": "!A.hasNetclass('USB90_F_In1') && A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_RP_USB_MUX_FANOUT",
+      "purpose": "Short local pad fan-out; 0.20 mm preferred width",
+      "condition": ""
+    },
+    {
+      "name": "R5_RP_USB_R_FANOUT",
+      "purpose": "Short local pad fan-out; 0.20 mm preferred width",
+      "condition": ""
+    },
+    {
+      "name": "R5_GND_000",
+      "purpose": "C20: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_001",
+      "purpose": "C23: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_002",
+      "purpose": "C24: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_003",
+      "purpose": "C25: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_004",
+      "purpose": "C26: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_005",
+      "purpose": "C37: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_006",
+      "purpose": "C27: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_007",
+      "purpose": "C32: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_008",
+      "purpose": "C33: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_009",
+      "purpose": "C38: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_010",
+      "purpose": "C31: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_011",
+      "purpose": "C30: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_012",
+      "purpose": "C28: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_013",
+      "purpose": "C29: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_014",
+      "purpose": "C39: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_015",
+      "purpose": "C34: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_016",
+      "purpose": "C35: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_017",
+      "purpose": "C36: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_018",
+      "purpose": "C3: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_019",
+      "purpose": "C4: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_020",
+      "purpose": "C5: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_021",
+      "purpose": "C123: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_022",
+      "purpose": "C100: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_023",
+      "purpose": "C101: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_024",
+      "purpose": "C102: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_025",
+      "purpose": "C7: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_026",
+      "purpose": "C8: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_027",
+      "purpose": "C9: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_028",
+      "purpose": "C124: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_029",
+      "purpose": "C117: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_030",
+      "purpose": "D2: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_031",
+      "purpose": "D3: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_032",
+      "purpose": "U8: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_033",
+      "purpose": "U9: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_034",
+      "purpose": "U6: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_035",
+      "purpose": "U7: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_036",
+      "purpose": "U4: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_037",
+      "purpose": "C1: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_038",
+      "purpose": "C2: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_039",
+      "purpose": "U1: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_040",
+      "purpose": "U2: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_041",
+      "purpose": "C41: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_042",
+      "purpose": "C40: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_043",
+      "purpose": "C10: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_044",
+      "purpose": "C42: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_045",
+      "purpose": "C43: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_046",
+      "purpose": "U30 pin1: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_047",
+      "purpose": "U30 pin40: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_048",
+      "purpose": "J30 shield: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_049",
+      "purpose": "C50: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_050",
+      "purpose": "U40 pin10: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_051",
+      "purpose": "C51: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_052",
+      "purpose": "U41 pin10: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_053",
+      "purpose": "C52: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_054",
+      "purpose": "U42 pin10: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_055",
+      "purpose": "C53: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_056",
+      "purpose": "U43 pin10: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_057",
+      "purpose": "C54: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_058",
+      "purpose": "U44 pin10: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_059",
+      "purpose": "C55: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_060",
+      "purpose": "U45 pin10: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_061",
+      "purpose": "C56: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_062",
+      "purpose": "U46 pin10: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_063",
+      "purpose": "C57: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_064",
+      "purpose": "U47 pin10: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_065",
+      "purpose": "C110: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_066",
+      "purpose": "C111: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_067",
+      "purpose": "C112: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_068",
+      "purpose": "C60: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_069",
+      "purpose": "C118: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_070",
+      "purpose": "C119: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_071",
+      "purpose": "C120: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_072",
+      "purpose": "C121: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_073",
+      "purpose": "C122: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_074",
+      "purpose": "C125: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_075",
+      "purpose": "C128: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_076",
+      "purpose": "C113: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_077",
+      "purpose": "C114: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_078",
+      "purpose": "C115: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_079",
+      "purpose": "C116: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_080",
+      "purpose": "U95 ground: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_081",
+      "purpose": "U96 ground: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_082",
+      "purpose": "U60 ground: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_083",
+      "purpose": "U90 ground: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_084",
+      "purpose": "U91 ground: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_085",
+      "purpose": "U92 ground: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_086",
+      "purpose": "U93 ground: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_087",
+      "purpose": "U94 ground: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_088",
+      "purpose": "U97 ground: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_089",
+      "purpose": "U100 ground: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_090",
+      "purpose": "Q5 ground: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_091",
+      "purpose": "C70: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_092",
+      "purpose": "C75: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_093",
+      "purpose": "C73: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_094",
+      "purpose": "C80: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_095",
+      "purpose": "C94: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_096",
+      "purpose": "C91: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_097",
+      "purpose": "C88: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_098",
+      "purpose": "C126: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_099",
+      "purpose": "C93: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_100",
+      "purpose": "C95: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_101",
+      "purpose": "C82: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_102",
+      "purpose": "C87: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_103",
+      "purpose": "C81: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_104",
+      "purpose": "C86: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_GND_105",
+      "purpose": "C127: approved ground-via/access reservation",
+      "condition": "A.NetName != '/GND'"
+    },
+    {
+      "name": "R5_RP_REGULATOR",
+      "purpose": "Owned local power/control cell: L20, R24, C23, C24, C25",
+      "condition": "A.NetName != '/3V3' && A.NetName != '/GND' && A.NetName != '/RP2350B and support/RP_DVDD' && A.NetName != '/RP2350B and support/RP_LX' && A.NetName != '/RP2350B and support/RP_VREG_AVDD'",
+      "refs": [
+        "L20",
+        "R24",
+        "C23",
+        "C24",
+        "C25"
+      ],
+      "owned_nets": [
+        "/3V3",
+        "/GND",
+        "/RP2350B and support/RP_DVDD",
+        "/RP2350B and support/RP_LX",
+        "/RP2350B and support/RP_VREG_AVDD"
+      ],
+      "box_mm": [
+        43.8,
+        50.675,
+        47.7,
+        54.475
+      ]
+    },
+    {
+      "name": "R5_RP_CRYSTAL",
+      "purpose": "Owned local power/control cell: Y20, C21, C22, R21",
+      "condition": "A.NetName != '/GND' && A.NetName != '/RP2350B and support/RP_XIN' && A.NetName != '/RP2350B and support/RP_XOUT' && A.NetName != '/RP2350B and support/XTAL_OUT'",
+      "refs": [
+        "Y20",
+        "C21",
+        "C22",
+        "R21"
+      ],
+      "owned_nets": [
+        "/GND",
+        "/RP2350B and support/RP_XIN",
+        "/RP2350B and support/RP_XOUT",
+        "/RP2350B and support/XTAL_OUT"
+      ],
+      "box_mm": [
+        37.225,
+        68.675,
+        47.275,
+        73.8
+      ]
+    },
+    {
+      "name": "R5_MAIN_BUCK",
+      "purpose": "Owned local power/control cell: U5, L1, C7, C8, C117",
+      "condition": "A.NetName != '/3V3' && A.NetName != '/GND' && A.NetName != '/USB-C power and qualification/5V_MAIN' && A.NetName != '/USB-C power and qualification/BUCK_FB' && A.NetName != '/USB-C power and qualification/BUCK_SS' && A.NetName != '/USB-C power and qualification/BUCK_SW'",
+      "refs": [
+        "U5",
+        "L1",
+        "C7",
+        "C8",
+        "C117"
+      ],
+      "owned_nets": [
+        "/3V3",
+        "/GND",
+        "/USB-C power and qualification/5V_MAIN",
+        "/USB-C power and qualification/BUCK_FB",
+        "/USB-C power and qualification/BUCK_SS",
+        "/USB-C power and qualification/BUCK_SW"
+      ],
+      "box_mm": [
+        26.5,
+        91.0375,
+        47.8,
+        98.5
+      ]
+    },
+    {
+      "name": "R5_Bus_hold_up",
+      "purpose": "Owned local power/control cell: C113, R111",
+      "condition": "A.NetName != '/3V3_BUS' && A.NetName != '/GND'",
+      "refs": [
+        "C113",
+        "R111"
+      ],
+      "owned_nets": [
+        "/3V3_BUS",
+        "/GND"
+      ],
+      "box_mm": [
+        62.3,
+        84.5,
+        67.7,
+        91.5
+      ]
+    },
+    {
+      "name": "R5_Host_supply",
+      "purpose": "Owned local power/control cell: C110, C111, C112, D4, R110, U95, U96",
+      "condition": "A.NetName != '/3V3_BUS' && A.NetName != '/AMIGA_5V' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/HOST_5V_LIMITED' && A.NetName != '/Host interface power guard/HOST_ILIM' && A.NetName != '/Host interface power guard/HOST_LDO_IN'",
+      "refs": [
+        "C110",
+        "C111",
+        "C112",
+        "D4",
+        "R110",
+        "U95",
+        "U96"
+      ],
+      "owned_nets": [
+        "/3V3_BUS",
+        "/AMIGA_5V",
+        "/GND",
+        "/Host interface power guard/HOST_5V_LIMITED",
+        "/Host interface power guard/HOST_ILIM",
+        "/Host interface power guard/HOST_LDO_IN"
+      ],
+      "box_mm": [
+        43.725,
+        13.675,
+        68.075,
+        24.475
+      ]
+    },
+    {
+      "name": "R5_Host_supervisor",
+      "purpose": "Owned local power/control cell: C114, C60, R60, R61, U60",
+      "condition": "A.NetName != '/3V3_BUS' && A.NetName != '/AMIGA_5V' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/GUARD_OK_RAW' && A.NetName != '/Host interface power guard/HOST_CT' && A.NetName != '/Host interface power guard/HOST_SENSE'",
+      "refs": [
+        "C114",
+        "C60",
+        "R60",
+        "R61",
+        "U60"
+      ],
+      "owned_nets": [
+        "/3V3_BUS",
+        "/AMIGA_5V",
+        "/GND",
+        "/Host interface power guard/GUARD_OK_RAW",
+        "/Host interface power guard/HOST_CT",
+        "/Host interface power guard/HOST_SENSE"
+      ],
+      "box_mm": [
+        28.3625,
+        24.725,
+        36.0,
+        35.275
+      ]
+    },
+    {
+      "name": "R5_Bus_supervisor",
+      "purpose": "Owned local power/control cell: C116, C119, R114, R115, U91",
+      "condition": "A.NetName != '/3V3_BUS' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/BUS_CT' && A.NetName != '/Host interface power guard/BUS_SENSE' && A.NetName != '/Host interface power guard/GUARD_OK_RAW'",
+      "refs": [
+        "C116",
+        "C119",
+        "R114",
+        "R115",
+        "U91"
+      ],
+      "owned_nets": [
+        "/3V3_BUS",
+        "/GND",
+        "/Host interface power guard/BUS_CT",
+        "/Host interface power guard/BUS_SENSE",
+        "/Host interface power guard/GUARD_OK_RAW"
+      ],
+      "box_mm": [
+        54.3625,
+        24.725,
+        62.0,
+        35.275
+      ]
+    },
+    {
+      "name": "R5_Main_supervisor",
+      "purpose": "Owned local power/control cell: C115, C118, R112, R113, U90",
+      "condition": "A.NetName != '/3V3' && A.NetName != '/3V3_BUS' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/GUARD_OK_RAW' && A.NetName != '/Host interface power guard/MAIN_CT' && A.NetName != '/Host interface power guard/MAIN_SENSE'",
+      "refs": [
+        "C115",
+        "C118",
+        "R112",
+        "R113",
+        "U90"
+      ],
+      "owned_nets": [
+        "/3V3",
+        "/3V3_BUS",
+        "/GND",
+        "/Host interface power guard/GUARD_OK_RAW",
+        "/Host interface power guard/MAIN_CT",
+        "/Host interface power guard/MAIN_SENSE"
+      ],
+      "box_mm": [
+        41.3625,
+        24.725,
+        49.0,
+        35.275
+      ]
+    },
+    {
+      "name": "R5_Hardware_disable",
+      "purpose": "Owned local power/control cell: C120, R116, R117, R122, U92",
+      "condition": "A.NetName != '/3V3_BUS' && A.NetName != '/BUS_DISABLE' && A.NetName != '/BUS_PERMIT' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/GUARD_OK_RAW'",
+      "refs": [
+        "C120",
+        "R116",
+        "R117",
+        "R122",
+        "U92"
+      ],
+      "owned_nets": [
+        "/3V3_BUS",
+        "/BUS_DISABLE",
+        "/BUS_PERMIT",
+        "/GND",
+        "/Host interface power guard/GUARD_OK_RAW"
+      ],
+      "box_mm": [
+        44.5,
+        36.55,
+        53.325,
+        43.325
+      ]
+    }
+  ]
+}

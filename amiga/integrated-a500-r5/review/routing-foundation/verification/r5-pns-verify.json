@@ -1,0 +1,67 @@
+{
+  "before_sha256": "f2df33c3d520e69f5f68ecdcea40328b32de4befd13413134960e389aaac0d34",
+  "after_sha256": "4a69ada3d010252117859db5c137b73e1d3e46cc744d208ca111d8e38075bb35",
+  "changed_nonrouting_sections": [],
+  "unselected_copper_unchanged": true,
+  "project_changed_keys": [],
+  "footprints": 214,
+  "groups": 53,
+  "true_unconnected_before": 736,
+  "true_unconnected_after": 736,
+  "pair": {
+    "lengths_mm": {
+      "/RP_DP": 26.74870708140472,
+      "/RP_DN": 27.328588815010292
+    },
+    "skew_mm": 0.5798817336055713,
+    "widths_mm": [
+      0.2
+    ],
+    "layers": [
+      "F.Cu"
+    ],
+    "vias": 0,
+    "parallel_overlaps": [
+      {
+        "overlap_mm": 1.6439139999999952,
+        "edge_gap_mm": 0.14998000000000217
+      },
+      {
+        "overlap_mm": 0.7125010000000032,
+        "edge_gap_mm": 1.5999999999999972
+      },
+      {
+        "overlap_mm": 1.6650109999999998,
+        "edge_gap_mm": 0.1500000000000014
+      },
+      {
+        "overlap_mm": 13.927512,
+        "edge_gap_mm": 0.1499999999999943
+      },
+      {
+        "overlap_mm": 2.8550240000000002,
+        "edge_gap_mm": 0.1499999999999943
+      },
+      {
+        "overlap_mm": 0.08284180205669213,
+        "edge_gap_mm": 0.14997967292116487
+      },
+      {
+        "overlap_mm": 0.8803592562857554,
+        "edge_gap_mm": 0.1500008861245884
+      },
+      {
+        "overlap_mm": 1.6439140000000023,
+        "edge_gap_mm": 0.14997999999999506
+      },
+      {
+        "overlap_mm": 1.0217806125230622,
+        "edge_gap_mm": 0.15000088612458834
+      },
+      {
+        "overlap_mm": 0.4207115642432492,
+        "edge_gap_mm": 0.1500008861245934
+      }
+    ]
+  }
+}

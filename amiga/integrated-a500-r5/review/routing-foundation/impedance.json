@@ -1,0 +1,66 @@
+{
+  "source_revision": "0e080ddfaf3833b3b4bcd2acc21182fd9bb23331",
+  "width_mm": 0.2,
+  "gap_mm": 0.15,
+  "nominal": [
+    {
+      "mesh_mm": 0.005,
+      "ohms": 91.03925377966227
+    },
+    {
+      "mesh_mm": 0.0025,
+      "ohms": 91.26283162661495
+    }
+  ],
+  "sensitivity": [
+    {
+      "dielectric_mm": 0.167,
+      "er": 4.74,
+      "copper_mm": 0.035,
+      "mask": true,
+      "ohms": 88.1982286361212
+    },
+    {
+      "dielectric_mm": 0.204,
+      "er": 4.74,
+      "copper_mm": 0.035,
+      "mask": true,
+      "ohms": 93.3536133347394
+    },
+    {
+      "dielectric_mm": 0.1855,
+      "er": 4.5,
+      "copper_mm": 0.035,
+      "mask": true,
+      "ohms": 92.76344552132454
+    },
+    {
+      "dielectric_mm": 0.1855,
+      "er": 5,
+      "copper_mm": 0.035,
+      "mask": true,
+      "ohms": 89.27806919175659
+    },
+    {
+      "dielectric_mm": 0.1855,
+      "er": 4.74,
+      "copper_mm": 0.03,
+      "mask": true,
+      "ohms": 92.31137977299096
+    },
+    {
+      "dielectric_mm": 0.1855,
+      "er": 4.74,
+      "copper_mm": 0.04,
+      "mask": true,
+      "ohms": 89.83845282845418
+    },
+    {
+      "dielectric_mm": 0.1855,
+      "er": 4.74,
+      "copper_mm": 0.035,
+      "mask": false,
+      "ohms": 96.55689406802735
+    }
+  ]
+}
