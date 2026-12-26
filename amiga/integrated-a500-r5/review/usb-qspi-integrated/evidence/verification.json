@@ -1,0 +1,2173 @@
+{
+  "authoritative_sha256": "51f08ba681685ddbd199e7bb4e1fdf27f17a219cd9151cb8a131cade5c910895",
+  "footprint_counts": [
+    214,
+    214
+  ],
+  "changed_footprints": {
+    "U21": {
+      "before": {
+        "position": [
+          34000000,
+          48000000
+        ],
+        "angle": 90.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/RP_BOOT_N"
+          ],
+          [
+            "2",
+            "/RP2350B and support/QSPI_SD1"
+          ],
+          [
+            "3",
+            "/RP2350B and support/QSPI_SD2"
+          ],
+          [
+            "4",
+            "/GND"
+          ],
+          [
+            "5",
+            "/RP2350B and support/QSPI_SD0"
+          ],
+          [
+            "6",
+            "/RP2350B and support/QSPI_SCLK"
+          ],
+          [
+            "7",
+            "/RP2350B and support/QSPI_SD3"
+          ],
+          [
+            "8",
+            "/3V3"
+          ]
+        ]
+      },
+      "after": {
+        "position": [
+          32000000,
+          48000000
+        ],
+        "angle": 90.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/RP_BOOT_N"
+          ],
+          [
+            "2",
+            "/RP2350B and support/QSPI_SD1"
+          ],
+          [
+            "3",
+            "/RP2350B and support/QSPI_SD2"
+          ],
+          [
+            "4",
+            "/GND"
+          ],
+          [
+            "5",
+            "/RP2350B and support/QSPI_SD0"
+          ],
+          [
+            "6",
+            "/RP2350B and support/QSPI_SCLK"
+          ],
+          [
+            "7",
+            "/RP2350B and support/QSPI_SD3"
+          ],
+          [
+            "8",
+            "/3V3"
+          ]
+        ]
+      }
+    },
+    "J1": {
+      "before": {
+        "position": [
+          -3000000,
+          82000000
+        ],
+        "angle": -90.0,
+        "locked": false,
+        "pads": [
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "A1",
+            "/GND"
+          ],
+          [
+            "A12",
+            "/GND"
+          ],
+          [
+            "A4",
+            "/VBUS_C"
+          ],
+          [
+            "A5",
+            "/CC1"
+          ],
+          [
+            "A6",
+            "/USB routing and physical recovery/PC_DP"
+          ],
+          [
+            "A7",
+            "/USB routing and physical recovery/PC_DM"
+          ],
+          [
+            "A8",
+            "unconnected-(J1-SBU1-PadA8)"
+          ],
+          [
+            "A9",
+            "/VBUS_C"
+          ],
+          [
+            "B1",
+            "/GND"
+          ],
+          [
+            "B12",
+            "/GND"
+          ],
+          [
+            "B4",
+            "/VBUS_C"
+          ],
+          [
+            "B5",
+            "/CC2"
+          ],
+          [
+            "B6",
+            "/USB routing and physical recovery/PC_DP"
+          ],
+          [
+            "B7",
+            "/USB routing and physical recovery/PC_DM"
+          ],
+          [
+            "B8",
+            "unconnected-(J1-SBU2-PadB8)"
+          ],
+          [
+            "B9",
+            "/VBUS_C"
+          ],
+          [
+            "SH",
+            "/GND"
+          ],
+          [
+            "SH",
+            "/GND"
+          ],
+          [
+            "SH",
+            "/GND"
+          ],
+          [
+            "SH",
+            "/GND"
+          ]
+        ]
+      },
+      "after": {
+        "position": [
+          -3000000,
+          82000000
+        ],
+        "angle": -90.0,
+        "locked": false,
+        "pads": [
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "A1",
+            "/GND"
+          ],
+          [
+            "A12",
+            "/GND"
+          ],
+          [
+            "A4",
+            "/VBUS_C"
+          ],
+          [
+            "A5",
+            "/CC1"
+          ],
+          [
+            "A6",
+            "/USB routing and physical recovery/PC_DP"
+          ],
+          [
+            "A7",
+            "/USB routing and physical recovery/PC_DN"
+          ],
+          [
+            "A8",
+            "unconnected-(J1-SBU1-PadA8)"
+          ],
+          [
+            "A9",
+            "/VBUS_C"
+          ],
+          [
+            "B1",
+            "/GND"
+          ],
+          [
+            "B12",
+            "/GND"
+          ],
+          [
+            "B4",
+            "/VBUS_C"
+          ],
+          [
+            "B5",
+            "/CC2"
+          ],
+          [
+            "B6",
+            "/USB routing and physical recovery/PC_DP"
+          ],
+          [
+            "B7",
+            "/USB routing and physical recovery/PC_DN"
+          ],
+          [
+            "B8",
+            "unconnected-(J1-SBU2-PadB8)"
+          ],
+          [
+            "B9",
+            "/VBUS_C"
+          ],
+          [
+            "SH",
+            "/GND"
+          ],
+          [
+            "SH",
+            "/GND"
+          ],
+          [
+            "SH",
+            "/GND"
+          ],
+          [
+            "SH",
+            "/GND"
+          ]
+        ]
+      }
+    },
+    "R31": {
+      "before": {
+        "position": [
+          10500000,
+          42000000
+        ],
+        "angle": -90.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/ESP32-S3 module and microSD/ESP_USB_DM"
+          ],
+          [
+            "2",
+            "/ESP_DM"
+          ]
+        ]
+      },
+      "after": {
+        "position": [
+          10500000,
+          42000000
+        ],
+        "angle": -90.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/ESP32-S3 module and microSD/ESP_USB_DN"
+          ],
+          [
+            "2",
+            "/ESP_DN"
+          ]
+        ]
+      }
+    },
+    "U30": {
+      "before": {
+        "position": [
+          1000000,
+          30000000
+        ],
+        "angle": 90.0,
+        "locked": false,
+        "pads": [
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "1",
+            "/GND"
+          ],
+          [
+            "10",
+            "unconnected-(U30-IO17-Pad10)"
+          ],
+          [
+            "11",
+            "unconnected-(U30-IO18-Pad11)"
+          ],
+          [
+            "12",
+            "unconnected-(U30-IO8-Pad12)"
+          ],
+          [
+            "13",
+            "/ESP32-S3 module and microSD/ESP_USB_DM"
+          ],
+          [
+            "14",
+            "/ESP32-S3 module and microSD/ESP_USB_DP"
+          ],
+          [
+            "15",
+            "unconnected-(U30-IO3-Pad15)"
+          ],
+          [
+            "16",
+            "/ESP32-S3 module and microSD/ESP_STRAP46"
+          ],
+          [
+            "17",
+            "/ESP32-S3 module and microSD/SD_MISO"
+          ],
+          [
+            "18",
+            "/ESP32-S3 module and microSD/SD_CS"
+          ],
+          [
+            "19",
+            "/ESP32-S3 module and microSD/SD_MOSI"
+          ],
+          [
+            "2",
+            "/3V3"
+          ],
+          [
+            "20",
+            "/ESP32-S3 module and microSD/SD_CLK"
+          ],
+          [
+            "21",
+            "unconnected-(U30-IO13-Pad21)"
+          ],
+          [
+            "22",
+            "unconnected-(U30-IO14-Pad22)"
+          ],
+          [
+            "23",
+            "/ESP32-S3 module and microSD/ESP_VBUS_VALID"
+          ],
+          [
+            "24",
+            "unconnected-(U30-IO47-Pad24)"
+          ],
+          [
+            "25",
+            "unconnected-(U30-IO48-Pad25)"
+          ],
+          [
+            "26",
+            "/ESP32-S3 module and microSD/ESP_STRAP45"
+          ],
+          [
+            "27",
+            "/ESP_BOOT_N"
+          ],
+          [
+            "28",
+            "unconnected-(U30-IO35-Pad28)"
+          ],
+          [
+            "29",
+            "unconnected-(U30-IO36-Pad29)"
+          ],
+          [
+            "3",
+            "/ESP_EN"
+          ],
+          [
+            "30",
+            "unconnected-(U30-IO37-Pad30)"
+          ],
+          [
+            "31",
+            "unconnected-(U30-IO38-Pad31)"
+          ],
+          [
+            "32",
+            "unconnected-(U30-IO39-Pad32)"
+          ],
+          [
+            "33",
+            "unconnected-(U30-IO40-Pad33)"
+          ],
+          [
+            "34",
+            "unconnected-(U30-IO41-Pad34)"
+          ],
+          [
+            "35",
+            "unconnected-(U30-IO42-Pad35)"
+          ],
+          [
+            "36",
+            "/ESP32-S3 module and microSD/ESP_RXD0"
+          ],
+          [
+            "37",
+            "/ESP32-S3 module and microSD/ESP_TXD0"
+          ],
+          [
+            "38",
+            "unconnected-(U30-IO2-Pad38)"
+          ],
+          [
+            "39",
+            "unconnected-(U30-IO1-Pad39)"
+          ],
+          [
+            "4",
+            "/ESP32-S3 module and microSD/LED_NET_GPIO"
+          ],
+          [
+            "40",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "5",
+            "/ESP32-S3 module and microSD/LED_DISK_GPIO"
+          ],
+          [
+            "6",
+            "unconnected-(U30-IO6-Pad6)"
+          ],
+          [
+            "7",
+            "unconnected-(U30-IO7-Pad7)"
+          ],
+          [
+            "8",
+            "unconnected-(U30-IO15-Pad8)"
+          ],
+          [
+            "9",
+            "unconnected-(U30-IO16-Pad9)"
+          ]
+        ]
+      },
+      "after": {
+        "position": [
+          1000000,
+          30000000
+        ],
+        "angle": 90.0,
+        "locked": false,
+        "pads": [
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "1",
+            "/GND"
+          ],
+          [
+            "10",
+            "unconnected-(U30-IO17-Pad10)"
+          ],
+          [
+            "11",
+            "unconnected-(U30-IO18-Pad11)"
+          ],
+          [
+            "12",
+            "unconnected-(U30-IO8-Pad12)"
+          ],
+          [
+            "13",
+            "/ESP32-S3 module and microSD/ESP_USB_DN"
+          ],
+          [
+            "14",
+            "/ESP32-S3 module and microSD/ESP_USB_DP"
+          ],
+          [
+            "15",
+            "unconnected-(U30-IO3-Pad15)"
+          ],
+          [
+            "16",
+            "/ESP32-S3 module and microSD/ESP_STRAP46"
+          ],
+          [
+            "17",
+            "/ESP32-S3 module and microSD/SD_MISO"
+          ],
+          [
+            "18",
+            "/ESP32-S3 module and microSD/SD_CS"
+          ],
+          [
+            "19",
+            "/ESP32-S3 module and microSD/SD_MOSI"
+          ],
+          [
+            "2",
+            "/3V3"
+          ],
+          [
+            "20",
+            "/ESP32-S3 module and microSD/SD_CLK"
+          ],
+          [
+            "21",
+            "unconnected-(U30-IO13-Pad21)"
+          ],
+          [
+            "22",
+            "unconnected-(U30-IO14-Pad22)"
+          ],
+          [
+            "23",
+            "/ESP32-S3 module and microSD/ESP_VBUS_VALID"
+          ],
+          [
+            "24",
+            "unconnected-(U30-IO47-Pad24)"
+          ],
+          [
+            "25",
+            "unconnected-(U30-IO48-Pad25)"
+          ],
+          [
+            "26",
+            "/ESP32-S3 module and microSD/ESP_STRAP45"
+          ],
+          [
+            "27",
+            "/ESP_BOOT_N"
+          ],
+          [
+            "28",
+            "unconnected-(U30-IO35-Pad28)"
+          ],
+          [
+            "29",
+            "unconnected-(U30-IO36-Pad29)"
+          ],
+          [
+            "3",
+            "/ESP_EN"
+          ],
+          [
+            "30",
+            "unconnected-(U30-IO37-Pad30)"
+          ],
+          [
+            "31",
+            "unconnected-(U30-IO38-Pad31)"
+          ],
+          [
+            "32",
+            "unconnected-(U30-IO39-Pad32)"
+          ],
+          [
+            "33",
+            "unconnected-(U30-IO40-Pad33)"
+          ],
+          [
+            "34",
+            "unconnected-(U30-IO41-Pad34)"
+          ],
+          [
+            "35",
+            "unconnected-(U30-IO42-Pad35)"
+          ],
+          [
+            "36",
+            "/ESP32-S3 module and microSD/ESP_RXD0"
+          ],
+          [
+            "37",
+            "/ESP32-S3 module and microSD/ESP_TXD0"
+          ],
+          [
+            "38",
+            "unconnected-(U30-IO2-Pad38)"
+          ],
+          [
+            "39",
+            "unconnected-(U30-IO1-Pad39)"
+          ],
+          [
+            "4",
+            "/ESP32-S3 module and microSD/LED_NET_GPIO"
+          ],
+          [
+            "40",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "41",
+            "/GND"
+          ],
+          [
+            "5",
+            "/ESP32-S3 module and microSD/LED_DISK_GPIO"
+          ],
+          [
+            "6",
+            "unconnected-(U30-IO6-Pad6)"
+          ],
+          [
+            "7",
+            "unconnected-(U30-IO7-Pad7)"
+          ],
+          [
+            "8",
+            "unconnected-(U30-IO15-Pad8)"
+          ],
+          [
+            "9",
+            "unconnected-(U30-IO16-Pad9)"
+          ]
+        ]
+      }
+    },
+    "D2": {
+      "before": {
+        "position": [
+          4000000,
+          82000000
+        ],
+        "angle": 0.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/USB routing and physical recovery/PC_DP"
+          ],
+          [
+            "2",
+            "/GND"
+          ],
+          [
+            "3",
+            "/USB routing and physical recovery/PC_DM"
+          ],
+          [
+            "4",
+            "/USB routing and physical recovery/PC_DM"
+          ],
+          [
+            "5",
+            "/VBUS_PROTECTED"
+          ],
+          [
+            "6",
+            "/USB routing and physical recovery/PC_DP"
+          ]
+        ]
+      },
+      "after": {
+        "position": [
+          4000000,
+          82000000
+        ],
+        "angle": 0.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/USB routing and physical recovery/PC_DP"
+          ],
+          [
+            "2",
+            "/GND"
+          ],
+          [
+            "3",
+            "/USB routing and physical recovery/PC_DN"
+          ],
+          [
+            "4",
+            "/USB routing and physical recovery/PC_DN"
+          ],
+          [
+            "5",
+            "/VBUS_PROTECTED"
+          ],
+          [
+            "6",
+            "/USB routing and physical recovery/PC_DP"
+          ]
+        ]
+      }
+    },
+    "R1": {
+      "before": {
+        "position": [
+          30000000,
+          78200000
+        ],
+        "angle": 0.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/USB routing and physical recovery/FLASH_RP"
+          ],
+          [
+            "2",
+            "/GND"
+          ]
+        ]
+      },
+      "after": {
+        "position": [
+          30000000,
+          80500000
+        ],
+        "angle": 0.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/USB routing and physical recovery/FLASH_RP"
+          ],
+          [
+            "2",
+            "/GND"
+          ]
+        ]
+      }
+    },
+    "R23": {
+      "before": {
+        "position": [
+          42800000,
+          48400000
+        ],
+        "angle": 90.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/RP2350B and support/RP_USB_DM"
+          ],
+          [
+            "2",
+            "/RP_DM"
+          ]
+        ]
+      },
+      "after": {
+        "position": [
+          42800000,
+          48400000
+        ],
+        "angle": 90.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/RP2350B and support/RP_USB_DN"
+          ],
+          [
+            "2",
+            "/RP_DN"
+          ]
+        ]
+      }
+    },
+    "C1": {
+      "before": {
+        "position": [
+          32000000,
+          72300000
+        ],
+        "angle": 0.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/3V3"
+          ],
+          [
+            "2",
+            "/GND"
+          ]
+        ]
+      },
+      "after": {
+        "position": [
+          27400000,
+          78500000
+        ],
+        "angle": 0.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/3V3"
+          ],
+          [
+            "2",
+            "/GND"
+          ]
+        ]
+      }
+    },
+    "U2": {
+      "before": {
+        "position": [
+          22000000,
+          75500000
+        ],
+        "angle": 0.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/USB routing and physical recovery/FLASH_ESP"
+          ],
+          [
+            "10",
+            "/3V3"
+          ],
+          [
+            "2",
+            "/USB routing and physical recovery/LINK_DP"
+          ],
+          [
+            "3",
+            "/USB routing and physical recovery/PC_DP"
+          ],
+          [
+            "4",
+            "/ESP_DP"
+          ],
+          [
+            "5",
+            "/GND"
+          ],
+          [
+            "6",
+            "/ESP_DM"
+          ],
+          [
+            "7",
+            "/USB routing and physical recovery/PC_DM"
+          ],
+          [
+            "8",
+            "/USB routing and physical recovery/LINK_DM"
+          ],
+          [
+            "9",
+            "/USB routing and physical recovery/FLASH_RP"
+          ]
+        ]
+      },
+      "after": {
+        "position": [
+          22000000,
+          75500000
+        ],
+        "angle": 0.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/USB routing and physical recovery/FLASH_ESP"
+          ],
+          [
+            "10",
+            "/3V3"
+          ],
+          [
+            "2",
+            "/USB routing and physical recovery/LINK_DP"
+          ],
+          [
+            "3",
+            "/USB routing and physical recovery/PC_DP"
+          ],
+          [
+            "4",
+            "/ESP_DP"
+          ],
+          [
+            "5",
+            "/GND"
+          ],
+          [
+            "6",
+            "/ESP_DN"
+          ],
+          [
+            "7",
+            "/USB routing and physical recovery/PC_DN"
+          ],
+          [
+            "8",
+            "/USB routing and physical recovery/LINK_DN"
+          ],
+          [
+            "9",
+            "/USB routing and physical recovery/FLASH_RP"
+          ]
+        ]
+      }
+    },
+    "R20": {
+      "before": {
+        "position": [
+          30000000,
+          52400000
+        ],
+        "angle": 90.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/3V3"
+          ],
+          [
+            "2",
+            "/RP_BOOT_N"
+          ]
+        ]
+      },
+      "after": {
+        "position": [
+          28000000,
+          52400000
+        ],
+        "angle": 90.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/3V3"
+          ],
+          [
+            "2",
+            "/RP_BOOT_N"
+          ]
+        ]
+      }
+    },
+    "U20": {
+      "before": {
+        "position": [
+          42000000,
+          60000000
+        ],
+        "angle": 0.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/Z_A4"
+          ],
+          [
+            "10",
+            "/RP2350B and support/RP_DVDD"
+          ],
+          [
+            "11",
+            "/Z_A12"
+          ],
+          [
+            "12",
+            "/Z_A13"
+          ],
+          [
+            "13",
+            "/Z_A14"
+          ],
+          [
+            "14",
+            "/Z_A15"
+          ],
+          [
+            "15",
+            "/3V3"
+          ],
+          [
+            "16",
+            "/Z_A16"
+          ],
+          [
+            "17",
+            "/Z_A17"
+          ],
+          [
+            "18",
+            "/Z_A18"
+          ],
+          [
+            "19",
+            "/Z_A19"
+          ],
+          [
+            "2",
+            "/Z_A5"
+          ],
+          [
+            "20",
+            "/Z_A20"
+          ],
+          [
+            "21",
+            "/Z_A21"
+          ],
+          [
+            "22",
+            "/Z_A22"
+          ],
+          [
+            "23",
+            "/Z_A23"
+          ],
+          [
+            "24",
+            "/3V3"
+          ],
+          [
+            "25",
+            "/Z_D0"
+          ],
+          [
+            "26",
+            "/Z_D1"
+          ],
+          [
+            "27",
+            "/Z_D2"
+          ],
+          [
+            "28",
+            "/Z_D3"
+          ],
+          [
+            "29",
+            "/3V3"
+          ],
+          [
+            "3",
+            "/Z_A6"
+          ],
+          [
+            "30",
+            "/RP2350B and support/RP_XIN"
+          ],
+          [
+            "31",
+            "/RP2350B and support/RP_XOUT"
+          ],
+          [
+            "32",
+            "/RP2350B and support/RP_DVDD"
+          ],
+          [
+            "33",
+            "/RP2350B and support/RP_SWCLK"
+          ],
+          [
+            "34",
+            "/RP2350B and support/RP_SWDIO"
+          ],
+          [
+            "35",
+            "/RP_RUN"
+          ],
+          [
+            "36",
+            "/Z_D4"
+          ],
+          [
+            "37",
+            "/Z_D5"
+          ],
+          [
+            "38",
+            "/Z_D6"
+          ],
+          [
+            "39",
+            "/Z_D7"
+          ],
+          [
+            "4",
+            "/Z_A7"
+          ],
+          [
+            "40",
+            "/Z_D8"
+          ],
+          [
+            "41",
+            "/3V3"
+          ],
+          [
+            "42",
+            "/Z_D9"
+          ],
+          [
+            "43",
+            "/Z_D10"
+          ],
+          [
+            "44",
+            "/Z_D11"
+          ],
+          [
+            "45",
+            "/Z_D12"
+          ],
+          [
+            "46",
+            "/Z_D13"
+          ],
+          [
+            "47",
+            "/Z_D14"
+          ],
+          [
+            "48",
+            "/Z_D15"
+          ],
+          [
+            "49",
+            "/Z_UDS_N"
+          ],
+          [
+            "5",
+            "/3V3"
+          ],
+          [
+            "50",
+            "/3V3"
+          ],
+          [
+            "51",
+            "/RP2350B and support/RP_DVDD"
+          ],
+          [
+            "52",
+            "/Z_LDS_N"
+          ],
+          [
+            "53",
+            "/Z_READ"
+          ],
+          [
+            "54",
+            "/Z_CFGIN_N"
+          ],
+          [
+            "55",
+            "/ACK_REQ"
+          ],
+          [
+            "56",
+            "/IRQ_REQ"
+          ],
+          [
+            "57",
+            "/BUS_READY"
+          ],
+          [
+            "58",
+            "/DATA_DRIVE"
+          ],
+          [
+            "59",
+            "/3V3"
+          ],
+          [
+            "6",
+            "/Z_A8"
+          ],
+          [
+            "60",
+            "/3V3"
+          ],
+          [
+            "61",
+            "/RP2350B and support/RP_VREG_AVDD"
+          ],
+          [
+            "62",
+            "/GND"
+          ],
+          [
+            "63",
+            "/RP2350B and support/RP_LX"
+          ],
+          [
+            "64",
+            "/3V3"
+          ],
+          [
+            "65",
+            "/RP2350B and support/RP_DVDD"
+          ],
+          [
+            "66",
+            "/RP2350B and support/RP_USB_DM"
+          ],
+          [
+            "67",
+            "/RP2350B and support/RP_USB_DP"
+          ],
+          [
+            "68",
+            "/3V3"
+          ],
+          [
+            "69",
+            "/3V3"
+          ],
+          [
+            "7",
+            "/Z_A9"
+          ],
+          [
+            "70",
+            "/RP2350B and support/QSPI_SD3"
+          ],
+          [
+            "71",
+            "/RP2350B and support/QSPI_SCLK"
+          ],
+          [
+            "72",
+            "/RP2350B and support/QSPI_SD0"
+          ],
+          [
+            "73",
+            "/RP2350B and support/QSPI_SD2"
+          ],
+          [
+            "74",
+            "/RP2350B and support/QSPI_SD1"
+          ],
+          [
+            "75",
+            "/RP_BOOT_N"
+          ],
+          [
+            "76",
+            "/3V3"
+          ],
+          [
+            "77",
+            "/Z_AS_N"
+          ],
+          [
+            "78",
+            "/Z_A1"
+          ],
+          [
+            "79",
+            "/Z_A2"
+          ],
+          [
+            "8",
+            "/Z_A10"
+          ],
+          [
+            "80",
+            "/Z_A3"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "9",
+            "/Z_A11"
+          ]
+        ]
+      },
+      "after": {
+        "position": [
+          42000000,
+          60000000
+        ],
+        "angle": 0.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/Z_A4"
+          ],
+          [
+            "10",
+            "/RP2350B and support/RP_DVDD"
+          ],
+          [
+            "11",
+            "/Z_A12"
+          ],
+          [
+            "12",
+            "/Z_A13"
+          ],
+          [
+            "13",
+            "/Z_A14"
+          ],
+          [
+            "14",
+            "/Z_A15"
+          ],
+          [
+            "15",
+            "/3V3"
+          ],
+          [
+            "16",
+            "/Z_A16"
+          ],
+          [
+            "17",
+            "/Z_A17"
+          ],
+          [
+            "18",
+            "/Z_A18"
+          ],
+          [
+            "19",
+            "/Z_A19"
+          ],
+          [
+            "2",
+            "/Z_A5"
+          ],
+          [
+            "20",
+            "/Z_A20"
+          ],
+          [
+            "21",
+            "/Z_A21"
+          ],
+          [
+            "22",
+            "/Z_A22"
+          ],
+          [
+            "23",
+            "/Z_A23"
+          ],
+          [
+            "24",
+            "/3V3"
+          ],
+          [
+            "25",
+            "/Z_D0"
+          ],
+          [
+            "26",
+            "/Z_D1"
+          ],
+          [
+            "27",
+            "/Z_D2"
+          ],
+          [
+            "28",
+            "/Z_D3"
+          ],
+          [
+            "29",
+            "/3V3"
+          ],
+          [
+            "3",
+            "/Z_A6"
+          ],
+          [
+            "30",
+            "/RP2350B and support/RP_XIN"
+          ],
+          [
+            "31",
+            "/RP2350B and support/RP_XOUT"
+          ],
+          [
+            "32",
+            "/RP2350B and support/RP_DVDD"
+          ],
+          [
+            "33",
+            "/RP2350B and support/RP_SWCLK"
+          ],
+          [
+            "34",
+            "/RP2350B and support/RP_SWDIO"
+          ],
+          [
+            "35",
+            "/RP_RUN"
+          ],
+          [
+            "36",
+            "/Z_D4"
+          ],
+          [
+            "37",
+            "/Z_D5"
+          ],
+          [
+            "38",
+            "/Z_D6"
+          ],
+          [
+            "39",
+            "/Z_D7"
+          ],
+          [
+            "4",
+            "/Z_A7"
+          ],
+          [
+            "40",
+            "/Z_D8"
+          ],
+          [
+            "41",
+            "/3V3"
+          ],
+          [
+            "42",
+            "/Z_D9"
+          ],
+          [
+            "43",
+            "/Z_D10"
+          ],
+          [
+            "44",
+            "/Z_D11"
+          ],
+          [
+            "45",
+            "/Z_D12"
+          ],
+          [
+            "46",
+            "/Z_D13"
+          ],
+          [
+            "47",
+            "/Z_D14"
+          ],
+          [
+            "48",
+            "/Z_D15"
+          ],
+          [
+            "49",
+            "/Z_UDS_N"
+          ],
+          [
+            "5",
+            "/3V3"
+          ],
+          [
+            "50",
+            "/3V3"
+          ],
+          [
+            "51",
+            "/RP2350B and support/RP_DVDD"
+          ],
+          [
+            "52",
+            "/Z_LDS_N"
+          ],
+          [
+            "53",
+            "/Z_READ"
+          ],
+          [
+            "54",
+            "/Z_CFGIN_N"
+          ],
+          [
+            "55",
+            "/ACK_REQ"
+          ],
+          [
+            "56",
+            "/IRQ_REQ"
+          ],
+          [
+            "57",
+            "/BUS_READY"
+          ],
+          [
+            "58",
+            "/DATA_DRIVE"
+          ],
+          [
+            "59",
+            "/3V3"
+          ],
+          [
+            "6",
+            "/Z_A8"
+          ],
+          [
+            "60",
+            "/3V3"
+          ],
+          [
+            "61",
+            "/RP2350B and support/RP_VREG_AVDD"
+          ],
+          [
+            "62",
+            "/GND"
+          ],
+          [
+            "63",
+            "/RP2350B and support/RP_LX"
+          ],
+          [
+            "64",
+            "/3V3"
+          ],
+          [
+            "65",
+            "/RP2350B and support/RP_DVDD"
+          ],
+          [
+            "66",
+            "/RP2350B and support/RP_USB_DN"
+          ],
+          [
+            "67",
+            "/RP2350B and support/RP_USB_DP"
+          ],
+          [
+            "68",
+            "/3V3"
+          ],
+          [
+            "69",
+            "/3V3"
+          ],
+          [
+            "7",
+            "/Z_A9"
+          ],
+          [
+            "70",
+            "/RP2350B and support/QSPI_SD3"
+          ],
+          [
+            "71",
+            "/RP2350B and support/QSPI_SCLK"
+          ],
+          [
+            "72",
+            "/RP2350B and support/QSPI_SD0"
+          ],
+          [
+            "73",
+            "/RP2350B and support/QSPI_SD2"
+          ],
+          [
+            "74",
+            "/RP2350B and support/QSPI_SD1"
+          ],
+          [
+            "75",
+            "/RP_BOOT_N"
+          ],
+          [
+            "76",
+            "/3V3"
+          ],
+          [
+            "77",
+            "/Z_AS_N"
+          ],
+          [
+            "78",
+            "/Z_A1"
+          ],
+          [
+            "79",
+            "/Z_A2"
+          ],
+          [
+            "8",
+            "/Z_A10"
+          ],
+          [
+            "80",
+            "/Z_A3"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "81",
+            "/GND"
+          ],
+          [
+            "9",
+            "/Z_A11"
+          ]
+        ]
+      }
+    },
+    "C20": {
+      "before": {
+        "position": [
+          31500000,
+          41300000
+        ],
+        "angle": 90.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/3V3"
+          ],
+          [
+            "2",
+            "/GND"
+          ]
+        ]
+      },
+      "after": {
+        "position": [
+          29500000,
+          41300000
+        ],
+        "angle": 90.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/3V3"
+          ],
+          [
+            "2",
+            "/GND"
+          ]
+        ]
+      }
+    },
+    "U1": {
+      "before": {
+        "position": [
+          30000000,
+          75500000
+        ],
+        "angle": 0.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/USB routing and physical recovery/FLASH_RP"
+          ],
+          [
+            "10",
+            "/3V3"
+          ],
+          [
+            "2",
+            "/USB routing and physical recovery/LINK_DP"
+          ],
+          [
+            "3",
+            "/USB routing and physical recovery/PC_DP"
+          ],
+          [
+            "4",
+            "/RP_DP"
+          ],
+          [
+            "5",
+            "/GND"
+          ],
+          [
+            "6",
+            "/RP_DM"
+          ],
+          [
+            "7",
+            "/USB routing and physical recovery/PC_DM"
+          ],
+          [
+            "8",
+            "/USB routing and physical recovery/LINK_DM"
+          ],
+          [
+            "9",
+            "/USB routing and physical recovery/FLASH_ESP"
+          ]
+        ]
+      },
+      "after": {
+        "position": [
+          30000000,
+          75500000
+        ],
+        "angle": 180.0,
+        "locked": false,
+        "pads": [
+          [
+            "1",
+            "/USB routing and physical recovery/FLASH_RP"
+          ],
+          [
+            "10",
+            "/3V3"
+          ],
+          [
+            "2",
+            "/USB routing and physical recovery/LINK_DP"
+          ],
+          [
+            "3",
+            "/USB routing and physical recovery/PC_DP"
+          ],
+          [
+            "4",
+            "/RP_DP"
+          ],
+          [
+            "5",
+            "/GND"
+          ],
+          [
+            "6",
+            "/RP_DN"
+          ],
+          [
+            "7",
+            "/USB routing and physical recovery/PC_DN"
+          ],
+          [
+            "8",
+            "/USB routing and physical recovery/LINK_DN"
+          ],
+          [
+            "9",
+            "/USB routing and physical recovery/FLASH_ESP"
+          ]
+        ]
+      }
+    }
+  },
+  "all_pad_nets_preserved": false,
+  "all_locks_preserved": true,
+  "groups_preserved": true,
+  "group_counts": [
+    53,
+    53
+  ],
+  "usb_length_mm": {
+    "/RP_DP": 63.242,
+    "/RP_DN": 63.859
+  },
+  "drc": {
+    "hole_clearance": 4,
+    "lib_footprint_mismatch": 1
+  },
+  "schematic_parity_issues": 0,
+  "unconnected_drc_items": 499,
+  "schematics_match_foundation": true,
+  "pad_nets_match_routing_foundation": true,
+  "placement_changes": {
+    "U21": {
+      "before": {
+        "position": [
+          34000000,
+          48000000
+        ],
+        "angle": 90.0
+      },
+      "after": {
+        "position": [
+          32000000,
+          48000000
+        ],
+        "angle": 90.0
+      }
+    },
+    "R1": {
+      "before": {
+        "position": [
+          30000000,
+          78200000
+        ],
+        "angle": 0.0
+      },
+      "after": {
+        "position": [
+          30000000,
+          80500000
+        ],
+        "angle": 0.0
+      }
+    },
+    "C1": {
+      "before": {
+        "position": [
+          32000000,
+          72300000
+        ],
+        "angle": 0.0
+      },
+      "after": {
+        "position": [
+          27400000,
+          78500000
+        ],
+        "angle": 0.0
+      }
+    },
+    "R20": {
+      "before": {
+        "position": [
+          30000000,
+          52400000
+        ],
+        "angle": 90.0
+      },
+      "after": {
+        "position": [
+          28000000,
+          52400000
+        ],
+        "angle": 90.0
+      }
+    },
+    "C20": {
+      "before": {
+        "position": [
+          31500000,
+          41300000
+        ],
+        "angle": 90.0
+      },
+      "after": {
+        "position": [
+          29500000,
+          41300000
+        ],
+        "angle": 90.0
+      }
+    },
+    "U1": {
+      "before": {
+        "position": [
+          30000000,
+          75500000
+        ],
+        "angle": 0.0
+      },
+      "after": {
+        "position": [
+          30000000,
+          75500000
+        ],
+        "angle": 180.0
+      }
+    }
+  },
+  "note": "Foundation renamed USB nets for differential-pair rules; authoritative pad-net names therefore differ. Candidate matches foundation net naming and independent schematic parity."
+}

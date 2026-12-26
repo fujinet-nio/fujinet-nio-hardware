@@ -1,0 +1,466 @@
+(version 1)
+
+
+(rule "USB controlled F.Cu width"
+ (condition "A.hasNetclass('USB90_F_In1')")
+ (constraint track_width (min 0.195mm) (opt 0.20mm) (max 0.205mm))
+ (constraint diff_pair_gap (min 0.145mm) (opt 0.15mm) (max 0.155mm)))
+(rule "USB stay on front over In1"
+ (condition "A.hasNetclass('USB90_F_In1') && A.Layer != 'F.Cu'")
+ (constraint disallow track))
+(rule "USB no layer transitions in this pass"
+ (condition "A.hasNetclass('USB90_F_In1')")
+ (constraint disallow via))
+(rule "RP USB routing targets"
+ (condition "A.NetName == '/RP_DP' || A.NetName == '/RP_DN'")
+ (constraint diff_pair_uncoupled (max 8mm))
+ (constraint skew (max 2mm)))
+(rule "In1 continuous ground reference"
+ (condition "A.Layer == 'In1.Cu' && A.NetName != '/GND'")
+ (constraint disallow track zone))
+(rule "USB isolated microstrip environment"
+ (condition "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()")
+ (constraint clearance (min 0.6mm)))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(rule "R5_GND_007"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_007')")
+ (constraint disallow track via))
+
+(rule "R5_GND_008"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_008')")
+ (constraint disallow track via))
+
+(rule "R5_GND_009"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_009')")
+ (constraint disallow track via))
+
+(rule "R5_GND_010"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_010')")
+ (constraint disallow track via))
+
+(rule "R5_GND_011"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_011')")
+ (constraint disallow track via))
+
+
+
+
+
+
+
+
+
+
+
+
+
+(rule "R5_GND_018"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_018')")
+ (constraint disallow track via))
+
+(rule "R5_GND_019"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_019')")
+ (constraint disallow track via))
+
+(rule "R5_GND_020"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_020')")
+ (constraint disallow track via))
+
+(rule "R5_GND_021"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_021')")
+ (constraint disallow track via))
+
+(rule "R5_GND_022"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_022')")
+ (constraint disallow track via))
+
+(rule "R5_GND_023"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_023')")
+ (constraint disallow track via))
+
+(rule "R5_GND_024"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_024')")
+ (constraint disallow track via))
+
+(rule "R5_GND_025"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_025')")
+ (constraint disallow track via))
+
+(rule "R5_GND_026"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_026')")
+ (constraint disallow track via))
+
+(rule "R5_GND_027"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_027')")
+ (constraint disallow track via))
+
+(rule "R5_GND_028"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_028')")
+ (constraint disallow track via))
+
+(rule "R5_GND_029"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_029')")
+ (constraint disallow track via))
+
+(rule "R5_GND_030"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_030')")
+ (constraint disallow track via))
+
+(rule "R5_GND_031"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_031')")
+ (constraint disallow track via))
+
+(rule "R5_GND_032"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_032')")
+ (constraint disallow track via))
+
+(rule "R5_GND_033"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_033')")
+ (constraint disallow track via))
+
+(rule "R5_GND_034"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_034')")
+ (constraint disallow track via))
+
+(rule "R5_GND_035"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_035')")
+ (constraint disallow track via))
+
+(rule "R5_GND_036"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_036')")
+ (constraint disallow track via))
+
+
+
+
+
+
+
+(rule "R5_GND_040"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_040')")
+ (constraint disallow track via))
+
+(rule "R5_GND_041"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_041')")
+ (constraint disallow track via))
+
+(rule "R5_GND_042"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_042')")
+ (constraint disallow track via))
+
+(rule "R5_GND_043"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_043')")
+ (constraint disallow track via))
+
+(rule "R5_GND_044"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_044')")
+ (constraint disallow track via))
+
+(rule "R5_GND_045"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_045')")
+ (constraint disallow track via))
+
+(rule "R5_GND_046"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_046')")
+ (constraint disallow track via))
+
+(rule "R5_GND_047"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_047')")
+ (constraint disallow track via))
+
+(rule "R5_GND_048"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_048')")
+ (constraint disallow track via))
+
+(rule "R5_GND_049"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_049')")
+ (constraint disallow track via))
+
+(rule "R5_GND_050"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_050')")
+ (constraint disallow track via))
+
+(rule "R5_GND_051"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_051')")
+ (constraint disallow track via))
+
+(rule "R5_GND_052"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_052')")
+ (constraint disallow track via))
+
+(rule "R5_GND_053"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_053')")
+ (constraint disallow track via))
+
+(rule "R5_GND_054"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_054')")
+ (constraint disallow track via))
+
+(rule "R5_GND_055"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_055')")
+ (constraint disallow track via))
+
+(rule "R5_GND_056"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_056')")
+ (constraint disallow track via))
+
+(rule "R5_GND_057"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_057')")
+ (constraint disallow track via))
+
+(rule "R5_GND_058"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_058')")
+ (constraint disallow track via))
+
+(rule "R5_GND_059"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_059')")
+ (constraint disallow track via))
+
+(rule "R5_GND_060"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_060')")
+ (constraint disallow track via))
+
+(rule "R5_GND_061"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_061')")
+ (constraint disallow track via))
+
+(rule "R5_GND_062"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_062')")
+ (constraint disallow track via))
+
+(rule "R5_GND_063"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_063')")
+ (constraint disallow track via))
+
+(rule "R5_GND_064"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_064')")
+ (constraint disallow track via))
+
+(rule "R5_GND_065"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_065')")
+ (constraint disallow track via))
+
+(rule "R5_GND_066"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_066')")
+ (constraint disallow track via))
+
+(rule "R5_GND_067"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_067')")
+ (constraint disallow track via))
+
+(rule "R5_GND_068"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_068')")
+ (constraint disallow track via))
+
+(rule "R5_GND_069"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_069')")
+ (constraint disallow track via))
+
+(rule "R5_GND_070"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_070')")
+ (constraint disallow track via))
+
+(rule "R5_GND_071"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_071')")
+ (constraint disallow track via))
+
+(rule "R5_GND_072"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_072')")
+ (constraint disallow track via))
+
+(rule "R5_GND_073"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_073')")
+ (constraint disallow track via))
+
+(rule "R5_GND_074"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_074')")
+ (constraint disallow track via))
+
+(rule "R5_GND_075"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_075')")
+ (constraint disallow track via))
+
+(rule "R5_GND_076"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_076')")
+ (constraint disallow track via))
+
+(rule "R5_GND_077"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_077')")
+ (constraint disallow track via))
+
+(rule "R5_GND_078"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_078')")
+ (constraint disallow track via))
+
+(rule "R5_GND_079"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_079')")
+ (constraint disallow track via))
+
+(rule "R5_GND_080"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_080')")
+ (constraint disallow track via))
+
+(rule "R5_GND_081"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_081')")
+ (constraint disallow track via))
+
+(rule "R5_GND_082"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_082')")
+ (constraint disallow track via))
+
+(rule "R5_GND_083"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_083')")
+ (constraint disallow track via))
+
+(rule "R5_GND_084"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_084')")
+ (constraint disallow track via))
+
+
+
+(rule "R5_GND_086"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_086')")
+ (constraint disallow track via))
+
+(rule "R5_GND_087"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_087')")
+ (constraint disallow track via))
+
+(rule "R5_GND_088"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_088')")
+ (constraint disallow track via))
+
+(rule "R5_GND_089"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_089')")
+ (constraint disallow track via))
+
+(rule "R5_GND_090"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_090')")
+ (constraint disallow track via))
+
+(rule "R5_GND_091"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_091')")
+ (constraint disallow track via))
+
+(rule "R5_GND_092"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_092')")
+ (constraint disallow track via))
+
+(rule "R5_GND_093"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_093')")
+ (constraint disallow track via))
+
+
+
+(rule "R5_GND_095"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_095')")
+ (constraint disallow track via))
+
+(rule "R5_GND_096"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_096')")
+ (constraint disallow track via))
+
+
+
+(rule "R5_GND_098"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_098')")
+ (constraint disallow track via))
+
+(rule "R5_GND_099"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_099')")
+ (constraint disallow track via))
+
+(rule "R5_GND_100"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_100')")
+ (constraint disallow track via))
+
+(rule "R5_GND_101"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_101')")
+ (constraint disallow track via))
+
+(rule "R5_GND_102"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_102')")
+ (constraint disallow track via))
+
+(rule "R5_GND_103"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_103')")
+ (constraint disallow track via))
+
+(rule "R5_GND_104"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_104')")
+ (constraint disallow track via))
+
+(rule "R5_GND_105"
+ (condition "(A.NetName != '/GND') && A.intersectsArea('R5_GND_105')")
+ (constraint disallow track via))
+
+(rule "R5_RP_REGULATOR"
+ (condition "(A.NetName != '/3V3' && A.NetName != '/GND' && A.NetName != '/RP2350B and support/RP_DVDD' && A.NetName != '/RP2350B and support/RP_LX' && A.NetName != '/RP2350B and support/RP_VREG_AVDD') && A.intersectsArea('R5_RP_REGULATOR')")
+ (constraint disallow track via))
+
+(rule "R5_RP_CRYSTAL"
+ (condition "(A.NetName != '/GND' && A.NetName != '/RP2350B and support/RP_XIN' && A.NetName != '/RP2350B and support/RP_XOUT' && A.NetName != '/RP2350B and support/XTAL_OUT') && A.intersectsArea('R5_RP_CRYSTAL')")
+ (constraint disallow track via))
+
+(rule "R5_MAIN_BUCK"
+ (condition "(A.NetName != '/3V3' && A.NetName != '/GND' && A.NetName != '/USB-C power and qualification/5V_MAIN' && A.NetName != '/USB-C power and qualification/BUCK_FB' && A.NetName != '/USB-C power and qualification/BUCK_SS' && A.NetName != '/USB-C power and qualification/BUCK_SW') && A.intersectsArea('R5_MAIN_BUCK')")
+ (constraint disallow track via))
+
+(rule "R5_Bus_hold_up"
+ (condition "(A.NetName != '/3V3_BUS' && A.NetName != '/GND') && A.intersectsArea('R5_Bus_hold_up')")
+ (constraint disallow track via))
+
+(rule "R5_Host_supply"
+ (condition "(A.NetName != '/3V3_BUS' && A.NetName != '/AMIGA_5V' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/HOST_5V_LIMITED' && A.NetName != '/Host interface power guard/HOST_ILIM' && A.NetName != '/Host interface power guard/HOST_LDO_IN') && A.intersectsArea('R5_Host_supply')")
+ (constraint disallow track via))
+
+(rule "R5_Host_supervisor"
+ (condition "(A.NetName != '/3V3_BUS' && A.NetName != '/AMIGA_5V' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/GUARD_OK_RAW' && A.NetName != '/Host interface power guard/HOST_CT' && A.NetName != '/Host interface power guard/HOST_SENSE') && A.intersectsArea('R5_Host_supervisor')")
+ (constraint disallow track via))
+
+(rule "R5_Bus_supervisor"
+ (condition "(A.NetName != '/3V3_BUS' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/BUS_CT' && A.NetName != '/Host interface power guard/BUS_SENSE' && A.NetName != '/Host interface power guard/GUARD_OK_RAW') && A.intersectsArea('R5_Bus_supervisor')")
+ (constraint disallow track via))
+
+(rule "R5_Main_supervisor"
+ (condition "(A.NetName != '/3V3' && A.NetName != '/3V3_BUS' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/GUARD_OK_RAW' && A.NetName != '/Host interface power guard/MAIN_CT' && A.NetName != '/Host interface power guard/MAIN_SENSE') && A.intersectsArea('R5_Main_supervisor')")
+ (constraint disallow track via))
+
+(rule "R5_Hardware_disable"
+ (condition "(A.NetName != '/3V3_BUS' && A.NetName != '/BUS_DISABLE' && A.NetName != '/BUS_PERMIT' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/GUARD_OK_RAW') && A.intersectsArea('R5_Hardware_disable')")
+ (constraint disallow track via))
+
+(rule "R5_LOCAL_MUX_FANOUT geometry"
+ (condition "A.hasNetclass('USB90_F_In1') && A.enclosedByArea('R5_LOCAL_MUX_FANOUT')")
+ (constraint track_width (min 0.15mm) (opt 0.20mm) (max 0.205mm))
+ (constraint clearance (min 0.125mm))
+ (constraint diff_pair_gap (min 0.125mm) (opt 0.15mm) (max 2mm)))
+
+(rule "R5_LOCAL_R_FANOUT geometry"
+ (condition "A.hasNetclass('USB90_F_In1') && A.enclosedByArea('R5_LOCAL_R_FANOUT')")
+ (constraint track_width (min 0.15mm) (opt 0.20mm) (max 0.205mm))
+ (constraint clearance (min 0.125mm))
+ (constraint diff_pair_gap (min 0.125mm) (opt 0.15mm) (max 2mm)))
