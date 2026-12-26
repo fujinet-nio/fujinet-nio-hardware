@@ -1,0 +1,41 @@
+{
+  "decision": "rejected_for_transfer",
+  "authoritative_files_unchanged_against_HEAD": {
+    "amiga/integrated-a500-r5/address.kicad_sch": true,
+    "amiga/integrated-a500-r5/control.kicad_sch": true,
+    "amiga/integrated-a500-r5/data.kicad_sch": true,
+    "amiga/integrated-a500-r5/esp.kicad_sch": true,
+    "amiga/integrated-a500-r5/input.kicad_sch": true,
+    "amiga/integrated-a500-r5/integrated-a500-r5.kicad_sch": true,
+    "amiga/integrated-a500-r5/power.kicad_sch": true,
+    "amiga/integrated-a500-r5/rp.kicad_sch": true,
+    "amiga/integrated-a500-r5/usb.kicad_sch": true,
+    "amiga/integrated-a500-r5/guard.kicad_sch": true,
+    "amiga/integrated-a500-r5/integrated-a500-r5.kicad_pro": true,
+    "amiga/integrated-a500-r5/integrated-a500-r5.kicad_pcb": true
+  },
+  "schematic_copies_byte_identical": {
+    "address.kicad_sch": true,
+    "control.kicad_sch": true,
+    "data.kicad_sch": true,
+    "esp.kicad_sch": true,
+    "input.kicad_sch": true,
+    "integrated-a500-r5.kicad_sch": true,
+    "power.kicad_sch": true,
+    "rp.kicad_sch": true,
+    "usb.kicad_sch": true,
+    "guard.kicad_sch": true
+  },
+  "native_drc_findings_identical_to_baseline": true,
+  "schematic_parity_issues": 0,
+  "reject_reasons": [
+    "Hybrid uncoupled terminals",
+    "Variable gap instead of requested pair geometry",
+    "Does not follow approved routing corridor"
+  ],
+  "qualification_limitations": [
+    "Existing generic rules only; impedance stackup not final",
+    "Continuous reference plane not implemented",
+    "Prospective ground vias/local power routes not yet encoded as routing reservations"
+  ]
+}

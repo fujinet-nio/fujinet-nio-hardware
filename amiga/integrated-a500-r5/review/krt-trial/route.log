@@ -1,0 +1,144 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route_diff.py repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/krt-trial/candidate/integrated-a500-r5.kicad_pcb repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/krt-trial/candidate/routed.kicad_pcb --nets /RP_DP /RP_DM --layers F.Cu --track-width 0.20 --diff-pair-gap 0.25 --clearance 0.125 --via-size 0.45 --via-drill 0.2 --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard --max-ripup 0 --keep-input-copper --no-gnd-vias
+ENV KNOBS: none
+--clearance 0.125: the Default net class routes at it this run; other classes are honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/krt-trial/candidate/integrated-a500-r5.kicad_pcb to expand net patterns...
+Routing 2 nets as differential pairs: ['/RP_DP', '/RP_DM']
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/krt-trial/candidate/integrated-a500-r5.kicad_pcb...
+Using 1 routing layers: ['F.Cu']
+  Full-stack: appended 3 unrequested copper layer(s) as FORBIDDEN obstacles: In1.Cu, In2.Cu, B.Cu
+  Layer costs: F.Cu=1.0x, In1.Cu=-1x, In2.Cu=-1x, B.Cu=-1x
+No BGA components detected - no exclusion zones needed
+Found 1 differential pair(s)
+  Polarity swaps disabled (no --polarity-swap-nets; pass '*' to allow all pairs)
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+
+Analyzing layer swaps for 1 diff pair(s)...
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 1 diff pairs + 0 single nets = 1 units with 0 crossing conflicts
+MPS Round 1: 1 units: /RP_D
+
+Routing 1 differential pair(s)...
+============================================================
+Building base obstacle map...
+Base obstacle map built in 0.05s
+Building diff pair obstacle map (extra clearance: 0.225mm)...
+Diff pair obstacle map built in 0.04s
+Blocking connector regions for 1 diff pair(s)...
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.07s (223 nets)
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+
+[1/1] Routing diff pair /RP_D
+  P: /RP_DP (id=264)
+  N: /RP_DM (id=212)
+  Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+  Source setback: +0.0°, target setback: +33.8°
+  Pose routing: src_theta=2 (0.00,-1.00), tgt_theta=1 (arriving from 0.65,-0.76)
+Route found in 12218 iterations, path: 365 poses -> 365 points -> 17 simplified
+  Connector grazes foreign pad U1.5 (net /GND) by 0.074mm on F.Cu - rejecting pair route (issue #165)
+  (a connector/setback segment violates clearance to the partner or foreign copper; needs a cleaner connector route or a different terminal join)
+  FAILED: Could not find route (0.03s)
+      backward stuck (1 < 5000), forward=5000
+        backward cell (352, 631, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (279, 760, layer=0): ok, 8/8 neighbors blocked (margin=4)
+          Blocking obstacles: /GND(1 pad), /USB routing and physical recovery/PC_DP(1 pad)
+        backward cell (298, 760, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      backward stuck (1 < 5000), forward=5000
+        backward cell (356, 635, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (321, 765, layer=0): ok, 8/8 neighbors blocked (margin=4)
+          Blocking obstacles: /USB routing and physical recovery/PC_DM(1 pad)
+        backward cell (302, 764, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      backward stuck (1 < 5000), forward=5000
+        backward cell (352, 631, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (279, 760, layer=0): ok, 8/8 neighbors blocked (margin=4)
+          Blocking obstacles: /GND(1 pad), /USB routing and physical recovery/PC_DP(1 pad)
+        backward cell (298, 760, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      backward stuck (1 < 5000), forward=5000
+        backward cell (356, 635, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (321, 765, layer=0): ok, 8/8 neighbors blocked (margin=4)
+          Blocking obstacles: /USB routing and physical recovery/PC_DM(1 pad)
+        backward cell (302, 764, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      leg couple: best plan still ships 15.9mm uncoupled leg copper
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      dynamic iterations (#529): search extended to 325242 (base 200000)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      dynamic iterations (#529): search extended to 325804 (base 200000)
+      #444 seam re-ask: joint whole-connection A* replaces composed pair (score 126.7 -> 107.4)
+      backward stuck (1 < 5000), forward=5000
+        backward cell (356, 635, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (279, 760, layer=0): ok, 8/8 neighbors blocked (margin=4)
+          Blocking obstacles: /GND(1 pad), /USB routing and physical recovery/PC_DP(1 pad)
+        backward cell (302, 764, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      backward stuck (1 < 5000), forward=5000
+        backward cell (352, 631, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (321, 765, layer=0): ok, 8/8 neighbors blocked (margin=4)
+          Blocking obstacles: /USB routing and physical recovery/PC_DM(1 pad)
+        backward cell (298, 760, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      backward stuck (1 < 5000), forward=5000
+        backward cell (356, 635, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (279, 760, layer=0): ok, 8/8 neighbors blocked (margin=4)
+          Blocking obstacles: /GND(1 pad), /USB routing and physical recovery/PC_DP(1 pad)
+        backward cell (302, 764, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      backward stuck (1 < 5000), forward=5000
+        backward cell (352, 631, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (321, 765, layer=0): ok, 8/8 neighbors blocked (margin=4)
+          Blocking obstacles: /USB routing and physical recovery/PC_DM(1 pad)
+        backward cell (298, 760, layer=0): ok, 8/8 neighbors blocked (margin=4)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      leg couple: best plan still ships 18.3mm uncoupled leg copper
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      dynamic iterations (#529): search extended to 359695 (base 200000)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      dynamic iterations (#529): search extended to 485466 (base 200000)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      dynamic iterations (#529): search extended to 324974 (base 200000)
+  DIRECT HYBRID: coupled middle on F.Cu + 80 leg seg(s) (43671 iters)
+  HYBRID ESCAPE: direct coupled middle + point-to-point terminal legs
+
+Sync pcb_data: 32 -> 0 (kept stubs) -> 32 (after adding 32)
+Diff-pair Strict collapse: removed 2 redundant segment(s) (superseded parallel/buried/in-pad copper)
+
+============================================================
+Routing complete
+============================================================
+  Diff pairs:    1/1 routed
+  Hybrid escape: 1 pair(s) routed as a coupled middle + point-to-point terminal legs (terminals NOT coupled): /RP_D — JSON_SUMMARY.pair_reports[].coupled_terminals
+  Total vias:    0
+  Search time:   0.03s (net search only, not the whole run)
+  Iterations:    55,889
+Keep-out rule areas: no forbidden copper inside an area on the routed board
+JSON_SUMMARY: {"routed_diff_pairs": ["/RP_D"], "unprotected_pairs": [], "failed_diff_pairs": [], "partial_diff_pairs": [], "member_incomplete_pairs": [], "nets_cut_apart": {}, "uncoupled_diff_pairs": [], "single_ended_diff_pairs": [], "ripup_success_pairs": [], "rerouted_pairs": [], "polarity_swapped_pairs": [], "polarity_swap_denied_pairs": [], "single_ended_followup_nets": [], "single_ended_followup_reasons": {}, "skipped_bad_fanout": [], "target_swaps": [], "layer_swaps": 0, "intra_pair_matching": [], "successful": 1, "failed": 0, "total_time": 0.03, "total_iterations": 55889, "total_vias": 0, "min_clearance_used": 0.125, "pair_reports": [{"pair": "/RP_D", "p_net": "/RP_DP", "n_net": "/RP_DM", "outcome": "coupled", "failure_reason": null, "failure_stage": null, "incomplete_members": [], "member_audit_mismatch": false, "no_coupled_trunk": false, "copper": {"coupled_mm": 26.2279, "length_p_mm": 34.5777, "length_n_mm": 38.599, "uncoupled_mm": 12.3711, "coupled_by_layer": {"F.Cu": 26.2279}, "layers_p": ["F.Cu"], "layers_n": ["F.Cu"], "arc_chords": 0, "match_p_mm": 34.5777, "match_n_mm": 38.599, "skew_mm": 4.0213, "gap_mm": 0.25, "gap_window_mm": [null, 0.375], "coupled_floor_mm": 0.45, "coupled_share": 0.6795, "coupled_share_floor": 0.1, "coupled": true}, "coupled_terminals": false, "escape": "hybrid"}], "casualty_reconcile": {"attempted": 0, "restored": [], "rerouted": [], "partial": [], "unrecovered": []}, "single_ended_fallback": {"attempted": [], "routed": [], "partial": [], "failed": []}, "gnd_vias_not_placed": [], "plane_fragility": {"source": "none", "islands": 0, "refill_status": null, "why": "the board has no zones", "machine_dependent": false}, "rule_area_keepouts": [], "env_knobs": {}}
+
+Writing output to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/krt-trial/candidate/routed.kicad_pcb...
+Successfully wrote repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/krt-trial/candidate/routed.kicad_pcb
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+  Protected nets (not ripped by later steps): 2 recorded in routed.kicad_pro (+2 this step)
+Wall time: 34.0s (whole run)
+EXIT=0
