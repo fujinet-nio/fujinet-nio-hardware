@@ -1,0 +1,139 @@
+{
+  "before_sha256": "ce659d583459598e8ba8f4ab6ffeda15606ac3f659d4c51c90f9934a825c7954",
+  "after_sha256": "5aec024e57db8b877ea30814433484c0c6a74f60944b3e8385757b529d822d1a",
+  "changed_nonrouting_sections": [],
+  "unselected_copper_unchanged": true,
+  "project_changed_keys": [],
+  "footprints": 214,
+  "groups": 53,
+  "true_unconnected_before": 736,
+  "true_unconnected_after": 736,
+  "pair": {
+    "lengths_mm": {
+      "/RP_DP": 42.49445337752604,
+      "/RP_DN": 43.196966371154794
+    },
+    "skew_mm": 0.7025129936287513,
+    "widths_mm": [
+      0.2
+    ],
+    "layers": [
+      "F.Cu"
+    ],
+    "vias": 0,
+    "parallel_overlaps": [
+      {
+        "overlap_mm": 0.5639099999999999,
+        "edge_gap_mm": 33.900000000000006
+      },
+      {
+        "overlap_mm": 0.2164219999999979,
+        "edge_gap_mm": 34.95
+      },
+      {
+        "overlap_mm": 11.177512,
+        "edge_gap_mm": 0.1499999999999943
+      },
+      {
+        "overlap_mm": 6.25,
+        "edge_gap_mm": 39.525000000000006
+      },
+      {
+        "overlap_mm": 1.9150109999999998,
+        "edge_gap_mm": 0.1500000000000014
+      },
+      {
+        "overlap_mm": 0.18891000000000702,
+        "edge_gap_mm": 0.4750000000000007
+      },
+      {
+        "overlap_mm": 0.8999999999999915,
+        "edge_gap_mm": 0.7499999999999993
+      },
+      {
+        "overlap_mm": 3.766422000000002,
+        "edge_gap_mm": 39.5
+      },
+      {
+        "overlap_mm": 3.766422000000002,
+        "edge_gap_mm": 0.175
+      },
+      {
+        "overlap_mm": 1.5874660374722982,
+        "edge_gap_mm": 0.1500008861245934
+      },
+      {
+        "overlap_mm": 0.7125010000000032,
+        "edge_gap_mm": 1.5999999999999972
+      },
+      {
+        "overlap_mm": 0.5250000000000057,
+        "edge_gap_mm": 1.8
+      },
+      {
+        "overlap_mm": 1.0,
+        "edge_gap_mm": 4.05
+      },
+      {
+        "overlap_mm": 2.11957237559655,
+        "edge_gap_mm": 0.1500008861245929
+      },
+      {
+        "overlap_mm": 0.08284180205669213,
+        "edge_gap_mm": 0.14997967292116487
+      },
+      {
+        "overlap_mm": 4.393913999999995,
+        "edge_gap_mm": 0.14998000000000217
+      },
+      {
+        "overlap_mm": 0.4189140000000009,
+        "edge_gap_mm": 0.14998000000000217
+      },
+      {
+        "overlap_mm": 0.2164219999999979,
+        "edge_gap_mm": 1.1999799999999994
+      },
+      {
+        "overlap_mm": 0.563880000000001,
+        "edge_gap_mm": 33.90002
+      },
+      {
+        "overlap_mm": 0.36138799999999804,
+        "edge_gap_mm": 5.774980000000002
+      },
+      {
+        "overlap_mm": 0.08284180205668956,
+        "edge_gap_mm": 0.1499796729211607
+      },
+      {
+        "overlap_mm": 2.1750000000000007,
+        "edge_gap_mm": 38.474999999999994
+      },
+      {
+        "overlap_mm": 2.1750000000000007,
+        "edge_gap_mm": 1.2000000000000057
+      },
+      {
+        "overlap_mm": 0.4189146206622109,
+        "edge_gap_mm": 0.14998091141515246
+      },
+      {
+        "overlap_mm": 0.8803592562857554,
+        "edge_gap_mm": 0.1500008861245884
+      },
+      {
+        "overlap_mm": 0.46642199999999434,
+        "edge_gap_mm": 5.625000000000003
+      },
+      {
+        "overlap_mm": 2.7164219999999943,
+        "edge_gap_mm": 0.22499999999999715
+      },
+      {
+        "overlap_mm": 4.393914000000002,
+        "edge_gap_mm": 0.14997999999999506
+      }
+    ]
+  }
+}

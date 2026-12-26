@@ -1,0 +1,18 @@
+load integrated-a500-r5.kicad_pcb
+policy walk
+mode single
+size 0.2 0.15
+fixall on
+start 24.148744 69.926256 F.Cu /RP_DP
+click 23.8 69.577512
+click 23.8 38.5
+click 24.625 37.675
+abort
+start 23.901256 70.173744 F.Cu /RP_DN
+click 23.45 69.722488
+click 23.45 38.644975
+click 24.769975 37.325
+abort
+length /RP_DP
+length /RP_DN
+save guided.kicad_pcb
