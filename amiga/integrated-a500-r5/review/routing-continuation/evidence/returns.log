@@ -1,0 +1,585 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route_planes.py repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/integrated-a500-r5.kicad_pcb --output repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/returns.kicad_pcb --nets /GND --plane-layers In1.Cu --skip-existing-zones --add-gnd-vias --gnd-via-net /GND --gnd-via-distance 1 --via-size .45 --via-drill .2 --track-width .25 --clearance .125 --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard
+ENV KNOBS: none
+--clearance 0.125: the Default net class at it this run; other classes honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Loading PCB from repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/integrated-a500-r5.kicad_pcb...
+Zone clearance: following routed clearance 0.125mm (--zone-clearance to override)
+Found net '/GND' with ID 10
+Note: zone for '/GND' already exists on In1.Cu - keeping it (no new zone; thermal-array/--stitch-vias features still apply; pads are welded by the route step)
+Board bounds: (-6.00, 3.50) to (105.00, 120.50)
+  Full-stack: appended 1 unrequested copper layer(s) as FORBIDDEN obstacles: In2.Cu
+  Layer costs: F.Cu=1.0x, In1.Cu=3.0x, B.Cu=3.0x, In2.Cu=-1x
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_GND_007': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_007' (tracks, vias)
+  .kicad_dru rule 'R5_GND_008': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_008' (tracks, vias)
+  .kicad_dru rule 'R5_GND_009': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_009' (tracks, vias)
+  .kicad_dru rule 'R5_GND_010': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_010' (tracks, vias)
+  .kicad_dru rule 'R5_GND_011': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_011' (tracks, vias)
+  .kicad_dru rule 'R5_GND_018': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_018' (tracks, vias)
+  .kicad_dru rule 'R5_GND_019': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_019' (tracks, vias)
+  .kicad_dru rule 'R5_GND_020': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_020' (tracks, vias)
+  .kicad_dru rule 'R5_GND_021': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_021' (tracks, vias)
+  .kicad_dru rule 'R5_GND_022': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_022' (tracks, vias)
+  .kicad_dru rule 'R5_GND_023': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_023' (tracks, vias)
+  .kicad_dru rule 'R5_GND_024': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_024' (tracks, vias)
+  .kicad_dru rule 'R5_GND_025': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_025' (tracks, vias)
+  .kicad_dru rule 'R5_GND_026': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_026' (tracks, vias)
+  .kicad_dru rule 'R5_GND_027': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_027' (tracks, vias)
+  .kicad_dru rule 'R5_GND_028': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_028' (tracks, vias)
+  .kicad_dru rule 'R5_GND_029': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_029' (tracks, vias)
+  .kicad_dru rule 'R5_GND_030': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_030' (tracks, vias)
+  .kicad_dru rule 'R5_GND_031': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_031' (tracks, vias)
+  .kicad_dru rule 'R5_GND_032': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_032' (tracks, vias)
+  .kicad_dru rule 'R5_GND_033': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_033' (tracks, vias)
+  .kicad_dru rule 'R5_GND_034': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_034' (tracks, vias)
+  .kicad_dru rule 'R5_GND_035': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_035' (tracks, vias)
+  .kicad_dru rule 'R5_GND_036': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_036' (tracks, vias)
+  .kicad_dru rule 'R5_GND_040': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_040' (tracks, vias)
+  .kicad_dru rule 'R5_GND_041': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_041' (tracks, vias)
+  .kicad_dru rule 'R5_GND_042': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_042' (tracks, vias)
+  .kicad_dru rule 'R5_GND_043': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_043' (tracks, vias)
+  .kicad_dru rule 'R5_GND_044': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_044' (tracks, vias)
+  .kicad_dru rule 'R5_GND_045': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_045' (tracks, vias)
+  .kicad_dru rule 'R5_GND_046': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_046' (tracks, vias)
+  .kicad_dru rule 'R5_GND_047': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_047' (tracks, vias)
+  .kicad_dru rule 'R5_GND_048': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_048' (tracks, vias)
+  .kicad_dru rule 'R5_GND_049': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_049' (tracks, vias)
+  .kicad_dru rule 'R5_GND_050': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_050' (tracks, vias)
+  .kicad_dru rule 'R5_GND_051': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_051' (tracks, vias)
+  .kicad_dru rule 'R5_GND_052': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_052' (tracks, vias)
+  .kicad_dru rule 'R5_GND_053': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_053' (tracks, vias)
+  .kicad_dru rule 'R5_GND_054': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_054' (tracks, vias)
+  .kicad_dru rule 'R5_GND_055': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_055' (tracks, vias)
+  .kicad_dru rule 'R5_GND_056': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_056' (tracks, vias)
+  .kicad_dru rule 'R5_GND_057': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_057' (tracks, vias)
+  .kicad_dru rule 'R5_GND_058': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_058' (tracks, vias)
+  .kicad_dru rule 'R5_GND_059': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_059' (tracks, vias)
+  .kicad_dru rule 'R5_GND_060': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_060' (tracks, vias)
+  .kicad_dru rule 'R5_GND_061': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_061' (tracks, vias)
+  .kicad_dru rule 'R5_GND_062': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_062' (tracks, vias)
+  .kicad_dru rule 'R5_GND_063': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_063' (tracks, vias)
+  .kicad_dru rule 'R5_GND_064': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_064' (tracks, vias)
+  .kicad_dru rule 'R5_GND_065': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_065' (tracks, vias)
+  .kicad_dru rule 'R5_GND_066': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_066' (tracks, vias)
+  .kicad_dru rule 'R5_GND_067': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_067' (tracks, vias)
+  .kicad_dru rule 'R5_GND_068': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_068' (tracks, vias)
+  .kicad_dru rule 'R5_GND_069': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_069' (tracks, vias)
+  .kicad_dru rule 'R5_GND_070': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_070' (tracks, vias)
+  .kicad_dru rule 'R5_GND_071': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_071' (tracks, vias)
+  .kicad_dru rule 'R5_GND_072': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_072' (tracks, vias)
+  .kicad_dru rule 'R5_GND_073': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_073' (tracks, vias)
+  .kicad_dru rule 'R5_GND_074': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_074' (tracks, vias)
+  .kicad_dru rule 'R5_GND_075': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_075' (tracks, vias)
+  .kicad_dru rule 'R5_GND_076': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_076' (tracks, vias)
+  .kicad_dru rule 'R5_GND_077': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_077' (tracks, vias)
+  .kicad_dru rule 'R5_GND_078': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_078' (tracks, vias)
+  .kicad_dru rule 'R5_GND_079': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_079' (tracks, vias)
+  .kicad_dru rule 'R5_GND_080': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_080' (tracks, vias)
+  .kicad_dru rule 'R5_GND_081': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_081' (tracks, vias)
+  .kicad_dru rule 'R5_GND_082': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_082' (tracks, vias)
+  .kicad_dru rule 'R5_GND_083': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_083' (tracks, vias)
+  .kicad_dru rule 'R5_GND_084': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_084' (tracks, vias)
+  .kicad_dru rule 'R5_GND_086': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_086' (tracks, vias)
+  .kicad_dru rule 'R5_GND_087': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_087' (tracks, vias)
+  .kicad_dru rule 'R5_GND_088': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_088' (tracks, vias)
+  .kicad_dru rule 'R5_GND_089': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_089' (tracks, vias)
+  .kicad_dru rule 'R5_GND_090': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_090' (tracks, vias)
+  .kicad_dru rule 'R5_GND_091': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_091' (tracks, vias)
+  .kicad_dru rule 'R5_GND_092': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_092' (tracks, vias)
+  .kicad_dru rule 'R5_GND_093': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_093' (tracks, vias)
+  .kicad_dru rule 'R5_GND_095': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_095' (tracks, vias)
+  .kicad_dru rule 'R5_GND_096': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_096' (tracks, vias)
+  .kicad_dru rule 'R5_GND_098': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_098' (tracks, vias)
+  .kicad_dru rule 'R5_GND_099': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_099' (tracks, vias)
+  .kicad_dru rule 'R5_GND_100': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_100' (tracks, vias)
+  .kicad_dru rule 'R5_GND_101': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_101' (tracks, vias)
+  .kicad_dru rule 'R5_GND_102': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_102' (tracks, vias)
+  .kicad_dru rule 'R5_GND_103': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_103' (tracks, vias)
+  .kicad_dru rule 'R5_GND_104': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_104' (tracks, vias)
+  .kicad_dru rule 'R5_GND_105': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_105' (tracks, vias)
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 5 rule(s) KiCad grades that the router does not model (5 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+  .kicad_dru: rule 'USB isolated microstrip environment': clearance 0.6mm scoped by net class / item type / net name -- handled by the scoped channel (#1491)
+  .kicad_dru: rule 'R5_LOCAL_MUX_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_LOCAL_R_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+Class/type-scoped clearance rule from the board's .kicad_dru (#1491): 'USB isolated microstrip environment' 0.6mm when "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()" -- replaces the class value; a relaxing one only as far as every routed net allows
+  Auto-read netclass clearances for 12 net(s) (cross-class max(A,B) respected for plane taps).
+
+============================================================
+Processing net '/GND' on layer In1.Cu
+============================================================
+  U5.17 (1.68x1.68mm) is an exposed pad under --thermal-pad-min 2mm: no via array, deferred to the route step
+  U5.17 (1.68x1.68mm) is an exposed pad under --thermal-pad-min 2mm: no via array, deferred to the route step
+  1 exposed/thermal pad(s) get a via ARRAY (#487)
+  198 pad(s) on '/GND' deferred to the route step, each kept as a virtual via for the split
+
+Pad analysis for net '/GND':
+  Through-hole pads (no via needed): 42
+  SMD pads on In1.Cu (no via needed): 0
+  SMD pads already routed to plane (no via needed): 8
+  SMD pads kept for thermal via arrays (via needed): 1
+
+Building obstacle map for via placement...
+  Grid: 1110 x 1170 = 1,298,700 cells (grid_step=0.1mm)
+  Vias: 538 vias in 0.00s
+  Segments: 3019 tracks in 0.02s
+  Pads: 846 pads in 0.01s
+  Board edge: 0.00s
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+  Drill holes: 0.03s
+  Total obstacle build: 0.10s
+
+Placing thermal via arrays under 1 exposed pad(s) on In1.Cu:
+  Pad U30.41... thermal array did not fit -- deferred to the route step
+
+Results for '/GND':
+  New vias placed: 0
+  Traces added: 0
+  .kicad_dru rule 'R5_GND_007': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_008': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_009': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_010': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_011': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_018': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_019': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_020': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_021': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_022': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_023': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_024': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_025': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_026': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_027': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_028': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_029': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_030': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_031': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_032': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_033': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_034': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_035': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_036': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_040': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_041': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_042': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_043': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_044': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_045': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_046': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_047': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_048': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_049': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_050': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_051': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_052': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_053': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_054': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_055': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_056': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_057': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_058': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_059': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_060': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_061': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_062': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_063': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_064': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_065': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_066': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_067': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_068': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_069': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_070': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_071': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_072': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_073': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_074': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_075': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_076': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_077': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_078': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_079': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_080': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_081': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_082': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_083': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_084': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_086': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_087': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_088': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_089': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_090': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_091': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_092': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_093': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_095': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_096': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_098': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_099': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_100': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_101': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_102': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_103': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_104': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_GND_105': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_RP_REGULATOR': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_RP_CRYSTAL': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_MAIN_BUCK': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_Bus_hold_up': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_Host_supply': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_Host_supervisor': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_Bus_supervisor': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_Main_supervisor': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_Hardware_disable': NOT honoured (condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB stay on front over In1': NOT honoured (disallow track: this step does not keep the bound nets' track off; route.py and route_diff.py keep a net's tracks off the layers the rule forbids; check_drc grades track); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow track, zone: this step does not keep the bound nets' track, zone off; route.py and route_diff.py keep a net's tracks off the layers the rule forbids; check_drc grades track); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 102 rule(s) KiCad grades that the router does not model (102 can add DRC errors):
+    .kicad_dru rule 'R5_GND_007': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_008': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_009': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_010': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_011': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_018': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_019': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_020': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_021': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_022': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_023': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_024': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_025': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_026': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_027': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_028': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_029': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_030': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_031': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_032': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_033': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_034': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_035': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_036': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_040': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_041': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_042': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_043': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_044': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_045': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_046': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_047': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_048': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_049': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_050': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_051': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_052': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_053': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_054': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_055': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_056': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_057': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_058': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_059': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_060': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_061': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_062': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_063': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_064': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_065': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_066': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_067': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_068': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_069': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_070': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_071': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_072': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_073': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_074': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_075': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_076': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_077': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_078': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_079': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_080': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_081': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_082': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_083': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_084': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_086': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_087': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_088': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_089': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_090': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_091': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_092': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_093': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_095': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_096': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_098': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_099': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_100': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_101': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_102': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_103': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_104': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_GND_105': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_RP_REGULATOR': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_RP_CRYSTAL': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_MAIN_BUCK': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_Bus_hold_up': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_Host_supply': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_Host_supervisor': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_Bus_supervisor': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_Main_supervisor': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_Hardware_disable': condition: predicate intersectsArea() not modelled here; route.py, route_diff.py and repair_planes.py read it as a net-filtered keep-out
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB stay on front over In1': disallow track: this step does not keep the bound nets' track off; route.py and route_diff.py keep a net's tracks off the layers the rule forbids; check_drc grades track
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow track, zone: this step does not keep the bound nets' track, zone off; route.py and route_diff.py keep a net's tracks off the layers the rule forbids; check_drc grades track
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+
+Writing output to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/returns.kicad_pcb...
+Output written to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/returns.kicad_pcb
+Note: Open in KiCad and press 'B' to refill zones
+
+============================================================
+GEOMETRIC VERIFICATION (re-parsed output)
+============================================================
+  /GND: 55/249 pads connected to plane on In1.Cu
+      unconnected pad U45 on '/GND' at (77.14, 75.92) [F.Cu]
+      unconnected pad J1 on '/GND' at (0.68, 78.80) [F.Cu]
+      unconnected pad J1 on '/GND' at (0.68, 85.20) [F.Cu]
+      unconnected pad C128 on '/GND' at (68.80, 52.73) [F.Cu]
+      unconnected pad C31 on '/GND' at (50.77, 61.70) [F.Cu]
+      unconnected pad U30 on '/GND' at (-4.26, 38.75) [F.Cu]
+      unconnected pad U30 on '/GND' at (-4.26, 21.25) [F.Cu]
+      unconnected pad C95 on '/GND' at (55.80, 82.72) [F.Cu]
+      unconnected pad C3 on '/GND' at (9.78, 78.50) [F.Cu]
+      unconnected pad C123 on '/GND' at (24.20, 89.78) [F.Cu]
+      unconnected pad U40 on '/GND' at (82.86, 27.93) [F.Cu]
+      unconnected pad U40 on '/GND' at (82.86, 22.07) [F.Cu]
+      unconnected pad U40 on '/GND' at (77.14, 27.27) [F.Cu]
+      unconnected pad R33 on '/GND' at (17.32, 35.70) [F.Cu]
+      unconnected pad U3 on '/GND' at (9.70, 80.17) [F.Cu]
+      unconnected pad U3 on '/GND' at (9.30, 80.17) [F.Cu]
+      unconnected pad R35 on '/GND' at (19.00, 25.18) [F.Cu]
+      unconnected pad C54 on '/GND' at (82.86, 88.92) [F.Cu]
+      unconnected pad C113 on '/GND' at (62.80, 85.00) [F.Cu]
+      unconnected pad R113 on '/GND' at (48.50, 32.62) [F.Cu]
+      unconnected pad C112 on '/GND' at (44.23, 20.00) [F.Cu]
+      unconnected pad R101 on '/GND' at (0.88, 98.60) [F.Cu]
+      unconnected pad C55 on '/GND' at (82.86, 66.92) [F.Cu]
+      unconnected pad R122 on '/GND' at (52.83, 42.00) [F.Cu]
+      unconnected pad R4 on '/GND' at (8.00, 85.22) [F.Cu]
+      unconnected pad U77 on '/GND' at (64.86, 103.00) [F.Cu]
+      unconnected pad C8 on '/GND' at (31.52, 98.00) [F.Cu]
+      unconnected pad U84 on '/GND' at (58.60, 78.75) [F.Cu]
+      unconnected pad C27 on '/GND' at (33.73, 61.80) [F.Cu]
+      unconnected pad U66 on '/GND' at (63.86, 45.05) [F.Cu]
+      unconnected pad U42 on '/GND' at (82.86, 49.92) [F.Cu]
+      unconnected pad U42 on '/GND' at (82.86, 44.08) [F.Cu]
+      unconnected pad U42 on '/GND' at (77.14, 49.27) [F.Cu]
+      unconnected pad C57 on '/GND' at (77.14, 87.08) [F.Cu]
+      unconnected pad R110 on '/GND' at (60.00, 14.18) [F.Cu]
+      unconnected pad C110 on '/GND' at (67.58, 20.00) [F.Cu]
+      unconnected pad C26 on '/GND' at (33.73, 57.80) [F.Cu]
+      unconnected pad C21 on '/GND' at (37.73, 71.10) [F.Cu]
+      unconnected pad R103 on '/GND' at (14.00, 89.17) [F.Cu]
+      unconnected pad U64 on '/GND' at (55.14, 59.95) [F.Cu]
+      unconnected pad C56 on '/GND' at (77.14, 109.08) [F.Cu]
+      unconnected pad C116 on '/GND' at (57.14, 34.77) [F.Cu]
+      unconnected pad U71 on '/GND' at (37.14, 84.95) [F.Cu]
+      unconnected pad J30 on '/GND' at (10.93, 57.77) [F.Cu]
+      unconnected pad J30 on '/GND' at (6.62, 53.67) [F.Cu]
+      unconnected pad J30 on '/GND' at (-3.73, 53.67) [F.Cu]
+      unconnected pad J30 on '/GND' at (10.93, 64.83) [F.Cu]
+      unconnected pad J30 on '/GND' at (-4.17, 67.17) [F.Cu]
+      unconnected pad C119 on '/GND' at (57.14, 25.23) [F.Cu]
+      unconnected pad U93 on '/GND' at (54.60, 39.75) [F.Cu]
+      unconnected pad C117 on '/GND' at (47.30, 96.00) [F.Cu]
+      unconnected pad U73 on '/GND' at (56.86, 96.00) [F.Cu]
+      unconnected pad U4 on '/GND' at (19.86, 95.00) [F.Cu]
+      unconnected pad Q1 on '/GND' at (5.44, 46.05) [F.Cu]
+      unconnected pad C100 on '/GND' at (6.00, 100.47) [F.Cu]
+      unconnected pad Q4 on '/GND' at (17.94, 17.55) [F.Cu]
+      unconnected pad Q5 on '/GND' at (55.06, 70.95) [F.Cu]
+      unconnected pad C51 on '/GND' at (77.14, 42.08) [F.Cu]
+      unconnected pad C111 on '/GND' at (52.00, 23.98) [F.Cu]
+      unconnected pad C127 on '/GND' at (32.80, 15.72) [F.Cu]
+      unconnected pad D2 on '/GND' at (2.86, 82.00) [F.Cu]
+      unconnected pad C88 on '/GND' at (34.50, 78.72) [F.Cu]
+      unconnected pad C122 on '/GND' at (68.80, 35.23) [F.Cu]
+      unconnected pad C22 on '/GND' at (46.77, 73.30) [F.Cu]
+      unconnected pad C115 on '/GND' at (44.14, 34.77) [F.Cu]
+      unconnected pad U72 on '/GND' at (64.86, 96.00) [F.Cu]
+      unconnected pad U41 on '/GND' at (82.86, 38.92) [F.Cu]
+      unconnected pad U41 on '/GND' at (82.86, 33.08) [F.Cu]
+      unconnected pad U41 on '/GND' at (77.14, 38.27) [F.Cu]
+      unconnected pad C28 on '/GND' at (39.40, 68.78) [F.Cu]
+      unconnected pad C102 on '/GND' at (14.00, 95.22) [F.Cu]
+      unconnected pad C5 on '/GND' at (20.20, 86.28) [F.Cu]
+      unconnected pad C9 on '/GND' at (27.02, 89.00) [F.Cu]
+      unconnected pad R1 on '/GND' at (30.82, 80.50) [F.Cu]
+      unconnected pad C60 on '/GND' at (31.14, 25.23) [F.Cu]
+      unconnected pad C114 on '/GND' at (31.14, 34.77) [F.Cu]
+      unconnected pad D130 on '/GND' at (-1.21, 13.80) [F.Cu]
+      unconnected pad U95 on '/GND' at (64.14, 19.00) [F.Cu]
+      unconnected pad Y20 on '/GND' at (41.15, 73.30) [F.Cu]
+      unconnected pad Y20 on '/GND' at (42.85, 71.10) [F.Cu]
+      unconnected pad U94 on '/GND' at (63.60, 38.75) [F.Cu]
+      unconnected pad U94 on '/GND' at (63.60, 39.75) [F.Cu]
+      unconnected pad U94 on '/GND' at (66.40, 39.75) [F.Cu]
+      unconnected pad U9 on '/GND' at (16.16, 97.40) [F.Cu]
+      unconnected pad U9 on '/GND' at (17.84, 97.40) [F.Cu]
+      unconnected pad R121 on '/GND' at (54.00, 65.17) [F.Cu]
+      unconnected pad U100 on '/GND' at (63.60, 56.75) [F.Cu]
+      unconnected pad U90 on '/GND' at (41.86, 30.00) [F.Cu]
+      unconnected pad U5 on '/GND' at (31.25, 91.54) [F.Cu]
+      unconnected pad U5 on '/GND' at (30.75, 91.54) [F.Cu]
+      unconnected pad U5 on '/GND' at (30.25, 91.54) [F.Cu]
+      unconnected pad U5 on '/GND' at (31.25, 94.46) [F.Cu]
+      unconnected pad U5 on '/GND' at (31.75, 94.46) [F.Cu]
+      unconnected pad U47 on '/GND' at (82.86, 78.08) [F.Cu]
+      unconnected pad C43 on '/GND' at (13.40, 58.42) [F.Cu]
+      unconnected pad C37 on '/GND' at (33.73, 59.80) [F.Cu]
+      unconnected pad R104 on '/GND' at (14.82, 93.00) [F.Cu]
+      unconnected pad R32 on '/GND' at (17.32, 23.00) [F.Cu]
+      unconnected pad D3 on '/GND' at (4.89, 78.00) [F.Cu]
+      unconnected pad C4 on '/GND' at (13.80, 86.28) [F.Cu]
+      unconnected pad C94 on '/GND' at (70.80, 43.73) [F.Cu]
+      unconnected pad C29 on '/GND' at (41.40, 68.78) [F.Cu]
+      unconnected pad C2 on '/GND' at (24.77, 72.30) [F.Cu]
+      unconnected pad U78 on '/GND' at (56.86, 103.00) [F.Cu]
+      unconnected pad U82 on '/GND' at (34.86, 20.95) [F.Cu]
+      unconnected pad C42 on '/GND' at (13.40, 54.73) [F.Cu]
+      unconnected pad C81 on '/GND' at (69.80, 92.72) [F.Cu]
+      unconnected pad Q3 on '/GND' at (27.06, 58.95) [F.Cu]
+      unconnected pad U98 on '/GND' at (50.60, 80.75) [F.Cu]
+      unconnected pad C73 on '/GND' at (61.00, 52.23) [F.Cu]
+      unconnected pad J40 on '/GND' at (99.67, 8.66) [F.Cu]
+      unconnected pad J40 on '/GND' at (99.67, 8.66) [B.Cu]
+      unconnected pad J40 on '/GND' at (99.67, 11.20) [F.Cu]
+      unconnected pad J40 on '/GND' at (99.67, 11.20) [B.Cu]
+      unconnected pad J40 on '/GND' at (99.67, 21.36) [B.Cu]
+      unconnected pad J40 on '/GND' at (99.67, 23.90) [F.Cu]
+      unconnected pad J40 on '/GND' at (99.67, 39.14) [F.Cu]
+      unconnected pad J40 on '/GND' at (99.67, 54.38) [F.Cu]
+      unconnected pad J40 on '/GND' at (99.67, 69.62) [F.Cu]
+      unconnected pad J40 on '/GND' at (99.67, 84.86) [F.Cu]
+      unconnected pad J40 on '/GND' at (99.67, 100.10) [F.Cu]
+      unconnected pad J40 on '/GND' at (99.67, 115.34) [F.Cu]
+      unconnected pad C126 on '/GND' at (55.80, 76.72) [F.Cu]
+      unconnected pad C120 on '/GND' at (52.77, 38.00) [F.Cu]
+      unconnected pad C101 on '/GND' at (0.75, 94.40) [F.Cu]
+      unconnected pad U6 on '/GND' at (15.86, 86.50) [F.Cu]
+      unconnected pad U97 on '/GND' at (59.60, 70.75) [F.Cu]
+      unconnected pad Q2 on '/GND' at (52.06, 75.45) [F.Cu]
+      unconnected pad C53 on '/GND' at (77.14, 64.08) [F.Cu]
+      unconnected pad C25 on '/GND' at (45.52, 53.00) [F.Cu]
+      unconnected pad C50 on '/GND' at (77.14, 31.07) [F.Cu]
+      unconnected pad C30 on '/GND' at (50.77, 63.80) [F.Cu]
+      unconnected pad C32 on '/GND' at (50.77, 55.40) [F.Cu]
+      unconnected pad C23 on '/GND' at (47.20, 53.98) [F.Cu]
+      unconnected pad R3 on '/GND' at (68.83, 73.50) [F.Cu]
+      unconnected pad C121 on '/GND' at (59.80, 35.23) [F.Cu]
+      unconnected pad C38 on '/GND' at (50.77, 59.60) [F.Cu]
+      unconnected pad U60 on '/GND' at (28.86, 30.00) [F.Cu]
+      unconnected pad C70 on '/GND' at (55.66, 43.42) [F.Cu]
+      unconnected pad C7 on '/GND' at (27.00, 96.47) [F.Cu]
+      unconnected pad U44 on '/GND' at (77.14, 97.92) [F.Cu]
+      unconnected pad C39 on '/GND' at (43.80, 68.78) [F.Cu]
+      unconnected pad C86 on '/GND' at (69.80, 99.72) [F.Cu]
+      unconnected pad U43 on '/GND' at (82.86, 60.92) [F.Cu]
+      unconnected pad U43 on '/GND' at (82.86, 58.33) [F.Cu]
+      unconnected pad U43 on '/GND' at (82.86, 55.73) [F.Cu]
+      unconnected pad U43 on '/GND' at (82.86, 55.08) [F.Cu]
+      unconnected pad U43 on '/GND' at (77.14, 60.27) [F.Cu]
+      unconnected pad R2 on '/GND' at (22.82, 78.20) [F.Cu]
+      unconnected pad U2 on '/GND' at (19.90, 76.50) [F.Cu]
+      unconnected pad C33 on '/GND' at (50.77, 57.50) [F.Cu]
+      unconnected pad U86 on '/GND' at (50.60, 86.75) [F.Cu]
+      unconnected pad R115 on '/GND' at (61.50, 32.62) [F.Cu]
+      unconnected pad C24 on '/GND' at (45.52, 53.94) [F.Cu]
+      unconnected pad R64 on '/GND' at (46.15, 78.80) [F.Cu]
+      unconnected pad R64 on '/GND' at (46.15, 79.60) [F.Cu]
+      unconnected pad R64 on '/GND' at (46.15, 80.40) [F.Cu]
+      unconnected pad R64 on '/GND' at (46.15, 81.20) [F.Cu]
+      unconnected pad C75 on '/GND' at (58.14, 52.27) [F.Cu]
+      unconnected pad U20 on '/GND' at (45.40, 55.10) [F.Cu]
+      unconnected pad U92 on '/GND' at (46.86, 38.00) [F.Cu]
+      unconnected pad R111 on '/GND' at (66.83, 91.00) [F.Cu]
+      unconnected pad C40 on '/GND' at (-0.50, 42.27) [F.Cu]
+      unconnected pad C124 on '/GND' at (26.52, 91.00) [F.Cu]
+      unconnected pad C41 on '/GND' at (-3.00, 42.27) [F.Cu]
+      unconnected pad U8 on '/GND' at (5.22, 93.09) [F.Cu]
+      unconnected pad U8 on '/GND' at (7.40, 94.22) [F.Cu]
+      unconnected pad U8 on '/GND' at (7.40, 95.78) [F.Cu]
+      unconnected pad U8 on '/GND' at (8.60, 94.22) [F.Cu]
+      unconnected pad U8 on '/GND' at (8.60, 95.78) [F.Cu]
+      unconnected pad U61 on '/GND' at (49.94, 50.45) [F.Cu]
+      unconnected pad R134 on '/GND' at (21.00, 18.18) [F.Cu]
+      unconnected pad U7 on '/GND' at (19.86, 90.95) [F.Cu]
+      unconnected pad R63 on '/GND' at (68.83, 76.50) [F.Cu]
+      unconnected pad C93 on '/GND' at (63.80, 74.72) [F.Cu]
+      unconnected pad R8 on '/GND' at (31.00, 87.47) [F.Cu]
+      unconnected pad C125 on '/GND' at (65.97, 69.25) [F.Cu]
+      unconnected pad U46 on '/GND' at (82.86, 100.08) [F.Cu]
+      unconnected pad C52 on '/GND' at (77.14, 53.08) [F.Cu]
+      unconnected pad C87 on '/GND' at (61.80, 99.72) [F.Cu]
+      unconnected pad U96 on '/GND' at (50.14, 19.00) [F.Cu]
+      unconnected pad U91 on '/GND' at (54.86, 30.00) [F.Cu]
+      unconnected pad U99 on '/GND' at (27.86, 19.95) [F.Cu]
+      unconnected pad C10 on '/GND' at (4.50, 42.27) [F.Cu]
+      unconnected pad U79 on '/GND' at (30.86, 83.95) [F.Cu]
+      unconnected pad D132 on '/GND' at (9.79, 13.80) [F.Cu]
+      unconnected pad R133 on '/GND' at (21.00, 14.18) [F.Cu]
+      unconnected pad R61 on '/GND' at (35.50, 32.62) [F.Cu]
+      unconnected pad C82 on '/GND' at (61.80, 92.72) [F.Cu]
+      unconnected pad C118 on '/GND' at (44.14, 25.23) [F.Cu]
+      unconnected pad C80 on '/GND' at (42.86, 77.22) [F.Cu]
+      unconnected pad C91 on '/GND' at (39.80, 16.73) [F.Cu]
+      unconnected pad U85 on '/GND' at (66.36, 47.95) [F.Cu]
+      unconnected pad D131 on '/GND' at (4.29, 13.80) [F.Cu]
+
+  194 pad(s) are not connected to their plane by the pour alone -- EXPECTED (#562): the plane step places no taps. They are welded during the route step's normal routing (pour-launch); its in-run finalize then verifies against KiCad's exact fill and repairs any residue. Grade the board AFTER the route step, not here (see per-net breakdown above).
+
+Adding GND return vias near signal vias...
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Checking 531 signal vias for GND via placement
+GND via placement parameters:
+  via_size=0.45mm, via_drill=0.2mm, clearance=0.125mm
+  grid_step=0.1mm
+  min_distance (center-to-center)=0.575mm
+
+Added 288 GND vias near signal vias
+  Placement distances: min=0.626mm, avg=0.712mm, max=1.000mm
+  (min_distance theoretical=0.575mm)
+  31 signal vias already had nearby GND via/pad
+  212 signal vias had no clear space for GND via within 1.0mm
+Wrote 288 GND vias to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/returns.kicad_pcb
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+JSON_SUMMARY: {"complete": true, "env_knobs": {}, "min_clearance_used": 0.125, "pads": {"geometric_failed": 194}, "pads_scope": "all zones in this run, summed -- not per zone; see plane_zones for what was poured", "plane_nets": ["/GND"], "plane_zones": [{"layer": "In1.Cu", "net": "/GND"}], "status": "ok"}
+EXIT=0

@@ -1,0 +1,654 @@
+{
+  "count": 137,
+  "sites": [
+    "C1.1 F.Paste (pad)",
+    "C123.1 F.Paste (pad)",
+    "C26.1 F.Paste (pad)",
+    "C27.1 F.Paste (pad)",
+    "C3.1 F.Paste (pad)",
+    "C30.1 F.Paste (pad)",
+    "C31.1 F.Paste (pad)",
+    "C34.1 F.Paste (pad)",
+    "C35.1 F.Paste (pad)",
+    "C42.1 F.Paste (pad)",
+    "C43.1 F.Paste (pad)",
+    "C50.1 F.Paste (pad)",
+    "C51.1 F.Paste (pad)",
+    "C55.1 F.Paste (pad)",
+    "C56.1 F.Paste (pad)",
+    "C57.1 F.Paste (pad)",
+    "C70.1 F.Paste (pad)",
+    "C73.1 F.Paste (pad)",
+    "C8.1 F.Paste (pad)",
+    "C80.1 F.Paste (pad)",
+    "C82.1 F.Paste (pad)",
+    "C91.1 F.Paste (pad)",
+    "C94.1 F.Paste (pad)",
+    "C95.1 F.Paste (pad)",
+    "J30.4 F.Paste (pad)",
+    "Q2.1 F.Paste (pad)",
+    "R10.1 F.Paste (pad)",
+    "R101.1 F.Paste (pad)",
+    "R111.1 F.Paste (pad)",
+    "R117.1 F.Paste (pad)",
+    "R117.2 F.Paste (pad)",
+    "R119.1 F.Paste (pad)",
+    "R12.1 F.Paste (pad)",
+    "R12.2 F.Paste (pad)",
+    "R13.2 F.Paste (pad)",
+    "R131.1 F.Paste (pad)",
+    "R131.2 F.Paste (pad)",
+    "R132.1 F.Paste (pad)",
+    "R20.1 F.Paste (pad)",
+    "R20.2 F.Paste (pad)",
+    "R24.1 F.Paste (pad)",
+    "R3.1 F.Paste (pad)",
+    "R37.6 F.Paste (pad)",
+    "R41.1 F.Paste (pad)",
+    "R50.1 F.Paste (pad)",
+    "R50.2 F.Paste (pad)",
+    "R51.1 F.Paste (pad)",
+    "R53.2 F.Paste (pad)",
+    "R60.2 F.Paste (pad)",
+    "R63.1 F.Paste (pad)",
+    "R64.1 F.Paste (pad)",
+    "R64.4 F.Paste (pad)",
+    "U20.1 F.Paste (pad)",
+    "U21.1 F.Paste (pad)",
+    "U30.27 F.Paste (pad)",
+    "U40.20 F.Paste (pad)",
+    "U41.20 F.Paste (pad)",
+    "U42.12 F.Paste (pad)",
+    "U42.13 F.Paste (pad)",
+    "U43.2 F.Paste (pad)",
+    "U43.3 F.Paste (pad)",
+    "U44.1 F.Paste (pad)",
+    "U44.12 F.Paste (pad)",
+    "U44.13 F.Paste (pad)",
+    "U44.14 F.Paste (pad)",
+    "U44.15 F.Paste (pad)",
+    "U44.2 F.Paste (pad)",
+    "U44.4 F.Paste (pad)",
+    "U44.5 F.Paste (pad)",
+    "U44.6 F.Paste (pad)",
+    "U44.8 F.Paste (pad)",
+    "U44.9 F.Paste (pad)",
+    "U45.12 F.Paste (pad)",
+    "U45.13 F.Paste (pad)",
+    "U45.14 F.Paste (pad)",
+    "U45.15 F.Paste (pad)",
+    "U45.16 F.Paste (pad)",
+    "U45.17 F.Paste (pad)",
+    "U45.18 F.Paste (pad)",
+    "U45.19 F.Paste (pad)",
+    "U45.2 F.Paste (pad)",
+    "U45.20 F.Paste (pad)",
+    "U45.3 F.Paste (pad)",
+    "U45.4 F.Paste (pad)",
+    "U45.5 F.Paste (pad)",
+    "U45.6 F.Paste (pad)",
+    "U45.9 F.Paste (pad)",
+    "U46.12 F.Paste (pad)",
+    "U46.13 F.Paste (pad)",
+    "U46.14 F.Paste (pad)",
+    "U46.16 F.Paste (pad)",
+    "U46.4 F.Paste (pad)",
+    "U46.5 F.Paste (pad)",
+    "U46.8 F.Paste (pad)",
+    "U47.1 F.Paste (pad)",
+    "U47.13 F.Paste (pad)",
+    "U47.14 F.Paste (pad)",
+    "U47.15 F.Paste (pad)",
+    "U47.17 F.Paste (pad)",
+    "U47.18 F.Paste (pad)",
+    "U47.2 F.Paste (pad)",
+    "U47.3 F.Paste (pad)",
+    "U47.4 F.Paste (pad)",
+    "U47.5 F.Paste (pad)",
+    "U47.6 F.Paste (pad)",
+    "U47.7 F.Paste (pad)",
+    "U47.8 F.Paste (pad)",
+    "U6.5 F.Paste (pad)",
+    "U60.6 F.Paste (pad)",
+    "U61.14 F.Paste (pad)",
+    "U61.2 F.Paste (pad)",
+    "U61.8 F.Paste (pad)",
+    "U64.11 F.Paste (pad)",
+    "U64.14 F.Paste (pad)",
+    "U64.3 F.Paste (pad)",
+    "U64.8 F.Paste (pad)",
+    "U66.1 F.Paste (pad)",
+    "U66.13 F.Paste (pad)",
+    "U66.14 F.Paste (pad)",
+    "U66.9 F.Paste (pad)",
+    "U7.5 F.Paste (pad)",
+    "U71.1 F.Paste (pad)",
+    "U71.11 F.Paste (pad)",
+    "U71.13 F.Paste (pad)",
+    "U71.14 F.Paste (pad)",
+    "U71.9 F.Paste (pad)",
+    "U72.3 F.Paste (pad)",
+    "U73.1 F.Paste (pad)",
+    "U73.6 F.Paste (pad)",
+    "U77.1 F.Paste (pad)",
+    "U78.1 F.Paste (pad)",
+    "U79.5 F.Paste (pad)",
+    "U86.8 F.Paste (pad)",
+    "U90.6 F.Paste (pad)",
+    "U92.5 F.Paste (pad)",
+    "U93.3 F.Paste (pad)",
+    "U97.1 F.Paste (pad)"
+  ],
+  "stamped": 51,
+  "restored": 0,
+  "protected": 2,
+  "unstampable": 0,
+  "site_created": 0,
+  "unprotected": [
+    {
+      "site": "U45.2 F.Paste (pad)",
+      "x": 77.1,
+      "y": 70.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U47.18 F.Paste (pad)",
+      "x": 77.3,
+      "y": 82.6,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U47.17 F.Paste (pad)",
+      "x": 77.1,
+      "y": 82.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U45.3 F.Paste (pad)",
+      "x": 76.6,
+      "y": 71.4,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U45.4 F.Paste (pad)",
+      "x": 77.5,
+      "y": 72.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U47.15 F.Paste (pad)",
+      "x": 77.1,
+      "y": 80.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U45.5 F.Paste (pad)",
+      "x": 76.8,
+      "y": 72.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U47.14 F.Paste (pad)",
+      "x": 77.7,
+      "y": 80.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U45.6 F.Paste (pad)",
+      "x": 77.7,
+      "y": 73.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U47.13 F.Paste (pad)",
+      "x": 77.1375,
+      "y": 79.375,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U45.9 F.Paste (pad)",
+      "x": 77.1,
+      "y": 75.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U45.12 F.Paste (pad)",
+      "x": 82.9,
+      "y": 75.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U47.8 F.Paste (pad)",
+      "x": 82.9,
+      "y": 79.4,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U45.13 F.Paste (pad)",
+      "x": 82.8,
+      "y": 74.6,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U47.7 F.Paste (pad)",
+      "x": 82.3,
+      "y": 80.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U47.6 F.Paste (pad)",
+      "x": 83.5,
+      "y": 80.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U45.14 F.Paste (pad)",
+      "x": 83.0,
+      "y": 74.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U47.5 F.Paste (pad)",
+      "x": 82.3,
+      "y": 81.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U45.15 F.Paste (pad)",
+      "x": 82.9,
+      "y": 73.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U45.16 F.Paste (pad)",
+      "x": 82.7,
+      "y": 72.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U47.4 F.Paste (pad)",
+      "x": 82.3,
+      "y": 82.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U45.17 F.Paste (pad)",
+      "x": 82.6,
+      "y": 72.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U47.3 F.Paste (pad)",
+      "x": 82.3,
+      "y": 82.6,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U45.18 F.Paste (pad)",
+      "x": 82.4,
+      "y": 71.4,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U47.2 F.Paste (pad)",
+      "x": 82.3,
+      "y": 83.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R117.2 F.Paste (pad)",
+      "x": 47.9,
+      "y": 40.9,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U45.19 F.Paste (pad)",
+      "x": 82.3,
+      "y": 70.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R131.1 F.Paste (pad)",
+      "x": 4.3,
+      "y": 16.8,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R132.1 F.Paste (pad)",
+      "x": 9.8,
+      "y": 16.8,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R37.6 F.Paste (pad)",
+      "x": 15.4,
+      "y": 60.4,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U30.27 F.Paste (pad)",
+      "x": 12.2,
+      "y": 20.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R12.2 F.Paste (pad)",
+      "x": 12.2,
+      "y": 19.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U47.1 F.Paste (pad)",
+      "x": 83.1,
+      "y": 84.1,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R53.2 F.Paste (pad)",
+      "x": 82.6,
+      "y": 85.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R131.2 F.Paste (pad)",
+      "x": 2.7,
+      "y": 16.2,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U97.1 F.Paste (pad)",
+      "x": 60.4,
+      "y": 69.1,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U20.1 F.Paste (pad)",
+      "x": 37.1,
+      "y": 56.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R101.1 F.Paste (pad)",
+      "x": 2.7,
+      "y": 98.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U61.2 F.Paste (pad)",
+      "x": 49.4,
+      "y": 47.1,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U78.1 F.Paste (pad)",
+      "x": 57.3,
+      "y": 102.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U77.1 F.Paste (pad)",
+      "x": 64.4,
+      "y": 102.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U72.3 F.Paste (pad)",
+      "x": 64.6,
+      "y": 96.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U71.9 F.Paste (pad)",
+      "x": 42.3,
+      "y": 84.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U71.1 F.Paste (pad)",
+      "x": 37.8,
+      "y": 81.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U42.12 F.Paste (pad)",
+      "x": 76.5,
+      "y": 44.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U66.1 F.Paste (pad)",
+      "x": 63.9,
+      "y": 49.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U42.13 F.Paste (pad)",
+      "x": 76.7,
+      "y": 45.4,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U66.9 F.Paste (pad)",
+      "x": 58.3,
+      "y": 45.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U66.13 F.Paste (pad)",
+      "x": 57.6,
+      "y": 48.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U64.3 F.Paste (pad)",
+      "x": 55.7,
+      "y": 57.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U64.8 F.Paste (pad)",
+      "x": 60.9,
+      "y": 60.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U64.11 F.Paste (pad)",
+      "x": 60.8625,
+      "y": 58.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U71.13 F.Paste (pad)",
+      "x": 42.9,
+      "y": 81.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U73.1 F.Paste (pad)",
+      "x": 57.7,
+      "y": 95.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U93.3 F.Paste (pad)",
+      "x": 53.8,
+      "y": 39.25,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R63.1 F.Paste (pad)",
+      "x": 66.6,
+      "y": 76.2,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "Q2.1 F.Paste (pad)",
+      "x": 52.0625,
+      "y": 73.55,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U44.1 F.Paste (pad)",
+      "x": 77.1,
+      "y": 92.1,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R50.2 F.Paste (pad)",
+      "x": 77.3,
+      "y": 91.1,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R13.2 F.Paste (pad)",
+      "x": 27.9,
+      "y": 48.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R64.1 F.Paste (pad)",
+      "x": 47.6,
+      "y": 81.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U43.3 F.Paste (pad)",
+      "x": 82.3,
+      "y": 59.6,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U43.2 F.Paste (pad)",
+      "x": 82.9,
+      "y": 60.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U46.4 F.Paste (pad)",
+      "x": 82.9,
+      "y": 104.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U46.5 F.Paste (pad)",
+      "x": 82.3,
+      "y": 103.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U44.15 F.Paste (pad)",
+      "x": 82.9,
+      "y": 95.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U44.14 F.Paste (pad)",
+      "x": 82.9,
+      "y": 96.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U46.8 F.Paste (pad)",
+      "x": 83.5,
+      "y": 101.4,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U44.12 F.Paste (pad)",
+      "x": 82.9,
+      "y": 97.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U44.13 F.Paste (pad)",
+      "x": 82.8,
+      "y": 96.6,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R60.2 F.Paste (pad)",
+      "x": 35.3,
+      "y": 29.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R3.1 F.Paste (pad)",
+      "x": 67.2,
+      "y": 74.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U44.2 F.Paste (pad)",
+      "x": 77.7,
+      "y": 92.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U46.16 F.Paste (pad)",
+      "x": 77.1,
+      "y": 103.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U44.4 F.Paste (pad)",
+      "x": 76.7,
+      "y": 94.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U44.5 F.Paste (pad)",
+      "x": 77.1,
+      "y": 94.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U46.14 F.Paste (pad)",
+      "x": 77.1,
+      "y": 102.0,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U44.6 F.Paste (pad)",
+      "x": 76.6,
+      "y": 95.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U46.13 F.Paste (pad)",
+      "x": 77.7,
+      "y": 101.4,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U46.12 F.Paste (pad)",
+      "x": 77.7,
+      "y": 100.7,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U44.8 F.Paste (pad)",
+      "x": 77.6,
+      "y": 96.6,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U44.9 F.Paste (pad)",
+      "x": 76.5,
+      "y": 97.3,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "R64.4 F.Paste (pad)",
+      "x": 47.85,
+      "y": 78.8,
+      "why": "at the spot of an input via, kept as the input had it"
+    },
+    {
+      "site": "U61.8 F.Paste (pad)",
+      "x": 56.2,
+      "y": 50.4,
+      "why": "at the spot of an input via, kept as the input had it"
+    }
+  ],
+  "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"
+}

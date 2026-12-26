@@ -1,0 +1,221 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route.py repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/integrated-a500-r5.kicad_pcb --output repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/buck-power.kicad_pcb --nets "/USB-C power and qualification/BUCK_SW" --layers F.Cu --track-width .6 --clearance 0.125 --via-size 0.45 --via-drill 0.2 --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard --max-ripup 0 --keep-input-copper
+ENV KNOBS: none
+--clearance 0.125: the Default net class routes at it this run; other classes are honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/integrated-a500-r5.kicad_pcb to expand net patterns...
+Routing 1 nets: ['/USB-C power and qualification/BUCK_SW']
+Netclass clearances for 12 net(s), honored in full (no --clearance-ceiling) (mm: [0.125]); cross-class max(A,B) respected.
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/integrated-a500-r5.kicad_pcb...
+Using 1 routing layers: ['F.Cu']
+  Full-stack: appended 3 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu, In2.Cu, B.Cu
+  Layer costs: F.Cu=1.0x, In1.Cu=-1x, In2.Cu=-1x, B.Cu=-1x
+No BGA components detected - no exclusion zones needed
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_GND_007': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_007' (tracks, vias)
+  .kicad_dru rule 'R5_GND_008': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_008' (tracks, vias)
+  .kicad_dru rule 'R5_GND_009': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_009' (tracks, vias)
+  .kicad_dru rule 'R5_GND_010': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_010' (tracks, vias)
+  .kicad_dru rule 'R5_GND_011': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_011' (tracks, vias)
+  .kicad_dru rule 'R5_GND_018': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_018' (tracks, vias)
+  .kicad_dru rule 'R5_GND_019': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_019' (tracks, vias)
+  .kicad_dru rule 'R5_GND_020': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_020' (tracks, vias)
+  .kicad_dru rule 'R5_GND_021': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_021' (tracks, vias)
+  .kicad_dru rule 'R5_GND_022': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_022' (tracks, vias)
+  .kicad_dru rule 'R5_GND_023': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_023' (tracks, vias)
+  .kicad_dru rule 'R5_GND_024': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_024' (tracks, vias)
+  .kicad_dru rule 'R5_GND_025': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_025' (tracks, vias)
+  .kicad_dru rule 'R5_GND_026': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_026' (tracks, vias)
+  .kicad_dru rule 'R5_GND_027': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_027' (tracks, vias)
+  .kicad_dru rule 'R5_GND_028': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_028' (tracks, vias)
+  .kicad_dru rule 'R5_GND_029': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_029' (tracks, vias)
+  .kicad_dru rule 'R5_GND_030': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_030' (tracks, vias)
+  .kicad_dru rule 'R5_GND_031': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_031' (tracks, vias)
+  .kicad_dru rule 'R5_GND_032': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_032' (tracks, vias)
+  .kicad_dru rule 'R5_GND_033': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_033' (tracks, vias)
+  .kicad_dru rule 'R5_GND_034': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_034' (tracks, vias)
+  .kicad_dru rule 'R5_GND_035': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_035' (tracks, vias)
+  .kicad_dru rule 'R5_GND_036': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_036' (tracks, vias)
+  .kicad_dru rule 'R5_GND_040': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_040' (tracks, vias)
+  .kicad_dru rule 'R5_GND_041': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_041' (tracks, vias)
+  .kicad_dru rule 'R5_GND_042': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_042' (tracks, vias)
+  .kicad_dru rule 'R5_GND_043': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_043' (tracks, vias)
+  .kicad_dru rule 'R5_GND_044': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_044' (tracks, vias)
+  .kicad_dru rule 'R5_GND_045': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_045' (tracks, vias)
+  .kicad_dru rule 'R5_GND_046': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_046' (tracks, vias)
+  .kicad_dru rule 'R5_GND_047': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_047' (tracks, vias)
+  .kicad_dru rule 'R5_GND_048': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_048' (tracks, vias)
+  .kicad_dru rule 'R5_GND_049': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_049' (tracks, vias)
+  .kicad_dru rule 'R5_GND_050': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_050' (tracks, vias)
+  .kicad_dru rule 'R5_GND_051': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_051' (tracks, vias)
+  .kicad_dru rule 'R5_GND_052': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_052' (tracks, vias)
+  .kicad_dru rule 'R5_GND_053': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_053' (tracks, vias)
+  .kicad_dru rule 'R5_GND_054': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_054' (tracks, vias)
+  .kicad_dru rule 'R5_GND_055': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_055' (tracks, vias)
+  .kicad_dru rule 'R5_GND_056': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_056' (tracks, vias)
+  .kicad_dru rule 'R5_GND_057': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_057' (tracks, vias)
+  .kicad_dru rule 'R5_GND_058': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_058' (tracks, vias)
+  .kicad_dru rule 'R5_GND_059': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_059' (tracks, vias)
+  .kicad_dru rule 'R5_GND_060': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_060' (tracks, vias)
+  .kicad_dru rule 'R5_GND_061': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_061' (tracks, vias)
+  .kicad_dru rule 'R5_GND_062': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_062' (tracks, vias)
+  .kicad_dru rule 'R5_GND_063': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_063' (tracks, vias)
+  .kicad_dru rule 'R5_GND_064': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_064' (tracks, vias)
+  .kicad_dru rule 'R5_GND_065': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_065' (tracks, vias)
+  .kicad_dru rule 'R5_GND_066': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_066' (tracks, vias)
+  .kicad_dru rule 'R5_GND_067': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_067' (tracks, vias)
+  .kicad_dru rule 'R5_GND_068': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_068' (tracks, vias)
+  .kicad_dru rule 'R5_GND_069': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_069' (tracks, vias)
+  .kicad_dru rule 'R5_GND_070': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_070' (tracks, vias)
+  .kicad_dru rule 'R5_GND_071': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_071' (tracks, vias)
+  .kicad_dru rule 'R5_GND_072': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_072' (tracks, vias)
+  .kicad_dru rule 'R5_GND_073': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_073' (tracks, vias)
+  .kicad_dru rule 'R5_GND_074': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_074' (tracks, vias)
+  .kicad_dru rule 'R5_GND_075': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_075' (tracks, vias)
+  .kicad_dru rule 'R5_GND_076': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_076' (tracks, vias)
+  .kicad_dru rule 'R5_GND_077': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_077' (tracks, vias)
+  .kicad_dru rule 'R5_GND_078': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_078' (tracks, vias)
+  .kicad_dru rule 'R5_GND_079': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_079' (tracks, vias)
+  .kicad_dru rule 'R5_GND_080': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_080' (tracks, vias)
+  .kicad_dru rule 'R5_GND_081': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_081' (tracks, vias)
+  .kicad_dru rule 'R5_GND_082': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_082' (tracks, vias)
+  .kicad_dru rule 'R5_GND_083': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_083' (tracks, vias)
+  .kicad_dru rule 'R5_GND_084': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_084' (tracks, vias)
+  .kicad_dru rule 'R5_GND_086': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_086' (tracks, vias)
+  .kicad_dru rule 'R5_GND_087': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_087' (tracks, vias)
+  .kicad_dru rule 'R5_GND_088': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_088' (tracks, vias)
+  .kicad_dru rule 'R5_GND_089': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_089' (tracks, vias)
+  .kicad_dru rule 'R5_GND_090': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_090' (tracks, vias)
+  .kicad_dru rule 'R5_GND_091': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_091' (tracks, vias)
+  .kicad_dru rule 'R5_GND_092': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_092' (tracks, vias)
+  .kicad_dru rule 'R5_GND_093': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_093' (tracks, vias)
+  .kicad_dru rule 'R5_GND_095': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_095' (tracks, vias)
+  .kicad_dru rule 'R5_GND_096': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_096' (tracks, vias)
+  .kicad_dru rule 'R5_GND_098': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_098' (tracks, vias)
+  .kicad_dru rule 'R5_GND_099': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_099' (tracks, vias)
+  .kicad_dru rule 'R5_GND_100': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_100' (tracks, vias)
+  .kicad_dru rule 'R5_GND_101': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_101' (tracks, vias)
+  .kicad_dru rule 'R5_GND_102': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_102' (tracks, vias)
+  .kicad_dru rule 'R5_GND_103': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_103' (tracks, vias)
+  .kicad_dru rule 'R5_GND_104': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_104' (tracks, vias)
+  .kicad_dru rule 'R5_GND_105': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_105' (tracks, vias)
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 5 rule(s) KiCad grades that the router does not model (5 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+  .kicad_dru: rule 'USB isolated microstrip environment': clearance 0.6mm scoped by net class / item type / net name -- handled by the scoped channel (#1491)
+  .kicad_dru: rule 'R5_LOCAL_MUX_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_LOCAL_R_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+Class/type-scoped clearance rule from the board's .kicad_dru (#1491): 'USB isolated microstrip environment' 0.6mm when "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()" -- replaces the class value; a relaxing one only as far as every routed net allows
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 1 nets with 0 crossing conflicts detected
+MPS Round 1: 1 units: /USB-C power and qualification/BUCK_SW
+
+Routing 1 single-ended net(s)...
+============================================================
+Building base obstacle map...
+2 pre-existing net(s) left out of rip candidacy: a clearance rule in the .kicad_dru prices them apart from the nets routed here, and re-routing them would widen this call's stamps (/RP_DN, /RP_DP)
+14 unprotected pre-existing net(s) registered as main-pass rip candidates (<=30 seg/<=6 via, custody-backed; KICAD_RIP_PREEXISTING=0 disables)
+Pour guard (#1260): /GND pour on In1.Cu: islands left crossable -- 1 hold a routed net's terminal
+Pour guard (#1260): /GND pour on In2.Cu: islands left crossable -- 2 hold a routed net's terminal
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Base obstacle map built in 0.97s
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.08s (223 nets)
+Plane fragility: exact-fill geometry (3 filled island(s) from KiCad refill)
+Plane fragility field: 304639 cells near the edges of 2 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 2.0s (run clock 2s); routing starts
+
+[1/1] Routing /USB-C power and qualification/BUCK_SW (id=207)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 3, length=3.60mm)
+  Phase 1 terminal copper on F.Cu is 50.0um inside a foreign object's or the board edge's clearance and --escalation off forbids necking it -- failing the edge rather than shipping a clearance violation
+  Deferring MST edge (pads 0,3) to Phase 3; Phase 1 tries the next edge
+  Multi-point net Phase 1: routing the next MST edge (1 deferred by the terminal gate) (pads 0 and 1, length=0.50mm)
+  Phase 1 terminal copper on F.Cu is 50.0um inside a foreign object's or the board edge's clearance and --escalation off forbids necking it -- failing the edge rather than shipping a clearance violation
+  Deferring MST edge (pads 0,1) to Phase 3; Phase 1 tries the next edge
+  Multi-point net Phase 1: routing the next MST edge (2 deferred by the terminal gate) (pads 1 and 2, length=0.50mm)
+  Phase 1 routed in 7 iterations, 3 segments
+  SUCCESS: 3 segments, 0 vias, 48 iterations, length=0.73mm (stubs=0.00mm) (0.07s)
+
+Sync pcb_data: 145 -> 142 (kept stubs) -> 145 (after adding 3)
+
+============================================================
+Multi-point Phase 3: Routing 2 tap connections
+============================================================
+
+/USB-C power and qualification/BUCK_SW (net 207):
+  Multi-point net Phase 3: routing 2 remaining MST edges (longest first)
+    [1/2] Routing MST edge: pad 1 -> pad 0 (length=0.50mm) target=(32.46, 92.75)
+      Routed in 5 iterations (0.00s)
+      terminal copper on F.Cu is 50.0um inside a foreign object's or the board edge's clearance and --escalation off forbids necking it -- failing the MST edge rather than shipping a clearance violation
+    Fallback: attempting orphaned pad 0 directly from connected copper
+    [2/2] (1 failed) Routing MST edge: pad 1 -> pad 0 (length=0.50mm) target=(32.46, 92.75)
+      Routed in 5 iterations (0.00s)
+      terminal copper on F.Cu is 50.0um inside a foreign object's or the board edge's clearance and --escalation off forbids necking it -- failing the MST edge rather than shipping a clearance violation
+    Fallback: attempting orphaned pad 3 directly from connected copper
+    [2/2] (1 failed) Routing MST edge: pad 1 -> pad 3 (length=3.97mm) target=(36.00, 92.81)
+      Routed in 36 iterations (0.00s)
+    [3/2] (1 failed) Routing MST edge: pad 3 -> pad 0 (length=3.60mm) target=(32.46, 92.75)
+      Routed in 3 iterations (0.00s)
+      terminal copper on F.Cu is 50.0um inside a foreign object's or the board edge's clearance and --escalation off forbids necking it -- failing the MST edge rather than shipping a clearance violation
+  Warning: 1 pad(s) not connected (2 MST edge(s) failed)
+  Phase 3 routing complete: 1 edges, 7 total segments, 0 total vias
+  NOT CONNECTED (so far): /USB-C power and qualification/BUCK_SW - U5 pad 3 at (32.46, 92.75) - may still be recovered; final verdict in the end-of-run summary
+  Added 4 tap segments, 0 tap vias
+  Net total time: 0.02s, 97 iterations
+Cycle prune: removed 1 redundant loop segment(s) across 1 net(s)
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  1/1 routed
+  Multi-point:   4/4 pads connected (1 nets)
+  Total vias:    0
+  Search time:   0.07s (net search only, not the whole run)
+  Iterations:    48
+JSON_SUMMARY: {"routed_single": ["/USB-C power and qualification/BUCK_SW"], "failed_single": [], "open_single": [], "failed_multipoint": [], "multipoint_nets": 1, "multipoint_pads_connected": 4, "multipoint_pads_total": 4, "multipoint_edges_routed": 2, "multipoint_edges_failed": 2, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 1, "failed": 0, "total_time": 0.07, "total_iterations": 48, "total_vias": 0, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 3, "refill_status": "ok", "why": "the KiCad refill succeeded (memo hit)", "machine_dependent": false}, "pour_guard": {"source": "kicad_refill", "why": "", "pours": [{"net": "/GND", "layer": "In1.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}, {"net": "/GND", "layer": "In2.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 2, "minor_islands": 0}]}, "oracle_check": "disabled", "pad_pairs_connected": 3, "pad_pairs_total": 3, "net_keepouts": [], "rule_area_keepouts": [], "scope": "run", "env_knobs": {}}
+
+Writing output to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/buck-power.kicad_pcb...
+Successfully wrote repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/buck-power.kicad_pcb
+  Plane finalize: zone net(s) /GND are OUTSIDE this route's --nets scope -- excluded from the finalize BY PLAN. Since #562 a pour alone connects nothing: unless a later route step covers these nets, their pads ship disconnected.
+
+  FAB NOTE (route): 2 via(s) in a pad or paste opening [R20.2 F.Paste (pad), U21.1 F.Paste (pad)] -- 0 stamped (capping yes) (filling yes), 2 already filled+capped. via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel.
+VIA_IN_PAD_JSON: {"count": 2, "sites": ["R20.2 F.Paste (pad)", "U21.1 F.Paste (pad)"], "stamped": 0, "restored": 0, "protected": 2, "unstampable": 0, "site_created": 0, "unprotected": [], "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"}
+JSON_REGRADE: {"board": "file", "graded_nets": 1, "seconds": 0.55, "routed_single": ["/USB-C power and qualification/BUCK_SW"], "failed_single": [], "open_single": [], "failed_multipoint": [], "multipoint_pads_total": 4, "multipoint_pads_connected": 4, "successful": 1, "failed": 0, "unowned_broken": [], "recovered": [], "pad_pairs": {}, "broken_by_run": [], "pour_fill": {"graded_on": "kicad_refill", "islands": {"/GND on In1.Cu": 1, "/GND on In2.Cu": 2}, "poured_nothing": []}}
+
+============================================================
+Run complete -- whole run, re-graded on the written board (1 net(s), 0.6s)
+============================================================
+  Single-ended:  1/1 routed
+  Multi-point:   4/4 pads connected
+  Net-filtered keep-outs: no bound-net copper inside a region on the shipped board
+  Keep-out rule areas: no forbidden copper inside an area on the shipped board
+JSON_SHIPPED_AUDIT: {"net_keepouts": [], "rule_area_keepouts": []}
+JSON_IMPROVEMENT_GATE: {"lost": [], "gained": ["/USB-C power and qualification/BUCK_SW"], "lost_zone": [], "gained_zone": [], "worsened": [], "fragmented": [], "disconnected_pads_before": 707, "disconnected_pads_after": 704, "joins_needed_before": 702, "joins_needed_after": 699, "joins_compared": 223, "nets_compared": 223, "verdict": "accept"}
+JSON_SUMMARY_MIN: {"escalations": 0, "failed": 0, "failed_single": [], "finalize_excluded_nets": ["/GND"], "main_loop_time_s": 0.07, "min_clearance_used": 0.125, "multipoint_deficit": 0, "open_single": [], "pad_pairs_open": {"count": 0, "nets": []}, "regraded_nets": 1, "routed": 1, "scope": "merged", "terminal_restores_broken": [], "vias": 0}
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+  Route-step trade recorded for the next step's gate: lost 0, gained 1 (accept)
+Wall time: 4.0s (whole run)
+EXIT=0

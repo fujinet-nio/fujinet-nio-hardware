@@ -1,0 +1,16 @@
+{
+  "count": 4,
+  "sites": [
+    "C34.1 F.Paste (pad)",
+    "C35.1 F.Paste (pad)",
+    "R20.2 F.Paste (pad)",
+    "U21.1 F.Paste (pad)"
+  ],
+  "stamped": 4,
+  "restored": 0,
+  "protected": 0,
+  "unstampable": 0,
+  "site_created": 0,
+  "unprotected": [],
+  "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"
+}

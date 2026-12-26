@@ -1,0 +1,514 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route.py repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/integrated-a500-r5.kicad_pcb --output repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/qspi.kicad_pcb --nets "/RP2350B and support/QSPI_SCLK" "/RP2350B and support/QSPI_SD0" "/RP2350B and support/QSPI_SD1" "/RP2350B and support/QSPI_SD2" "/RP2350B and support/QSPI_SD3" /RP_BOOT_N --layers F.Cu B.Cu --track-width 0.15 --clearance 0.125 --via-size 0.45 --via-drill 0.2 --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard --max-ripup 3 --keep-input-copper
+ENV KNOBS: none
+--clearance 0.125: the Default net class routes at it this run; other classes are honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/integrated-a500-r5.kicad_pcb to expand net patterns...
+Routing 6 nets: ['/RP2350B and support/QSPI_SCLK', '/RP2350B and support/QSPI_SD0', '/RP2350B and support/QSPI_SD1', '/RP2350B and support/QSPI_SD2', '/RP2350B and support/QSPI_SD3']...
+Netclass clearances for 12 net(s), honored in full (no --clearance-ceiling) (mm: [0.125]); cross-class max(A,B) respected.
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/integrated-a500-r5.kicad_pcb...
+Using 2 routing layers: ['F.Cu', 'B.Cu']
+  Full-stack: appended 2 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu, In2.Cu
+  Layer costs: F.Cu=1.0x, B.Cu=3.0x, In1.Cu=-1x, In2.Cu=-1x
+No BGA components detected - no exclusion zones needed
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_GND_007': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_007' (tracks, vias)
+  .kicad_dru rule 'R5_GND_008': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_008' (tracks, vias)
+  .kicad_dru rule 'R5_GND_009': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_009' (tracks, vias)
+  .kicad_dru rule 'R5_GND_010': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_010' (tracks, vias)
+  .kicad_dru rule 'R5_GND_011': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_011' (tracks, vias)
+  .kicad_dru rule 'R5_GND_018': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_018' (tracks, vias)
+  .kicad_dru rule 'R5_GND_019': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_019' (tracks, vias)
+  .kicad_dru rule 'R5_GND_020': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_020' (tracks, vias)
+  .kicad_dru rule 'R5_GND_021': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_021' (tracks, vias)
+  .kicad_dru rule 'R5_GND_022': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_022' (tracks, vias)
+  .kicad_dru rule 'R5_GND_023': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_023' (tracks, vias)
+  .kicad_dru rule 'R5_GND_024': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_024' (tracks, vias)
+  .kicad_dru rule 'R5_GND_025': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_025' (tracks, vias)
+  .kicad_dru rule 'R5_GND_026': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_026' (tracks, vias)
+  .kicad_dru rule 'R5_GND_027': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_027' (tracks, vias)
+  .kicad_dru rule 'R5_GND_028': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_028' (tracks, vias)
+  .kicad_dru rule 'R5_GND_029': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_029' (tracks, vias)
+  .kicad_dru rule 'R5_GND_030': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_030' (tracks, vias)
+  .kicad_dru rule 'R5_GND_031': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_031' (tracks, vias)
+  .kicad_dru rule 'R5_GND_032': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_032' (tracks, vias)
+  .kicad_dru rule 'R5_GND_033': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_033' (tracks, vias)
+  .kicad_dru rule 'R5_GND_034': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_034' (tracks, vias)
+  .kicad_dru rule 'R5_GND_035': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_035' (tracks, vias)
+  .kicad_dru rule 'R5_GND_036': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_036' (tracks, vias)
+  .kicad_dru rule 'R5_GND_040': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_040' (tracks, vias)
+  .kicad_dru rule 'R5_GND_041': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_041' (tracks, vias)
+  .kicad_dru rule 'R5_GND_042': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_042' (tracks, vias)
+  .kicad_dru rule 'R5_GND_043': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_043' (tracks, vias)
+  .kicad_dru rule 'R5_GND_044': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_044' (tracks, vias)
+  .kicad_dru rule 'R5_GND_045': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_045' (tracks, vias)
+  .kicad_dru rule 'R5_GND_046': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_046' (tracks, vias)
+  .kicad_dru rule 'R5_GND_047': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_047' (tracks, vias)
+  .kicad_dru rule 'R5_GND_048': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_048' (tracks, vias)
+  .kicad_dru rule 'R5_GND_049': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_049' (tracks, vias)
+  .kicad_dru rule 'R5_GND_050': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_050' (tracks, vias)
+  .kicad_dru rule 'R5_GND_051': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_051' (tracks, vias)
+  .kicad_dru rule 'R5_GND_052': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_052' (tracks, vias)
+  .kicad_dru rule 'R5_GND_053': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_053' (tracks, vias)
+  .kicad_dru rule 'R5_GND_054': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_054' (tracks, vias)
+  .kicad_dru rule 'R5_GND_055': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_055' (tracks, vias)
+  .kicad_dru rule 'R5_GND_056': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_056' (tracks, vias)
+  .kicad_dru rule 'R5_GND_057': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_057' (tracks, vias)
+  .kicad_dru rule 'R5_GND_058': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_058' (tracks, vias)
+  .kicad_dru rule 'R5_GND_059': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_059' (tracks, vias)
+  .kicad_dru rule 'R5_GND_060': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_060' (tracks, vias)
+  .kicad_dru rule 'R5_GND_061': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_061' (tracks, vias)
+  .kicad_dru rule 'R5_GND_062': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_062' (tracks, vias)
+  .kicad_dru rule 'R5_GND_063': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_063' (tracks, vias)
+  .kicad_dru rule 'R5_GND_064': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_064' (tracks, vias)
+  .kicad_dru rule 'R5_GND_065': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_065' (tracks, vias)
+  .kicad_dru rule 'R5_GND_066': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_066' (tracks, vias)
+  .kicad_dru rule 'R5_GND_067': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_067' (tracks, vias)
+  .kicad_dru rule 'R5_GND_068': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_068' (tracks, vias)
+  .kicad_dru rule 'R5_GND_069': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_069' (tracks, vias)
+  .kicad_dru rule 'R5_GND_070': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_070' (tracks, vias)
+  .kicad_dru rule 'R5_GND_071': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_071' (tracks, vias)
+  .kicad_dru rule 'R5_GND_072': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_072' (tracks, vias)
+  .kicad_dru rule 'R5_GND_073': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_073' (tracks, vias)
+  .kicad_dru rule 'R5_GND_074': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_074' (tracks, vias)
+  .kicad_dru rule 'R5_GND_075': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_075' (tracks, vias)
+  .kicad_dru rule 'R5_GND_076': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_076' (tracks, vias)
+  .kicad_dru rule 'R5_GND_077': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_077' (tracks, vias)
+  .kicad_dru rule 'R5_GND_078': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_078' (tracks, vias)
+  .kicad_dru rule 'R5_GND_079': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_079' (tracks, vias)
+  .kicad_dru rule 'R5_GND_080': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_080' (tracks, vias)
+  .kicad_dru rule 'R5_GND_081': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_081' (tracks, vias)
+  .kicad_dru rule 'R5_GND_082': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_082' (tracks, vias)
+  .kicad_dru rule 'R5_GND_083': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_083' (tracks, vias)
+  .kicad_dru rule 'R5_GND_084': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_084' (tracks, vias)
+  .kicad_dru rule 'R5_GND_086': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_086' (tracks, vias)
+  .kicad_dru rule 'R5_GND_087': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_087' (tracks, vias)
+  .kicad_dru rule 'R5_GND_088': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_088' (tracks, vias)
+  .kicad_dru rule 'R5_GND_089': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_089' (tracks, vias)
+  .kicad_dru rule 'R5_GND_090': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_090' (tracks, vias)
+  .kicad_dru rule 'R5_GND_091': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_091' (tracks, vias)
+  .kicad_dru rule 'R5_GND_092': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_092' (tracks, vias)
+  .kicad_dru rule 'R5_GND_093': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_093' (tracks, vias)
+  .kicad_dru rule 'R5_GND_095': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_095' (tracks, vias)
+  .kicad_dru rule 'R5_GND_096': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_096' (tracks, vias)
+  .kicad_dru rule 'R5_GND_098': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_098' (tracks, vias)
+  .kicad_dru rule 'R5_GND_099': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_099' (tracks, vias)
+  .kicad_dru rule 'R5_GND_100': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_100' (tracks, vias)
+  .kicad_dru rule 'R5_GND_101': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_101' (tracks, vias)
+  .kicad_dru rule 'R5_GND_102': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_102' (tracks, vias)
+  .kicad_dru rule 'R5_GND_103': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_103' (tracks, vias)
+  .kicad_dru rule 'R5_GND_104': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_104' (tracks, vias)
+  .kicad_dru rule 'R5_GND_105': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_105' (tracks, vias)
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 5 rule(s) KiCad grades that the router does not model (5 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+  .kicad_dru: rule 'USB isolated microstrip environment': clearance 0.6mm scoped by net class / item type / net name -- handled by the scoped channel (#1491)
+  .kicad_dru: rule 'R5_LOCAL_MUX_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_LOCAL_R_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+Class/type-scoped clearance rule from the board's .kicad_dru (#1491): 'USB isolated microstrip environment' 0.6mm when "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()" -- replaces the class value; a relaxing one only as far as every routed net allows
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 6 nets with 3 crossing conflicts detected
+MPS Round 1: 4 units: /RP_BOOT_N, /RP2350B and support/QSPI_SD2, /RP2350B and support/QSPI_SD1, /RP2350B and support/QSPI_SD0
+MPS Round 2: 1 units: /RP2350B and support/QSPI_SCLK
+MPS Round 3: 1 units: /RP2350B and support/QSPI_SD3
+
+Routing 6 single-ended net(s)...
+============================================================
+Building base obstacle map...
+2 pre-existing net(s) left out of rip candidacy: a clearance rule in the .kicad_dru prices them apart from the nets routed here, and re-routing them would widen this call's stamps (/RP_DN, /RP_DP)
+1 unprotected pre-existing net(s) registered as main-pass rip candidates (<=30 seg/<=6 via, custody-backed; KICAD_RIP_PREEXISTING=0 disables)
+Pour guard (#1260): /GND pour on In1.Cu: islands left crossable -- 1 hold a routed net's terminal
+Pour guard (#1260): /GND pour on In2.Cu: islands left crossable -- 1 hold a routed net's terminal
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Base obstacle map built in 0.82s
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.07s (223 nets)
+Plane fragility: exact-fill geometry (2 filled island(s) from KiCad refill)
+Plane fragility field: 152317 cells near the edges of 2 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 1.8s (run clock 2s); routing starts
+
+[1/6] Routing /RP_BOOT_N (id=21)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Multi-point net Phase 1: routing longest MST edge (pads 2 and 3, length=13.62mm)
+  Phase 1 routed in 959 iterations, 11 segments
+  SUCCESS: 11 segments, 0 vias, 959 iterations, length=12.55mm (stubs=0.00mm) (0.06s)
+
+[2/6] Routing /RP2350B and support/QSPI_SD2 (id=23)
+  SUCCESS: 14 segments, 0 vias, 28785 iterations, length=19.23mm (stubs=0.00mm) (0.01s)
+
+[3/6] Routing /RP2350B and support/QSPI_SD1 (id=22)
+  SUCCESS: 10 segments, 2 vias, 5642 iterations, length=14.43mm (stubs=0.00mm) (0.01s)
+
+[4/6] Routing /RP2350B and support/QSPI_SD0 (id=24)
+  SUCCESS: 9 segments, 0 vias, 31935 iterations, length=28.16mm (stubs=0.00mm) (0.01s)
+
+[5/6] Routing /RP2350B and support/QSPI_SCLK (id=25)
+  SUCCESS: 12 segments, 2 vias, 5406 iterations, length=18.27mm (stubs=0.00mm) (0.01s)
+
+[6/6] Routing /RP2350B and support/QSPI_SD3 (id=26)
+backward stuck (17 < 5000), forward=5000
+  backward cell (422, 551, layer=0): ok, 6/8 neighbors blocked
+    Blocking obstacles: /RP2350B and support/QSPI_SCLK(1 pad), /3V3(1 pad)
+No route found after 5017 iterations (both directions)
+  FAILED: Could not find route (0.04s)
+  Backward direction failed fastest (17 iterations, 54 blocked cells)
+  Frontier blocked by 3 nets (34 cells, 34 unique; near: 0 src, 34 tgt)
+  Coverage: 34/54 frontier cells attributed to routed nets; 20 static/unrippable
+  Top blockers:
+    1. /3V3: 17 (50.0%), 17 uniq (100%), near: 0 src, 17 tgt
+    2. /RP2350B and support/QSPI_SCLK: 14 (41.2%), 14 uniq (100%), near: 0 src, 14 tgt
+    3. /RP2350B and support/QSPI_SD0: 3 (8.8%), 3 uniq (100%), near: 0 src, 3 tgt
+  Ripping up /3V3 to retry...
+      PRE-EXISTING rip: '/3V3' (earlier-step copper) removed -- queued for reroute this run; original restored if the reroute fails
+    Ripped /3V3
+Route found in 9007 iterations, path length: 151
+  RETRY SUCCESS (N=1): 18 segments, 2 vias, length=21.27mm
+
+[REROUTE 7/7] Re-routing ripped net /3V3
+  Multi-point net with 117 pads - routing main + taps
+  Multi-point net Phase 1: routing longest MST edge (pads 27 and 18, length=30.29mm)
+  forward stuck (18 < 5000), backward=5000
+    forward cell (308, 945, layer=0): ok, 8/8 neighbors blocked (margin=2)
+      Blocking obstacles: /GND(1 pad), /USB-C power and qualification/5V_MAIN(1 pad)
+  forward stuck (18 < 5000), backward=5000
+    forward cell (308, 945, layer=0): ok, 8/8 neighbors blocked (margin=2)
+      Blocking obstacles: /GND(1 pad), /USB-C power and qualification/5V_MAIN(1 pad)
+  Wide power route blocked - kept at 0.2000mm with a pad-entry neck to 0.1500mm (at most the 2mm pad-entry allowance, --escalation off)
+  Phase 1 routed in 10321 iterations, 24 segments
+  Multi-point net Phase 3: routing 115 remaining MST edges (longest first)
+    [1/0] Routing MST edge: pad 18 -> pad 6 (length=13.46mm) target=(6.00, 112.54)
+      Routed in 166 iterations (0.00s)
+    [2/0] Routing MST edge: pad 27 -> pad 29 (length=9.24mm) target=(33.00, 87.47)
+      Routed in 15757 iterations (0.00s)
+    [3/0] Routing MST edge: pad 27 -> pad 35 (length=5.97mm) target=(36.00, 95.19)
+      Routed in 2 iterations (0.00s)
+    [4/0] Routing MST edge: pad 35 -> pad 47 (length=6.52mm) target=(41.70, 96.00)
+      Routed in 37 iterations (0.00s)
+    [5/0] Routing MST edge: pad 29 -> pad 30 (length=5.56mm) target=(33.14, 82.05)
+      Routed in 150 iterations (0.00s)
+    [6/0] Routing MST edge: pad 35 -> pad 31 (length=4.34mm) target=(34.48, 98.00)
+      Routed in 20 iterations (0.00s)
+    [7/0] Routing MST edge: pad 30 -> pad 32 (length=3.14mm) target=(34.50, 80.28)
+      Routed in 18 iterations (0.00s)
+    [8/0] Routing MST edge: pad 32 -> pad 21 (length=9.65mm) target=(26.62, 78.50)
+      Routed in 314 iterations (0.00s)
+    [9/0] Routing MST edge: pad 32 -> pad 51 (length=9.14mm) target=(42.86, 81.05)
+      Routed in 91 iterations (0.00s)
+    [10/0] Routing MST edge: pad 21 -> pad 22 (length=3.27mm) target=(27.90, 76.50)
+      Routed in 21 iterations (0.00s)
+    [11/0] Routing MST edge: pad 22 -> pad 20 (length=5.80mm) target=(24.10, 74.50)
+      Routed in 47 iterations (0.00s)
+    [12/0] Routing MST edge: pad 20 -> pad 19 (length=3.08mm) target=(23.23, 72.30)
+      Routed in 22 iterations (0.00s)
+    [13/0] Routing MST edge: pad 6 -> pad 5 (length=2.54mm) target=(6.00, 110.00)
+      Routed in 14 iterations (0.00s)
+    [14/0] Routing MST edge: pad 6 -> pad 7 (length=2.54mm) target=(6.00, 115.08)
+      Routed in 27 iterations (0.00s)
+    [15/0] Routing MST edge: pad 51 -> pad 50 (length=2.27mm) target=(42.86, 78.78)
+      Routed in 18 iterations (0.00s)
+    [16/0] Routing MST edge: pad 51 -> pad 52 (length=1.95mm) target=(42.86, 83.00)
+      Routed in 140 iterations (0.00s)
+    [17/0] Routing MST edge: pad 52 -> pad 68 (length=10.49mm) target=(50.60, 85.75)
+      Wide power route blocked - kept at 0.2000mm with a pad-entry neck to 0.1500mm (at most the 2mm pad-entry allowance, --escalation off)
+      Routed in 5069 iterations (0.00s)
+    [18/0] Routing MST edge: pad 68 -> pad 71 (length=2.80mm) target=(53.40, 85.75)
+      Wide power route blocked - kept at 0.2000mm with a pad-entry neck to 0.1500mm (at most the 2mm pad-entry allowance, --escalation off)
+      Routed in 5148 iterations (0.00s)
+    [19/0] Routing MST edge: pad 71 -> pad 70 (length=0.50mm) target=(53.40, 85.25)
+      Routed in 4 iterations (0.00s)
+    [20/0] Routing MST edge: pad 70 -> pad 69 (length=6.00mm) target=(53.40, 79.25)
+      Routed in 159 iterations (0.00s)
+    [21/0] Routing MST edge: pad 69 -> pad 67 (length=12.63mm) target=(49.80, 70.22)
+      Routed in 91 iterations (0.00s)
+    [22/0] Routing MST edge: pad 67 -> pad 66 (length=7.00mm) target=(49.23, 63.80)
+      Routed in 65 iterations (0.00s)
+    [23/0] Routing MST edge: pad 69 -> pad 74 (length=3.37mm) target=(55.80, 78.28)
+      Routed in 15 iterations (0.00s)
+    [24/0] Routing MST edge: pad 74 -> pad 85 (length=6.13mm) target=(61.40, 77.75)
+      Wide power route blocked - kept at 0.2000mm with a pad-entry neck to 0.1500mm (at most the 2mm pad-entry allowance, --escalation off)
+      Routed in 5289 iterations (0.00s)
+    [25/0] Routing MST edge: pad 70 -> pad 75 (length=3.37mm) target=(55.80, 84.28)
+      Routed in 25 iterations (0.00s)
+    [26/0] Routing MST edge: pad 75 -> pad 78 (length=14.11mm) target=(59.14, 95.05)
+      Routed in 103 iterations (0.00s)
+    [27/0] Routing MST edge: pad 78 -> pad 86 (length=3.44mm) target=(61.80, 94.28)
+      Routed in 28 iterations (0.00s)
+    [28/0] Routing MST edge: pad 86 -> pad 92 (length=6.11mm) target=(67.14, 95.05)
+      Routed in 72 iterations (0.00s)
+    [29/0] Routing MST edge: pad 92 -> pad 98 (length=3.44mm) target=(69.80, 94.28)
+      Routed in 28 iterations (0.00s)
+    [30/0] Routing MST edge: pad 98 -> pad 112 (length=12.74mm) target=(77.14, 88.88)
+      Routed in 74 iterations (0.00s)
+    [31/0] Routing MST edge: pad 112 -> pad 111 (length=3.35mm) target=(77.14, 85.53)
+      Routed in 80 iterations (0.00s)
+    [32/0] Routing MST edge: pad 111 -> pad 115 (length=7.32mm) target=(82.86, 87.12)
+      Routed in 50 iterations (0.00s)
+    [33/0] Routing MST edge: pad 66 -> pad 59 (length=2.33mm) target=(46.90, 63.80)
+      Wide power route blocked - kept at 0.2000mm with a pad-entry neck to 0.1500mm (at most the 2mm pad-entry allowance, --escalation off)
+      Routed in 5026 iterations (0.00s)
+    [34/0] Routing MST edge: pad 59 -> pad 58 (length=3.60mm) target=(46.90, 60.20)
+      Wide power route blocked - kept at 0.2000mm with a pad-entry neck to 0.1500mm (at most the 2mm pad-entry allowance, --escalation off)
+      Routed in 5063 iterations (0.00s)
+    [35/0] Routing MST edge: pad 58 -> pad 57 (length=3.60mm) target=(46.90, 56.60)
+      Wide power route blocked - kept at 0.2000mm with a pad-entry neck to 0.1500mm (at most the 2mm pad-entry allowance, --escalation off)
+      Routed in 5065 iterations (0.00s)
+    [36/0] Routing MST edge: pad 66 -> pad 65 (length=2.10mm) target=(49.23, 61.70)
+      Routed in 16 iterations (0.00s)
+    [37/0] Routing MST edge: pad 111 -> pad 110 (length=1.60mm) target=(77.14, 83.92)
+      Routed in 17 iterations (0.00s)
+    [38/0] Routing MST edge: pad 78 -> pad 79 (length=0.95mm) target=(59.14, 96.00)
+      Routed in 11 iterations (0.00s)
+    [39/0] Routing MST edge: pad 79 -> pad 80 (length=6.05mm) target=(59.14, 102.05)
+      Routed in 152 iterations (0.00s)
+    [40/0] Routing MST edge: pad 80 -> pad 87 (length=3.44mm) target=(61.80, 101.28)
+      Routed in 28 iterations (0.00s)
+    [41/0] Routing MST edge: pad 80 -> pad 81 (length=0.95mm) target=(59.14, 103.00)
+      Routed in 11 iterations (0.00s)
+    [42/0] Routing MST edge: pad 92 -> pad 93 (length=0.95mm) target=(67.14, 96.00)
+      Routed in 11 iterations (0.00s)
+    [43/0] Routing MST edge: pad 93 -> pad 94 (length=6.05mm) target=(67.14, 102.05)
+      Routed in 72 iterations (0.00s)
+    [44/0] Routing MST edge: pad 94 -> pad 99 (length=3.44mm) target=(69.80, 101.28)
+      Routed in 28 iterations (0.00s)
+    [45/0] Routing MST edge: pad 99 -> pad 113 (length=11.99mm) target=(77.14, 105.92)
+      Routed in 74 iterations (0.00s)
+    [46/0] Routing MST edge: pad 113 -> pad 114 (length=1.60mm) target=(77.14, 107.53)
+      Routed in 17 iterations (0.00s)
+    [47/0] Routing MST edge: pad 114 -> pad 116 (length=7.32mm) target=(82.86, 109.12)
+      Routed in 59 iterations (0.00s)
+    [48/0] Routing MST edge: pad 94 -> pad 95 (length=0.95mm) target=(67.14, 103.00)
+      Routed in 11 iterations (0.00s)
+    [49/0] Routing MST edge: pad 85 -> pad 84 (length=0.50mm) target=(61.40, 77.25)
+      Routed in 17 iterations (0.00s)
+    [50/0] Routing MST edge: pad 84 -> pad 89 (length=3.37mm) target=(63.80, 76.28)
+      Routed in 25 iterations (0.00s)
+    [51/0] Routing MST edge: pad 89 -> pad 90 (length=7.65mm) target=(64.42, 69.25)
+      Routed in 204 iterations (0.00s)
+    [52/0] Routing MST edge: pad 90 -> pad 88 (length=2.02mm) target=(62.40, 69.25)
+      Routed in 21 iterations (0.00s)
+    [53/0] Routing MST edge: pad 57 -> pad 56 (length=0.40mm) target=(46.90, 56.20)
+      Routed in 19 iterations (0.00s)
+    [54/0] Routing MST edge: pad 56 -> pad 60 (length=5.33mm) target=(47.20, 51.17)
+      Routed in 8559 iterations (0.00s)
+    [55/0] Routing MST edge: pad 60 -> pad 77 (length=11.39mm) target=(58.14, 50.73)
+      Routed in 388 iterations (0.00s)
+    [56/0] Routing MST edge: pad 77 -> pad 83 (length=5.91mm) target=(61.00, 53.77)
+      Routed in 42 iterations (0.00s)
+    [57/0] Routing MST edge: pad 56 -> pad 55 (length=3.40mm) target=(44.60, 55.10)
+      Wide power route blocked - kept at 0.2000mm with a pad-entry neck to 0.1500mm (at most the 2mm pad-entry allowance, --escalation off)
+      Routed in 9189 iterations (0.00s)
+    [58/0] Routing MST edge: pad 56 -> pad 63 (length=3.13mm) target=(49.23, 55.40)
+      Routed in 8 iterations (0.00s)
+    [59/0] Routing MST edge: pad 83 -> pad 82 (length=2.41mm) target=(60.86, 56.05)
+      Routed in 23 iterations (0.00s)
+    [60/0] Routing MST edge: pad 82 -> pad 91 (length=6.34mm) target=(66.40, 55.25)
+      Routed in 62 iterations (0.00s)
+    [61/0] Routing MST edge: pad 91 -> pad 97 (length=3.37mm) target=(68.80, 54.27)
+      Routed in 25 iterations (0.00s)
+    [62/0] Routing MST edge: pad 97 -> pad 96 (length=8.39mm) target=(68.64, 46.05)
+      Routed in 189 iterations (0.00s)
+    [63/0] Routing MST edge: pad 96 -> pad 100 (length=2.94mm) target=(70.80, 45.27)
+      Routed in 23 iterations (0.00s)
+    [64/0] Routing MST edge: pad 100 -> pad 105 (length=10.99mm) target=(77.14, 49.92)
+      Routed in 64 iterations (0.00s)
+    [65/0] Routing MST edge: pad 105 -> pad 104 (length=9.40mm) target=(77.14, 40.52)
+      Routed in 71 iterations (0.00s)
+    [66/0] Routing MST edge: pad 63 -> pad 64 (length=2.10mm) target=(49.23, 57.50)
+      Routed in 16 iterations (0.00s)
+    [67/0] Routing MST edge: pad 77 -> pad 76 (length=1.77mm) target=(58.14, 48.95)
+      Routed in 18 iterations (0.00s)
+    [68/0] Routing MST edge: pad 76 -> pad 73 (length=4.88mm) target=(55.66, 46.55)
+      Routed in 45 iterations (0.00s)
+    [69/0] Routing MST edge: pad 55 -> pad 53 (length=1.60mm) target=(43.00, 55.10)
+      Neck-down at 0.1500mm rejected: path 2.1mm exceeds the 2mm pad-entry allowance
+      Wide power route blocked - kept at 0.2000mm with a pad-entry neck to 0.1500mm (at most the 2mm pad-entry allowance, --escalation off)
+      Routed in 5328 iterations (0.00s)
+    [70/0] Routing MST edge: pad 104 -> pad 103 (length=1.60mm) target=(77.14, 38.92)
+      Routed in 17 iterations (0.00s)
+    [71/0] Routing MST edge: pad 103 -> pad 102 (length=9.40mm) target=(77.14, 29.52)
+      Routed in 349 iterations (0.00s)
+    [72/0] Routing MST edge: pad 105 -> pad 106 (length=1.60mm) target=(77.14, 51.52)
+      Routed in 17 iterations (0.00s)
+    [73/0] Routing MST edge: pad 106 -> pad 107 (length=9.40mm) target=(77.14, 60.92)
+      Routed in 234 iterations (0.00s)
+    [74/0] Routing MST edge: pad 107 -> pad 108 (length=1.60mm) target=(77.14, 62.52)
+      Routed in 17 iterations (0.00s)
+    [75/0] Routing MST edge: pad 108 -> pad 109 (length=4.35mm) target=(77.14, 66.88)
+      Routed in 102 iterations (0.00s)
+    [76/0] Routing MST edge: pad 102 -> pad 101 (length=1.60mm) target=(77.14, 27.93)
+      Routed in 17 iterations (0.00s)
+    [77/0] Routing MST edge: pad 73 -> pad 72 (length=1.57mm) target=(55.66, 44.98)
+      Routed in 17 iterations (0.00s)
+    [78/0] Routing MST edge: pad 55 -> pad 54 (length=1.28mm) target=(44.48, 53.94)
+      Routed in 2 iterations (0.00s)
+    [79/0] Routing MST edge: pad 53 -> pad 49 (length=0.40mm) target=(42.60, 55.10)
+      Wide power route blocked - routed short edge at 0.1500mm (down from 0.2000)
+      Routed in 5006 iterations (0.00s)
+    [80/0] Routing MST edge: pad 49 -> pad 48 (length=2.53mm) target=(42.00, 53.17)
+      Routed in 8626 iterations (0.00s)
+    [81/0] Routing MST edge: pad 48 -> pad 44 (length=2.00mm) target=(40.00, 53.17)
+      Routed in 22210 iterations (0.01s)
+    [82/0] Routing MST edge: pad 44 -> pad 43 (length=2.13mm) target=(39.80, 55.10)
+      Neck-down at 0.1500mm rejected: path 2.2mm exceeds the 2mm pad-entry allowance
+      Wide power route blocked - kept at 0.2000mm with a pad-entry neck to 0.1500mm (at most the 2mm pad-entry allowance, --escalation off)
+      Routed in 5181 iterations (0.00s)
+    [83/0] Routing MST edge: pad 43 -> pad 36 (length=5.40mm) target=(37.10, 57.80)
+      Wide power route blocked - kept at 0.2000mm with a pad-entry neck to 0.1500mm (at most the 2mm pad-entry allowance, --escalation off)
+      Routed in 8582 iterations (0.01s)
+    [84/0] Routing MST edge: pad 44 -> pad 39 (length=2.00mm) target=(38.00, 53.17)
+      Routed in 16 iterations (0.00s)
+    [85/0] Routing MST edge: pad 39 -> pad 23 (length=10.05mm) target=(28.00, 53.23)
+      Routed in 19613 iterations (0.01s)
+    [86/0] Routing MST edge: pad 23 -> pad 12 (length=12.90mm) target=(15.82, 52.50)
+      Routed in 34684 iterations (0.01s)
+    [87/0] Routing MST edge: pad 12 -> pad 4 (length=24.00mm) target=(2.00, 42.33)
+      Routed in 395 iterations (0.00s)
+    [88/0] Routing MST edge: pad 23 -> pad 25 (length=10.91mm) target=(30.09, 44.41)
+      Routed in 90 iterations (0.00s)
+    [89/0] Routing MST edge: pad 12 -> pad 10 (length=6.20mm) target=(13.40, 56.27)
+      Routed in 39 iterations (0.00s)
+    [90/0] Routing MST edge: pad 4 -> pad 3 (length=4.10mm) target=(-0.50, 40.73)
+      Routed in 26 iterations (0.00s)
+    [91/0] Routing MST edge: pad 10 -> pad 11 (length=3.70mm) target=(13.40, 59.98)
+      Routed in 84 iterations (0.00s)
+    [92/0] Routing MST edge: pad 11 -> pad 14 (length=4.13mm) target=(17.35, 59.80)
+      Routed in 33 iterations (0.00s)
+    [93/0] Routing MST edge: pad 25 -> pad 24 (length=2.93mm) target=(29.50, 42.08)
+      Routed in 24 iterations (0.00s)
+    [94/0] Routing MST edge: pad 3 -> pad 0 (length=2.50mm) target=(-3.00, 40.73)
+      Routed in 26 iterations (0.00s)
+    [95/0] Routing MST edge: pad 11 -> pad 8 (length=2.47mm) target=(10.93, 59.98)
+      Routed in 26 iterations (0.00s)
+    [96/0] Routing MST edge: pad 0 -> pad 1 (length=1.99mm) target=(-2.99, 38.75)
+      Routed in 20 iterations (0.00s)
+    [97/0] Routing MST edge: pad 1 -> pad 2 (length=24.07mm) target=(-1.18, 16.50)
+      Routed in 16015 iterations (0.00s)
+    [98/0] Routing MST edge: pad 2 -> pad 9 (length=14.30mm) target=(12.25, 17.38)
+      Routed in 135 iterations (0.00s)
+    [99/0] Routing MST edge: pad 9 -> pad 26 (length=18.56mm) target=(30.14, 18.05)
+      Routed in 221 iterations (0.00s)
+    [100/0] Routing MST edge: pad 9 -> pad 13 (length=12.05mm) target=(16.50, 25.18)
+      Routed in 125 iterations (0.00s)
+    [101/0] Routing MST edge: pad 26 -> pad 28 (length=3.44mm) target=(32.80, 17.27)
+      Routed in 28 iterations (0.00s)
+    [102/0] Routing MST edge: pad 28 -> pad 38 (length=6.11mm) target=(37.14, 19.05)
+      Routed in 45 iterations (0.00s)
+    [103/0] Routing MST edge: pad 38 -> pad 42 (length=3.44mm) target=(39.80, 18.27)
+      Routed in 28 iterations (0.00s)
+    [104/0] Routing MST edge: pad 42 -> pad 62 (length=18.48mm) target=(49.00, 9.00)
+      Routed in 113 iterations (0.00s)
+    [105/0] Routing MST edge: pad 42 -> pad 61 (length=17.60mm) target=(48.50, 27.18)
+      Routed in 716 iterations (0.00s)
+    [106/0] Routing MST edge: pad 36 -> pad 33 (length=1.83mm) target=(35.27, 57.80)
+      Routed in 15847 iterations (0.01s)
+    [107/0] Routing MST edge: pad 33 -> pad 34 (length=4.00mm) target=(35.27, 61.80)
+      Routed in 161 iterations (0.00s)
+    [108/0] Routing MST edge: pad 34 -> pad 37 (length=1.83mm) target=(37.10, 61.80)
+      Neck-down at 0.1500mm rejected: path 2.0mm exceeds the 2mm pad-entry allowance
+      Wide power route blocked - kept at 0.2000mm with a pad-entry neck to 0.1500mm (at most the 2mm pad-entry allowance, --escalation off)
+      Routed in 5088 iterations (0.00s)
+    [109/0] Routing MST edge: pad 37 -> pad 40 (length=5.40mm) target=(39.40, 64.90)
+      Wide power route blocked - kept at 0.2000mm with a pad-entry neck to 0.1500mm (at most the 2mm pad-entry allowance, --escalation off)
+      Routed in 5546 iterations (0.00s)
+    [110/0] Routing MST edge: pad 40 -> pad 41 (length=2.32mm) target=(39.40, 67.22)
+      Routed in 108 iterations (0.00s)
+    [111/0] Routing MST edge: pad 40 -> pad 45 (length=2.00mm) target=(41.40, 64.90)
+      Neck-down at 0.1500mm rejected: path 2.7mm exceeds the 2mm pad-entry allowance
+      Wide power route blocked - kept at 0.2000mm with a pad-entry neck to 0.1500mm (at most the 2mm pad-entry allowance, --escalation off)
+      Routed in 5122 iterations (0.00s)
+    [112/0] Routing MST edge: pad 41 -> pad 46 (length=2.00mm) target=(41.40, 67.22)
+      Routed in 21 iterations (0.00s)
+    [113/0] Routing MST edge: pad 14 -> pad 15 (length=0.80mm) target=(17.35, 60.60)
+      Routed in 9 iterations (0.00s)
+    [114/0] Routing MST edge: pad 15 -> pad 16 (length=0.80mm) target=(17.35, 61.40)
+      Routed in 9 iterations (0.00s)
+    [115/0] Routing MST edge: pad 16 -> pad 17 (length=0.80mm) target=(17.35, 62.20)
+      Routed in 9 iterations (0.00s)
+  Phase 3 routing complete: 115 edges, 634 total segments, 9 total vias
+    Tap routing: 610 segments, 9 vias
+  REROUTE SUCCESS: 634 segments, 9 vias, length=648.11mm (stubs=0.00mm) (0.79s)
+
+Sync pcb_data: 742 -> 39 (kept stubs) -> 742 (after adding 703)
+
+============================================================
+Multi-point Phase 3: Routing 2 tap connections
+============================================================
+
+/RP_BOOT_N (net 21):
+  Multi-point net Phase 3: routing 2 remaining MST edges (longest first)
+    [1/2] Routing MST edge: pad 2 -> pad 0 (length=2.11mm) target=(28.00, 51.58)
+      Routed in 2526 iterations (0.00s)
+    [2/2] Routing MST edge: pad 0 -> pad 1 (length=1.55mm) target=(28.10, 50.12)
+      Routed in 16 iterations (0.00s)
+  Phase 3 routing complete: 2 edges, 16 total segments, 2 total vias
+  Added 5 tap segments, 2 tap vias
+  Net total time: 0.01s, 3501 iterations
+
+Pre-existing rip outcome(s) (1 net(s)):
+  '/3V3' (was blocking '/RP2350B and support/QSPI_SD3'): rerouted
+Cycle prune: removed 9 redundant loop segment(s) across 3 net(s)
+Octolinear smoothing: collapsed 51 staircase span(s) on 4 net(s), -9.84 mm of copper (#536)
+Merged 23 collinear joint(s) on 2 net(s): -23 redundant segment(s) (#811)
+Stripped 10 stale input segment(s) of ripped/re-routed nets not on the final board (#220)
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  6/6 routed
+  Multi-point:   121/121 pads connected (2 nets)
+  Total vias:    17
+  Search time:   0.93s (net search only, not the whole run)
+  Iterations:    325,012
+  Fragility refresh (#466): 5 windows, 0.01s total
+  History congestion (#590): 1 contest + 1 rip + 1 blocked-frontier event(s) over 865 cell(s), peak 0.23mm-equiv (inc 0.1mm, cap 0.5, escalate 0.0, rip weight 1.0, frontier weight 0.25), 0.00s of field upkeep
+JSON_SUMMARY: {"routed_single": ["/RP_BOOT_N", "/RP2350B and support/QSPI_SD2", "/RP2350B and support/QSPI_SD1", "/RP2350B and support/QSPI_SD0", "/RP2350B and support/QSPI_SCLK", "/RP2350B and support/QSPI_SD3"], "failed_single": [], "open_single": [], "failed_multipoint": [], "multipoint_nets": 2, "multipoint_pads_connected": 121, "multipoint_pads_total": 121, "multipoint_edges_routed": 119, "multipoint_edges_failed": 0, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 6, "failed": 0, "total_time": 0.93, "total_iterations": 325012, "total_vias": 17, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 2, "refill_status": "ok", "why": "the KiCad refill succeeded (memo hit)", "machine_dependent": false}, "pour_guard": {"source": "kicad_refill", "why": "", "pours": [{"net": "/GND", "layer": "In1.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}, {"net": "/GND", "layer": "In2.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}]}, "preexisting_rips": {"/3V3": "rerouted [was blocking '/RP2350B and support/QSPI_SD3']"}, "rip_attackers": {"/3V3": ["/RP2350B and support/QSPI_SD3"]}, "oracle_check": "disabled", "pad_pairs_connected": 124, "pad_pairs_total": 124, "net_keepouts": [], "rule_area_keepouts": [], "scope": "run", "env_knobs": {}}
+
+Writing output to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/qspi.kicad_pcb...
+Removed 10 dead-end input segment(s) from the output
+Successfully wrote repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/qspi.kicad_pcb
+  Plane finalize: zone net(s) /GND are OUTSIDE this route's --nets scope -- excluded from the finalize BY PLAN. Since #562 a pour alone connects nothing: unless a later route step covers these nets, their pads ship disconnected.
+  Strict collapse (#1063, end of run): removed 128 redundant segment(s) on 6 net(s)
+
+  FAB NOTE (route): 4 via(s) in a pad or paste opening [C34.1 F.Paste (pad), C35.1 F.Paste (pad), R20.2 F.Paste (pad), U21.1 F.Paste (pad)] -- 4 stamped (capping yes) (filling yes), 0 already filled+capped. via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel.
+VIA_IN_PAD_JSON: {"count": 4, "sites": ["C34.1 F.Paste (pad)", "C35.1 F.Paste (pad)", "R20.2 F.Paste (pad)", "U21.1 F.Paste (pad)"], "stamped": 4, "restored": 0, "protected": 0, "unstampable": 0, "site_created": 0, "unprotected": [], "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"}
+JSON_SHIPPED_RULES: {"min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 1, "nets": [27], "narrowed": [{"net": 27, "net_name": "/3V3", "kind": "track_width", "requested": 0.2, "delivered": 0.15, "site": "class-width copper shipped under width", "count": 1, "length_mm": 6.56}], "min_delivered": {"track_width": 0.15}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced"}, "step_rules": {}}
+JSON_REGRADE: {"board": "file", "graded_nets": 7, "seconds": 0.53, "routed_single": ["/RP_BOOT_N", "/RP2350B and support/QSPI_SD2", "/RP2350B and support/QSPI_SD1", "/RP2350B and support/QSPI_SD0", "/RP2350B and support/QSPI_SCLK", "/RP2350B and support/QSPI_SD3"], "failed_single": [], "open_single": [], "failed_multipoint": [], "multipoint_pads_total": 121, "multipoint_pads_connected": 121, "successful": 6, "failed": 0, "unowned_broken": [], "recovered": [], "pad_pairs": {}, "broken_by_run": [], "pour_fill": {"graded_on": "kicad_refill", "islands": {"/GND on In1.Cu": 1, "/GND on In2.Cu": 1}, "poured_nothing": []}}
+
+============================================================
+Run complete -- whole run, re-graded on the written board (7 net(s), 0.5s)
+============================================================
+  Single-ended:  6/6 routed
+  Multi-point:   121/121 pads connected
+  Net-filtered keep-outs: no bound-net copper inside a region on the shipped board
+  Keep-out rule areas: no forbidden copper inside an area on the shipped board
+JSON_SHIPPED_AUDIT: {"net_keepouts": [], "rule_area_keepouts": []}
+JSON_IMPROVEMENT_GATE: {"lost": [], "gained": ["/3V3", "/RP2350B and support/QSPI_SCLK", "/RP2350B and support/QSPI_SD0", "/RP2350B and support/QSPI_SD1", "/RP2350B and support/QSPI_SD2", "/RP2350B and support/QSPI_SD3", "/RP_BOOT_N"], "lost_zone": [], "gained_zone": [], "worsened": [], "fragmented": [], "disconnected_pads_before": 727, "disconnected_pads_after": 606, "joins_needed_before": 722, "joins_needed_after": 603, "joins_compared": 223, "nets_compared": 223, "verdict": "accept"}
+  Design rules [--escalation off, --fab-tier standard]: 1 feature(s) on 1 net(s) delivered below the requested size (smallest track width 0.15 mm vs 0.2 mm requested). Details: JSON_SUMMARY design_rules.
+JSON_SUMMARY_MIN: {"escalations": 1, "failed": 0, "failed_single": [], "finalize_excluded_nets": ["/GND"], "main_loop_time_s": 0.93, "min_clearance_used": 0.125, "multipoint_deficit": 0, "open_single": [], "pad_pairs_open": {"count": 0, "nets": []}, "regraded_nets": 7, "routed": 6, "scope": "merged", "terminal_restores_broken": [], "vias": 17}
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+  Route-step trade recorded for the next step's gate: lost 0, gained 7 (accept)
+  --strict-sizes: Design rules [--escalation off, --fab-tier standard]: 1 feature(s) on 1 net(s) delivered below the requested size (smallest track width 0.15 mm vs 0.2 mm requested). Details: JSON_SUMMARY design_rules.
+Wall time: 13.6s (whole run)
+EXIT=3

@@ -1,0 +1,1151 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route.py repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/escape.kicad_pcb --output repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/escape-routed.kicad_pcb --nets "/RP2350B and support/QSPI_SCLK" "/RP2350B and support/QSPI_SD0" "/RP2350B and support/QSPI_SD1" "/RP2350B and support/QSPI_SD2" "/RP2350B and support/QSPI_SD3" "/RP2350B and support/RP_DVDD" /RP_BOOT_N --net-priority "*RP_DVDD:100" --layers F.Cu B.Cu --track-width .2 --clearance .125 --via-size .45 --via-drill .2 --same-net-pad-clearance .1 --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard --max-ripup 0 --keep-input-copper
+ENV KNOBS: none
+--clearance 0.125: the Default net class routes at it this run; other classes are honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/escape.kicad_pcb to expand net patterns...
+Routing 7 nets: ['/RP2350B and support/QSPI_SCLK', '/RP2350B and support/QSPI_SD0', '/RP2350B and support/QSPI_SD1', '/RP2350B and support/QSPI_SD2', '/RP2350B and support/QSPI_SD3']...
+Netclass clearances for 12 net(s), honored in full (no --clearance-ceiling) (mm: [0.125]); cross-class max(A,B) respected.
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/escape.kicad_pcb...
+Using 2 routing layers: ['F.Cu', 'B.Cu']
+  Full-stack: appended 2 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu, In2.Cu
+  Layer costs: F.Cu=1.0x, B.Cu=3.0x, In1.Cu=-1x, In2.Cu=-1x
+No BGA components detected - no exclusion zones needed
+Same-net pad via clearance 0.1mm (from flag, #581): vias stay off same-net pads
+Net priority: 1 net(s) prioritised (routed earlier and ripped later the higher they are): /RP2350B and support/RP_DVDD=100
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_GND_007': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_007' (tracks, vias)
+  .kicad_dru rule 'R5_GND_008': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_008' (tracks, vias)
+  .kicad_dru rule 'R5_GND_009': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_009' (tracks, vias)
+  .kicad_dru rule 'R5_GND_010': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_010' (tracks, vias)
+  .kicad_dru rule 'R5_GND_011': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_011' (tracks, vias)
+  .kicad_dru rule 'R5_GND_018': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_018' (tracks, vias)
+  .kicad_dru rule 'R5_GND_019': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_019' (tracks, vias)
+  .kicad_dru rule 'R5_GND_020': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_020' (tracks, vias)
+  .kicad_dru rule 'R5_GND_021': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_021' (tracks, vias)
+  .kicad_dru rule 'R5_GND_022': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_022' (tracks, vias)
+  .kicad_dru rule 'R5_GND_023': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_023' (tracks, vias)
+  .kicad_dru rule 'R5_GND_024': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_024' (tracks, vias)
+  .kicad_dru rule 'R5_GND_025': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_025' (tracks, vias)
+  .kicad_dru rule 'R5_GND_026': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_026' (tracks, vias)
+  .kicad_dru rule 'R5_GND_027': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_027' (tracks, vias)
+  .kicad_dru rule 'R5_GND_028': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_028' (tracks, vias)
+  .kicad_dru rule 'R5_GND_029': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_029' (tracks, vias)
+  .kicad_dru rule 'R5_GND_030': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_030' (tracks, vias)
+  .kicad_dru rule 'R5_GND_031': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_031' (tracks, vias)
+  .kicad_dru rule 'R5_GND_032': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_032' (tracks, vias)
+  .kicad_dru rule 'R5_GND_033': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_033' (tracks, vias)
+  .kicad_dru rule 'R5_GND_034': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_034' (tracks, vias)
+  .kicad_dru rule 'R5_GND_035': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_035' (tracks, vias)
+  .kicad_dru rule 'R5_GND_036': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_036' (tracks, vias)
+  .kicad_dru rule 'R5_GND_040': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_040' (tracks, vias)
+  .kicad_dru rule 'R5_GND_041': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_041' (tracks, vias)
+  .kicad_dru rule 'R5_GND_042': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_042' (tracks, vias)
+  .kicad_dru rule 'R5_GND_043': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_043' (tracks, vias)
+  .kicad_dru rule 'R5_GND_044': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_044' (tracks, vias)
+  .kicad_dru rule 'R5_GND_045': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_045' (tracks, vias)
+  .kicad_dru rule 'R5_GND_046': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_046' (tracks, vias)
+  .kicad_dru rule 'R5_GND_047': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_047' (tracks, vias)
+  .kicad_dru rule 'R5_GND_048': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_048' (tracks, vias)
+  .kicad_dru rule 'R5_GND_049': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_049' (tracks, vias)
+  .kicad_dru rule 'R5_GND_050': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_050' (tracks, vias)
+  .kicad_dru rule 'R5_GND_051': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_051' (tracks, vias)
+  .kicad_dru rule 'R5_GND_052': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_052' (tracks, vias)
+  .kicad_dru rule 'R5_GND_053': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_053' (tracks, vias)
+  .kicad_dru rule 'R5_GND_054': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_054' (tracks, vias)
+  .kicad_dru rule 'R5_GND_055': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_055' (tracks, vias)
+  .kicad_dru rule 'R5_GND_056': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_056' (tracks, vias)
+  .kicad_dru rule 'R5_GND_057': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_057' (tracks, vias)
+  .kicad_dru rule 'R5_GND_058': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_058' (tracks, vias)
+  .kicad_dru rule 'R5_GND_059': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_059' (tracks, vias)
+  .kicad_dru rule 'R5_GND_060': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_060' (tracks, vias)
+  .kicad_dru rule 'R5_GND_061': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_061' (tracks, vias)
+  .kicad_dru rule 'R5_GND_062': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_062' (tracks, vias)
+  .kicad_dru rule 'R5_GND_063': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_063' (tracks, vias)
+  .kicad_dru rule 'R5_GND_064': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_064' (tracks, vias)
+  .kicad_dru rule 'R5_GND_065': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_065' (tracks, vias)
+  .kicad_dru rule 'R5_GND_066': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_066' (tracks, vias)
+  .kicad_dru rule 'R5_GND_067': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_067' (tracks, vias)
+  .kicad_dru rule 'R5_GND_068': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_068' (tracks, vias)
+  .kicad_dru rule 'R5_GND_069': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_069' (tracks, vias)
+  .kicad_dru rule 'R5_GND_070': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_070' (tracks, vias)
+  .kicad_dru rule 'R5_GND_071': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_071' (tracks, vias)
+  .kicad_dru rule 'R5_GND_072': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_072' (tracks, vias)
+  .kicad_dru rule 'R5_GND_073': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_073' (tracks, vias)
+  .kicad_dru rule 'R5_GND_074': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_074' (tracks, vias)
+  .kicad_dru rule 'R5_GND_075': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_075' (tracks, vias)
+  .kicad_dru rule 'R5_GND_076': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_076' (tracks, vias)
+  .kicad_dru rule 'R5_GND_077': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_077' (tracks, vias)
+  .kicad_dru rule 'R5_GND_078': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_078' (tracks, vias)
+  .kicad_dru rule 'R5_GND_079': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_079' (tracks, vias)
+  .kicad_dru rule 'R5_GND_080': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_080' (tracks, vias)
+  .kicad_dru rule 'R5_GND_081': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_081' (tracks, vias)
+  .kicad_dru rule 'R5_GND_082': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_082' (tracks, vias)
+  .kicad_dru rule 'R5_GND_083': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_083' (tracks, vias)
+  .kicad_dru rule 'R5_GND_084': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_084' (tracks, vias)
+  .kicad_dru rule 'R5_GND_086': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_086' (tracks, vias)
+  .kicad_dru rule 'R5_GND_087': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_087' (tracks, vias)
+  .kicad_dru rule 'R5_GND_088': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_088' (tracks, vias)
+  .kicad_dru rule 'R5_GND_089': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_089' (tracks, vias)
+  .kicad_dru rule 'R5_GND_090': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_090' (tracks, vias)
+  .kicad_dru rule 'R5_GND_091': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_091' (tracks, vias)
+  .kicad_dru rule 'R5_GND_092': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_092' (tracks, vias)
+  .kicad_dru rule 'R5_GND_093': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_093' (tracks, vias)
+  .kicad_dru rule 'R5_GND_095': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_095' (tracks, vias)
+  .kicad_dru rule 'R5_GND_096': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_096' (tracks, vias)
+  .kicad_dru rule 'R5_GND_098': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_098' (tracks, vias)
+  .kicad_dru rule 'R5_GND_099': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_099' (tracks, vias)
+  .kicad_dru rule 'R5_GND_100': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_100' (tracks, vias)
+  .kicad_dru rule 'R5_GND_101': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_101' (tracks, vias)
+  .kicad_dru rule 'R5_GND_102': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_102' (tracks, vias)
+  .kicad_dru rule 'R5_GND_103': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_103' (tracks, vias)
+  .kicad_dru rule 'R5_GND_104': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_104' (tracks, vias)
+  .kicad_dru rule 'R5_GND_105': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_105' (tracks, vias)
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 5 rule(s) KiCad grades that the router does not model (5 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+  .kicad_dru: rule 'USB isolated microstrip environment': clearance 0.6mm scoped by net class / item type / net name -- handled by the scoped channel (#1491)
+  .kicad_dru: rule 'R5_LOCAL_MUX_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_LOCAL_R_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+Class/type-scoped clearance rule from the board's .kicad_dru (#1491): 'USB isolated microstrip environment' 0.6mm when "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()" -- replaces the class value; a relaxing one only as far as every routed net allows
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 7 nets with 3 crossing conflicts detected
+MPS Round 1: 5 units: /RP_BOOT_N, /RP2350B and support/RP_DVDD, /RP2350B and support/QSPI_SD2, /RP2350B and support/QSPI_SD1, /RP2350B and support/QSPI_SD0
+MPS Round 2: 1 units: /RP2350B and support/QSPI_SCLK
+MPS Round 3: 1 units: /RP2350B and support/QSPI_SD3
+Net priority: 1 prioritised net(s) reordered (highest first): /RP2350B and support/RP_DVDD
+
+Routing 7 single-ended net(s)...
+============================================================
+Building base obstacle map...
+2 pre-existing net(s) left out of rip candidacy: a clearance rule in the .kicad_dru prices them apart from the nets routed here, and re-routing them would widen this call's stamps (/RP_DN, /RP_DP)
+152 unprotected pre-existing net(s) registered as main-pass rip candidates (<=30 seg/<=6 via, custody-backed; KICAD_RIP_PREEXISTING=0 disables)
+  [setup] rules, nets and layer setup: 1.0s (run clock 2s)
+Pour guard (#1260): /GND pour on In1.Cu: islands left crossable -- 1 hold a routed net's terminal
+Pour guard (#1260): /GND pour on In2.Cu: islands left crossable -- 1 hold a routed net's terminal
+  [setup] pour guard (KiCad zone refill + island scan): 1.8s (run clock 3s)
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Base obstacle map built in 1.99s
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.21s (223 nets)
+Plane fragility: exact-fill geometry (2 filled island(s) from KiCad refill)
+Plane fragility field: 910018 cells near the edges of 2 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 3.5s (run clock 4s); routing starts
+
+[1/7] Routing /RP2350B and support/RP_DVDD (id=104)
+  Detected multi-point net with 9 pads (Phase 1: main route only)
+  Multi-point net Phase 1: routing longest MST edge (pads 1 and 7, length=9.80mm)
+  Phase 1 edge (pads 1,7) failed after 215273 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/8) (pads 7 and 2, length=9.40mm)
+  Phase 1 edge (pads 7,2) failed after 215460 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (3/8) (pads 7 and 4, length=7.40mm)
+  Phase 1 edge (pads 7,4) failed after 215182 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (4/8) (pads 2 and 3, length=3.52mm)
+  Phase 1 edge (pads 2,3) failed after 8642 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (5/8) (pads 7 and 8, length=2.52mm)
+  Phase 1 routed in 654581 iterations, 3 segments
+  SUCCESS: 3 segments, 0 vias, 654581 iterations, length=2.41mm (stubs=0.00mm) (0.25s)
+
+[2/7] Routing /RP_BOOT_N (id=21)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Multi-point net Phase 1: routing longest MST edge (pads 2 and 3, length=13.62mm)
+  Phase 1 routed in 226 iterations, 9 segments
+  SUCCESS: 9 segments, 0 vias, 226 iterations, length=12.61mm (stubs=0.00mm) (0.03s)
+
+[3/7] Routing /RP2350B and support/QSPI_SD2 (id=23)
+  SUCCESS: 15 segments, 0 vias, 964 iterations, length=12.70mm (stubs=0.00mm) (0.02s)
+
+[4/7] Routing /RP2350B and support/QSPI_SD1 (id=22)
+  SUCCESS: 12 segments, 2 vias, 7930 iterations, length=17.93mm (stubs=0.00mm) (0.02s)
+
+[5/7] Routing /RP2350B and support/QSPI_SD0 (id=24)
+  SUCCESS: 17 segments, 0 vias, 2621 iterations, length=17.41mm (stubs=0.00mm) (0.02s)
+
+[6/7] Routing /RP2350B and support/QSPI_SCLK (id=25)
+backward stuck (3774 < 5000), forward=5000
+  backward cell (418, 551, layer=0): ok, 6/8 neighbors blocked
+    Blocking obstacles: /RP2350B and support/QSPI_SD0(1 track, 1 pad), /RP2350B and support/QSPI_SD3(1 pad)
+No route found after 8774 iterations (both directions)
+  FAILED: Could not find route (0.05s)
+  Backward direction failed fastest (3774 iterations, 784 blocked cells)
+  Frontier blocked by 8 nets (441 cells, 441 unique; near: 0 src, 180 tgt)
+  Coverage: 441/784 frontier cells attributed to routed nets; 343 static/unrippable
+  Top blockers:
+    1. /RP_RUN_C: 111 (25.2%), 111 uniq (100%), near: 0 src, 20 tgt
+    2. /Z_A9: 76 (17.2%), 76 uniq (100%), near: 0 src, 29 tgt
+    3. /Z_A11: 72 (16.3%), 72 uniq (100%), near: 0 src, 66 tgt
+    4. /Z_A10: 71 (16.1%), 71 uniq (100%), near: 0 src, 29 tgt
+    5. /Z_A13: 42 (9.5%), 42 uniq (100%)
+    6. /RP_BOOT_N: 32 (7.3%), 32 uniq (100%), near: 0 src, 20 tgt
+    7. /Z_A4: 29 (6.6%), 29 uniq (100%), near: 0 src, 8 tgt
+    8. /RP2350B and support/QSPI_SD0: 8 (1.8%), 8 uniq (100%), near: 0 src, 8 tgt
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 8774 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion. For fine-pitch parts try a finer grid and/or smaller clearance/track, e.g. --grid-step 0.05 scoped to just the failing nets via --nets (board-global it is ~5M cells/layer and may exhaust memory) --track-width 0.15 (current: grid 0.1, clearance 0.125, track 0.2 mm)
+  Hint: the blocking copper belongs to 1 pre-existing net(s) committed by an earlier run/step; 1 of them this run may not rip. Retry with --rip-existing-nets '/Z_A6' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper.
+
+[7/7 (1 failed)] Routing /RP2350B and support/QSPI_SD3 (id=26)
+backward stuck (3759 < 5000), forward=5000
+  backward cell (422, 551, layer=0): ok, 6/8 neighbors blocked
+    Blocking obstacles: /RP2350B and support/QSPI_SCLK(1 pad), /3V3(1 pad)
+No route found after 8759 iterations (both directions)
+  FAILED: Could not find route (0.04s)
+  Backward direction failed fastest (3759 iterations, 786 blocked cells)
+  Frontier blocked by 8 nets (436 cells, 436 unique; near: 0 src, 162 tgt)
+  Coverage: 436/786 frontier cells attributed to routed nets; 350 static/unrippable
+  Top blockers:
+    1. /RP_RUN_C: 111 (25.5%), 111 uniq (100%), near: 0 src, 18 tgt
+    2. /Z_A9: 76 (17.4%), 76 uniq (100%), near: 0 src, 29 tgt
+    3. /Z_A11: 72 (16.5%), 72 uniq (100%), near: 0 src, 63 tgt
+    4. /Z_A10: 71 (16.3%), 71 uniq (100%), near: 0 src, 29 tgt
+    5. /Z_A13: 42 (9.6%), 42 uniq (100%)
+    6. /RP_BOOT_N: 32 (7.3%), 32 uniq (100%), near: 0 src, 16 tgt
+    7. /Z_A4: 29 (6.7%), 29 uniq (100%), near: 0 src, 4 tgt
+    8. /RP2350B and support/QSPI_SD0: 3 (0.7%), 3 uniq (100%), near: 0 src, 3 tgt
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 8759 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion.  [rationale as above]
+
+Sync pcb_data: 3003 -> 2947 (kept stubs) -> 3003 (after adding 56)
+
+============================================================
+Multi-point Phase 3: Routing 9 tap connections
+============================================================
+
+/RP2350B and support/RP_DVDD (net 104):
+  Multi-point net Phase 3: routing 7 remaining MST edges (longest first)
+    [1/9] Routing MST edge: pad 7 -> pad 1 (length=9.80mm) target=(37.10, 59.80)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 5524 iterations (forward), trying backward...
+      Failed to route MST edge after 215524 iterations (0.06s)
+    [2/9] (1 failed) Routing MST edge: pad 7 -> pad 2 (length=9.40mm) target=(42.60, 64.90)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 5491 iterations (forward), trying backward...
+      Failed to route MST edge after 215491 iterations (0.06s)
+    [3/9] (2 failed) Routing MST edge: pad 7 -> pad 4 (length=7.40mm) target=(44.20, 55.10)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 5213 iterations (forward), trying backward...
+      Failed to route MST edge after 20268 iterations (0.04s)
+    Fallback: attempting orphaned pad 4 directly from connected copper
+    [4/9] (3 failed) Routing MST edge: pad 7 -> pad 4 (length=7.40mm) target=(44.20, 55.10)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 5207 iterations (forward), trying backward...
+      Failed to route MST edge after 20263 iterations (0.00s)
+    Fallback: attempting orphaned pad 6 directly from connected copper
+    [4/9] (3 failed) Routing MST edge: pad 7 -> pad 6 (length=9.21mm) target=(44.48, 53.00)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...  [x2]
+      No route found after 5311 iterations (forward), trying backward...
+      No route found after 5000 iterations (forward), trying backward...
+      Failed to route MST edge after 20459 iterations (0.03s)
+    Fallback: attempting orphaned pad 2 directly from connected copper
+    [5/9] (4 failed) Routing MST edge: pad 7 -> pad 2 (length=9.40mm) target=(42.60, 64.90)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 5491 iterations (forward), trying backward...
+      Failed to route MST edge after 215491 iterations (0.03s)
+    Fallback: attempting orphaned pad 1 directly from connected copper
+    [5/9] (4 failed) Routing MST edge: pad 7 -> pad 1 (length=9.80mm) target=(37.10, 59.80)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 5524 iterations (forward), trying backward...
+      Failed to route MST edge after 215524 iterations (0.03s)
+    Fallback: attempting orphaned pad 3 directly from connected copper
+    [5/9] (4 failed) Routing MST edge: pad 7 -> pad 3 (length=10.52mm) target=(43.80, 67.22)
+      backward stuck (3860 < 5000), forward=5000
+        backward cell (438, 672, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 8860 iterations (0.00s)
+    Fallback: attempting orphaned pad 5 directly from connected copper
+    [6/9] (5 failed) Routing MST edge: pad 7 -> pad 5 (length=11.05mm) target=(44.30, 51.35)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 5320 iterations (forward), trying backward...
+      Failed to route MST edge after 20677 iterations (0.03s)
+    Fallback: attempting orphaned pad 0 directly from connected copper
+    [7/9] (6 failed) Routing MST edge: pad 7 -> pad 0 (length=11.62mm) target=(35.27, 59.80)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 5524 iterations (forward), trying backward...
+      Failed to route MST edge after 215524 iterations (0.06s)
+  Warning: 7 pad(s) not connected (7 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 3 total segments, 0 total vias
+  NOT CONNECTED (so far): /RP2350B and support/RP_DVDD - C37 pad 1 at (35.27, 59.80) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /RP2350B and support/RP_DVDD - U20 pad 10 at (37.10, 59.80) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /RP2350B and support/RP_DVDD - U20 pad 32 at (42.60, 64.90) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /RP2350B and support/RP_DVDD - C39 pad 1 at (43.80, 67.22) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /RP2350B and support/RP_DVDD - U20 pad 65 at (44.20, 55.10) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /RP2350B and support/RP_DVDD - L20 pad 2 at (44.30, 51.35) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /RP2350B and support/RP_DVDD - C25 pad 1 at (44.48, 53.00) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.38s, 1842662 iterations
+
+/RP_BOOT_N (net 21):
+  Multi-point net Phase 3: routing 2 remaining MST edges (longest first)
+    [8/9] (7 failed) Routing MST edge: pad 2 -> pad 0 (length=2.11mm) target=(28.00, 51.58)
+      Routed in 6311 iterations (0.00s)
+    [9/9] (7 failed) Routing MST edge: pad 0 -> pad 1 (length=1.55mm) target=(28.10, 50.12)
+      Routed in 9 iterations (0.00s)
+  Phase 3 routing complete: 2 edges, 18 total segments, 2 total vias
+  Added 9 tap segments, 2 tap vias
+  Net total time: 0.03s, 6546 iterations
+
+Per-net fine-parameter rescue (#331/#371): 3 candidate net(s)
+  Rescuing /RP2350B and support/QSPI_SCLK (failed, 2 disconnected parts)
+    bare-ball escape: U21.6 dogbone (13 seg(s), 1 via(s)) (#666)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/1 inner balls got a gap via site (1 via-in-pad fallback)
+  Dog-bone escape: 0/1 signals escaped, 0 vias, 23 plane balls skipped, 43 already-fanned skipped, 1 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Dropped ball(s) on U20, and what crowds each (#1217):
+    U20.71 /RP2350B and support/QSPI_SCLK: no room for a 0.45mm via at the ball (/RP_RUN_C track on B.Cu overlapping, /Z_A11 track on B.Cu 0.03mm from it); nearest foreign copper (edge to ball centre): F.Cu: /RP2350B and support/QSPI_SD0 track 0.30mm; B.Cu: /RP_RUN_C track 0.11mm, /Z_A11 track 0.25mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/1 inner balls got a gap via site (1 via-in-pad fallback)
+  Dog-bone escape: 0/1 signals escaped, 0 vias, 23 plane balls skipped, 43 already-fanned skipped, 1 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Dropped ball(s) on U20, and what crowds each (#1217):
+    U20.71 /RP2350B and support/QSPI_SCLK: no room for a 0.45mm via at the ball (/RP_RUN_C track on B.Cu overlapping, /Z_A11 track on B.Cu 0.03mm from it); nearest foreign copper (edge to ball centre): F.Cu: /RP2350B and support/QSPI_SD0 track 0.30mm; B.Cu: /RP_RUN_C track 0.11mm, /Z_A11 track 0.25mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 70265 iterations
+No route found after 80265 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 70265 iterations
+No route found after 80265 iterations (both directions)
+    gap 1/2 (32.600, 45.600) -> (41.800, 55.100), 13.22 mm: no route in its own window; 2 search(es), 160530 iterations, 0.1s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 72657 iterations
+No route found after 82657 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 72657 iterations
+No route found after 82657 iterations (both directions)
+Route found in 522 iterations, path length: 438
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+Route found in 190187 iterations, path length: 316
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 73439 iterations
+No route found after 83439 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 73439 iterations
+No route found after 83439 iterations (both directions)
+    gap 1/2 (32.600, 45.600) -> (41.800, 55.100), 13.22 mm: no route; 2 search(es), 165314 iterations, 1.6s
+    bare-ball escape via withdrawn: it joins nothing across layers (1 via(s)) (#666)
+    rescue failed (2.3s)
+  Rescuing /RP2350B and support/QSPI_SD3 (failed, 2 disconnected parts)
+    bare-ball escape: U21.7 dogbone (13 seg(s), 1 via(s)) (#666)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/1 inner balls got a gap via site (1 via-in-pad fallback)
+  Dog-bone escape: 0/1 signals escaped, 0 vias, 23 plane balls skipped, 43 already-fanned skipped, 1 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Dropped ball(s) on U20, and what crowds each (#1217):
+    U20.70 /RP2350B and support/QSPI_SD3: no room for a 0.45mm via at the ball (/Z_A11 track on B.Cu overlapping); nearest foreign copper (edge to ball centre): F.Cu: clear within 0.40mm; B.Cu: /Z_A11 track over the ball, /RP_RUN_C track 0.39mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/1 inner balls got a gap via site (1 via-in-pad fallback)
+  Dog-bone escape: 0/1 signals escaped, 0 vias, 23 plane balls skipped, 43 already-fanned skipped, 1 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Dropped ball(s) on U20, and what crowds each (#1217):
+    U20.70 /RP2350B and support/QSPI_SD3: no room for a 0.45mm via at the ball (/Z_A11 track on B.Cu overlapping); nearest foreign copper (edge to ball centre): F.Cu: clear within 0.40mm; B.Cu: /Z_A11 track over the ball, /RP_RUN_C track 0.39mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 70653 iterations
+No route found after 80653 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 70653 iterations
+No route found after 80653 iterations (both directions)
+    gap 1/2 (31.400, 45.600) -> (42.200, 55.100), 14.38 mm: no route in its own window; 2 search(es), 161306 iterations, 0.1s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 72546 iterations
+No route found after 82546 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 72546 iterations
+No route found after 82546 iterations (both directions)
+Route found in 598 iterations, path length: 491
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+Route found in 277325 iterations, path length: 303
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 73421 iterations
+No route found after 83421 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 73421 iterations
+No route found after 83421 iterations (both directions)
+    gap 1/2 (31.400, 45.600) -> (42.200, 55.100), 14.38 mm: no route; 2 search(es), 165092 iterations, 1.6s
+    bare-ball escape via withdrawn: it joins nothing across layers (1 via(s)) (#666)
+    rescue failed (2.2s)
+  Rescuing /RP2350B and support/RP_DVDD (partial, 8 disconnected parts)
+    bare-ball escape: L20.2 dogbone (13 seg(s), 1 via(s)) (#666)
+    bare-ball escape: C39.1 dogbone (9 seg(s), 1 via(s)) (#666)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 23 plane balls skipped, 43 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 23 plane balls skipped, 43 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 23 plane balls skipped, 43 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 23 plane balls skipped, 43 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 23 plane balls skipped, 43 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 23 plane balls skipped, 43 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+Route found in 102 iterations, path length: 85
+    gap 1/14 (46.900, 59.800) -> (44.200, 55.100), 5.42 mm: joined (8 -> 7 parts); 1 search(es), 102 iterations, 0.1s
+    rescued a gap: grid 0.025, clearance 0.125, track 0.2 (16 segs, 0 vias, 102 iters)
+Route found in 581 iterations, path length: 28
+    gap 2/14 (46.900, 59.800) -> (44.200, 55.100), 5.42 mm: joined (7 -> 6 parts); 1 search(es), 581 iterations, 0.1s
+    rescued a gap: grid 0.025, clearance 0.125, track 0.2 (2 segs, 0 vias, 581 iters)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 136547 iterations
+No route found after 146547 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 136547 iterations
+No route found after 146547 iterations (both directions)
+    gap 3/14 (44.200, 55.100) -> (46.900, 59.800), 5.42 mm: no route in its own window; 2 search(es), 293094 iterations, 0.1s
+Route found in 74 iterations, path length: 74
+    gap 4/14 (44.200, 55.100) -> (37.100, 59.800), 8.51 mm: joined (6 -> 5 parts); 1 search(es), 74 iterations, 0.1s
+    rescued a gap: grid 0.025, clearance 0.125, track 0.2 (1 segs, 0 vias, 74 iters)
+Route found in 294 iterations, path length: 240
+    gap 5/14 (44.200, 55.100) -> (37.100, 59.800), 8.51 mm: joined (5 -> 4 parts); 1 search(es), 294 iterations, 0.1s
+    rescued a gap: grid 0.025, clearance 0.125, track 0.2 (8 segs, 0 vias, 294 iters)
+    endpoint cell blocked for U20.32 -- seeded 7 free on-pad cell(s)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+Route found in 37750 iterations, path length: 232
+    gap 6/14 (44.200, 55.100) -> (37.975, 59.800), 7.80 mm: joined (4 -> 3 parts); 1 search(es), 37750 iterations, 0.1s
+    rescued a gap: grid 0.025, clearance 0.125, track 0.2 (23 segs, 0 vias, 37750 iters)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 47804 iterations
+No route found after 57804 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 47804 iterations
+No route found after 57804 iterations (both directions)
+    gap 7/14 (42.600, 64.900) -> (43.800, 67.200), 2.59 mm: no route in its own window; 2 search(es), 115608 iterations, 0.1s
+    endpoint cell blocked for L20.2 -- seeded 440 free on-pad cell(s)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the forward side's search ran out of states in 120778 iterations
+No route found after 130778 iterations (both directions)
+    endpoint cell blocked for L20.2 -- seeded 440 free on-pad cell(s)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the forward side's search ran out of states in 120778 iterations
+No route found after 130778 iterations (both directions)
+    gap 8/14 (45.775, 59.800) -> (44.200, 55.100), 4.96 mm: no route in its own window; 2 search(es), 261556 iterations, 0.1s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 62863 iterations
+No route found after 72863 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 62863 iterations
+No route found after 72863 iterations (both directions)
+    gap 8/14 (42.600, 64.900) -> (43.800, 67.200), 2.59 mm: no route; 2 search(es), 145726 iterations, 0.3s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+dynamic iterations (#529): search extended to 2162585 (base 1000000)
+Route found in 3172585 iterations, path length: 1631
+    gap 8/14 (45.775, 59.800) -> (44.200, 55.100), 4.96 mm: joined (3 -> 2 parts); 1 search(es), 3172585 iterations, 1.1s
+    rescued a gap: grid 0.025, clearance 0.125, track 0.2 (60 segs, 4 vias, 3172585 iters)
+    far way(s) taken back: the net stays open in 2 parts with them, 3 without (a far way is kept only where it closes its net)
+    improved (8 -> 3 parts, 3.0s)
+Rescue pass: 0 recovered, 1 improved, 2 unchanged (7.5s)
+Cycle prune: removed 2 redundant loop segment(s) across 2 net(s)
+Octolinear smoothing: collapsed 10 staircase span(s) on 5 net(s), -1.04 mm of copper (#536)
+Merged 13 collinear joint(s) on 1 net(s): -13 redundant segment(s) (#811)
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  4/7 routed (2 FAILED)
+  Multi-point:   9/13 pads connected (4 FAILED)
+  Total vias:    6
+  Search time:   0.44s (net search only, not the whole run)
+  Iterations:    683,855
+  Fragility refresh (#466): 2 windows, 0.01s total
+  History congestion (#590): 2 contest + 0 rip + 2 blocked-frontier event(s) over 808 cell(s), peak 0.25mm-equiv (inc 0.1mm, cap 0.5, escalate 0.0, rip weight 1.0, frontier weight 0.25), 0.00s of field upkeep
+
+Failed single-ended nets:
+  /RP2350B and support/QSPI_SCLK
+  /RP2350B and support/QSPI_SD3
+
+Failed multi-point connections:
+  /RP2350B and support/RP_DVDD: L20 pad 2 at (44.30, 51.35) not connected
+  /RP2350B and support/RP_DVDD: C25 pad 1 at (44.48, 53.00) not connected
+  /RP2350B and support/RP_DVDD: C39 pad 1 at (43.80, 67.22) not connected
+  /RP2350B and support/RP_DVDD: U20 pad 65 at (44.20, 55.10) not connected
+
+============================================================
+FAILED NET HISTORIES
+============================================================
+
+/RP2350B and support/QSPI_SCLK:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 8774 iteration(s) (grid 0.1, clearance 0.125, track 0.2 mm)
+  [0] Blocked by pre-existing copper: /Z_A6
+         Hint: the blocking copper belongs to 1 pre-existing net(s) committed by an earlier run/step; 1 of them this run may not rip. Retry with --rip-existing-nets '/Z_A6' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper.
+  [0] rescue_failed
+
+/RP2350B and support/QSPI_SD3:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 8759 iteration(s) (grid 0.1, clearance 0.125, track 0.2 mm)
+  [0] Blocked by pre-existing copper: /Z_A6
+         Hint: the blocking copper belongs to 1 pre-existing net(s) committed by an earlier run/step; 1 of them this run may not rip. Retry with --rip-existing-nets '/Z_A6' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper.
+  [0] rescue_failed
+JSON_SUMMARY: {"routed_single": ["/RP_BOOT_N", "/RP2350B and support/QSPI_SD2", "/RP2350B and support/QSPI_SD1", "/RP2350B and support/QSPI_SD0"], "failed_single": ["/RP2350B and support/QSPI_SCLK", "/RP2350B and support/QSPI_SD3"], "open_single": [], "failed_multipoint": [{"net_name": "/RP2350B and support/RP_DVDD", "failed_pads": [{"component_ref": "L20", "pad_number": "2", "x": 44.3, "y": 51.35}, {"component_ref": "C25", "pad_number": "1", "x": 44.485, "y": 53.0}, {"component_ref": "C39", "pad_number": "1", "x": 43.8, "y": 67.225}, {"component_ref": "U20", "pad_number": "65", "x": 44.2, "y": 55.1}]}], "multipoint_nets": 2, "multipoint_pads_connected": 9, "multipoint_pads_total": 13, "multipoint_edges_routed": 4, "multipoint_edges_failed": 7, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 4, "failed": 3, "total_time": 0.44, "total_iterations": 683855, "total_vias": 6, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 2, "refill_status": "ok", "why": "the KiCad refill succeeded (memo hit)", "machine_dependent": false}, "pour_guard": {"source": "kicad_refill", "why": "", "pours": [{"net": "/GND", "layer": "In1.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}, {"net": "/GND", "layer": "In2.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}]}, "rescue": {"attempted": 3, "recovered": [], "improved": ["/RP2350B and support/RP_DVDD"], "unchanged": ["/RP2350B and support/QSPI_SCLK", "/RP2350B and support/QSPI_SD3"], "pads_reconnected": 3, "widths": {"/RP2350B and support/RP_DVDD": {"requested_mm": 0.2, "delivered_mm": 0.2, "rescue_min_mm": 0.2, "rescue_max_mm": 0.2, "rescue_segments_emitted": 72, "rescue_by_width": {"0.2": 72}, "scope": "THIS RESCUE ONLY -- not the net. Counts are as EMITTED, before cycle-prune drops redundant loop segments, so the board can carry fewer. For the net's whole width profile, measure the board."}}, "time": 7.53}, "oracle_check": "disabled", "blockers": [{"net": "/RP2350B and support/QSPI_SCLK", "stage": "single_ended", "blocked_by": [{"net": "/RP_RUN_C", "blocked_count": 111, "unique_cells": 111, "track_cells": 111, "via_cells": 0, "near_target_cells": 20, "near_source_cells": 0}, {"net": "/Z_A9", "blocked_count": 76, "unique_cells": 76, "track_cells": 74, "via_cells": 2, "near_target_cells": 29, "near_source_cells": 0}, {"net": "/Z_A11", "blocked_count": 72, "unique_cells": 72, "track_cells": 65, "via_cells": 7, "near_target_cells": 66, "near_source_cells": 0}, {"net": "/Z_A10", "blocked_count": 71, "unique_cells": 71, "track_cells": 71, "via_cells": 0, "near_target_cells": 29, "near_source_cells": 0}, {"net": "/Z_A13", "blocked_count": 42, "unique_cells": 42, "track_cells": 42, "via_cells": 0, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/RP_BOOT_N", "blocked_count": 32, "unique_cells": 32, "track_cells": 32, "via_cells": 0, "near_target_cells": 20, "near_source_cells": 0}, {"net": "/Z_A4", "blocked_count": 29, "unique_cells": 29, "track_cells": 25, "via_cells": 5, "near_target_cells": 8, "near_source_cells": 0}, {"net": "/RP2350B and support/QSPI_SD0", "blocked_count": 8, "unique_cells": 8, "track_cells": 8, "via_cells": 0, "near_target_cells": 8, "near_source_cells": 0}]}, {"net": "/RP2350B and support/QSPI_SCLK", "stage": "preexisting", "blocked_by": [{"net": "/Z_A6", "preexisting": true}]}, {"net": "/RP2350B and support/QSPI_SD3", "stage": "single_ended", "blocked_by": [{"net": "/RP_RUN_C", "blocked_count": 111, "unique_cells": 111, "track_cells": 111, "via_cells": 0, "near_target_cells": 18, "near_source_cells": 0}, {"net": "/Z_A9", "blocked_count": 76, "unique_cells": 76, "track_cells": 74, "via_cells": 2, "near_target_cells": 29, "near_source_cells": 0}, {"net": "/Z_A11", "blocked_count": 72, "unique_cells": 72, "track_cells": 65, "via_cells": 7, "near_target_cells": 63, "near_source_cells": 0}, {"net": "/Z_A10", "blocked_count": 71, "unique_cells": 71, "track_cells": 71, "via_cells": 0, "near_target_cells": 29, "near_source_cells": 0}, {"net": "/Z_A13", "blocked_count": 42, "unique_cells": 42, "track_cells": 42, "via_cells": 0, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/RP_BOOT_N", "blocked_count": 32, "unique_cells": 32, "track_cells": 32, "via_cells": 0, "near_target_cells": 16, "near_source_cells": 0}, {"net": "/Z_A4", "blocked_count": 29, "unique_cells": 29, "track_cells": 25, "via_cells": 5, "near_target_cells": 4, "near_source_cells": 0}, {"net": "/RP2350B and support/QSPI_SD0", "blocked_count": 3, "unique_cells": 3, "track_cells": 3, "via_cells": 0, "near_target_cells": 3, "near_source_cells": 0}]}, {"net": "/RP2350B and support/QSPI_SD3", "stage": "preexisting", "blocked_by": [{"net": "/Z_A6", "preexisting": true}]}], "boxed_in": [{"verdict": "boxed_in_static", "iterations": 8774, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.2, "via_diameter": null}, "net": "/RP2350B and support/QSPI_SCLK"}, {"verdict": "boxed_in_static", "iterations": 8759, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.2, "via_diameter": null}, "net": "/RP2350B and support/QSPI_SD3"}], "pad_pairs_connected": 12, "pad_pairs_total": 16, "pad_pairs_open": [{"net": "/RP2350B and support/QSPI_SCLK", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/RP2350B and support/QSPI_SD3", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/RP2350B and support/RP_DVDD", "pairs_connected": 6, "pairs_total": 8, "outcome": "open", "open_subtype": "partial"}], "net_keepouts": [], "rule_area_keepouts": [], "scope": "run", "env_knobs": {}}
+
+Writing output to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/escape-routed.kicad_pcb...
+Successfully wrote repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/escape-routed.kicad_pcb
+  Plane finalize: zone net(s) /GND are OUTSIDE this route's --nets scope -- excluded from the finalize BY PLAN. Since #562 a pour alone connects nothing: unless a later route step covers these nets, their pads ship disconnected.
+
+Final reconciliation: retrying 3 incomplete/custody net(s) against the finished board: /RP2350B and support/QSPI_SCLK, /RP2350B and support/QSPI_SD3, /RP2350B and support/RP_DVDD
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/escape-routed.kicad_pcb...
+Using 2 routing layers: ['F.Cu', 'B.Cu']
+  Full-stack: appended 2 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu, In2.Cu
+  Layer costs: F.Cu=1.0x, B.Cu=3.0x, In1.Cu=-1x, In2.Cu=-1x
+No BGA components detected - no exclusion zones needed
+Same-net pad via clearance 0.1mm (from flag, #581): vias stay off same-net pads
+Net priority: 1 net(s) prioritised (routed earlier and ripped later the higher they are): /RP2350B and support/RP_DVDD=100
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_GND_007': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_007' (tracks, vias)
+  .kicad_dru rule 'R5_GND_008': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_008' (tracks, vias)
+  .kicad_dru rule 'R5_GND_009': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_009' (tracks, vias)
+  .kicad_dru rule 'R5_GND_010': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_010' (tracks, vias)
+  .kicad_dru rule 'R5_GND_011': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_011' (tracks, vias)
+  .kicad_dru rule 'R5_GND_018': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_018' (tracks, vias)
+  .kicad_dru rule 'R5_GND_019': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_019' (tracks, vias)
+  .kicad_dru rule 'R5_GND_020': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_020' (tracks, vias)
+  .kicad_dru rule 'R5_GND_021': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_021' (tracks, vias)
+  .kicad_dru rule 'R5_GND_022': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_022' (tracks, vias)
+  .kicad_dru rule 'R5_GND_023': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_023' (tracks, vias)
+  .kicad_dru rule 'R5_GND_024': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_024' (tracks, vias)
+  .kicad_dru rule 'R5_GND_025': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_025' (tracks, vias)
+  .kicad_dru rule 'R5_GND_026': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_026' (tracks, vias)
+  .kicad_dru rule 'R5_GND_027': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_027' (tracks, vias)
+  .kicad_dru rule 'R5_GND_028': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_028' (tracks, vias)
+  .kicad_dru rule 'R5_GND_029': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_029' (tracks, vias)
+  .kicad_dru rule 'R5_GND_030': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_030' (tracks, vias)
+  .kicad_dru rule 'R5_GND_031': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_031' (tracks, vias)
+  .kicad_dru rule 'R5_GND_032': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_032' (tracks, vias)
+  .kicad_dru rule 'R5_GND_033': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_033' (tracks, vias)
+  .kicad_dru rule 'R5_GND_034': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_034' (tracks, vias)
+  .kicad_dru rule 'R5_GND_035': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_035' (tracks, vias)
+  .kicad_dru rule 'R5_GND_036': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_036' (tracks, vias)
+  .kicad_dru rule 'R5_GND_040': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_040' (tracks, vias)
+  .kicad_dru rule 'R5_GND_041': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_041' (tracks, vias)
+  .kicad_dru rule 'R5_GND_042': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_042' (tracks, vias)
+  .kicad_dru rule 'R5_GND_043': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_043' (tracks, vias)
+  .kicad_dru rule 'R5_GND_044': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_044' (tracks, vias)
+  .kicad_dru rule 'R5_GND_045': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_045' (tracks, vias)
+  .kicad_dru rule 'R5_GND_046': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_046' (tracks, vias)
+  .kicad_dru rule 'R5_GND_047': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_047' (tracks, vias)
+  .kicad_dru rule 'R5_GND_048': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_048' (tracks, vias)
+  .kicad_dru rule 'R5_GND_049': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_049' (tracks, vias)
+  .kicad_dru rule 'R5_GND_050': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_050' (tracks, vias)
+  .kicad_dru rule 'R5_GND_051': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_051' (tracks, vias)
+  .kicad_dru rule 'R5_GND_052': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_052' (tracks, vias)
+  .kicad_dru rule 'R5_GND_053': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_053' (tracks, vias)
+  .kicad_dru rule 'R5_GND_054': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_054' (tracks, vias)
+  .kicad_dru rule 'R5_GND_055': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_055' (tracks, vias)
+  .kicad_dru rule 'R5_GND_056': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_056' (tracks, vias)
+  .kicad_dru rule 'R5_GND_057': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_057' (tracks, vias)
+  .kicad_dru rule 'R5_GND_058': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_058' (tracks, vias)
+  .kicad_dru rule 'R5_GND_059': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_059' (tracks, vias)
+  .kicad_dru rule 'R5_GND_060': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_060' (tracks, vias)
+  .kicad_dru rule 'R5_GND_061': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_061' (tracks, vias)
+  .kicad_dru rule 'R5_GND_062': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_062' (tracks, vias)
+  .kicad_dru rule 'R5_GND_063': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_063' (tracks, vias)
+  .kicad_dru rule 'R5_GND_064': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_064' (tracks, vias)
+  .kicad_dru rule 'R5_GND_065': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_065' (tracks, vias)
+  .kicad_dru rule 'R5_GND_066': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_066' (tracks, vias)
+  .kicad_dru rule 'R5_GND_067': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_067' (tracks, vias)
+  .kicad_dru rule 'R5_GND_068': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_068' (tracks, vias)
+  .kicad_dru rule 'R5_GND_069': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_069' (tracks, vias)
+  .kicad_dru rule 'R5_GND_070': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_070' (tracks, vias)
+  .kicad_dru rule 'R5_GND_071': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_071' (tracks, vias)
+  .kicad_dru rule 'R5_GND_072': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_072' (tracks, vias)
+  .kicad_dru rule 'R5_GND_073': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_073' (tracks, vias)
+  .kicad_dru rule 'R5_GND_074': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_074' (tracks, vias)
+  .kicad_dru rule 'R5_GND_075': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_075' (tracks, vias)
+  .kicad_dru rule 'R5_GND_076': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_076' (tracks, vias)
+  .kicad_dru rule 'R5_GND_077': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_077' (tracks, vias)
+  .kicad_dru rule 'R5_GND_078': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_078' (tracks, vias)
+  .kicad_dru rule 'R5_GND_079': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_079' (tracks, vias)
+  .kicad_dru rule 'R5_GND_080': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_080' (tracks, vias)
+  .kicad_dru rule 'R5_GND_081': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_081' (tracks, vias)
+  .kicad_dru rule 'R5_GND_082': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_082' (tracks, vias)
+  .kicad_dru rule 'R5_GND_083': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_083' (tracks, vias)
+  .kicad_dru rule 'R5_GND_084': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_084' (tracks, vias)
+  .kicad_dru rule 'R5_GND_086': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_086' (tracks, vias)
+  .kicad_dru rule 'R5_GND_087': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_087' (tracks, vias)
+  .kicad_dru rule 'R5_GND_088': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_088' (tracks, vias)
+  .kicad_dru rule 'R5_GND_089': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_089' (tracks, vias)
+  .kicad_dru rule 'R5_GND_090': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_090' (tracks, vias)
+  .kicad_dru rule 'R5_GND_091': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_091' (tracks, vias)
+  .kicad_dru rule 'R5_GND_092': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_092' (tracks, vias)
+  .kicad_dru rule 'R5_GND_093': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_093' (tracks, vias)
+  .kicad_dru rule 'R5_GND_095': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_095' (tracks, vias)
+  .kicad_dru rule 'R5_GND_096': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_096' (tracks, vias)
+  .kicad_dru rule 'R5_GND_098': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_098' (tracks, vias)
+  .kicad_dru rule 'R5_GND_099': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_099' (tracks, vias)
+  .kicad_dru rule 'R5_GND_100': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_100' (tracks, vias)
+  .kicad_dru rule 'R5_GND_101': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_101' (tracks, vias)
+  .kicad_dru rule 'R5_GND_102': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_102' (tracks, vias)
+  .kicad_dru rule 'R5_GND_103': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_103' (tracks, vias)
+  .kicad_dru rule 'R5_GND_104': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_104' (tracks, vias)
+  .kicad_dru rule 'R5_GND_105': honoured as a net-filtered keep-out: 287 of 288 net(s) kept out of 'R5_GND_105' (tracks, vias)
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 5 rule(s) KiCad grades that the router does not model (5 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 3 nets with 1 crossing conflicts detected
+MPS Round 1: 2 units: /RP2350B and support/RP_DVDD, /RP2350B and support/QSPI_SCLK
+MPS Round 2: 1 units: /RP2350B and support/QSPI_SD3
+
+Routing 3 single-ended net(s)...
+============================================================
+Building base obstacle map...
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Base obstacle map built in 0.10s
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.12s (223 nets)
+Plane fragility: exact-fill geometry (2 filled island(s) from KiCad refill)
+Plane fragility field: 914952 cells near the edges of 2 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+  [setup] plane fragility field: 1.3s (run clock 16s)
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 2.5s (run clock 16s); routing starts
+
+[1/3] Routing /RP2350B and support/RP_DVDD (id=104)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Multi-point net Phase 1: routing longest MST edge (pads 1 and 2, length=16.00mm)
+  Phase 1 edge (pads 1,2) failed after 8705 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/2) (pads 0 and 1, length=15.72mm)
+  Phase 1 edge (pads 0,1) failed after 415369 iterations
+  Phase 1 exhausted from the pads; deferring 2 edge(s) to Phase 3's island-copper sources (base component: 1 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 424074 iterations, length=24.74mm (stubs=24.74mm) (0.16s)
+
+[2/3] Routing /RP2350B and support/QSPI_SCLK (id=25)
+backward stuck (3787 < 5000), forward=5000
+  backward cell (418, 551, layer=0): ok, 6/8 neighbors blocked
+    Blocking obstacles: /RP2350B and support/QSPI_SD0(1 track, 1 pad), /RP2350B and support/QSPI_SD3(1 pad)
+No route found after 8787 iterations (both directions)
+  FAILED: Could not find route (0.06s)
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 8787 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion. For fine-pitch parts try a finer grid and/or smaller clearance/track, e.g. --grid-step 0.05 scoped to just the failing nets via --nets (board-global it is ~5M cells/layer and may exhaust memory) --track-width 0.15 (current: grid 0.1, clearance 0.125, track 0.2 mm)
+  Hint: the blocking copper belongs to 8 net(s): 6 committed by an earlier run/step, 2 routed by this run itself ('/RP2350B and support/QSPI_SD0' '/RP2350B and support/QSPI_SD2'); 8 of them this run may not rip. Retry with --rip-existing-nets '/Z_A6' '/RP_RUN_C' '/Z_A11' '/Z_A15' '/Z_A4' '/RP2350B and support/QSPI_SD0' '/Z_A2' '/RP2350B and support/QSPI_SD2' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper.
+
+[3/3 (1 failed)] Routing /RP2350B and support/QSPI_SD3 (id=26)
+backward stuck (3760 < 5000), forward=5000
+  backward cell (422, 551, layer=0): ok, 6/8 neighbors blocked
+    Blocking obstacles: /RP2350B and support/QSPI_SCLK(1 pad), /3V3(1 pad)
+No route found after 8760 iterations (both directions)
+  FAILED: Could not find route (0.04s)
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 8760 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion.  [rationale as above]
+  Hint: the blocking copper belongs to 7 net(s): 5 committed by an earlier run/step, 2 routed by this run itself ('/RP_BOOT_N' '/RP2350B and support/QSPI_SD0'); 7 of them this run may not rip. Retry with --rip-existing-nets '/Z_A6' '/Z_A11' '/RP_RUN_C' '/Z_A4' '/RP_BOOT_N' '/RP2350B and support/QSPI_SD0' '/Z_A5' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip.  [rationale as above]
+
+Sync pcb_data: 3017 -> 3017 (kept stubs) -> 3017 (after adding 0)
+
+============================================================
+Multi-point Phase 3: Routing 2 tap connections
+============================================================
+
+/RP2350B and support/RP_DVDD (net 104):
+  Seeding tap sources from the base island's existing copper (226 cell(s) across 3 island(s))
+  Multi-point net Phase 3: routing 2 remaining MST edges (longest first)
+    [1/2] Routing MST edge: pad 0 -> pad 1 (length=15.72mm) target=(43.80, 52.60)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      dynamic iterations (#529): search extended to 400000 (base 200000)
+      No route found after 400000 iterations (forward), trying backward...
+      Failed to route MST edge after 415369 iterations (0.06s)
+    Fallback: attempting orphaned pad 1 directly from connected copper
+    [2/2] (1 failed) Routing MST edge: pad 0 -> pad 1 (length=15.72mm) target=(43.80, 52.60)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      dynamic iterations (#529): search extended to 400000 (base 200000)
+      No route found after 400000 iterations (forward), trying backward...
+      Failed to route MST edge after 415369 iterations (0.06s)
+    Fallback: attempting orphaned pad 2 directly from connected copper
+    [2/2] (1 failed) Routing MST edge: pad 0 -> pad 2 (length=17.33mm) target=(44.60, 67.80)
+      backward stuck (3680 < 5000), forward=5000
+        backward cell (446, 678, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 8680 iterations (0.00s)
+  Warning: 2 pad(s) not connected (2 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  NOT CONNECTED (so far): /RP2350B and support/RP_DVDD - ? pad  at (43.80, 52.60) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /RP2350B and support/RP_DVDD - ? pad  at (44.60, 67.80) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.16s, 1263492 iterations
+
+Per-net fine-parameter rescue (#331/#371): 3 candidate net(s)
+  Rescuing /RP2350B and support/QSPI_SCLK (failed, 2 disconnected parts)
+    bare-ball escape: U21.6 dogbone (13 seg(s), 1 via(s)) (#666)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/1 inner balls got a gap via site (1 via-in-pad fallback)
+  Dog-bone escape: 0/1 signals escaped, 0 vias, 23 plane balls skipped, 43 already-fanned skipped, 1 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Dropped ball(s) on U20, and what crowds each (#1217):
+    U20.71 /RP2350B and support/QSPI_SCLK: no room for a 0.45mm via at the ball (/RP_RUN_C track on B.Cu overlapping, /Z_A11 track on B.Cu 0.03mm from it); nearest foreign copper (edge to ball centre): F.Cu: /RP2350B and support/QSPI_SD0 track 0.30mm; B.Cu: /RP_RUN_C track 0.11mm, /Z_A11 track 0.25mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/1 inner balls got a gap via site (1 via-in-pad fallback)
+  Dog-bone escape: 0/1 signals escaped, 0 vias, 23 plane balls skipped, 43 already-fanned skipped, 1 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Dropped ball(s) on U20, and what crowds each (#1217):
+    U20.71 /RP2350B and support/QSPI_SCLK: no room for a 0.45mm via at the ball (/RP_RUN_C track on B.Cu overlapping, /Z_A11 track on B.Cu 0.03mm from it); nearest foreign copper (edge to ball centre): F.Cu: /RP2350B and support/QSPI_SD0 track 0.30mm; B.Cu: /RP_RUN_C track 0.11mm, /Z_A11 track 0.25mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 70265 iterations
+No route found after 80265 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 70265 iterations
+No route found after 80265 iterations (both directions)
+    gap 1/2 (32.600, 45.600) -> (41.800, 55.100), 13.22 mm: no route in its own window; 2 search(es), 160530 iterations, 0.1s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 72657 iterations
+No route found after 82657 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 72657 iterations
+No route found after 82657 iterations (both directions)
+    gap 1/2 (32.600, 45.600) -> (41.800, 55.100), 13.22 mm: no route; 2 search(es), 165314 iterations, 0.4s
+    bare-ball escape via withdrawn: it joins nothing across layers (1 via(s)) (#666)
+    rescue failed (1.1s)
+  Rescuing /RP2350B and support/QSPI_SD3 (failed, 2 disconnected parts)
+    bare-ball escape: U21.7 dogbone (13 seg(s), 1 via(s)) (#666)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/1 inner balls got a gap via site (1 via-in-pad fallback)
+  Dog-bone escape: 0/1 signals escaped, 0 vias, 23 plane balls skipped, 43 already-fanned skipped, 1 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Dropped ball(s) on U20, and what crowds each (#1217):
+    U20.70 /RP2350B and support/QSPI_SD3: no room for a 0.45mm via at the ball (/Z_A11 track on B.Cu overlapping); nearest foreign copper (edge to ball centre): F.Cu: clear within 0.40mm; B.Cu: /Z_A11 track over the ball, /RP_RUN_C track 0.39mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/1 inner balls got a gap via site (1 via-in-pad fallback)
+  Dog-bone escape: 0/1 signals escaped, 0 vias, 23 plane balls skipped, 43 already-fanned skipped, 1 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Dropped ball(s) on U20, and what crowds each (#1217):
+    U20.70 /RP2350B and support/QSPI_SD3: no room for a 0.45mm via at the ball (/Z_A11 track on B.Cu overlapping); nearest foreign copper (edge to ball centre): F.Cu: clear within 0.40mm; B.Cu: /Z_A11 track over the ball, /RP_RUN_C track 0.39mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 70653 iterations
+No route found after 80653 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 70653 iterations
+No route found after 80653 iterations (both directions)
+    gap 1/2 (31.400, 45.600) -> (42.200, 55.100), 14.38 mm: no route in its own window; 2 search(es), 161306 iterations, 0.1s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 72546 iterations
+No route found after 82546 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 72546 iterations
+No route found after 82546 iterations (both directions)
+    gap 1/2 (31.400, 45.600) -> (42.200, 55.100), 14.38 mm: no route; 2 search(es), 165092 iterations, 0.4s
+    bare-ball escape via withdrawn: it joins nothing across layers (1 via(s)) (#666)
+    rescue failed (1.0s)
+  Rescuing /RP2350B and support/RP_DVDD (partial, 3 disconnected parts)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 46731 iterations
+No route found after 56731 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 46731 iterations
+No route found after 56731 iterations (both directions)
+    gap 1/4 (42.600, 64.900) -> (43.800, 67.200), 2.59 mm: no route in its own window; 2 search(es), 113462 iterations, 0.1s
+    endpoint cell blocked for L20.2 -- seeded 460 free on-pad cell(s)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the forward side's search ran out of states in 128611 iterations
+No route found after 138611 iterations (both directions)
+    endpoint cell blocked for L20.2 -- seeded 460 free on-pad cell(s)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the forward side's search ran out of states in 128611 iterations
+No route found after 138611 iterations (both directions)
+    gap 2/4 (45.975, 59.800) -> (44.200, 55.100), 5.02 mm: no route in its own window; 2 search(es), 277222 iterations, 0.1s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 62570 iterations
+No route found after 72570 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 62570 iterations
+No route found after 72570 iterations (both directions)
+    gap 2/4 (42.600, 64.900) -> (43.800, 67.200), 2.59 mm: no route; 2 search(es), 145140 iterations, 0.3s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+dynamic iterations (#529): search extended to 2169592 (base 1000000)
+Route found in 3179592 iterations, path length: 1631
+    gap 2/4 (45.975, 59.800) -> (44.200, 55.100), 5.02 mm: joined (3 -> 2 parts); 1 search(es), 3179592 iterations, 0.8s
+    rescued a gap: grid 0.025, clearance 0.125, track 0.2 (60 segs, 4 vias, 3179592 iters)
+    far way(s) taken back: the net stays open in 2 parts with them, 3 without (a far way is kept only where it closes its net)
+    rescue failed (1.3s)
+Rescue pass: 0 recovered, 0 improved, 3 unchanged (3.3s)
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  0/3 routed (2 FAILED)
+  Multi-point:   5/9 pads connected (4 FAILED)
+  Total vias:    0
+  Search time:   0.26s (net search only, not the whole run)
+  Iterations:    441,621
+
+Failed single-ended nets:
+  /RP2350B and support/QSPI_SCLK
+  /RP2350B and support/QSPI_SD3
+
+Failed multi-point connections:
+  /RP2350B and support/RP_DVDD: L20 pad 2 at (44.30, 51.35) not connected
+  /RP2350B and support/RP_DVDD: C25 pad 1 at (44.48, 53.00) not connected
+  /RP2350B and support/RP_DVDD: C39 pad 1 at (43.80, 67.22) not connected
+  /RP2350B and support/RP_DVDD: U20 pad 65 at (44.20, 55.10) not connected
+
+============================================================
+FAILED NET HISTORIES
+============================================================
+
+/RP2350B and support/QSPI_SCLK:
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 8787 iteration(s) (grid 0.1, clearance 0.125, track 0.2 mm)
+  [0] Blocked by pre-existing copper: /Z_A6, /RP_RUN_C, /Z_A11 (+5 more)
+         Hint: the blocking copper belongs to 8 net(s): 6 committed by an earlier run/step, 2 routed by this run itself ('/RP2350B and support/QSPI_SD0' '/RP2350B and support/QSPI_SD2'); 8 of them this run may not rip. Retry with --rip-existing-nets '/Z_A6' '/RP_RUN_C' '/Z_A11' '/Z_A15' '/Z_A4' '/RP2350B and support/QSPI_SD0' '/Z_A2' '/RP2350B and support/QSPI_SD2' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper.
+  [0] rescue_failed
+
+/RP2350B and support/QSPI_SD3:
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 8760 iteration(s) (grid 0.1, clearance 0.125, track 0.2 mm)
+  [0] Blocked by pre-existing copper: /Z_A6, /Z_A11, /RP_RUN_C (+4 more)
+         Hint: the blocking copper belongs to 7 net(s): 5 committed by an earlier run/step, 2 routed by this run itself ('/RP_BOOT_N' '/RP2350B and support/QSPI_SD0'); 7 of them this run may not rip. Retry with --rip-existing-nets '/Z_A6' '/Z_A11' '/RP_RUN_C' '/Z_A4' '/RP_BOOT_N' '/RP2350B and support/QSPI_SD0' '/Z_A5' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper.
+  [0] rescue_failed
+JSON_SUMMARY: {"routed_single": [], "failed_single": ["/RP2350B and support/QSPI_SCLK", "/RP2350B and support/QSPI_SD3"], "open_single": [], "failed_multipoint": [{"net_name": "/RP2350B and support/RP_DVDD", "failed_pads": [{"component_ref": "L20", "pad_number": "2", "x": 44.3, "y": 51.35}, {"component_ref": "C25", "pad_number": "1", "x": 44.485, "y": 53.0}, {"component_ref": "C39", "pad_number": "1", "x": 43.8, "y": 67.225}, {"component_ref": "U20", "pad_number": "65", "x": 44.2, "y": 55.1}]}], "multipoint_nets": 1, "multipoint_pads_connected": 5, "multipoint_pads_total": 9, "multipoint_edges_routed": 0, "multipoint_edges_failed": 2, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 0, "failed": 3, "total_time": 0.26, "total_iterations": 441621, "total_vias": 0, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 2, "refill_status": "ok", "why": "the KiCad refill succeeded", "machine_dependent": false}, "rescue": {"attempted": 3, "recovered": [], "improved": [], "unchanged": ["/RP2350B and support/QSPI_SCLK", "/RP2350B and support/QSPI_SD3", "/RP2350B and support/RP_DVDD"], "pads_reconnected": 0, "widths": {}, "time": 3.34}, "oracle_check": "skipped", "blockers": [{"net": "/RP2350B and support/QSPI_SCLK", "stage": "preexisting", "blocked_by": [{"net": "/Z_A6", "preexisting": true}, {"net": "/RP_RUN_C", "preexisting": true}, {"net": "/Z_A11", "preexisting": true}, {"net": "/Z_A15", "preexisting": true}, {"net": "/Z_A4", "preexisting": true}, {"net": "/RP2350B and support/QSPI_SD0", "preexisting": true}, {"net": "/Z_A2", "preexisting": true}, {"net": "/RP2350B and support/QSPI_SD2", "preexisting": true}]}, {"net": "/RP2350B and support/QSPI_SD3", "stage": "preexisting", "blocked_by": [{"net": "/Z_A6", "preexisting": true}, {"net": "/Z_A11", "preexisting": true}, {"net": "/RP_RUN_C", "preexisting": true}, {"net": "/Z_A4", "preexisting": true}, {"net": "/RP_BOOT_N", "preexisting": true}, {"net": "/RP2350B and support/QSPI_SD0", "preexisting": true}, {"net": "/Z_A5", "preexisting": true}]}], "boxed_in": [{"verdict": "boxed_in_static", "iterations": 8787, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.2, "via_diameter": null}, "net": "/RP2350B and support/QSPI_SCLK"}, {"verdict": "boxed_in_static", "iterations": 8760, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.2, "via_diameter": null}, "net": "/RP2350B and support/QSPI_SD3"}], "pad_pairs_connected": 6, "pad_pairs_total": 10, "pad_pairs_open": [{"net": "/RP2350B and support/QSPI_SCLK", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/RP2350B and support/QSPI_SD3", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/RP2350B and support/RP_DVDD", "pairs_connected": 6, "pairs_total": 8, "outcome": "open", "open_subtype": "partial"}], "scope": "reconciliation-subset", "board_scoped_keys": ["min_clearance_used"], "env_knobs": {}}
+
+Writing output to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/escape-routed.kicad_pcb...
+Successfully wrote repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/escape-routed.kicad_pcb
+  Finer-grid rung (#1763): 2 net(s) still boxed in at grid 0.1 -- one more lap at grid 0.05 (20.8M cells) with rip authority over /RP_RUN_C, /Z_A11, /Z_A15, /Z_A4, /RP2350B and support/QSPI_SD0, /Z_A2, /RP2350B and support/QSPI_SD2, /RP_BOOT_N, /Z_A5: /RP2350B and support/QSPI_SCLK, /RP2350B and support/QSPI_SD3
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-continuation/candidate/escape-routed.kicad_pcb...
+Using 2 routing layers: ['F.Cu', 'B.Cu']
+  Full-stack: appended 2 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu, In2.Cu
+  Layer costs: F.Cu=1.0x, B.Cu=3.0x, In1.Cu=-1x, In2.Cu=-1x
+No BGA components detected - no exclusion zones needed
+Same-net pad via clearance 0.1mm (from flag, #581): vias stay off same-net pads
+Net priority: 1 net(s) prioritised (routed earlier and ripped later the higher they are): /RP2350B and support/RP_DVDD=100
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 2 nets with 1 crossing conflicts detected
+MPS Round 1: 1 units: /RP2350B and support/QSPI_SCLK
+MPS Round 2: 1 units: /RP2350B and support/QSPI_SD3
+
+Routing 2 single-ended net(s)...
+============================================================
+9 pre-existing net(s) eligible for rip-up: /RP_BOOT_N, /RP2350B and support/QSPI_SD2, /RP2350B and support/QSPI_SD0, /Z_A5, /Z_A4, /Z_A2...
+Building base obstacle map...
+Base obstacle map built in 0.21s
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.30s (223 nets)
+Plane fragility: exact-fill geometry (2 filled island(s) from KiCad refill)
+Plane fragility field: 3658463 cells near the edges of 2 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+  [setup] plane fragility field: 1.9s (run clock 24s)
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 3.3s (run clock 24s); routing starts
+
+[1/2] Routing /RP2350B and support/QSPI_SCLK (id=25)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No route found after 200000 iterations (forward), trying backward...
+No route found after 226546 iterations (both directions)
+  FAILED: Could not find route (0.25s)
+  Backward direction failed fastest (21546 iterations, 1858 blocked cells)
+  Frontier blocked by 5 nets (520 cells, 520 unique; near: 0 src, 246 tgt)
+  Coverage: 520/1858 frontier cells attributed to routed nets; 1338 static/unrippable
+  Top blockers:
+    1. /RP_RUN_C: 228 (43.8%), 228 uniq (100%), near: 0 src, 40 tgt
+    2. /Z_A11: 152 (29.2%), 152 uniq (100%), near: 0 src, 137 tgt
+    3. /RP_BOOT_N: 66 (12.7%), 66 uniq (100%), near: 0 src, 39 tgt
+    4. /Z_A4: 59 (11.3%), 59 uniq (100%), near: 0 src, 15 tgt
+    5. /RP2350B and support/QSPI_SD0: 15 (2.9%), 15 uniq (100%), near: 0 src, 15 tgt
+  ROUTE FAILED - no rippable blockers found
+  Hint: the blocking copper belongs to 5 pre-existing net(s) committed by an earlier run/step; 5 of them this run may not rip. Retry with --rip-existing-nets '/Z_A6' '/Z_A9' '/Z_A10' '/RP2350B and support/RP_VREG_AVDD' '/IRQ_REQ' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper.
+
+[2/2 (1 failed)] Routing /RP2350B and support/QSPI_SD3 (id=26)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No route found after 200000 iterations (forward), trying backward...
+No route found after 226828 iterations (both directions)
+  FAILED: Could not find route (0.10s)
+  Backward direction failed fastest (21828 iterations, 1860 blocked cells)
+  Frontier blocked by 5 nets (508 cells, 508 unique; near: 0 src, 210 tgt)
+  Coverage: 508/1860 frontier cells attributed to routed nets; 1352 static/unrippable
+  Top blockers:
+    1. /RP_RUN_C: 228 (44.9%), 228 uniq (100%), near: 0 src, 38 tgt
+    2. /Z_A11: 152 (29.9%), 152 uniq (100%), near: 0 src, 131 tgt
+    3. /RP_BOOT_N: 66 (13.0%), 66 uniq (100%), near: 0 src, 31 tgt
+    4. /Z_A4: 59 (11.6%), 59 uniq (100%), near: 0 src, 7 tgt
+    5. /RP2350B and support/QSPI_SD0: 3 (0.6%), 3 uniq (100%), near: 0 src, 3 tgt
+  ROUTE FAILED - no rippable blockers found
+
+Sync pcb_data: 3017 -> 3017 (kept stubs) -> 3017 (after adding 0)
+
+Per-net fine-parameter rescue (#331/#371): 2 candidate net(s)
+  Rescuing /RP2350B and support/QSPI_SCLK (failed, 2 disconnected parts)
+    bare-ball escape: U21.6 dogbone (21 seg(s), 1 via(s)) (#666)
+    bare-ball escape: U20.71 dogbone (19 seg(s), 1 via(s)) (#666)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 64527 iterations
+No route found after 74527 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 64527 iterations
+No route found after 74527 iterations (both directions)
+    gap 1/2 (32.050, 45.400) -> (41.800, 55.100), 13.75 mm: no route in its own window; 2 search(es), 149054 iterations, 0.1s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 66919 iterations
+No route found after 76919 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 66919 iterations
+No route found after 76919 iterations (both directions)
+    gap 1/2 (32.050, 45.400) -> (41.800, 55.100), 13.75 mm: no route; 2 search(es), 153838 iterations, 0.4s
+    bare-ball escape via withdrawn: it joins nothing across layers (1 via(s)) (#666)
+    bare-ball escape via withdrawn: it joins nothing across layers (1 via(s)) (#666)
+    rescue failed (0.6s)
+  Rescuing /RP2350B and support/QSPI_SD3 (failed, 2 disconnected parts)
+    bare-ball escape: U21.7 dogbone (21 seg(s), 1 via(s)) (#666)
+    bare-ball escape: U20.70 dogbone (16 seg(s), 1 via(s)) (#666)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 60319 iterations
+No route found after 70319 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 60319 iterations
+No route found after 70319 iterations (both directions)
+    gap 1/2 (31.950, 45.400) -> (42.200, 55.100), 14.11 mm: no route in its own window; 2 search(es), 140638 iterations, 0.1s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 61871 iterations
+No route found after 71871 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 61871 iterations
+No route found after 71871 iterations (both directions)
+    gap 1/2 (31.950, 45.400) -> (42.200, 55.100), 14.11 mm: no route; 2 search(es), 143742 iterations, 0.4s
+    bare-ball escape via withdrawn: it joins nothing across layers (1 via(s)) (#666)
+    bare-ball escape via withdrawn: it joins nothing across layers (1 via(s)) (#666)
+    rescue failed (0.6s)
+Rescue pass: 0 recovered, 0 improved, 2 unchanged (1.2s)
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  0/2 routed (2 FAILED)
+  Total vias:    0
+  Search time:   0.34s (net search only, not the whole run)
+  Iterations:    453,374
+  History congestion (#590): 2 contest + 0 rip + 2 blocked-frontier event(s) over 1914 cell(s), peak 0.25mm-equiv (inc 0.1mm, cap 0.5, escalate 0.0, rip weight 1.0, frontier weight 0.25), 0.00s of field upkeep
+
+Failed single-ended nets:
+  /RP2350B and support/QSPI_SCLK
+  /RP2350B and support/QSPI_SD3
+
+============================================================
+FAILED NET HISTORIES
+============================================================
+
+/RP2350B and support/QSPI_SCLK:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Blocked by pre-existing copper: /Z_A6, /Z_A9, /Z_A10 (+2 more)
+         Hint: the blocking copper belongs to 5 pre-existing net(s) committed by an earlier run/step; 5 of them this run may not rip. Retry with --rip-existing-nets '/Z_A6' '/Z_A9' '/Z_A10' '/RP2350B and support/RP_VREG_AVDD' '/IRQ_REQ' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper.
+  [0] rescue_failed
+
+/RP2350B and support/QSPI_SD3:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Blocked by pre-existing copper: /Z_A6, /Z_A9, /Z_A10 (+2 more)
+         Hint: the blocking copper belongs to 5 pre-existing net(s) committed by an earlier run/step; 5 of them this run may not rip. Retry with --rip-existing-nets '/Z_A6' '/Z_A9' '/Z_A10' '/RP2350B and support/RP_VREG_AVDD' '/IRQ_REQ' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper.
+  [0] rescue_failed
+JSON_SUMMARY: {"routed_single": [], "failed_single": ["/RP2350B and support/QSPI_SCLK", "/RP2350B and support/QSPI_SD3"], "open_single": [], "failed_multipoint": [], "multipoint_nets": 0, "multipoint_pads_connected": 0, "multipoint_pads_total": 0, "multipoint_edges_routed": 0, "multipoint_edges_failed": 0, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 0, "failed": 2, "total_time": 0.34, "total_iterations": 453374, "total_vias": 0, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 2, "refill_status": "ok", "why": "the KiCad refill succeeded", "machine_dependent": false}, "rescue": {"attempted": 2, "recovered": [], "improved": [], "unchanged": ["/RP2350B and support/QSPI_SCLK", "/RP2350B and support/QSPI_SD3"], "pads_reconnected": 0, "widths": {}, "time": 1.17}, "oracle_check": "skipped", "blockers": [{"net": "/RP2350B and support/QSPI_SCLK", "stage": "single_ended", "blocked_by": [{"net": "/RP_RUN_C", "blocked_count": 228, "unique_cells": 228, "track_cells": 228, "via_cells": 0, "near_target_cells": 40, "near_source_cells": 0}, {"net": "/Z_A11", "blocked_count": 152, "unique_cells": 152, "track_cells": 135, "via_cells": 17, "near_target_cells": 137, "near_source_cells": 0}, {"net": "/RP_BOOT_N", "blocked_count": 66, "unique_cells": 66, "track_cells": 66, "via_cells": 0, "near_target_cells": 39, "near_source_cells": 0}, {"net": "/Z_A4", "blocked_count": 59, "unique_cells": 59, "track_cells": 49, "via_cells": 11, "near_target_cells": 15, "near_source_cells": 0}, {"net": "/RP2350B and support/QSPI_SD0", "blocked_count": 15, "unique_cells": 15, "track_cells": 15, "via_cells": 0, "near_target_cells": 15, "near_source_cells": 0}]}, {"net": "/RP2350B and support/QSPI_SCLK", "stage": "preexisting", "blocked_by": [{"net": "/Z_A6", "preexisting": true}, {"net": "/Z_A9", "preexisting": true}, {"net": "/Z_A10", "preexisting": true}, {"net": "/RP2350B and support/RP_VREG_AVDD", "preexisting": true}, {"net": "/IRQ_REQ", "preexisting": true}]}, {"net": "/RP2350B and support/QSPI_SD3", "stage": "single_ended", "blocked_by": [{"net": "/RP_RUN_C", "blocked_count": 228, "unique_cells": 228, "track_cells": 228, "via_cells": 0, "near_target_cells": 38, "near_source_cells": 0}, {"net": "/Z_A11", "blocked_count": 152, "unique_cells": 152, "track_cells": 135, "via_cells": 17, "near_target_cells": 131, "near_source_cells": 0}, {"net": "/RP_BOOT_N", "blocked_count": 66, "unique_cells": 66, "track_cells": 66, "via_cells": 0, "near_target_cells": 31, "near_source_cells": 0}, {"net": "/Z_A4", "blocked_count": 59, "unique_cells": 59, "track_cells": 49, "via_cells": 11, "near_target_cells": 7, "near_source_cells": 0}, {"net": "/RP2350B and support/QSPI_SD0", "blocked_count": 3, "unique_cells": 3, "track_cells": 3, "via_cells": 0, "near_target_cells": 3, "near_source_cells": 0}]}, {"net": "/RP2350B and support/QSPI_SD3", "stage": "preexisting", "blocked_by": [{"net": "/Z_A6", "preexisting": true}, {"net": "/Z_A9", "preexisting": true}, {"net": "/Z_A10", "preexisting": true}, {"net": "/RP2350B and support/RP_VREG_AVDD", "preexisting": true}, {"net": "/IRQ_REQ", "preexisting": true}]}], "pad_pairs_connected": 0, "pad_pairs_total": 2, "pad_pairs_open": [{"net": "/RP2350B and support/QSPI_SCLK", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/RP2350B and support/QSPI_SD3", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}], "scope": "reconciliation-subset", "board_scoped_keys": ["min_clearance_used"], "env_knobs": {}}
+Note: the JSON_SUMMARY above covers only the reconciliation subset (it carries scope="reconciliation-subset"). The run's tally is the final re-grade of the shipped board (JSON_REGRADE, folded into JSON_SUMMARY_MIN and --json-out). Never scrape the LAST JSON_SUMMARY of a route log.
+  Reconciliation boards (open nets, joins missing, vias, track mm): before 50, 422, 824, 7150.8; lap 1 50, 422, 824, 7150.8; lap 2 50, 422, 824, 7150.8
+  Reconciliation hands on the board of lap 2 (the last)
+  Strict collapse (#1063, end of run): removed 8 redundant segment(s) on 3 net(s)
+
+  FAB NOTE (route): 84 via(s) in a pad or paste opening [Q2.1 F.Paste (pad), R101.1 F.Paste (pad), R117.2 F.Paste (pad), R12.2 F.Paste (pad), R13.2 F.Paste (pad), R131.1 F.Paste (pad), R131.2 F.Paste (pad), R132.1 F.Paste (pad), +76 more] -- 0 stamped (capping yes) (filling yes), 0 already filled+capped, 84 shipped WITHOUT Type VII. via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel.
+VIA_IN_PAD_JSON: {"count": 84, "sites": ["Q2.1 F.Paste (pad)", "R101.1 F.Paste (pad)", "R117.2 F.Paste (pad)", "R12.2 F.Paste (pad)", "R13.2 F.Paste (pad)", "R131.1 F.Paste (pad)", "R131.2 F.Paste (pad)", "R132.1 F.Paste (pad)", "R3.1 F.Paste (pad)", "R37.6 F.Paste (pad)", "R50.2 F.Paste (pad)", "R53.2 F.Paste (pad)", "R60.2 F.Paste (pad)", "R63.1 F.Paste (pad)", "R64.1 F.Paste (pad)", "R64.4 F.Paste (pad)", "U20.1 F.Paste (pad)", "U30.27 F.Paste (pad)", "U42.12 F.Paste (pad)", "U42.13 F.Paste (pad)", "U43.2 F.Paste (pad)", "U43.3 F.Paste (pad)", "U44.1 F.Paste (pad)", "U44.12 F.Paste (pad)", "U44.13 F.Paste (pad)", "U44.14 F.Paste (pad)", "U44.15 F.Paste (pad)", "U44.2 F.Paste (pad)", "U44.4 F.Paste (pad)", "U44.5 F.Paste (pad)", "U44.6 F.Paste (pad)", "U44.8 F.Paste (pad)", "U44.9 F.Paste (pad)", "U45.12 F.Paste (pad)", "U45.13 F.Paste (pad)", "U45.14 F.Paste (pad)", "U45.15 F.Paste (pad)", "U45.16 F.Paste (pad)", "U45.17 F.Paste (pad)", "U45.18 F.Paste (pad)", "U45.19 F.Paste (pad)", "U45.2 F.Paste (pad)", "U45.3 F.Paste (pad)", "U45.4 F.Paste (pad)", "U45.5 F.Paste (pad)", "U45.6 F.Paste (pad)", "U45.9 F.Paste (pad)", "U46.12 F.Paste (pad)", "U46.13 F.Paste (pad)", "U46.14 F.Paste (pad)", "U46.16 F.Paste (pad)", "U46.4 F.Paste (pad)", "U46.5 F.Paste (pad)", "U46.8 F.Paste (pad)", "U47.1 F.Paste (pad)", "U47.13 F.Paste (pad)", "U47.14 F.Paste (pad)", "U47.15 F.Paste (pad)", "U47.17 F.Paste (pad)", "U47.18 F.Paste (pad)", "U47.2 F.Paste (pad)", "U47.3 F.Paste (pad)", "U47.4 F.Paste (pad)", "U47.5 F.Paste (pad)", "U47.6 F.Paste (pad)", "U47.7 F.Paste (pad)", "U47.8 F.Paste (pad)", "U61.2 F.Paste (pad)", "U61.8 F.Paste (pad)", "U64.11 F.Paste (pad)", "U64.3 F.Paste (pad)", "U64.8 F.Paste (pad)", "U66.1 F.Paste (pad)", "U66.13 F.Paste (pad)", "U66.9 F.Paste (pad)", "U71.1 F.Paste (pad)", "U71.13 F.Paste (pad)", "U71.9 F.Paste (pad)", "U72.3 F.Paste (pad)", "U73.1 F.Paste (pad)", "U77.1 F.Paste (pad)", "U78.1 F.Paste (pad)", "U93.3 F.Paste (pad)", "U97.1 F.Paste (pad)"], "stamped": 0, "restored": 0, "protected": 0, "unstampable": 0, "site_created": 0, "unprotected": [{"site": "U45.2 F.Paste (pad)", "x": 77.1, "y": 70.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.18 F.Paste (pad)", "x": 77.3, "y": 82.6, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.17 F.Paste (pad)", "x": 77.1, "y": 82.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.3 F.Paste (pad)", "x": 76.6, "y": 71.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.4 F.Paste (pad)", "x": 77.5, "y": 72.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.15 F.Paste (pad)", "x": 77.1, "y": 80.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.5 F.Paste (pad)", "x": 76.8, "y": 72.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.14 F.Paste (pad)", "x": 77.7, "y": 80.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.6 F.Paste (pad)", "x": 77.7, "y": 73.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.13 F.Paste (pad)", "x": 77.1375, "y": 79.375, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.9 F.Paste (pad)", "x": 77.1, "y": 75.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.12 F.Paste (pad)", "x": 82.9, "y": 75.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.8 F.Paste (pad)", "x": 82.9, "y": 79.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.13 F.Paste (pad)", "x": 82.8, "y": 74.6, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.7 F.Paste (pad)", "x": 82.3, "y": 80.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.6 F.Paste (pad)", "x": 83.5, "y": 80.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.14 F.Paste (pad)", "x": 83.0, "y": 74.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.5 F.Paste (pad)", "x": 82.3, "y": 81.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.15 F.Paste (pad)", "x": 82.9, "y": 73.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.16 F.Paste (pad)", "x": 82.7, "y": 72.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.4 F.Paste (pad)", "x": 82.3, "y": 82.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.17 F.Paste (pad)", "x": 82.6, "y": 72.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.3 F.Paste (pad)", "x": 82.3, "y": 82.6, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.18 F.Paste (pad)", "x": 82.4, "y": 71.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.2 F.Paste (pad)", "x": 82.3, "y": 83.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R117.2 F.Paste (pad)", "x": 47.9, "y": 40.9, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.19 F.Paste (pad)", "x": 82.3, "y": 70.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R131.1 F.Paste (pad)", "x": 4.3, "y": 16.8, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R132.1 F.Paste (pad)", "x": 9.8, "y": 16.8, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R37.6 F.Paste (pad)", "x": 15.4, "y": 60.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U30.27 F.Paste (pad)", "x": 12.2, "y": 20.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R12.2 F.Paste (pad)", "x": 12.2, "y": 19.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.1 F.Paste (pad)", "x": 83.1, "y": 84.1, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R53.2 F.Paste (pad)", "x": 82.6, "y": 85.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R131.2 F.Paste (pad)", "x": 2.7, "y": 16.2, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U97.1 F.Paste (pad)", "x": 60.4, "y": 69.1, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U20.1 F.Paste (pad)", "x": 37.1, "y": 56.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R101.1 F.Paste (pad)", "x": 2.7, "y": 98.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U61.2 F.Paste (pad)", "x": 49.4, "y": 47.1, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U78.1 F.Paste (pad)", "x": 57.3, "y": 102.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U77.1 F.Paste (pad)", "x": 64.4, "y": 102.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U72.3 F.Paste (pad)", "x": 64.6, "y": 96.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U71.9 F.Paste (pad)", "x": 42.3, "y": 84.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U71.1 F.Paste (pad)", "x": 37.8, "y": 81.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U42.12 F.Paste (pad)", "x": 76.5, "y": 44.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U66.1 F.Paste (pad)", "x": 63.9, "y": 49.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U42.13 F.Paste (pad)", "x": 76.7, "y": 45.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U66.9 F.Paste (pad)", "x": 58.3, "y": 45.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U66.13 F.Paste (pad)", "x": 57.6, "y": 48.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U64.3 F.Paste (pad)", "x": 55.7, "y": 57.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U64.8 F.Paste (pad)", "x": 60.9, "y": 60.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U64.11 F.Paste (pad)", "x": 60.8625, "y": 58.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U71.13 F.Paste (pad)", "x": 42.9, "y": 81.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U73.1 F.Paste (pad)", "x": 57.7, "y": 95.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U93.3 F.Paste (pad)", "x": 53.8, "y": 39.25, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R63.1 F.Paste (pad)", "x": 66.6, "y": 76.2, "why": "at the spot of an input via, kept as the input had it"}, {"site": "Q2.1 F.Paste (pad)", "x": 52.0625, "y": 73.55, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.1 F.Paste (pad)", "x": 77.1, "y": 92.1, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R50.2 F.Paste (pad)", "x": 77.3, "y": 91.1, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R13.2 F.Paste (pad)", "x": 27.9, "y": 48.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R64.1 F.Paste (pad)", "x": 47.6, "y": 81.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U43.3 F.Paste (pad)", "x": 82.3, "y": 59.6, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U43.2 F.Paste (pad)", "x": 82.9, "y": 60.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U46.4 F.Paste (pad)", "x": 82.9, "y": 104.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U46.5 F.Paste (pad)", "x": 82.3, "y": 103.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.15 F.Paste (pad)", "x": 82.9, "y": 95.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.14 F.Paste (pad)", "x": 82.9, "y": 96.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U46.8 F.Paste (pad)", "x": 83.5, "y": 101.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.12 F.Paste (pad)", "x": 82.9, "y": 97.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.13 F.Paste (pad)", "x": 82.8, "y": 96.6, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R60.2 F.Paste (pad)", "x": 35.3, "y": 29.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R3.1 F.Paste (pad)", "x": 67.2, "y": 74.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.2 F.Paste (pad)", "x": 77.7, "y": 92.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U46.16 F.Paste (pad)", "x": 77.1, "y": 103.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.4 F.Paste (pad)", "x": 76.7, "y": 94.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.5 F.Paste (pad)", "x": 77.1, "y": 94.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U46.14 F.Paste (pad)", "x": 77.1, "y": 102.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.6 F.Paste (pad)", "x": 76.6, "y": 95.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U46.13 F.Paste (pad)", "x": 77.7, "y": 101.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U46.12 F.Paste (pad)", "x": 77.7, "y": 100.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.8 F.Paste (pad)", "x": 77.6, "y": 96.6, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.9 F.Paste (pad)", "x": 76.5, "y": 97.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R64.4 F.Paste (pad)", "x": 47.85, "y": 78.8, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U61.8 F.Paste (pad)", "x": 56.2, "y": 50.4, "why": "at the spot of an input via, kept as the input had it"}], "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"}
+JSON_REGRADE: {"board": "file", "graded_nets": 7, "seconds": 1.35, "routed_single": ["/RP_BOOT_N", "/RP2350B and support/QSPI_SD2", "/RP2350B and support/QSPI_SD1", "/RP2350B and support/QSPI_SD0"], "failed_single": ["/RP2350B and support/QSPI_SCLK", "/RP2350B and support/QSPI_SD3"], "open_single": [], "failed_multipoint": [{"net_name": "/RP2350B and support/RP_DVDD", "failed_pads": [{"x": 44.3, "y": 51.35, "component_ref": "L20", "pad_number": "2"}, {"x": 44.485, "y": 53.0, "component_ref": "C25", "pad_number": "1"}, {"x": 43.8, "y": 67.225, "component_ref": "C39", "pad_number": "1"}, {"x": 44.2, "y": 55.1, "component_ref": "U20", "pad_number": "65"}]}], "multipoint_pads_total": 13, "multipoint_pads_connected": 9, "successful": 4, "failed": 3, "unowned_broken": [], "recovered": [], "pad_pairs": {"/RP2350B and support/QSPI_SCLK": {"total": 1, "connected": 0, "copper": false}, "/RP2350B and support/QSPI_SD3": {"total": 1, "connected": 0, "copper": false}, "/RP2350B and support/RP_DVDD": {"total": 8, "connected": 6, "copper": true}}, "broken_by_run": [], "pour_fill": {"graded_on": "kicad_refill", "islands": {"/GND on In1.Cu": 1, "/GND on In2.Cu": 1}, "poured_nothing": []}}
+
+============================================================
+Run complete -- whole run, re-graded on the written board (7 net(s), 1.4s)
+============================================================
+  Single-ended:  4/7 routed (2 FAILED)
+  Multi-point:   9/13 pads connected (4 FAILED)
+  Ships broken: 3 net(s) -- the `failed` count, over every net the run owns
+  Net-filtered keep-outs: no bound-net copper inside a region on the shipped board
+  Keep-out rule areas: no forbidden copper inside an area on the shipped board
+JSON_SHIPPED_AUDIT: {"net_keepouts": [], "rule_area_keepouts": []}
+JSON_IMPROVEMENT_GATE: {"lost": [], "gained": ["/RP2350B and support/QSPI_SD0", "/RP2350B and support/QSPI_SD1", "/RP2350B and support/QSPI_SD2", "/RP_BOOT_N"], "lost_zone": [], "gained_zone": [], "worsened": [], "fragmented": [], "disconnected_pads_before": 438, "disconnected_pads_after": 428, "joins_needed_before": 434, "joins_needed_after": 422, "joins_compared": 223, "nets_compared": 223, "verdict": "accept"}
+JSON_SUMMARY_MIN: {"escalations": 0, "failed": 3, "failed_single": ["/RP2350B and support/QSPI_SCLK", "/RP2350B and support/QSPI_SD3"], "finalize_excluded_nets": ["/GND"], "main_loop_time_s": 1.04, "min_clearance_used": 0.125, "multipoint_deficit": 4, "open_single": [], "pad_pairs_open": {"count": 3, "nets": ["/RP2350B and support/QSPI_SCLK", "/RP2350B and support/QSPI_SD3", "/RP2350B and support/RP_DVDD"]}, "regraded_nets": 7, "routed": 4, "scope": "merged", "terminal_restores_broken": [], "vias": 6}
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+  Same-net pad via clearance 0.1mm recorded in escape-routed.kicad_pro (later steps keep vias off same-net pads)
+  Route-step trade recorded for the next step's gate: lost 0, gained 4 (accept)
+Wall time: 28.5s (whole run)
+EXIT=0

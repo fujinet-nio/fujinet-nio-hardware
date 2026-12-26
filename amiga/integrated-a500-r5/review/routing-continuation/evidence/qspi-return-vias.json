@@ -1,0 +1,50 @@
+[
+  {
+    "net": "/RP_BOOT_N",
+    "x": 30.0,
+    "y": 51.6,
+    "nearest_ground_via_mm": 2.983
+  },
+  {
+    "net": "/RP_BOOT_N",
+    "x": 28.6,
+    "y": 51.6,
+    "nearest_ground_via_mm": 2.354
+  },
+  {
+    "net": "/RP2350B and support/QSPI_SD1",
+    "x": 40.1,
+    "y": 54.1,
+    "nearest_ground_via_mm": 2.202
+  },
+  {
+    "net": "/RP2350B and support/QSPI_SD1",
+    "x": 39.1,
+    "y": 53.1,
+    "nearest_ground_via_mm": 1.5
+  },
+  {
+    "net": "/RP2350B and support/QSPI_SCLK",
+    "x": 40.9,
+    "y": 53.7,
+    "nearest_ground_via_mm": 2.941
+  },
+  {
+    "net": "/RP2350B and support/QSPI_SCLK",
+    "x": 40.9,
+    "y": 52.7,
+    "nearest_ground_via_mm": 2.012
+  },
+  {
+    "net": "/RP2350B and support/QSPI_SD3",
+    "x": 37.8,
+    "y": 48.9,
+    "nearest_ground_via_mm": 0.99
+  },
+  {
+    "net": "/RP2350B and support/QSPI_SD3",
+    "x": 36.4,
+    "y": 48.9,
+    "nearest_ground_via_mm": 0.99
+  }
+]
