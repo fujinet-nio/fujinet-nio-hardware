@@ -1,0 +1,22 @@
+> load input.kicad_pcb
+ok loaded: 1 tracks, 4 footprints, rules yes
+> policy walk
+ok
+> mode dp
+ok
+> size 0 0
+ok
+> start 10 20 F.Cu TEST_DP
+ok start on TEST_DP, width 0.2500 gap 0.2000 via 0.600/0.300
+> follow 25 52
+ok follow reached 25.000 52.000
+> finish 80 55
+ok fixed, continuing (+15 items)
+> abort
+ok
+> length TEST_DP
+ok length TEST_DP 95.5121 mm
+> length TEST_DN
+ok length TEST_DN 92.9307 mm
+> save routed.kicad_pcb
+ok saved routed.kicad_pcb (+24 -9 items)

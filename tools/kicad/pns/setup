@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+here=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+repo=$(git -C "$here" rev-parse --show-toplevel)
+python3 "$here/prepare_source.py"
+if ! docker image inspect fujinet-pns-build:10.0.8 >/dev/null 2>&1; then
+  docker build -t fujinet-pns-build:10.0.8 "$here"
+fi
+docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp \
+  -v "$repo/.local-tools/pns:/work" -w /work fujinet-pns-build:10.0.8 \
+  cmake -S kicad -B build -G Ninja -DCMAKE_BUILD_TYPE=Release \
+  -DKICAD_BUILD_QA_TESTS=ON -DKICAD_BUILD_PNS_DEBUG_TOOL=ON -DKICAD_SCRIPTING_WXPYTHON=OFF
+docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp \
+  -v "$repo/.local-tools/pns:/work" -w /work fujinet-pns-build:10.0.8 \
+  ninja -C build -j8 pns_drive

@@ -1,0 +1,47 @@
+{
+  "before_sha256": "b1ee3f49d3e037e86bd6d83f507c663aaa66113d4f2de166392f4571d2fd5dd7",
+  "after_sha256": "cbabcb666cee38fa7b3f7d76e19d8b86d1faa74b9b489bc7fdda1545aeaaf737",
+  "changed_nonrouting_sections": [],
+  "unselected_copper_unchanged": true,
+  "project_changed_keys": [],
+  "footprints": 4,
+  "groups": 1,
+  "true_unconnected_before": 2,
+  "true_unconnected_after": 0,
+  "pair": {
+    "lengths_mm": {
+      "TEST_DP": 95.512088736955,
+      "TEST_DN": 92.93066732034191
+    },
+    "skew_mm": 2.5814214166130824,
+    "widths_mm": [
+      0.25
+    ],
+    "layers": [
+      "F.Cu"
+    ],
+    "vias": 0,
+    "parallel_overlaps": [
+      {
+        "overlap_mm": 13.380101,
+        "edge_gap_mm": 0.1999999999999993
+      },
+      {
+        "overlap_mm": 0.48670100000000005,
+        "edge_gap_mm": 0.9250000000000007
+      },
+      {
+        "overlap_mm": 26.36546345760696,
+        "edge_gap_mm": 0.19999992711999504
+      },
+      {
+        "overlap_mm": 1.0125010000000003,
+        "edge_gap_mm": 1.75
+      },
+      {
+        "overlap_mm": 49.11930099999999,
+        "edge_gap_mm": 0.20000000000000284
+      }
+    ]
+  }
+}

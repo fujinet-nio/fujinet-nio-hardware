@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+here=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+repo=$(git -C "$here" rev-parse --show-toplevel)
+script=$(realpath -e -- "$1")
+trial=$(dirname -- "$script")
+exec docker run --init --rm --network none --user "$(id -u):$(id -g)" \
+  -e HOME=/tmp -e KICAD_CONFIG_HOME=/tmp/kicad-config \
+  -v "$repo/.local-tools/pns/kicad/api/schemas:/usr/local/share/kicad/schemas:ro" \
+  -v "$repo/.local-tools/pns:/work:ro" -v "$trial:$trial" -w "$trial" \
+  fujinet-pns-build:10.0.8 xvfb-run -a /work/build/qa/tools/pns/pns_drive \
+  "$(basename -- "$script")"

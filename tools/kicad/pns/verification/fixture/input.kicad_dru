@@ -1,0 +1,9 @@
+(version 1)
+(rule "Fixture pair geometry"
+ (condition "A.NetName == 'TEST_DP' || A.NetName == 'TEST_DN'")
+ (constraint track_width (min 0.245mm) (opt 0.25mm) (max 0.255mm))
+ (constraint diff_pair_gap (min 0.195mm) (opt 0.20mm) (max 0.205mm))
+ (constraint diff_pair_uncoupled (max 8mm)))
+(rule "Fixture bounded terminal fanout"
+ (condition "A.enclosedByArea('Fixture_source_fanout') || A.enclosedByArea('Fixture_target_fanout')")
+ (constraint diff_pair_gap (min 0.15mm) (opt 0.20mm) (max 3mm)))
