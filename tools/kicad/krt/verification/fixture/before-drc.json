@@ -1,0 +1,83 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-26T18:50:00",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "input.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [TEST_DP] of J1",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 20.0
+                    },
+                    "uuid": "2b4c6761-85dc-47cb-81ad-4709a3db2740"
+                },
+                {
+                    "description": "PTH pad 1 [TEST_DP] of J2",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 55.0
+                    },
+                    "uuid": "2f41664e-ddb7-4ed7-997b-5556032e7805"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 2 [TEST_DM] of J1",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 22.54
+                    },
+                    "uuid": "beaf993a-4fa5-4185-911a-f4cba382c8c7"
+                },
+                {
+                    "description": "PTH pad 2 [TEST_DM] of J2",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 57.0
+                    },
+                    "uuid": "dcc41963-7009-4cfe-84fd-4c770e2294c8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": []
+}

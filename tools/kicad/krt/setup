@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+set -euo pipefail
+here=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+repo=$(git -C "$here" rev-parse --show-toplevel)
+install="$repo/.local-tools/krt"
+revision=11c051e590bd8857f9e7ccc4dd5e676f6e7d1a33
+mkdir -p "$install"
+if [[ ! -d "$install/source/.git" ]]; then
+  git clone https://github.com/drandyhaas/KiCadRoutingTools.git "$install/source"
+  git -C "$install/source" checkout --detach "$revision"
+fi
+[[ $(git -C "$install/source" rev-parse HEAD) == "$revision" ]] || {
+  echo 'Existing KRT checkout is at another revision; refusing to replace it.' >&2
+  exit 1
+}
+[[ -z $(git -C "$install/source" status --porcelain --untracked-files=no) ]] || {
+  echo 'KRT source has tracked modifications; refusing to build.' >&2
+  exit 1
+}
+if [[ ! -x "$install/venv/bin/python" ]]; then
+  uv venv --python 3.13.15 "$install/venv"
+fi
+uv pip sync --python "$install/venv/bin/python" "$here/requirements.lock"
+# Build this exact source/lockfile; do not download a same-version release ABI.
+(
+  cd "$install/source/rust_router"
+  cargo build --release --locked
+  cp target/release/libgrid_router.so grid_router.so
+)
+"$install/venv/bin/python" "$install/source/py_router/route_diff.py" --help >/dev/null
+printf '%s\n' "KRT $revision installed in $install; no GUI/MCP registration changed."

@@ -1,0 +1,61 @@
+{
+  "before_sha256": "9b23c05cc09aa255965e2b0735272bf1a896b5ef7c64a16fc3ef47dbd431b7db",
+  "after_sha256": "a94a2792b14721a801bc07976b564b35add1dc39a32e2ed290cc8a89a48aeebd",
+  "changed_nonrouting_sections": [],
+  "unselected_copper_unchanged": true,
+  "project_changed_keys": [
+    "kicad_routing_tools"
+  ],
+  "footprints": 4,
+  "groups": 1,
+  "true_unconnected_before": 2,
+  "true_unconnected_after": 0,
+  "pair": {
+    "lengths_mm": {
+      "TEST_DP": 88.37303204747299,
+      "TEST_DM": 88.73606990073286
+    },
+    "skew_mm": 0.36303785325986837,
+    "widths_mm": [
+      0.25
+    ],
+    "layers": [
+      "F.Cu"
+    ],
+    "vias": 0,
+    "parallel_overlaps": [
+      {
+        "overlap_mm": 38.40680199999999,
+        "edge_gap_mm": 0.20000000000000284
+      },
+      {
+        "overlap_mm": 7.591778417104124,
+        "edge_gap_mm": 0.1999999271199976
+      },
+      {
+        "overlap_mm": 0.11360400000000226,
+        "edge_gap_mm": 0.20000000000000284
+      },
+      {
+        "overlap_mm": 34.461836102192926,
+        "edge_gap_mm": 0.19999992711999254
+      },
+      {
+        "overlap_mm": 1.5136039999999973,
+        "edge_gap_mm": 0.20000000000000107
+      },
+      {
+        "overlap_mm": 1.510660098899817,
+        "edge_gap_mm": 0.19999992711999653
+      },
+      {
+        "overlap_mm": 1.2136040000000001,
+        "edge_gap_mm": 0.1999999999999993
+      },
+      {
+        "overlap_mm": 0.7399999999999984,
+        "edge_gap_mm": 0.75
+      }
+    ]
+  }
+}

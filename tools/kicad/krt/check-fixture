@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+set -euo pipefail
+here=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+repo=$(git -C "$here" rev-parse --show-toplevel)
+trial=$(mktemp -d /tmp/fujinet-krt-check.XXXXXX)
+cp "$here/verification/fixture/input.kicad_pcb" "$trial/input.kicad_pcb"
+cp "$here/verification/fixture/input.kicad_pro" "$trial/input.kicad_pro"
+timeout 150 "$repo/.local-tools/krt/venv/bin/python" \
+  "$repo/.local-tools/krt/source/py_router/route_diff.py" \
+  "$trial/input.kicad_pcb" "$trial/routed.kicad_pcb" \
+  --nets TEST_DP TEST_DM --layers F.Cu --track-width 0.25 \
+  --diff-pair-gap 0.20 --clearance 0.15 --via-size 0.6 --via-drill 0.3 \
+  --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard \
+  --max-ripup 0 --keep-input-copper --no-gnd-vias >"$trial/route.log" 2>&1
+/usr/bin/python3 "$here/verify.py" "$trial/input.kicad_pcb" \
+  "$trial/routed.kicad_pcb" TEST_DP TEST_DM >"$trial/verification.json"
+kicad-cli pcb drc --format json --exit-code-violations \
+  -o "$trial/drc.json" "$trial/routed.kicad_pcb" >"$trial/drc.log" 2>&1
+/usr/bin/python3 - "$trial" <<'PY'
+import json,sys
+from pathlib import Path
+p=Path(sys.argv[1]);d=json.loads((p/'verification.json').read_text());m=d['pair']
+assert d['true_unconnected_after']==0
+assert m['widths_mm']==[0.25] and m['layers']==['F.Cu'] and m['vias']==0
+assert m['skew_mm']<1.0  # Fixture regression bound, not a USB specification.
+assert sum(x['overlap_mm'] for x in m['parallel_overlaps']
+           if abs(x['edge_gap_mm']-0.2)<0.00001)>80
+assert not json.loads((p/'drc.json').read_text())['violations']
+print('Fixture checks passed; evidence:',p)
+PY

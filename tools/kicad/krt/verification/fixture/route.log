@@ -1,0 +1,61 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route_diff.py repos/fujinet-nio-hardware/tools/kicad/krt/verification/fixture/input.kicad_pcb repos/fujinet-nio-hardware/tools/kicad/krt/verification/fixture/routed.kicad_pcb --nets TEST_DP TEST_DM --layers F.Cu --track-width 0.25 --diff-pair-gap 0.20 --clearance 0.15 --via-size 0.6 --via-drill 0.3 --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard --max-ripup 0 --keep-input-copper --no-gnd-vias
+ENV KNOBS: none
+--clearance 0.15: the Default net class routes at it this run; other classes are honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Loading repos/fujinet-nio-hardware/tools/kicad/krt/verification/fixture/input.kicad_pcb to expand net patterns...
+Routing 2 nets as differential pairs: ['TEST_DP', 'TEST_DM']
+Loading repos/fujinet-nio-hardware/tools/kicad/krt/verification/fixture/input.kicad_pcb...
+Using 1 routing layers: ['F.Cu']
+  Full-stack: appended 1 unrequested copper layer(s) as FORBIDDEN obstacles: B.Cu
+  Layer costs: F.Cu=1.0x, B.Cu=-1x
+No BGA components detected - no exclusion zones needed
+Found 1 differential pair(s)
+  Polarity swaps disabled (no --polarity-swap-nets; pass '*' to allow all pairs)
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+
+Analyzing layer swaps for 1 diff pair(s)...
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 1 diff pairs + 0 single nets = 1 units with 0 crossing conflicts
+MPS Round 1: 1 units: TEST_D
+
+Routing 1 differential pair(s)...
+============================================================
+Building base obstacle map...
+Base obstacle map built in 0.00s
+Building diff pair obstacle map (extra clearance: 0.225mm)...
+Diff pair obstacle map built in 0.00s
+Blocking connector regions for 1 diff pair(s)...
+Found 3 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.00s (3 nets)
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+
+[1/1] Routing diff pair TEST_D
+  P: TEST_DP (id=2)
+  N: TEST_DM (id=3)
+Route found in 6393 iterations, path: 737 poses -> 737 points -> 10 simplified
+  SUCCESS: 26 segments, 0 vias, 6393 iterations (0.02s)
+    Centerline length: 88.768mm, stub length: 0.000mm, total: 88.768mm
+
+Sync pcb_data: 26 -> 1 (kept stubs) -> 26 (after adding 25)
+Diff-pair Strict collapse: removed 1 redundant segment(s) (superseded parallel/buried/in-pad copper)
+
+============================================================
+Routing complete
+============================================================
+  Diff pairs:    1/1 routed
+  Total vias:    0
+  Search time:   0.02s (net search only, not the whole run)
+  Iterations:    6,393
+Keep-out rule areas: no forbidden copper inside an area on the routed board
+JSON_SUMMARY: {"routed_diff_pairs": ["TEST_D"], "unprotected_pairs": [], "failed_diff_pairs": [], "partial_diff_pairs": [], "member_incomplete_pairs": [], "nets_cut_apart": {}, "uncoupled_diff_pairs": [], "single_ended_diff_pairs": [], "ripup_success_pairs": [], "rerouted_pairs": [], "polarity_swapped_pairs": [], "polarity_swap_denied_pairs": [], "single_ended_followup_nets": [], "single_ended_followup_reasons": {}, "skipped_bad_fanout": [], "target_swaps": [], "layer_swaps": 0, "intra_pair_matching": [], "successful": 1, "failed": 0, "total_time": 0.02, "total_iterations": 6393, "total_vias": 0, "min_clearance_used": 0.15, "pair_reports": [{"pair": "TEST_D", "p_net": "TEST_DP", "n_net": "TEST_DM", "outcome": "coupled", "failure_reason": null, "failure_stage": null, "incomplete_members": [], "member_audit_mismatch": false, "no_coupled_trunk": false, "copper": {"coupled_mm": 84.8119, "length_p_mm": 88.373, "length_n_mm": 88.7361, "uncoupled_mm": 3.9242, "coupled_by_layer": {"F.Cu": 84.8119}, "layers_p": ["F.Cu"], "layers_n": ["F.Cu"], "arc_chords": 0, "match_p_mm": 88.373, "match_n_mm": 88.7361, "skew_mm": 0.363, "gap_mm": 0.2, "gap_window_mm": [null, 0.3], "coupled_floor_mm": 0.45, "coupled_share": 0.9558, "coupled_share_floor": 0.1, "coupled": true}}], "casualty_reconcile": {"attempted": 0, "restored": [], "rerouted": [], "partial": [], "unrecovered": []}, "single_ended_fallback": {"attempted": [], "routed": [], "partial": [], "failed": []}, "gnd_vias_not_placed": [], "plane_fragility": {"source": "none", "islands": 0, "refill_status": null, "why": "the board has no zones", "machine_dependent": false}, "rule_area_keepouts": [], "env_knobs": {}}
+
+Writing output to repos/fujinet-nio-hardware/tools/kicad/krt/verification/fixture/routed.kicad_pcb...
+Successfully wrote repos/fujinet-nio-hardware/tools/kicad/krt/verification/fixture/routed.kicad_pcb
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+  Protected nets (not ripped by later steps): 2 recorded in routed.kicad_pro (+2 this step)
+Wall time: 0.7s (whole run)
+EXIT=0

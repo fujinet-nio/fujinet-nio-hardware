@@ -1,5 +1,10 @@
 # R5 routing tooling research
 
+**Follow-up:** the approved trial is now recorded in
+[KRT installation and qualification](krt/README.md). The fixture passed; the
+R5 USB trial is rejected for transfer. The research-stage status below is
+historical, not the current installation status.
+
 2026-12-26. Research and source inspection only: no software installed, no MCP
 registration changed, and no CAD modified. New routing engines have **not** been
 executed or qualified locally. Native `kicad-cli version` now reports **10.0.8**
