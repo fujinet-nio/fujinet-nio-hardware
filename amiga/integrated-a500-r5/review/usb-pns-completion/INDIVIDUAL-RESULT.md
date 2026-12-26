@@ -47,6 +47,11 @@ Evidence: [native DRC](individual-evidence/drc.json),
 
 ## Independent foundation transfer prepared
 
+**Transfer on hold following corridor review:** see the
+[shorter-path proposal](../usb-path-review/REVIEW.md). Do not promote this
+package's provisional corridor/fanout/via restrictions unchanged. Retain its
+useful stackup, impedance and validation work separately.
+
 Use the existing [foundation project](../routing-foundation/candidate/integrated-a500-r5.kicad_pro),
 **not either USB copper candidate**. Its file hashes and exact project-file
 scope are recorded in the
