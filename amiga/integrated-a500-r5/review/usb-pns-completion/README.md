@@ -1,5 +1,10 @@
 # R5 native USB routing checkpoint — incomplete
 
+**Latest result:** the [bounded individual-conductor attempt](INDIVIDUAL-RESULT.md)
+completed both connections, but failed final mux-escape geometry checks.
+The original checkpoint below is retained as history. A foundation-only
+transfer manifest is now prepared; no copper or foundation has been transferred.
+
 This is a disposable continuation of the routing foundation, **not accepted
 copper and not ready for transfer**. Authoritative R5 is unchanged (SHA256
 `51f08ba681685ddbd199e7bb4e1fdf27f17a219cd9151cb8a131cade5c910895`).
