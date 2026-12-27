@@ -1,0 +1,150 @@
+{
+  "before": {
+    "/RP_BOOT_N": {
+      "samples": 1821,
+      "outside": 439
+    },
+    "/RP2350B and support/QSPI_SD1": {
+      "samples": 1353,
+      "outside": 342
+    },
+    "/RP2350B and support/QSPI_SD2": {
+      "samples": 1278,
+      "outside": 376
+    },
+    "/RP2350B and support/QSPI_SD0": {
+      "samples": 1797,
+      "outside": 72
+    },
+    "/RP2350B and support/QSPI_SCLK": {
+      "samples": 2121,
+      "outside": 0
+    },
+    "/RP2350B and support/QSPI_SD3": {
+      "samples": 2757,
+      "outside": 448
+    },
+    "/USB routing and physical recovery/PC_DP": {
+      "samples": 6876,
+      "outside": 816
+    },
+    "/USB routing and physical recovery/PC_DM": {
+      "samples": 6999,
+      "outside": 1006
+    },
+    "/ESP32-S3 module and microSD/ESP_USB_DM": {
+      "samples": 330,
+      "outside": 0
+    },
+    "/ESP_DM": {
+      "samples": 6435,
+      "outside": 334
+    },
+    "/ESP32-S3 module and microSD/ESP_USB_DP": {
+      "samples": 315,
+      "outside": 0
+    },
+    "/ESP_DP": {
+      "samples": 5700,
+      "outside": 375
+    },
+    "/RP2350B and support/RP_USB_DM": {
+      "samples": 1110,
+      "outside": 319
+    },
+    "/RP_DM": {
+      "samples": 1515,
+      "outside": 9
+    },
+    "/RP2350B and support/RP_USB_DP": {
+      "samples": 1116,
+      "outside": 305
+    },
+    "/RP_DP": {
+      "samples": 1251,
+      "outside": 0
+    },
+    "/USB routing and physical recovery/LINK_DP": {
+      "samples": 1896,
+      "outside": 295
+    },
+    "/USB routing and physical recovery/LINK_DM": {
+      "samples": 1116,
+      "outside": 275
+    }
+  },
+  "after": {
+    "/RP_BOOT_N": {
+      "samples": 1821,
+      "outside": 439
+    },
+    "/RP2350B and support/QSPI_SD1": {
+      "samples": 1353,
+      "outside": 342
+    },
+    "/RP2350B and support/QSPI_SD2": {
+      "samples": 1278,
+      "outside": 376
+    },
+    "/RP2350B and support/QSPI_SD0": {
+      "samples": 1797,
+      "outside": 72
+    },
+    "/RP2350B and support/QSPI_SCLK": {
+      "samples": 2121,
+      "outside": 0
+    },
+    "/RP2350B and support/QSPI_SD3": {
+      "samples": 2757,
+      "outside": 448
+    },
+    "/USB routing and physical recovery/PC_DP": {
+      "samples": 6876,
+      "outside": 816
+    },
+    "/USB routing and physical recovery/PC_DM": {
+      "samples": 6999,
+      "outside": 1006
+    },
+    "/ESP32-S3 module and microSD/ESP_USB_DM": {
+      "samples": 330,
+      "outside": 0
+    },
+    "/ESP_DM": {
+      "samples": 6435,
+      "outside": 334
+    },
+    "/ESP32-S3 module and microSD/ESP_USB_DP": {
+      "samples": 315,
+      "outside": 0
+    },
+    "/ESP_DP": {
+      "samples": 5700,
+      "outside": 375
+    },
+    "/RP2350B and support/RP_USB_DM": {
+      "samples": 1110,
+      "outside": 319
+    },
+    "/RP_DM": {
+      "samples": 1515,
+      "outside": 9
+    },
+    "/RP2350B and support/RP_USB_DP": {
+      "samples": 1116,
+      "outside": 305
+    },
+    "/RP_DP": {
+      "samples": 1251,
+      "outside": 0
+    },
+    "/USB routing and physical recovery/LINK_DP": {
+      "samples": 1896,
+      "outside": 295
+    },
+    "/USB routing and physical recovery/LINK_DM": {
+      "samples": 1116,
+      "outside": 275
+    }
+  }
+}

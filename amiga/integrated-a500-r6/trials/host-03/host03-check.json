@@ -1,0 +1,120 @@
+{
+  "source_sha256": "1218d0cac6824b30c9bce69f5fcc8e216844ec81c162157423b116b4788a8825",
+  "candidate_sha256": "1584f9d512a97106bf135cd6bb84a3d85f75bd79c3282f6f984bbbfe03f0b7e0",
+  "before": {
+    "by_net": {
+      "/A500 socket and input buffers/AMIGA_A4": {
+        "vias": 3,
+        "mm": 41.8892
+      },
+      "/A500 socket and input buffers/AMIGA_A6": {
+        "vias": 2,
+        "mm": 50.7261
+      },
+      "/A500 socket and input buffers/AMIGA_A16": {
+        "vias": 2,
+        "mm": 34.51
+      },
+      "/A500 socket and input buffers/AMIGA_A23": {
+        "vias": 0,
+        "mm": 0.0
+      },
+      "/A500 socket and input buffers/AMIGA_A22": {
+        "vias": 0,
+        "mm": 0.0
+      },
+      "/A500 socket and input buffers/AMIGA_A5": {
+        "vias": 0,
+        "mm": 0.0
+      },
+      "/A500 socket and input buffers/AMIGA_A21": {
+        "vias": 0,
+        "mm": 0.0
+      }
+    },
+    "vias": 725
+  },
+  "after": {
+    "by_net": {
+      "/A500 socket and input buffers/AMIGA_A4": {
+        "vias": 3,
+        "mm": 41.8892
+      },
+      "/A500 socket and input buffers/AMIGA_A6": {
+        "vias": 2,
+        "mm": 51.1523
+      },
+      "/A500 socket and input buffers/AMIGA_A16": {
+        "vias": 2,
+        "mm": 34.51
+      },
+      "/A500 socket and input buffers/AMIGA_A23": {
+        "vias": 6,
+        "mm": 55.288
+      },
+      "/A500 socket and input buffers/AMIGA_A22": {
+        "vias": 6,
+        "mm": 59.9715
+      },
+      "/A500 socket and input buffers/AMIGA_A5": {
+        "vias": 6,
+        "mm": 35.5016
+      },
+      "/A500 socket and input buffers/AMIGA_A21": {
+        "vias": 7,
+        "mm": 53.8736
+      }
+    },
+    "vias": 750
+  },
+  "kicad": "10.0.8",
+  "fixed": {
+    "/A500 socket and input buffers/AMIGA_A5": 1,
+    "/A500 socket and input buffers/AMIGA_A21": 1,
+    "/A500 socket and input buffers/AMIGA_A22": 1,
+    "/A500 socket and input buffers/AMIGA_A23": 1
+  },
+  "added_items": {
+    "/A500 socket and input buffers/AMIGA_A4": 4,
+    "/A500 socket and input buffers/AMIGA_A5": 20,
+    "/A500 socket and input buffers/AMIGA_A6": 6,
+    "/A500 socket and input buffers/AMIGA_A21": 27,
+    "/A500 socket and input buffers/AMIGA_A22": 26,
+    "/A500 socket and input buffers/AMIGA_A23": 23,
+    "/A500 socket and input buffers/AMIGA_A16": 4
+  },
+  "removed_items": {
+    "/A500 socket and input buffers/AMIGA_A4": 5,
+    "/A500 socket and input buffers/AMIGA_A6": 5,
+    "/A500 socket and input buffers/AMIGA_A16": 2
+  },
+  "remaining": {
+    "/ACK_REQ_C": 1,
+    "/Hardware bus interlocks/ANY_LANE": 1,
+    "/Z_A23": 2,
+    "/Z_A22": 2,
+    "/Z_A19": 1,
+    "/Z_A21": 1,
+    "/A500 socket and input buffers/AMIGA_AS_N": 1,
+    "/Z_AS_N": 1,
+    "/Z_A20": 1,
+    "/Z_LDS_N": 1,
+    "/Z_UDS_N": 1,
+    "/Z_READ": 1,
+    "/WAIT_SINK": 1,
+    "/IRQ_SINK": 1,
+    "/TX_LO_N": 1,
+    "/ACK_REQ": 1,
+    "/A500 socket and input buffers/AMIGA_UDS_N": 1
+  },
+  "joins": 19,
+  "drc_after": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}

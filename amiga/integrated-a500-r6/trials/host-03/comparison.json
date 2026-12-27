@@ -1,0 +1,46 @@
+{
+  "before": {
+    "/A500 socket and input buffers/AMIGA_A4": {
+      "samples": 5076,
+      "outside": 447
+    },
+    "/A500 socket and input buffers/AMIGA_A6": {
+      "samples": 6141,
+      "outside": 378
+    },
+    "/A500 socket and input buffers/AMIGA_A16": {
+      "samples": 4188,
+      "outside": 323
+    }
+  },
+  "after": {
+    "/A500 socket and input buffers/AMIGA_A4": {
+      "samples": 5070,
+      "outside": 442
+    },
+    "/A500 socket and input buffers/AMIGA_A5": {
+      "samples": 4317,
+      "outside": 919
+    },
+    "/A500 socket and input buffers/AMIGA_A6": {
+      "samples": 6198,
+      "outside": 481
+    },
+    "/A500 socket and input buffers/AMIGA_A21": {
+      "samples": 6546,
+      "outside": 1111
+    },
+    "/A500 socket and input buffers/AMIGA_A22": {
+      "samples": 7269,
+      "outside": 1188
+    },
+    "/A500 socket and input buffers/AMIGA_A23": {
+      "samples": 6696,
+      "outside": 1001
+    },
+    "/A500 socket and input buffers/AMIGA_A16": {
+      "samples": 4197,
+      "outside": 404
+    }
+  }
+}

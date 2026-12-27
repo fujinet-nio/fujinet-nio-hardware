@@ -1,0 +1,44 @@
+{
+  "/A500 socket and input buffers/AMIGA_A4": {
+    "mm": 5.523,
+    "vias": 1,
+    "outside_mm": 1.747,
+    "outside_beyond_0_8mm": 0.516
+  },
+  "/A500 socket and input buffers/AMIGA_A6": {
+    "mm": 5.025,
+    "vias": 1,
+    "outside_mm": 1.961,
+    "outside_beyond_0_8mm": 0.866
+  },
+  "/A500 socket and input buffers/AMIGA_A16": {
+    "mm": 24.595,
+    "vias": 0,
+    "outside_mm": 1.821,
+    "outside_beyond_0_8mm": 1.821
+  },
+  "/A500 socket and input buffers/AMIGA_A23": {
+    "mm": 55.288,
+    "vias": 6,
+    "outside_mm": 8.191,
+    "outside_beyond_0_8mm": 1.871
+  },
+  "/A500 socket and input buffers/AMIGA_A22": {
+    "mm": 59.972,
+    "vias": 6,
+    "outside_mm": 10.173,
+    "outside_beyond_0_8mm": 2.844
+  },
+  "/A500 socket and input buffers/AMIGA_A5": {
+    "mm": 35.502,
+    "vias": 6,
+    "outside_mm": 7.567,
+    "outside_beyond_0_8mm": 1.1
+  },
+  "/A500 socket and input buffers/AMIGA_A21": {
+    "mm": 53.874,
+    "vias": 7,
+    "outside_mm": 9.196,
+    "outside_beyond_0_8mm": 0.987
+  }
+}
