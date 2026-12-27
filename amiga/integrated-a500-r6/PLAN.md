@@ -1,8 +1,8 @@
 # R6 plan
 - [x] Separate electrical-baseline project and handover files; preserve J40 and R5.
-- [ ] Validate clean parity, rules and four-layer reference planes.
-- [ ] Compare actual buffer/U20 pin orders and candidate orientations.
-- [ ] Place whole board with GPIO escape room, critical-cell support and edge access; commit unrouted checkpoint/image.
+- [x] Validate clean parity, rules and four-layer reference planes.
+- [x] Compare actual buffer/U20 pin orders and candidate orientations.
+- [x] Place whole board with GPIO escape room, critical-cell support and edge access; commit unrouted checkpoint/image.
 - [ ] One disposable routing trial; record version, exact command, scope, elapsed time, joins and failed/excluded nets.
 - [ ] Native refill/DRC/parity/manufacturing checks and images; compare clean baseline.
 - [ ] Optional second placement trial ONLY for a measured obstruction, comparable settings.

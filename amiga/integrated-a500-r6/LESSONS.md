@@ -3,4 +3,4 @@ R5 dense-layout Kelvin tests closed none of 15 selected joins, even with shove. 
 
 Native pcbnew removed-object wrappers must remain referenced until save/process exit in this environment. Temporary group/zone deletion lists caused SWIG lifetime errors during clean-copy preparation. No failed initialisation modified R5; the saved clean copy is the recovery point. Do not repeat initialisation.
 
-No R6 routing trial yet. No failed-routing conclusions yet.
+Initial placement checks caught and cleared cell-boundary overlaps before routing. Matching TX/RX channel direction matters more than independently minimizing each buffer distance. No R6 routing trial yet; no failed-routing conclusions yet.

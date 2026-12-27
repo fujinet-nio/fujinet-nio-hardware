@@ -1,0 +1,747 @@
+{
+  "cells": [
+    {
+      "name": "R5: U99 control cell - visual review pending",
+      "refs": [
+        "C127",
+        "U99"
+      ]
+    },
+    {
+      "name": "R5: RP2350 support cell - approved milestone 1",
+      "refs": [
+        "C24",
+        "C23",
+        "R22",
+        "L20",
+        "C37",
+        "C30",
+        "R21",
+        "C26",
+        "C21",
+        "C22",
+        "C28",
+        "C35",
+        "R10",
+        "Y20",
+        "C20",
+        "C27",
+        "C32",
+        "R24",
+        "C31",
+        "C38",
+        "C25",
+        "U21",
+        "C33",
+        "U20",
+        "C34",
+        "R13",
+        "C29",
+        "C39",
+        "C36",
+        "R20",
+        "R23"
+      ]
+    },
+    {
+      "name": "R5: RP run flash control - visual review pending",
+      "refs": [
+        "Q2"
+      ]
+    },
+    {
+      "name": "R5: U85 control cell - visual review pending",
+      "refs": [
+        "C94",
+        "U85"
+      ]
+    },
+    {
+      "name": "R5: U46 buffer cell - visual review pending",
+      "refs": [
+        "R52",
+        "C56",
+        "U46"
+      ]
+    },
+    {
+      "name": "R5: U44 buffer cell - visual review pending",
+      "refs": [
+        "C54",
+        "R50",
+        "U44"
+      ]
+    },
+    {
+      "name": "R5: U61 control cell - visual review pending",
+      "refs": [
+        "C70",
+        "U61"
+      ]
+    },
+    {
+      "name": "R5: PWR indicator provisional - visual review pending",
+      "refs": [
+        "R130",
+        "D130",
+        "J130"
+      ]
+    },
+    {
+      "name": "R5: U40 buffer cell - visual review pending",
+      "refs": [
+        "U40",
+        "C50"
+      ]
+    },
+    {
+      "name": "R5: Bus hold-up - visual review pending",
+      "refs": [
+        "C113",
+        "R111"
+      ]
+    },
+    {
+      "name": "R5: Host supply - visual review pending",
+      "refs": [
+        "C112",
+        "D4",
+        "R110",
+        "C110",
+        "U95",
+        "C111",
+        "U96"
+      ]
+    },
+    {
+      "name": "R5: U41 buffer cell - visual review pending",
+      "refs": [
+        "C51",
+        "U41"
+      ]
+    },
+    {
+      "name": "R5: U84 control cell - visual review pending",
+      "refs": [
+        "U84",
+        "C93"
+      ]
+    },
+    {
+      "name": "R5: SWD service provisional - visual review pending",
+      "refs": [
+        "J20"
+      ]
+    },
+    {
+      "name": "R5: U77 control cell - visual review pending",
+      "refs": [
+        "U77",
+        "C86"
+      ]
+    },
+    {
+      "name": "R5: U64 control cell - visual review pending",
+      "refs": [
+        "U64",
+        "C73"
+      ]
+    },
+    {
+      "name": "R5: U82 control cell - visual review pending",
+      "refs": [
+        "U82",
+        "C91"
+      ]
+    },
+    {
+      "name": "R5: Host input conditioning - visual review pending",
+      "refs": [
+        "C128",
+        "U100"
+      ]
+    },
+    {
+      "name": "R5: USB eFuse and reverse blocking - approved milestone 2",
+      "refs": [
+        "R101",
+        "R103",
+        "R104",
+        "C101",
+        "R102",
+        "R100",
+        "C100",
+        "U8",
+        "C102",
+        "U9",
+        "R105"
+      ]
+    },
+    {
+      "name": "R5: boot mode pulls - visual review pending",
+      "refs": [
+        "R3",
+        "R63"
+      ]
+    },
+    {
+      "name": "R5: Main switch and buck - approved milestone 2",
+      "refs": [
+        "C8",
+        "R14",
+        "C6",
+        "C117",
+        "U4",
+        "C9",
+        "U5",
+        "L1",
+        "R8",
+        "R7",
+        "C7",
+        "C124"
+      ]
+    },
+    {
+      "name": "R5: U45 buffer cell - visual review pending",
+      "refs": [
+        "U45",
+        "C55",
+        "R51"
+      ]
+    },
+    {
+      "name": "R5: U73 control cell - visual review pending",
+      "refs": [
+        "U73",
+        "C82"
+      ]
+    },
+    {
+      "name": "R5: U79 control cell - visual review pending",
+      "refs": [
+        "C88",
+        "U79"
+      ]
+    },
+    {
+      "name": "R5: RP boot flash control - visual review pending",
+      "refs": [
+        "Q3"
+      ]
+    },
+    {
+      "name": "R5: U71 control cell - visual review pending",
+      "refs": [
+        "U71",
+        "C80"
+      ]
+    },
+    {
+      "name": "R5: bus arm jumper provisional - visual review pending",
+      "refs": [
+        "J60"
+      ]
+    },
+    {
+      "name": "R5: U47 buffer cell - visual review pending",
+      "refs": [
+        "R53",
+        "C57",
+        "U47"
+      ]
+    },
+    {
+      "name": "R5: Host supervisor - visual review pending",
+      "refs": [
+        "C60",
+        "C114",
+        "R61",
+        "R60",
+        "U60"
+      ]
+    },
+    {
+      "name": "R5: RP reset conditioning - visual review pending",
+      "refs": [
+        "R120",
+        "Q5",
+        "R121",
+        "U97",
+        "C125"
+      ]
+    },
+    {
+      "name": "R5: DISK indicator provisional - visual review pending",
+      "refs": [
+        "R132",
+        "J132",
+        "D132"
+      ]
+    },
+    {
+      "name": "R5: Bus supervisor - visual review pending",
+      "refs": [
+        "C116",
+        "C119",
+        "R114",
+        "R115",
+        "U91"
+      ]
+    },
+    {
+      "name": "R5: CC qualification and AON - approved milestone 2",
+      "refs": [
+        "C3",
+        "U6",
+        "C123",
+        "U3",
+        "R4",
+        "C5",
+        "R6",
+        "U7",
+        "C4",
+        "R5"
+      ]
+    },
+    {
+      "name": "R5: NET indicator provisional - visual review pending",
+      "refs": [
+        "R131",
+        "J131",
+        "D131"
+      ]
+    },
+    {
+      "name": "R5: microSD support - visual review pending",
+      "refs": [
+        "J30",
+        "C43",
+        "R41",
+        "C42",
+        "R37"
+      ]
+    },
+    {
+      "name": "R5: Main supervisor - visual review pending",
+      "refs": [
+        "R113",
+        "C115",
+        "R112",
+        "U90",
+        "C118"
+      ]
+    },
+    {
+      "name": "R5: U72 control cell - visual review pending",
+      "refs": [
+        "U72",
+        "C81"
+      ]
+    },
+    {
+      "name": "R5: indicator GPIO bias - visual review pending",
+      "refs": [
+        "R134",
+        "R133"
+      ]
+    },
+    {
+      "name": "R5: mode selector provisional - visual review pending",
+      "refs": [
+        "J2"
+      ]
+    },
+    {
+      "name": "R5: U66 control cell - visual review pending",
+      "refs": [
+        "U66",
+        "C75"
+      ]
+    },
+    {
+      "name": "R5: U86 control cell - visual review pending",
+      "refs": [
+        "C95",
+        "U86"
+      ]
+    },
+    {
+      "name": "R5: U78 control cell - visual review pending",
+      "refs": [
+        "U78",
+        "C87"
+      ]
+    },
+    {
+      "name": "R5: U42 buffer cell - visual review pending",
+      "refs": [
+        "U42",
+        "C52"
+      ]
+    },
+    {
+      "name": "R5: USB connector and ESD - approved milestone 2",
+      "refs": [
+        "J1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "name": "R5: UART service provisional - visual review pending",
+      "refs": [
+        "J31"
+      ]
+    },
+    {
+      "name": "R5: ESP32 support - visual review pending",
+      "refs": [
+        "C40",
+        "C10",
+        "C41",
+        "R31",
+        "U30",
+        "R33",
+        "R35",
+        "R32",
+        "R34",
+        "R12",
+        "R36",
+        "R11",
+        "Q1",
+        "Q4",
+        "R30"
+      ]
+    },
+    {
+      "name": "R5: U98 control cell - visual review pending",
+      "refs": [
+        "U98",
+        "C126",
+        "R64"
+      ]
+    },
+    {
+      "name": "R5: U43 buffer cell - visual review pending",
+      "refs": [
+        "C53",
+        "U43"
+      ]
+    },
+    {
+      "name": "R5: Hardware disable - visual review pending",
+      "refs": [
+        "R122",
+        "R116",
+        "C120",
+        "R117",
+        "U92"
+      ]
+    },
+    {
+      "name": "R6 RP mux",
+      "refs": [
+        "U1",
+        "C1",
+        "R1"
+      ]
+    },
+    {
+      "name": "R6 ESP mux",
+      "refs": [
+        "U2",
+        "C2",
+        "R2"
+      ]
+    },
+    {
+      "name": "R6 XRDY guard",
+      "refs": [
+        "U93",
+        "C121",
+        "R118"
+      ]
+    },
+    {
+      "name": "R6 IRQ guard",
+      "refs": [
+        "U94",
+        "C122",
+        "R119"
+      ]
+    },
+    {
+      "name": "SW1",
+      "refs": [
+        "SW1"
+      ]
+    },
+    {
+      "name": "SW2",
+      "refs": [
+        "SW2"
+      ]
+    },
+    {
+      "name": "SW3",
+      "refs": [
+        "SW3"
+      ]
+    },
+    {
+      "name": "SW4",
+      "refs": [
+        "SW4"
+      ]
+    }
+  ],
+  "targets": {
+    "U20": [
+      58,
+      60,
+      180
+    ],
+    "U40": [
+      80,
+      62,
+      180
+    ],
+    "U41": [
+      80,
+      49,
+      180
+    ],
+    "U42": [
+      80,
+      36,
+      180
+    ],
+    "U43": [
+      80,
+      77,
+      180
+    ],
+    "U44": [
+      58,
+      27,
+      270
+    ],
+    "U46": [
+      58,
+      35,
+      270
+    ],
+    "U45": [
+      37,
+      58,
+      0
+    ],
+    "U47": [
+      45,
+      58,
+      0
+    ],
+    "U60": [
+      30,
+      20,
+      0
+    ],
+    "U90": [
+      40,
+      20,
+      0
+    ],
+    "U91": [
+      70,
+      20,
+      0
+    ],
+    "U95": [
+      63,
+      10,
+      180
+    ],
+    "C113": [
+      76,
+      10,
+      0
+    ],
+    "U92": [
+      70,
+      41,
+      0
+    ],
+    "U99": [
+      29,
+      9,
+      0
+    ],
+    "U82": [
+      39,
+      9,
+      0
+    ],
+    "U66": [
+      51,
+      89,
+      180
+    ],
+    "U61": [
+      41,
+      89,
+      0
+    ],
+    "U71": [
+      61,
+      89,
+      0
+    ],
+    "U64": [
+      71,
+      89,
+      0
+    ],
+    "U85": [
+      61,
+      99,
+      0
+    ],
+    "U84": [
+      51,
+      99,
+      0
+    ],
+    "U86": [
+      41,
+      99,
+      0
+    ],
+    "U72": [
+      71,
+      99,
+      0
+    ],
+    "U73": [
+      80,
+      99,
+      0
+    ],
+    "U77": [
+      61,
+      79,
+      0
+    ],
+    "U78": [
+      72,
+      79,
+      0
+    ],
+    "U79": [
+      30,
+      84,
+      0
+    ],
+    "U98": [
+      53,
+      80,
+      0
+    ],
+    "U97": [
+      39,
+      80,
+      0
+    ],
+    "U100": [
+      80,
+      88,
+      0
+    ],
+    "R3": [
+      28,
+      70,
+      0
+    ],
+    "Q2": [
+      33,
+      69,
+      0
+    ],
+    "Q3": [
+      30,
+      74,
+      0
+    ],
+    "J31": [
+      8,
+      112,
+      90
+    ],
+    "J20": [
+      78,
+      110,
+      90
+    ],
+    "J60": [
+      19,
+      113,
+      90
+    ],
+    "SW1": [
+      27,
+      115,
+      0
+    ],
+    "SW2": [
+      38,
+      115,
+      0
+    ],
+    "SW3": [
+      51,
+      115,
+      0
+    ],
+    "SW4": [
+      64,
+      115,
+      0
+    ],
+    "U1": [
+      46,
+      73,
+      180
+    ],
+    "U2": [
+      36,
+      73,
+      0
+    ],
+    "U93": [
+      81,
+      20,
+      0
+    ],
+    "U94": [
+      81,
+      28,
+      0
+    ]
+  },
+  "local_overrides": {
+    "R22": [
+      55.8,
+      66.9,
+      90
+    ],
+    "R23": [
+      57.4,
+      66.9,
+      90
+    ],
+    "C20": [
+      68.5,
+      73,
+      270
+    ]
+  }
+}

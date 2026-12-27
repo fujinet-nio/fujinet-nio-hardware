@@ -1,10 +1,10 @@
 # R6 status
-Milestone 1: clean project initialisation; placement/trial not yet performed.
+Milestone 1: complete provisional placement saved; initial routing trial READY TO RUN.
 
-Candidate: integrated-a500-r5.kicad_pcb (unrouted). Source: authoritative R5 at f0fc521d; source hash and removed layout constraints: evidence/source.json. Initial commit is the commit containing this status. R5 untouched.
+Clean electrical checkpoint: c6c43fbf. Current unrouted candidate: integrated-a500-r5.kicad_pcb. Validation: evidence/placement-verification.json (499 joins, parity 0, identities/J40/outline preserved, no pad shorts/clearances/courtyard conflicts). Both inner GND planes filled. Four inherited J1 hole findings and intentional U30 mismatch remain. 126 silkscreen findings remain; labels are not fabrication-ready. R5 unchanged.
 
-214 footprint identities retained. Removed 53 inherited groups and obsolete zones; only J40 locked. Connector clearance and antenna exclusion retained. Four-layer stackup copied from the verified R5 routing foundation; ground planes recreated. All other current positions are inherited placeholders, not R6 approvals.
+Initial trial input/output: trials/01/project/integrated-a500-r5.kicad_pcb (disposable complete project). Exact command: trials/01/command.json. Scope/excluded nets: trials/01/scope.json. Kelvin 0.2.0, --shove, --max-seconds 600, --check full, --force for evidence retention, no retry. An external 600-second timeout also applies. Planned outputs: stdout.json, stderr.log, runtime.json in trials/01. Check runtime.json and the process before resuming; do not launch a second copy. No trial has run as of this commit.
 
-Clean validation: 499 unconnected joins, zero schematic parity findings, identical footprint UUIDs/associations/pad nets and J40 geometry. DRC retains 4 J1 hole findings, U30 library mismatch and 199 reference text-height findings under the inherited fabrication rules. No copper is present. ERC report is evidence/clean-erc.json.
+Next action: execute command.json once, record runtime, refill/DRC/parity/manufacturing-check result, render trial copper and compare against the unrouted checkpoint. Do not transfer trial copper to root. At most one revised placement trial, only for a specific measured obstruction.
 
-Next action: calculate J40→buffer→U20 pin ordering and place the complete board for the first trial. No trial has run. Cost, access, electrical layout and routing quality are not qualified.
+Still unverified: USB escape/return geometry, power/ground return loops, QSPI and regulator routing, antenna/card/case access, enclosure fit, total cost (absolute ceiling £100). No schematic or GPIO remapping was made.

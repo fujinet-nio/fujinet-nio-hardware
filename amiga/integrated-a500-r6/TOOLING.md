@@ -11,3 +11,5 @@ MCP fill_zones before checks. Native pcbnew for group/lock/zone cleanup and repe
 For each trial save exact command.json, runtime.json, stdout/stderr and complete project, with working directory documented. Kelvin --max-seconds includes checks/save; an external cap can terminate before any output is saved. --force is not implicit; failures must remain visible. Never infer connectivity from a router return code.
 
 Verification must include footprint UUID/pad-net identity, fixed J40, schematic parity, DRC types and opened nets, through-via/drill-in-paste checks, plane/USB return-path limitations and images. Cost/enclosure still unverified.
+
+Milestone scripts: evidence/verify-board.py is a read-only saved-board identity/manufacturing comparison (BOARD DRC_JSON OUTPUT_JSON). evidence/apply-placement.py records the one-shot initial rigid transforms and refuses rerun after U20 moves; subsequent MCP clearance adjustments are in the saved board, which is authoritative. Do not rerun placement scripts to restore a checkpoint. Trial 01 command and scope are saved in trials/01. --force is explicitly enabled only to retain experimental failures.
