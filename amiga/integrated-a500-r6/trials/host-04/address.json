@@ -1,0 +1,207 @@
+{
+  "host": {
+    "/A500 socket and input buffers/AMIGA_A1": {
+      "pads": [
+        "J40.29",
+        "U40.2"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A2": {
+      "pads": [
+        "J40.27",
+        "U40.3"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A3": {
+      "pads": [
+        "J40.26",
+        "U40.4"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A4": {
+      "pads": [
+        "J40.24",
+        "U40.5"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A5": {
+      "pads": [
+        "J40.21",
+        "U40.6"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A6": {
+      "pads": [
+        "J40.23",
+        "U40.7"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A7": {
+      "pads": [
+        "J40.28",
+        "U40.8"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A8": {
+      "pads": [
+        "J40.30",
+        "U40.9"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A9": {
+      "pads": [
+        "J40.32",
+        "U41.2"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A10": {
+      "pads": [
+        "J40.34",
+        "U41.3"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A11": {
+      "pads": [
+        "J40.36",
+        "U41.4"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A12": {
+      "pads": [
+        "J40.38",
+        "U41.5"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A13": {
+      "pads": [
+        "J40.39",
+        "U41.6"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A14": {
+      "pads": [
+        "J40.41",
+        "U41.7"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A15": {
+      "pads": [
+        "J40.43",
+        "U41.8"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A16": {
+      "pads": [
+        "J40.45",
+        "U41.9"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A17": {
+      "pads": [
+        "J40.47",
+        "U42.2"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A18": {
+      "pads": [
+        "J40.52",
+        "U42.3"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A19": {
+      "pads": [
+        "J40.54",
+        "U42.4"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A20": {
+      "pads": [
+        "J40.56",
+        "U42.5"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A21": {
+      "pads": [
+        "J40.58",
+        "U42.6"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A22": {
+      "pads": [
+        "J40.57",
+        "U42.7"
+      ],
+      "opens": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A23": {
+      "pads": [
+        "J40.59",
+        "U42.8"
+      ],
+      "opens": 0
+    }
+  },
+  "internal": {
+    "/Z_A23": {
+      "pads": [
+        "U20.23",
+        "U42.12",
+        "U66.1"
+      ],
+      "opens": 1
+    },
+    "/Z_A22": {
+      "pads": [
+        "U20.22",
+        "U42.13",
+        "U66.2"
+      ],
+      "opens": 1
+    },
+    "/Z_A19": {
+      "pads": [
+        "U20.19",
+        "U42.16",
+        "U66.5"
+      ],
+      "opens": 1
+    },
+    "/Z_A21": {
+      "pads": [
+        "U20.21",
+        "U42.14",
+        "U66.13"
+      ],
+      "opens": 1
+    },
+    "/Z_A20": {
+      "pads": [
+        "U20.20",
+        "U42.15",
+        "U64.3"
+      ],
+      "opens": 1
+    }
+  }
+}

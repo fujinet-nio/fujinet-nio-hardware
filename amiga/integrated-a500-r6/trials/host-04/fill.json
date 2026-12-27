@@ -1,0 +1,38 @@
+{
+  "/3V3": {
+    "mm": 3.125,
+    "vias": 0,
+    "outside_mm": 0.075,
+    "outside_beyond_0_8mm": 0.075
+  },
+  "/GND": {
+    "mm": 0.992,
+    "vias": 1,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_A18": {
+    "mm": 19.612,
+    "vias": 0,
+    "outside_mm": 1.023,
+    "outside_beyond_0_8mm": 1.023
+  },
+  "/Z_A23": {
+    "mm": 36.484,
+    "vias": 4,
+    "outside_mm": 4.504,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_A22": {
+    "mm": 35.27,
+    "vias": 4,
+    "outside_mm": 5.254,
+    "outside_beyond_0_8mm": 0.494
+  },
+  "/Z_A21": {
+    "mm": 34.056,
+    "vias": 4,
+    "outside_mm": 4.752,
+    "outside_beyond_0_8mm": 0.175
+  }
+}
