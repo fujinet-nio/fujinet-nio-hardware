@@ -13,3 +13,5 @@ For each trial save exact command.json, runtime.json, stdout/stderr and complete
 Verification must include footprint UUID/pad-net identity, fixed J40, schematic parity, DRC types and opened nets, through-via/drill-in-paste checks, plane/USB return-path limitations and images. Cost/enclosure still unverified.
 
 Milestone scripts: evidence/verify-board.py is a read-only saved-board identity/manufacturing comparison (BOARD DRC_JSON OUTPUT_JSON). evidence/apply-placement.py records the one-shot initial rigid transforms and refuses rerun after U20 moves; subsequent MCP clearance adjustments are in the saved board, which is authoritative. Do not rerun placement scripts to restore a checkpoint. Trial 01 command and scope are saved in trials/01. --force is explicitly enabled only to retain experimental failures.
+
+Full join count: board.BuildConnectivity(); board.GetConnectivity().RecalculateRatsnest(); GetUnconnectedCount(False). DRC output at 499 is truncated, not proof that only 499 joins exist. Trial scope contains 211 non-USB nets and excludes all 12 USB nets.

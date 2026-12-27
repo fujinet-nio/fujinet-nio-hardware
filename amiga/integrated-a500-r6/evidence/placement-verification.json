@@ -11,7 +11,8 @@
   "filled_or_capped": [],
   "drill_in_paste": [],
   "inner_non_ground_tracks": [],
-  "joins": 499,
+  "joins": 736,
+  "drc_reported_joins": 499,
   "parity": 0,
   "violations": {
     "hole_clearance": 4,
