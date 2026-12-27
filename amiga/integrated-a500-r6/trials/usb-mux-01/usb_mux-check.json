@@ -1,0 +1,144 @@
+{
+  "source_sha256": "759429377597233f03261ee57c87a57b4739ce329135a9388548b5c05cc42ddb",
+  "candidate_sha256": "abc18c644217cfd9c5096fbd30cb8bbfbd640838ddf1e347d3368d9cc921c55c",
+  "before": {
+    "by_net": {
+      "/USB routing and physical recovery/LINK_DP": {
+        "vias": 0,
+        "mm": 0.0
+      },
+      "/USB routing and physical recovery/LINK_DM": {
+        "vias": 0,
+        "mm": 0.0
+      },
+      "/USB routing and physical recovery/PC_DP": {
+        "vias": 0,
+        "mm": 7.4994
+      },
+      "/USB routing and physical recovery/PC_DM": {
+        "vias": 2,
+        "mm": 6.7974
+      }
+    },
+    "vias": 616
+  },
+  "after": {
+    "by_net": {
+      "/USB routing and physical recovery/LINK_DP": {
+        "vias": 2,
+        "mm": 15.4955
+      },
+      "/USB routing and physical recovery/LINK_DM": {
+        "vias": 2,
+        "mm": 9.0399
+      },
+      "/USB routing and physical recovery/PC_DP": {
+        "vias": 2,
+        "mm": 22.7349
+      },
+      "/USB routing and physical recovery/PC_DM": {
+        "vias": 4,
+        "mm": 18.5456
+      }
+    },
+    "vias": 626
+  },
+  "kicad": "10.0.8",
+  "fixed": {
+    "/USB routing and physical recovery/PC_DP": 1,
+    "/USB routing and physical recovery/PC_DM": 1,
+    "/USB routing and physical recovery/LINK_DP": 1,
+    "/USB routing and physical recovery/LINK_DM": 1
+  },
+  "added_items": {
+    "/GND": 7,
+    "/AMIGA_D12": 8,
+    "/BUS_DISABLE": 8,
+    "/3V3": 15,
+    "/USB routing and physical recovery/PC_DP": 12,
+    "/USB routing and physical recovery/PC_DM": 9,
+    "/Hardware bus interlocks/HI_ACTIVE": 6,
+    "/USB routing and physical recovery/FLASH_RP": 12,
+    "/USB routing and physical recovery/FLASH_ESP": 6,
+    "/USB routing and physical recovery/RP_BOOT_PULL": 12,
+    "/USB routing and physical recovery/LINK_DP": 10,
+    "/USB routing and physical recovery/LINK_DM": 9
+  },
+  "removed_items": {
+    "/GND": 7,
+    "/AMIGA_D12": 8,
+    "/BUS_DISABLE": 7,
+    "/3V3": 30,
+    "/Hardware bus interlocks/HI_ACTIVE": 2,
+    "/USB routing and physical recovery/FLASH_RP": 7,
+    "/USB routing and physical recovery/FLASH_ESP": 12,
+    "/USB routing and physical recovery/RP_BOOT_PULL": 9
+  },
+  "remaining": {
+    "/AMIGA_D14": 1,
+    "/AMIGA_D13": 1,
+    "/AMIGA_D11": 1,
+    "/AMIGA_D10": 1,
+    "/AMIGA_D9": 1,
+    "/AMIGA_D8": 1,
+    "/BUS_DISABLE": 1,
+    "/USB routing and physical recovery/PC_DP": 1,
+    "/USB routing and physical recovery/PC_DM": 1,
+    "/A500 socket and input buffers/AMIGA_A5": 1,
+    "/Z_A8": 1,
+    "/Z_A7": 1,
+    "/Hardware bus interlocks/LO_ACTIVE": 1,
+    "/ACK_REQ_C": 1,
+    "/Hardware bus interlocks/ANY_LANE": 1,
+    "/Hardware bus interlocks/CYCLE_OK": 1,
+    "/Z_A23": 2,
+    "/Z_A22": 2,
+    "/Z_A19": 1,
+    "/Z_A21": 1,
+    "/A500 socket and input buffers/AMIGA_A21": 1,
+    "/A500 socket and input buffers/AMIGA_A22": 1,
+    "/A500 socket and input buffers/AMIGA_A23": 1,
+    "/A500 socket and input buffers/AMIGA_AS_N": 1,
+    "/Z_AS_N": 1,
+    "/Z_A20": 1,
+    "/Z_LDS_N": 1,
+    "/Z_UDS_N": 1,
+    "/Z_READ": 1,
+    "/Hardware bus interlocks/DATA_VALID": 1,
+    "/WAIT_SINK": 1,
+    "/IRQ_SINK": 1,
+    "/USB routing and physical recovery/FLASH_ESP": 1,
+    "/TX_LO_N": 1,
+    "/Z_A15": 1,
+    "/Z_A14": 1,
+    "/Z_A11": 1,
+    "/Z_A10": 1,
+    "/RP2350B and support/RP_USB_DM": 1,
+    "/RP_DM": 1,
+    "/ACK_REQ": 1,
+    "/A500 socket and input buffers/AMIGA_UDS_N": 1,
+    "/AMIGA_D0": 1,
+    "/AMIGA_D1": 1,
+    "/AMIGA_D2": 1,
+    "/AMIGA_D3": 1,
+    "/AMIGA_D7": 1,
+    "/AMIGA_D4": 1,
+    "/AMIGA_D6": 1,
+    "/AMIGA_D5": 1,
+    "/RUN_MODE": 1,
+    "/RP2350B and support/RP_USB_DP": 1,
+    "/RP_DP": 1,
+    "/Z_D1": 1,
+    "/Z_D6": 1
+  },
+  "joins": 57,
+  "drc_unchanged": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 61,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}

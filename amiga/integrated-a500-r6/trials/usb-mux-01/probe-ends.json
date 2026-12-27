@@ -1,0 +1,62 @@
+[
+  {
+    "description": "Track has unconnected end",
+    "items": [
+      {
+        "description": "Track [/USB routing and physical recovery/PC_DP] on B.Cu, length 2.4200 mm",
+        "pos": {
+          "x": 30.3,
+          "y": 72.56
+        },
+        "uuid": "7ce67f06-03a6-43e3-a900-590fa0875012"
+      }
+    ],
+    "severity": "warning",
+    "type": "track_dangling"
+  },
+  {
+    "description": "Track has unconnected end",
+    "items": [
+      {
+        "description": "Track [/USB routing and physical recovery/PC_DM] on B.Cu, length 1.8000 mm",
+        "pos": {
+          "x": 30.3,
+          "y": 72.91
+        },
+        "uuid": "20eb6e18-6f32-42f7-9146-764b597d1fa2"
+      }
+    ],
+    "severity": "warning",
+    "type": "track_dangling"
+  },
+  {
+    "description": "Track has unconnected end",
+    "items": [
+      {
+        "description": "Track [/RP_DM] on F.Cu, length 1.0607 mm",
+        "pos": {
+          "x": 48.75,
+          "y": 71.4
+        },
+        "uuid": "b88703a7-f59b-4f3a-a87c-28394365f628"
+      }
+    ],
+    "severity": "warning",
+    "type": "track_dangling"
+  },
+  {
+    "description": "Track has unconnected end",
+    "items": [
+      {
+        "description": "Track [/RP_DP] on F.Cu, length 1.4000 mm",
+        "pos": {
+          "x": 48.1,
+          "y": 72.5
+        },
+        "uuid": "feee447e-fdc1-4710-a7cf-0e3ad3c6bac2"
+      }
+    ],
+    "severity": "warning",
+    "type": "track_dangling"
+  }
+]

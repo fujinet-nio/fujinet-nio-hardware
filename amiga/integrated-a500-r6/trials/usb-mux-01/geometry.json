@@ -1,0 +1,198 @@
+{
+  "metrics": {
+    "/USB routing and physical recovery/LINK_DP": {
+      "length_mm": 15.495,
+      "nominal_parallel_mm": 4.615,
+      "outside_ground_mm": 2.14,
+      "outside_ground_away_from_usb_vias_mm": 0.0,
+      "nearest_ground_via_mm": [
+        0.829,
+        0.631
+      ]
+    },
+    "/USB routing and physical recovery/LINK_DM": {
+      "length_mm": 9.04,
+      "nominal_parallel_mm": 4.62,
+      "outside_ground_mm": 2.158,
+      "outside_ground_away_from_usb_vias_mm": 0.0,
+      "nearest_ground_via_mm": [
+        0.827,
+        1.677
+      ]
+    },
+    "/USB routing and physical recovery/PC_DP": {
+      "length_mm": 15.236,
+      "nominal_parallel_mm": 7.272,
+      "outside_ground_mm": 2.727,
+      "outside_ground_away_from_usb_vias_mm": 0.0,
+      "nearest_ground_via_mm": [
+        0.881,
+        0.756
+      ]
+    },
+    "/USB routing and physical recovery/PC_DM": {
+      "length_mm": 11.748,
+      "nominal_parallel_mm": 7.242,
+      "outside_ground_mm": 2.745,
+      "outside_ground_away_from_usb_vias_mm": 0.0,
+      "nearest_ground_via_mm": [
+        1.381,
+        1.391
+      ]
+    }
+  },
+  "usb_pads_mm": {
+    "/USB routing and physical recovery/PC_DP": {
+      "J1.A6": [
+        0.68,
+        81.75
+      ],
+      "J1.B6": [
+        0.68,
+        82.75
+      ],
+      "D2.1": [
+        2.8625,
+        81.05
+      ],
+      "D2.6": [
+        5.1375,
+        81.05
+      ],
+      "U2.3": [
+        33.9,
+        73.0
+      ],
+      "U1.3": [
+        48.1,
+        73.0
+      ]
+    },
+    "/USB routing and physical recovery/PC_DM": {
+      "J1.A7": [
+        0.68,
+        82.25
+      ],
+      "J1.B7": [
+        0.68,
+        81.25
+      ],
+      "D2.3": [
+        2.8625,
+        82.95
+      ],
+      "D2.4": [
+        5.1375,
+        82.95
+      ],
+      "U2.7": [
+        38.1,
+        73.5
+      ],
+      "U1.7": [
+        43.9,
+        72.5
+      ]
+    },
+    "/ESP32-S3 module and microSD/ESP_USB_DM": {
+      "R31.1": [
+        10.5,
+        41.175
+      ],
+      "U30.13": [
+        10.98,
+        38.75
+      ]
+    },
+    "/ESP_DM": {
+      "R31.2": [
+        10.5,
+        42.825
+      ],
+      "U2.6": [
+        38.1,
+        74.0
+      ]
+    },
+    "/ESP32-S3 module and microSD/ESP_USB_DP": {
+      "U30.14": [
+        12.25,
+        38.75
+      ],
+      "R30.1": [
+        12.5,
+        41.175
+      ]
+    },
+    "/ESP_DP": {
+      "R30.2": [
+        12.5,
+        42.825
+      ],
+      "U2.4": [
+        33.9,
+        73.5
+      ]
+    },
+    "/RP2350B and support/RP_USB_DM": {
+      "R23.1": [
+        56.0,
+        73.825
+      ],
+      "U20.66": [
+        56.2,
+        64.9
+      ]
+    },
+    "/RP_DM": {
+      "R23.2": [
+        56.0,
+        72.175
+      ],
+      "U1.6": [
+        43.9,
+        72.0
+      ]
+    },
+    "/RP2350B and support/RP_USB_DP": {
+      "R22.1": [
+        54.0,
+        73.825
+      ],
+      "U20.67": [
+        56.6,
+        64.9
+      ]
+    },
+    "/RP_DP": {
+      "R22.2": [
+        54.0,
+        72.175
+      ],
+      "U1.4": [
+        48.1,
+        72.5
+      ]
+    },
+    "/USB routing and physical recovery/LINK_DP": {
+      "U2.2": [
+        33.9,
+        72.5
+      ],
+      "U1.2": [
+        48.1,
+        73.5
+      ]
+    },
+    "/USB routing and physical recovery/LINK_DM": {
+      "U2.8": [
+        38.1,
+        73.0
+      ],
+      "U1.8": [
+        43.9,
+        73.0
+      ]
+    }
+  }
+}
