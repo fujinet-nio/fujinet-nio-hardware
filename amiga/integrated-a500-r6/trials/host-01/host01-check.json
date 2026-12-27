@@ -1,0 +1,270 @@
+{
+  "source_sha256": "031fffa79925e169429bb9825071b134428b09b07e4788f3ceb33e3226512eac",
+  "candidate_sha256": "169522858e50c9e0e7ce61b541ee52794a16714bd875c8d8800b72d32ff3daa6",
+  "before": {
+    "by_net": {
+      "/GND": {
+        "vias": 81,
+        "mm": 1199.9003
+      },
+      "/A500 socket and input buffers/AMIGA_A1": {
+        "vias": 4,
+        "mm": 38.7024
+      },
+      "/A500 socket and input buffers/AMIGA_A9": {
+        "vias": 1,
+        "mm": 18.6737
+      },
+      "/A500 socket and input buffers/AMIGA_A10": {
+        "vias": 1,
+        "mm": 17.3523
+      },
+      "/A500 socket and input buffers/AMIGA_A11": {
+        "vias": 1,
+        "mm": 18.1589
+      },
+      "/A500 socket and input buffers/AMIGA_A2": {
+        "vias": 2,
+        "mm": 31.3412
+      },
+      "/A500 socket and input buffers/AMIGA_A17": {
+        "vias": 4,
+        "mm": 48.4628
+      },
+      "/AMIGA_RESET_N": {
+        "vias": 4,
+        "mm": 46.5296
+      },
+      "/A500 socket and input buffers/AMIGA_A20": {
+        "vias": 9,
+        "mm": 56.7538
+      },
+      "/AMIGA_D15": {
+        "vias": 10,
+        "mm": 91.256
+      },
+      "/Host interface power guard/GUARD_OK_RAW": {
+        "vias": 6,
+        "mm": 66.7117
+      },
+      "/Z_D3": {
+        "vias": 4,
+        "mm": 41.356
+      },
+      "/Z_D6": {
+        "vias": 4,
+        "mm": 34.4963
+      },
+      "/AMIGA_D0": {
+        "vias": 0,
+        "mm": 2.5442
+      },
+      "/AMIGA_D1": {
+        "vias": 0,
+        "mm": 2.5442
+      },
+      "/AMIGA_D2": {
+        "vias": 0,
+        "mm": 2.5442
+      },
+      "/AMIGA_D3": {
+        "vias": 0,
+        "mm": 2.5442
+      },
+      "/AMIGA_D4": {
+        "vias": 0,
+        "mm": 2.5442
+      },
+      "/AMIGA_D5": {
+        "vias": 0,
+        "mm": 2.5442
+      },
+      "/AMIGA_D6": {
+        "vias": 0,
+        "mm": 2.5442
+      },
+      "/AMIGA_D7": {
+        "vias": 0,
+        "mm": 2.5442
+      }
+    },
+    "vias": 678
+  },
+  "after": {
+    "by_net": {
+      "/GND": {
+        "vias": 85,
+        "mm": 1116.1392
+      },
+      "/A500 socket and input buffers/AMIGA_A1": {
+        "vias": 4,
+        "mm": 38.7024
+      },
+      "/A500 socket and input buffers/AMIGA_A9": {
+        "vias": 1,
+        "mm": 18.6737
+      },
+      "/A500 socket and input buffers/AMIGA_A10": {
+        "vias": 1,
+        "mm": 18.595
+      },
+      "/A500 socket and input buffers/AMIGA_A11": {
+        "vias": 1,
+        "mm": 18.3353
+      },
+      "/A500 socket and input buffers/AMIGA_A2": {
+        "vias": 4,
+        "mm": 34.6802
+      },
+      "/A500 socket and input buffers/AMIGA_A17": {
+        "vias": 2,
+        "mm": 50.4973
+      },
+      "/AMIGA_RESET_N": {
+        "vias": 4,
+        "mm": 47.4393
+      },
+      "/A500 socket and input buffers/AMIGA_A20": {
+        "vias": 9,
+        "mm": 57.8126
+      },
+      "/AMIGA_D15": {
+        "vias": 10,
+        "mm": 91.6462
+      },
+      "/Host interface power guard/GUARD_OK_RAW": {
+        "vias": 6,
+        "mm": 66.7117
+      },
+      "/Z_D3": {
+        "vias": 4,
+        "mm": 41.8451
+      },
+      "/Z_D6": {
+        "vias": 4,
+        "mm": 34.4963
+      },
+      "/AMIGA_D0": {
+        "vias": 2,
+        "mm": 135.0464
+      },
+      "/AMIGA_D1": {
+        "vias": 2,
+        "mm": 139.2026
+      },
+      "/AMIGA_D2": {
+        "vias": 2,
+        "mm": 143.3587
+      },
+      "/AMIGA_D3": {
+        "vias": 2,
+        "mm": 147.5149
+      },
+      "/AMIGA_D4": {
+        "vias": 2,
+        "mm": 151.6711
+      },
+      "/AMIGA_D5": {
+        "vias": 3,
+        "mm": 156.413
+      },
+      "/AMIGA_D6": {
+        "vias": 3,
+        "mm": 155.4892
+      },
+      "/AMIGA_D7": {
+        "vias": 3,
+        "mm": 154.1304
+      }
+    },
+    "vias": 701
+  },
+  "kicad": "10.0.8",
+  "fixed": {
+    "/AMIGA_D0": 1,
+    "/AMIGA_D1": 1,
+    "/AMIGA_D2": 1,
+    "/AMIGA_D3": 1,
+    "/AMIGA_D7": 1,
+    "/AMIGA_D4": 1,
+    "/AMIGA_D6": 1,
+    "/AMIGA_D5": 1
+  },
+  "added_items": {
+    "/GND": 9,
+    "/AMIGA_D15": 9,
+    "/A500 socket and input buffers/AMIGA_A1": 3,
+    "/A500 socket and input buffers/AMIGA_A2": 7,
+    "/A500 socket and input buffers/AMIGA_A17": 6,
+    "/A500 socket and input buffers/AMIGA_A20": 6,
+    "/A500 socket and input buffers/AMIGA_A9": 4,
+    "/A500 socket and input buffers/AMIGA_A10": 4,
+    "/A500 socket and input buffers/AMIGA_A11": 6,
+    "/AMIGA_RESET_N": 8,
+    "/Host interface power guard/GUARD_OK_RAW": 4,
+    "/AMIGA_D0": 15,
+    "/AMIGA_D1": 21,
+    "/AMIGA_D2": 21,
+    "/AMIGA_D3": 21,
+    "/AMIGA_D7": 19,
+    "/AMIGA_D4": 21,
+    "/AMIGA_D6": 21,
+    "/AMIGA_D5": 21,
+    "/Z_D3": 4,
+    "/Z_D6": 3
+  },
+  "removed_items": {
+    "/GND": 32,
+    "/AMIGA_D15": 6,
+    "/A500 socket and input buffers/AMIGA_A1": 3,
+    "/A500 socket and input buffers/AMIGA_A2": 1,
+    "/A500 socket and input buffers/AMIGA_A17": 6,
+    "/A500 socket and input buffers/AMIGA_A20": 4,
+    "/A500 socket and input buffers/AMIGA_A9": 5,
+    "/A500 socket and input buffers/AMIGA_A10": 2,
+    "/A500 socket and input buffers/AMIGA_A11": 8,
+    "/AMIGA_RESET_N": 8,
+    "/Host interface power guard/GUARD_OK_RAW": 3,
+    "/Z_D3": 3,
+    "/Z_D6": 3
+  },
+  "remaining": {
+    "/AMIGA_D14": 1,
+    "/AMIGA_D13": 1,
+    "/AMIGA_D11": 1,
+    "/AMIGA_D10": 1,
+    "/AMIGA_D9": 1,
+    "/AMIGA_D8": 1,
+    "/A500 socket and input buffers/AMIGA_A5": 1,
+    "/ACK_REQ_C": 1,
+    "/Hardware bus interlocks/ANY_LANE": 1,
+    "/Z_A23": 2,
+    "/Z_A22": 2,
+    "/Z_A19": 1,
+    "/Z_A21": 1,
+    "/A500 socket and input buffers/AMIGA_A21": 1,
+    "/A500 socket and input buffers/AMIGA_A22": 1,
+    "/A500 socket and input buffers/AMIGA_A23": 1,
+    "/A500 socket and input buffers/AMIGA_AS_N": 1,
+    "/Z_AS_N": 1,
+    "/Z_A20": 1,
+    "/Z_LDS_N": 1,
+    "/Z_UDS_N": 1,
+    "/Z_READ": 1,
+    "/WAIT_SINK": 1,
+    "/IRQ_SINK": 1,
+    "/TX_LO_N": 1,
+    "/ACK_REQ": 1,
+    "/A500 socket and input buffers/AMIGA_UDS_N": 1
+  },
+  "joins": 29,
+  "drc_after": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}

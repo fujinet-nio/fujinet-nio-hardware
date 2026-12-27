@@ -1,0 +1,34 @@
+[
+  {
+    "x": 94.15,
+    "y": 69.619999,
+    "inner_ground": [
+      true,
+      true
+    ]
+  },
+  {
+    "x": 94.15,
+    "y": 84.86,
+    "inner_ground": [
+      true,
+      true
+    ]
+  },
+  {
+    "x": 94.15,
+    "y": 100.099999,
+    "inner_ground": [
+      true,
+      true
+    ]
+  },
+  {
+    "x": 94.15,
+    "y": 114.8,
+    "inner_ground": [
+      true,
+      true
+    ]
+  }
+]

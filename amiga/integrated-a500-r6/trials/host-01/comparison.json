@@ -1,0 +1,166 @@
+{
+  "before": {
+    "/AMIGA_D15": {
+      "samples": 11085,
+      "outside": 1689
+    },
+    "/A500 socket and input buffers/AMIGA_A1": {
+      "samples": 4683,
+      "outside": 530
+    },
+    "/A500 socket and input buffers/AMIGA_A2": {
+      "samples": 3789,
+      "outside": 373
+    },
+    "/A500 socket and input buffers/AMIGA_A17": {
+      "samples": 5865,
+      "outside": 780
+    },
+    "/A500 socket and input buffers/AMIGA_A20": {
+      "samples": 6873,
+      "outside": 1477
+    },
+    "/A500 socket and input buffers/AMIGA_A9": {
+      "samples": 2259,
+      "outside": 128
+    },
+    "/A500 socket and input buffers/AMIGA_A10": {
+      "samples": 2094,
+      "outside": 211
+    },
+    "/A500 socket and input buffers/AMIGA_A11": {
+      "samples": 2208,
+      "outside": 295
+    },
+    "/AMIGA_RESET_N": {
+      "samples": 5634,
+      "outside": 627
+    },
+    "/Host interface power guard/GUARD_OK_RAW": {
+      "samples": 8088,
+      "outside": 990
+    },
+    "/AMIGA_D0": {
+      "samples": 318,
+      "outside": 17
+    },
+    "/AMIGA_D1": {
+      "samples": 318,
+      "outside": 0
+    },
+    "/AMIGA_D2": {
+      "samples": 318,
+      "outside": 0
+    },
+    "/AMIGA_D3": {
+      "samples": 318,
+      "outside": 0
+    },
+    "/AMIGA_D7": {
+      "samples": 318,
+      "outside": 0
+    },
+    "/AMIGA_D4": {
+      "samples": 318,
+      "outside": 0
+    },
+    "/AMIGA_D6": {
+      "samples": 318,
+      "outside": 0
+    },
+    "/AMIGA_D5": {
+      "samples": 318,
+      "outside": 0
+    },
+    "/Z_D3": {
+      "samples": 5037,
+      "outside": 761
+    },
+    "/Z_D6": {
+      "samples": 4209,
+      "outside": 669
+    }
+  },
+  "after": {
+    "/AMIGA_D15": {
+      "samples": 11145,
+      "outside": 1687
+    },
+    "/A500 socket and input buffers/AMIGA_A1": {
+      "samples": 4686,
+      "outside": 535
+    },
+    "/A500 socket and input buffers/AMIGA_A2": {
+      "samples": 4206,
+      "outside": 572
+    },
+    "/A500 socket and input buffers/AMIGA_A17": {
+      "samples": 6120,
+      "outside": 517
+    },
+    "/A500 socket and input buffers/AMIGA_A20": {
+      "samples": 7008,
+      "outside": 1478
+    },
+    "/A500 socket and input buffers/AMIGA_A9": {
+      "samples": 2256,
+      "outside": 128
+    },
+    "/A500 socket and input buffers/AMIGA_A10": {
+      "samples": 2250,
+      "outside": 128
+    },
+    "/A500 socket and input buffers/AMIGA_A11": {
+      "samples": 2220,
+      "outside": 184
+    },
+    "/AMIGA_RESET_N": {
+      "samples": 5742,
+      "outside": 617
+    },
+    "/Host interface power guard/GUARD_OK_RAW": {
+      "samples": 8094,
+      "outside": 990
+    },
+    "/AMIGA_D0": {
+      "samples": 16275,
+      "outside": 549
+    },
+    "/AMIGA_D1": {
+      "samples": 16803,
+      "outside": 383
+    },
+    "/AMIGA_D2": {
+      "samples": 17298,
+      "outside": 383
+    },
+    "/AMIGA_D3": {
+      "samples": 17793,
+      "outside": 384
+    },
+    "/AMIGA_D7": {
+      "samples": 18579,
+      "outside": 516
+    },
+    "/AMIGA_D4": {
+      "samples": 18297,
+      "outside": 386
+    },
+    "/AMIGA_D6": {
+      "samples": 18753,
+      "outside": 577
+    },
+    "/AMIGA_D5": {
+      "samples": 18858,
+      "outside": 513
+    },
+    "/Z_D3": {
+      "samples": 5103,
+      "outside": 807
+    },
+    "/Z_D6": {
+      "samples": 4209,
+      "outside": 693
+    }
+  }
+}

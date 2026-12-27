@@ -1,0 +1,152 @@
+{
+  "/GND_0": {
+    "mm": 5.516,
+    "vias": 1,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/GND_1": {
+    "mm": 5.516,
+    "vias": 1,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/GND_2": {
+    "mm": 5.516,
+    "vias": 1,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/GND_3": {
+    "mm": 5.516,
+    "vias": 1,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/GND_4": {
+    "mm": 3.96,
+    "vias": 0,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/A500 socket and input buffers/AMIGA_A1": {
+    "mm": 11.85,
+    "vias": 1,
+    "outside_mm": 2.095,
+    "outside_beyond_0_8mm": 1.047
+  },
+  "/A500 socket and input buffers/AMIGA_A9": {
+    "mm": 18.674,
+    "vias": 1,
+    "outside_mm": 1.047,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/A500 socket and input buffers/AMIGA_A10": {
+    "mm": 17.595,
+    "vias": 0,
+    "outside_mm": 0.524,
+    "outside_beyond_0_8mm": 0.524
+  },
+  "/A500 socket and input buffers/AMIGA_A11": {
+    "mm": 18.335,
+    "vias": 1,
+    "outside_mm": 1.448,
+    "outside_beyond_0_8mm": 0.399
+  },
+  "/A500 socket and input buffers/AMIGA_A2": {
+    "mm": 17.112,
+    "vias": 2,
+    "outside_mm": 2.614,
+    "outside_beyond_0_8mm": 0.524
+  },
+  "/A500 socket and input buffers/AMIGA_A17": {
+    "mm": 16.534,
+    "vias": 1,
+    "outside_mm": 1.049,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/AMIGA_RESET_N": {
+    "mm": 27.459,
+    "vias": 2,
+    "outside_mm": 2.438,
+    "outside_beyond_0_8mm": 0.349
+  },
+  "/A500 socket and input buffers/AMIGA_A20": {
+    "mm": 16.264,
+    "vias": 1,
+    "outside_mm": 2.185,
+    "outside_beyond_0_8mm": 1.148
+  },
+  "/AMIGA_D15": {
+    "mm": 16.306,
+    "vias": 2,
+    "outside_mm": 2.082,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Host interface power guard/GUARD_OK_RAW": {
+    "mm": 29.385,
+    "vias": 1,
+    "outside_mm": 1.399,
+    "outside_beyond_0_8mm": 0.35
+  },
+  "/Z_D3": {
+    "mm": 5.58,
+    "vias": 1,
+    "outside_mm": 1.424,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_D6": {
+    "mm": 7.846,
+    "vias": 0,
+    "outside_mm": 1.544,
+    "outside_beyond_0_8mm": 1.544
+  },
+  "/AMIGA_D0": {
+    "mm": 132.502,
+    "vias": 2,
+    "outside_mm": 4.084,
+    "outside_beyond_0_8mm": 1.756
+  },
+  "/AMIGA_D1": {
+    "mm": 136.658,
+    "vias": 2,
+    "outside_mm": 3.164,
+    "outside_beyond_0_8mm": 0.848
+  },
+  "/AMIGA_D2": {
+    "mm": 140.815,
+    "vias": 2,
+    "outside_mm": 3.177,
+    "outside_beyond_0_8mm": 0.824
+  },
+  "/AMIGA_D3": {
+    "mm": 144.971,
+    "vias": 2,
+    "outside_mm": 3.191,
+    "outside_beyond_0_8mm": 0.848
+  },
+  "/AMIGA_D4": {
+    "mm": 149.127,
+    "vias": 2,
+    "outside_mm": 3.193,
+    "outside_beyond_0_8mm": 0.824
+  },
+  "/AMIGA_D5": {
+    "mm": 153.869,
+    "vias": 3,
+    "outside_mm": 4.247,
+    "outside_beyond_0_8mm": 0.848
+  },
+  "/AMIGA_D6": {
+    "mm": 152.945,
+    "vias": 3,
+    "outside_mm": 4.864,
+    "outside_beyond_0_8mm": 1.545
+  },
+  "/AMIGA_D7": {
+    "mm": 151.586,
+    "vias": 3,
+    "outside_mm": 4.136,
+    "outside_beyond_0_8mm": 0.8
+  }
+}
