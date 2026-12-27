@@ -1,0 +1,14 @@
+{
+  "critical_copper_changes": [],
+  "pad_net_map_equal": true,
+  "open_join_changes": {
+    "/Z_D3": [
+      2,
+      1
+    ]
+  },
+  "new_open_regressions": {},
+  "front_footprints": 214,
+  "rules_unchanged": true,
+  "non_ground_In1_tracks": 0
+}
