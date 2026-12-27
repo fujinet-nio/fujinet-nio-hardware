@@ -1,0 +1,502 @@
+{
+  "nets": {
+    "/USB routing and physical recovery/PC_DP": {
+      "samples": 1573,
+      "missing": 0,
+      "copper_length_mm": 54.91227007673681
+    },
+    "/USB routing and physical recovery/PC_DN": {
+      "samples": 1281,
+      "missing": 72,
+      "copper_length_mm": 38.22695892352886
+    }
+  },
+  "missing_samples": [
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.1588,
+      81.475,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.2546,
+      81.475,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.3504,
+      81.475,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.4462,
+      81.475,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.5419,
+      81.475,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.6377,
+      81.475,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.7335,
+      81.475,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.8292,
+      81.475,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.3606,
+      83.55,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.4538,
+      83.55,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.5471,
+      83.55,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.5471,
+      84.05,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.6404,
+      83.8,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.6404,
+      83.55,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.6404,
+      84.05,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.7337,
+      83.8,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.7337,
+      83.55,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.7337,
+      84.05,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.8269,
+      83.8,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.8269,
+      83.55,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.8269,
+      84.05,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.9202,
+      83.8,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.9202,
+      83.55,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.9202,
+      84.05,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      7.0135,
+      83.55,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      7.0135,
+      84.05,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      7.1067,
+      84.05,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      7.2,
+      84.05,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.546,
+      80.9995,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.4778,
+      80.9313,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.4096,
+      80.8631,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.3414,
+      80.795,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.2732,
+      80.7268,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.7023,
+      81.3465,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.7046,
+      81.4374,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.7069,
+      81.5284,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.9341,
+      81.6136,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.7092,
+      81.6193,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.9364,
+      81.7045,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.7114,
+      81.7102,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.9386,
+      81.7955,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.7137,
+      81.8011,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.9409,
+      81.8864,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.716,
+      81.892,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.7183,
+      81.9829,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.7205,
+      82.0738,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.7228,
+      82.1647,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.95,
+      83.8,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.95,
+      83.7,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.95,
+      83.6,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.95,
+      83.5,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.95,
+      83.4,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.95,
+      83.3,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.95,
+      83.2,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.95,
+      83.1,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.95,
+      83.0,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      6.95,
+      82.9,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      7.45,
+      82.2,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      7.45,
+      82.1,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      7.45,
+      82.0,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      7.45,
+      81.9,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      7.45,
+      81.8,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      7.45,
+      81.7,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      7.45,
+      81.6,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.1685,
+      82.025,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.2662,
+      82.025,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.3638,
+      82.025,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.4615,
+      82.025,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.5592,
+      82.025,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.6569,
+      82.025,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.7546,
+      82.025,
+      "F.Cu"
+    ],
+    [
+      "/USB routing and physical recovery/PC_DN",
+      1.8523,
+      82.025,
+      "F.Cu"
+    ]
+  ],
+  "missing_on_new_or_changed_tracks": [],
+  "new_bottom_segments": [
+    {
+      "start": [
+        21.4,
+        74.8
+      ],
+      "end": [
+        24.7,
+        78.1
+      ],
+      "width": 0.35,
+      "length": 4.666904755831213
+    },
+    {
+      "start": [
+        21.1,
+        74.8
+      ],
+      "end": [
+        21.4,
+        74.8
+      ],
+      "width": 0.35,
+      "length": 0.3
+    }
+  ],
+  "return_vias": [
+    {
+      "xy": [
+        20.5,
+        73.5
+      ],
+      "net": "/GND",
+      "distance_to_transition_mm": 1.4317821063276333,
+      "ground_radial_samples": {
+        "In1.Cu": 8,
+        "In2.Cu": 8
+      }
+    },
+    {
+      "xy": [
+        25.2,
+        79.3
+      ],
+      "net": "/GND",
+      "distance_to_transition_mm": 1.3000000000000027,
+      "ground_radial_samples": {
+        "In1.Cu": 8,
+        "In2.Cu": 8
+      }
+    }
+  ],
+  "note": "0.1 mm longitudinal samples, conductor width plus 0.15 mm each side; exclude only own-net transition antipads within 0.65 mm. Old missing samples are retained findings, not exemptions. Copper sums are not endpoint lengths or shared-net skew signoff."
+}

@@ -1,6 +1,6 @@
 # Regional routing recovery checkpoint
 
-Baseline: 93d2212a. The latest reviewable board is `bus-candidate/integrated-a500-r5.kicad_pcb` (21 joins); `accepted-usb/integrated-a500-r5.kicad_pcb` retains the intermediate 22-join checkpoint; the authoritative R5 is unchanged.
+Baseline: 93d2212a. The latest reviewable board is `pc-candidate/integrated-a500-r5.kicad_pcb` (19 joins); `accepted-usb/integrated-a500-r5.kicad_pcb` retains the intermediate 22-join checkpoint; the authoritative R5 is unchanged.
 
 | Requirement | Implementation / check | Remaining limitation |
 |---|---|---|
@@ -28,3 +28,15 @@ See `evidence/bus-after.png`, `bus-drc.json`, `bus-verification.json` and `bus-c
 ## Unretained RP/flash trials
 
 A wider north-side rip-up, moved bypasses and staggered flash fan-out recovered SD0 and the flash clock in a trial, but did not recover all surrounding address connections (A1/A5/A6/A16). Whole-net retries for the displaced address nets did not improve the result. Those changes are not present in the reviewable board. The conflict is at the RP GPIO breakout and adjacent power/QSPI crossings; it does not establish that a larger outline or different fabrication process is necessary. Do not repeat the same locked fan-out attempts.
+
+## Retained shared-PC USB crossover
+
+The PC_DP and PC_DN branches now connect both muxes. The retained candidate has **19 joins**, zero schematic-parity findings, no supply/GND opens and no new geometry violations. All footprints, labels and groups match the 21-join bus checkpoint. The original RP USB, QSPI and regulator placement is retained. The authoritative board remains unchanged.
+
+PC_DP uses a 4.967 mm, 0.35 mm B.Cu crossover with conventional 0.60/0.30 mm through vias at (21.1,74.8) and (24.7,78.1). This reuses the documented 44.39 ohm nominal microstrip geometry from `../routing-2c269d3b/README.md`: B/In2 has the same dielectric/copper construction as the earlier qualified crossover. This is an impedance estimate, not final shared-net signal-integrity sign-off. Two nearby GND return vias are 1.43 mm and 1.30 mm from the transitions, with filled ground confirmed on both inner layers. Native named-area rules constrain the crossover, transitions, short landing and In2 reference region; USB rules elsewhere are unchanged.
+
+The local U1/C1 supply feeds and FLASH_RP, FLASH_ESP, ESP_EN and RP_BOOT_PULL controls were rearranged around the data crossing, then restored and checked. No component relocation was needed for this step. All 214 footprints remain front-side; all vias are ordinary through vias, with no filled/capped vias or drill/paste intersections.
+
+Saved-board native DRC: existing four J1 hole findings, intentional U30 mismatch, 62 dangling-track and 18 dangling-via findings. Those dangling findings remain work, not exemptions. Reference sampling finds no gaps on new PC copper and no new RP gaps. The stricter PC sampler excludes only each net's own transition antipads: it exposes 72 missing PC_DN samples on unchanged D2-area copper (rather than the earlier 37 with broader antipad exclusions). These remain unresolved. Raw summed shared-net lengths must not be used as endpoint skew measurements. LINK_DP/DN and ESP_DP/DN are still open.
+
+See `evidence/pc-after.png`, `pc-drc.json`, `pc-verification.json`, `pc-reference.json` and `pc-rp-reference.json`. Connectivity is a recovery milestone; manufacturing and electrical validation are incomplete.
