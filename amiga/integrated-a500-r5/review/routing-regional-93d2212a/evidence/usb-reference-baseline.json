@@ -1,0 +1,6 @@
+{
+  "missing_samples": 37,
+  "already_missing_at_baseline": 37,
+  "newly_missing": [],
+  "scope": "PC pair missing-reference samples compared at identical coordinates; not impedance signoff"
+}

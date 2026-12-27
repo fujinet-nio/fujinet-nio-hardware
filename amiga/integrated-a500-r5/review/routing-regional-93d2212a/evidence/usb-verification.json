@@ -1,0 +1,70 @@
+{
+  "baseline_unconnected": 23,
+  "unconnected": 22,
+  "open_nets": {
+    "/ACK_REQ": 2,
+    "/AMIGA_D9": 1,
+    "/DATA_DRIVE": 1,
+    "/ESP_DN": 1,
+    "/ESP_DP": 1,
+    "/RUN_MODE_C": 1,
+    "/USB routing and physical recovery/LINK_DN": 1,
+    "/USB routing and physical recovery/LINK_DP": 1,
+    "/USB routing and physical recovery/PC_DN": 1,
+    "/USB routing and physical recovery/PC_DP": 1,
+    "/WAIT_SINK": 1,
+    "/Z_A1": 1,
+    "/Z_A19": 1,
+    "/Z_A2": 1,
+    "/Z_A23": 2,
+    "/Z_AS_N": 1,
+    "/Z_D3": 2,
+    "/Z_D6": 1,
+    "/Z_D7": 1
+  },
+  "drc": {
+    "hole_clearance": 4,
+    "lib_footprint_mismatch": 1,
+    "via_dangling": 10,
+    "track_dangling": 53
+  },
+  "parity": 0,
+  "footprints": 214,
+  "changed_footprints": [
+    "C3",
+    "R6",
+    "R2"
+  ],
+  "groups_unchanged": true,
+  "existing_USB_exact": true,
+  "new_RP_USB": {
+    "/RP2350B and support/RP_USB_DN": {
+      "length_mm": 6.9357,
+      "widths": [
+        0.15
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    "/RP2350B and support/RP_USB_DP": {
+      "length_mm": 8.0114,
+      "widths": [
+        0.15
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    }
+  },
+  "vias": 1377,
+  "filled_or_capped": [],
+  "paste_drill_intersections": [],
+  "via_sizes": {
+    "(0.45, 0.2)": 1368,
+    "(0.6, 0.3)": 9
+  },
+  "all_through_vias": true,
+  "schematics_identical": true,
+  "authoritative_sha256": "51f08ba681685ddbd199e7bb4e1fdf27f17a219cd9151cb8a131cade5c910895"
+}
