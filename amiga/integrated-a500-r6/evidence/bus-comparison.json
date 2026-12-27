@@ -1,0 +1,131 @@
+{
+  "R5": {
+    "bus_hpwl_mm": 4008.1,
+    "bus_nets": 80
+  },
+  "R6": {
+    "bus_hpwl_mm": 4082.795,
+    "bus_nets": 80
+  },
+  "R5_data_pairs": [
+    {
+      "pair": [
+        "U44",
+        "U46"
+      ],
+      "order": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      ],
+      "inversions": 28
+    },
+    {
+      "pair": [
+        "U45",
+        "U47"
+      ],
+      "order": [
+        [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        [
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8
+        ]
+      ],
+      "inversions": 28
+    }
+  ],
+  "R6_data_pairs": [
+    {
+      "pair": [
+        "U44",
+        "U46"
+      ],
+      "order": [
+        [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      ],
+      "inversions": 0
+    },
+    {
+      "pair": [
+        "U45",
+        "U47"
+      ],
+      "order": [
+        [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "inversions": 0
+    }
+  ],
+  "limitation": "HPWL is a geometric lower bound, not routed length or delay. Pair ordering does not account for other intervening nets."
+}

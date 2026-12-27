@@ -1,0 +1,25 @@
+{
+  "footprints": 214,
+  "front_footprints": 214,
+  "identity_and_pad_nets_preserved": true,
+  "J40_exact_pad_geometry_preserved": true,
+  "outline_preserved": true,
+  "copper_layers": 4,
+  "tracks_and_vias": 0,
+  "vias": 0,
+  "all_through": true,
+  "filled_or_capped": [],
+  "drill_in_paste": [],
+  "inner_non_ground_tracks": [],
+  "joins": 736,
+  "drc_reported_joins": 499,
+  "parity": 0,
+  "violations": {
+    "hole_clearance": 4,
+    "silk_overlap": 61,
+    "silk_over_copper": 64,
+    "lib_footprint_mismatch": 1,
+    "silk_edge_clearance": 1
+  },
+  "source_r5_sha256": "51f08ba681685ddbd199e7bb4e1fdf27f17a219cd9151cb8a131cade5c910895"
+}

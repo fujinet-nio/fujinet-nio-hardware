@@ -1,10 +1,11 @@
-# R6 status
-Milestone 1: complete provisional placement saved; initial routing trial READY TO RUN.
+# R6 status — PAUSED FOR MILESTONE 1 REVIEW
 
-Clean electrical checkpoint: c6c43fbf. Current unrouted candidate: integrated-a500-r5.kicad_pcb. Validation: evidence/placement-verification.json (736 full native connectivity joins; DRC list capped at 499, parity 0, identities/J40/outline preserved, no pad shorts/clearances/courtyard conflicts). Both inner GND planes filled. Four inherited J1 hole findings and intentional U30 mismatch remain. 126 silkscreen findings remain; labels are not fabrication-ready. R5 unchanged.
+Milestone 1 routability acceptance is **not met**. Whole-board provisional placement exists; one initial trial timed out without saving copper or diagnostics. No second trial used. Read README.md for the review result and linked evidence.
 
-Initial trial input/output: trials/01/project/integrated-a500-r5.kicad_pcb (disposable complete project). Exact command: trials/01/command.json. Scope/excluded nets: trials/01/scope.json. Kelvin 0.2.0, --shove, --max-seconds 600, --check full, --force for evidence retention, no retry. An external 600-second timeout also applies. Planned outputs: stdout.json, stderr.log, runtime.json in trials/01. Check runtime.json and the process before resuming; do not launch a second copy. No trial has run as of this commit. Placement checkpoint: d37ce2bc; corrected full-net trial scope is in this follow-up commit.
+Current candidate: integrated-a500-r5.kicad_pcb / .kicad_pro (R6 folder, inherited basename). Early clean commit: c6c43fbf. Unrouted placement checkpoint: d37ce2bc; corrected full-net scope/validation checkpoint: 22e9d0ea. Final evidence is in the commit containing this status. Do not initialise again or rerun placement scripts. Root PCB remains unrouted; trial copper must remain separate.
 
-Next action: execute command.json once, record runtime, refill/DRC/parity/manufacturing-check result, render trial copper and compare against the unrouted checkpoint. Do not transfer trial copper to root. At most one revised placement trial, only for a specific measured obstruction.
+Trial 01: trials/01/project/, command.json, runtime.json, comparison.json and verification.json. Complete: external timeout after 600.080 s, no running process, empty stdout/stderr, saved board byte-identical to input. 211 non-USB nets targeted; 12 USB nets excluded. Full native connectivity 736 → 736; native DRC list capped at 499. Parity 0; all 214 identities, J40 pads and outline preserved; all front-side. R5 unchanged.
 
-Still unverified: USB escape/return geometry, power/ground return loops, QSPI and regulator routing, antenna/card/case access, enclosure fit, total cost (absolute ceiling £100). No schematic or GPIO remapping was made.
+Unresolved: routing feasibility (all regions unmeasured), load-qualified power/ground/USB/QSPI/regulator routing, 126 silk findings, inherited J1/U30 findings, enclosure/card/antenna validation and unquoted £100 ceiling. No electrical remapping or outline change proposed.
+
+ONE NEXT ACTION at review: approve a partial-result routability test with existing tooling/staged scope before selecting a revised placement. Do not repeat the same whole-board Kelvin run or consume the optional revised-placement trial without measured congestion. Stop here; no production routing or fabrication.

@@ -8,3 +8,5 @@ Only J40 is fixed. Preserve electrical identities, footprint associations, outli
 Use existing MCP/native KiCad/Kelvin tools; no new router infrastructure. PCB API scripts are allowed for repetitive geometry/validation. Never edit CAD S-expressions manually. One initial trial and at most one revised-placement trial, only for measured congestion. Trial copper stays in trials/, never overwrites the unrouted placement.
 
 Before long runs record input, command, output and completion check in STATUS.md. Commit meaningful checkpoints and all six handover files. Never push or update workspace submodule pins. Stop at Milestone 1 review; no production routing/fabrication. Prototype £100 ceiling is unverified until a later quote.
+
+Current review boundary: trial 01 is complete but inconclusive. Read README.md. No further trial or production routing until review; do not interpret an unchanged saved board as evidence of zero intermediate progress.

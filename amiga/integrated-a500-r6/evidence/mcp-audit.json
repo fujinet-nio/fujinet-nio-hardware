@@ -1,0 +1,1113 @@
+{
+  "status": "ok",
+  "total_footprints": 214,
+  "total_issues": 194,
+  "footprint_overlaps": [
+    {
+      "ref_a": "U21",
+      "ref_b": "U77",
+      "overlap": false,
+      "overlap_mm2": 0
+    },
+    {
+      "ref_a": "U21",
+      "ref_b": "U72",
+      "overlap": false,
+      "overlap_mm2": 0
+    },
+    {
+      "ref_a": "U21",
+      "ref_b": "U85",
+      "overlap": false,
+      "overlap_mm2": 0
+    },
+    {
+      "ref_a": "R31",
+      "ref_b": "U30",
+      "overlap": true,
+      "overlap_mm2": 4.55
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "R131",
+      "overlap": true,
+      "overlap_mm2": 4.55
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "R132",
+      "overlap": true,
+      "overlap_mm2": 4.55
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "R12",
+      "overlap": true,
+      "overlap_mm2": 4.55
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "J30",
+      "overlap": true,
+      "overlap_mm2": 24.32
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "R11",
+      "overlap": true,
+      "overlap_mm2": 4.55
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "Q1",
+      "overlap": true,
+      "overlap_mm2": 13.49
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "R30",
+      "overlap": true,
+      "overlap_mm2": 4.55
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "R130",
+      "overlap": true,
+      "overlap_mm2": 4.55
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "J131",
+      "overlap": true,
+      "overlap_mm2": 22.04
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "D130",
+      "overlap": true,
+      "overlap_mm2": 4.55
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "C42",
+      "overlap": true,
+      "overlap_mm2": 0.05
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "J132",
+      "overlap": true,
+      "overlap_mm2": 22.04
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "R41",
+      "overlap": true,
+      "overlap_mm2": 1.48
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "C40",
+      "overlap": true,
+      "overlap_mm2": 4.55
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "C41",
+      "overlap": true,
+      "overlap_mm2": 4.55
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "J130",
+      "overlap": true,
+      "overlap_mm2": 22.04
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "C10",
+      "overlap": true,
+      "overlap_mm2": 4.55
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "D132",
+      "overlap": true,
+      "overlap_mm2": 4.55
+    },
+    {
+      "ref_a": "U30",
+      "ref_b": "D131",
+      "overlap": true,
+      "overlap_mm2": 4.55
+    },
+    {
+      "ref_a": "C113",
+      "ref_b": "SW4",
+      "overlap": false,
+      "overlap_mm2": 0
+    },
+    {
+      "ref_a": "U84",
+      "ref_b": "C117",
+      "overlap": true,
+      "overlap_mm2": 1.17
+    },
+    {
+      "ref_a": "U84",
+      "ref_b": "U8",
+      "overlap": false,
+      "overlap_mm2": 0
+    },
+    {
+      "ref_a": "L1",
+      "ref_b": "U61",
+      "overlap": true,
+      "overlap_mm2": 0.26
+    },
+    {
+      "ref_a": "Q3",
+      "ref_b": "U98",
+      "overlap": false,
+      "overlap_mm2": 0
+    },
+    {
+      "ref_a": "Q3",
+      "ref_b": "U97",
+      "overlap": false,
+      "overlap_mm2": 0
+    }
+  ],
+  "keepout_violations": [
+    {
+      "reference": "J1",
+      "keepout_source": "board_outline",
+      "blocked": [
+        "outside_board"
+      ],
+      "is_footprint_keepout": true
+    },
+    {
+      "reference": "U30",
+      "keepout_source": "board",
+      "blocked": [
+        "tracks",
+        "vias",
+        "pads",
+        "copper_pour"
+      ],
+      "is_footprint_keepout": false
+    },
+    {
+      "reference": "U30",
+      "keepout_source": "J30",
+      "blocked": [
+        "tracks",
+        "vias",
+        "pads",
+        "footprints",
+        "copper_pour"
+      ],
+      "is_footprint_keepout": true
+    },
+    {
+      "reference": "U30",
+      "keepout_source": "J30",
+      "blocked": [
+        "tracks",
+        "vias",
+        "pads",
+        "footprints",
+        "copper_pour"
+      ],
+      "is_footprint_keepout": true
+    },
+    {
+      "reference": "U30",
+      "keepout_source": "board_outline",
+      "blocked": [
+        "outside_board"
+      ],
+      "is_footprint_keepout": true
+    },
+    {
+      "reference": "J30",
+      "keepout_source": "board",
+      "blocked": [
+        "tracks",
+        "vias",
+        "pads",
+        "copper_pour"
+      ],
+      "is_footprint_keepout": false
+    },
+    {
+      "reference": "J30",
+      "keepout_source": "U30",
+      "blocked": [
+        "tracks",
+        "vias",
+        "pads",
+        "footprints",
+        "copper_pour"
+      ],
+      "is_footprint_keepout": true
+    },
+    {
+      "reference": "J30",
+      "keepout_source": "board_outline",
+      "blocked": [
+        "outside_board"
+      ],
+      "is_footprint_keepout": true
+    },
+    {
+      "reference": "J40",
+      "keepout_source": "board",
+      "blocked": [
+        "footprints"
+      ],
+      "is_footprint_keepout": true
+    },
+    {
+      "reference": "J40",
+      "keepout_source": "board_outline",
+      "blocked": [
+        "outside_board"
+      ],
+      "is_footprint_keepout": true
+    }
+  ],
+  "silkscreen_overlaps": [
+    {
+      "silk_component": "C31",
+      "silk_type": "reference",
+      "pad_component": "U47"
+    },
+    {
+      "silk_component": "C31",
+      "silk_type": "reference",
+      "pad_component": "U47"
+    },
+    {
+      "silk_component": "C31",
+      "silk_type": "reference",
+      "pad_component": "U47"
+    },
+    {
+      "silk_component": "R53",
+      "silk_type": "reference",
+      "pad_component": "C55"
+    },
+    {
+      "silk_component": "R53",
+      "silk_type": "reference",
+      "pad_component": "C55"
+    },
+    {
+      "silk_component": "U3",
+      "silk_type": "reference",
+      "pad_component": "C3"
+    },
+    {
+      "silk_component": "U3",
+      "silk_type": "reference",
+      "pad_component": "C3"
+    },
+    {
+      "silk_component": "R35",
+      "silk_type": "reference",
+      "pad_component": "R32"
+    },
+    {
+      "silk_component": "C54",
+      "silk_type": "reference",
+      "pad_component": "R52"
+    },
+    {
+      "silk_component": "C54",
+      "silk_type": "reference",
+      "pad_component": "R52"
+    },
+    {
+      "silk_component": "C55",
+      "silk_type": "reference",
+      "pad_component": "R53"
+    },
+    {
+      "silk_component": "C55",
+      "silk_type": "reference",
+      "pad_component": "R53"
+    },
+    {
+      "silk_component": "R52",
+      "silk_type": "reference",
+      "pad_component": "C54"
+    },
+    {
+      "silk_component": "R52",
+      "silk_type": "reference",
+      "pad_component": "C54"
+    },
+    {
+      "silk_component": "R120",
+      "silk_type": "reference",
+      "pad_component": "U2"
+    },
+    {
+      "silk_component": "R120",
+      "silk_type": "reference",
+      "pad_component": "U2"
+    },
+    {
+      "silk_component": "C117",
+      "silk_type": "reference",
+      "pad_component": "U61"
+    },
+    {
+      "silk_component": "C117",
+      "silk_type": "reference",
+      "pad_component": "U61"
+    },
+    {
+      "silk_component": "C88",
+      "silk_type": "reference",
+      "pad_component": "Q5"
+    },
+    {
+      "silk_component": "C88",
+      "silk_type": "reference",
+      "pad_component": "Q5"
+    },
+    {
+      "silk_component": "C122",
+      "silk_type": "reference",
+      "pad_component": "R118"
+    },
+    {
+      "silk_component": "C122",
+      "silk_type": "reference",
+      "pad_component": "R118"
+    },
+    {
+      "silk_component": "R34",
+      "silk_type": "reference",
+      "pad_component": "R32"
+    },
+    {
+      "silk_component": "R34",
+      "silk_type": "reference",
+      "pad_component": "R32"
+    },
+    {
+      "silk_component": "C28",
+      "silk_type": "reference",
+      "pad_component": "C29"
+    },
+    {
+      "silk_component": "C28",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C28",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C28",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C28",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C28",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C28",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C28",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C28",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C102",
+      "silk_type": "reference",
+      "pad_component": "U9"
+    },
+    {
+      "silk_component": "C102",
+      "silk_type": "reference",
+      "pad_component": "U9"
+    },
+    {
+      "silk_component": "U90",
+      "silk_type": "reference",
+      "pad_component": "C118"
+    },
+    {
+      "silk_component": "U5",
+      "silk_type": "reference",
+      "pad_component": "R8"
+    },
+    {
+      "silk_component": "C29",
+      "silk_type": "reference",
+      "pad_component": "C28"
+    },
+    {
+      "silk_component": "C29",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C29",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C29",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C29",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C29",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C29",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C29",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C29",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C29",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "U78",
+      "silk_type": "reference",
+      "pad_component": "C87"
+    },
+    {
+      "silk_component": "U78",
+      "silk_type": "reference",
+      "pad_component": "C87"
+    },
+    {
+      "silk_component": "R21",
+      "silk_type": "reference",
+      "pad_component": "C22"
+    },
+    {
+      "silk_component": "R21",
+      "silk_type": "reference",
+      "pad_component": "C22"
+    },
+    {
+      "silk_component": "C34",
+      "silk_type": "reference",
+      "pad_component": "C35"
+    },
+    {
+      "silk_component": "C34",
+      "silk_type": "reference",
+      "pad_component": "C35"
+    },
+    {
+      "silk_component": "C73",
+      "silk_type": "reference",
+      "pad_component": "C53"
+    },
+    {
+      "silk_component": "R60",
+      "silk_type": "reference",
+      "pad_component": "U90"
+    },
+    {
+      "silk_component": "U97",
+      "silk_type": "reference",
+      "pad_component": "R120"
+    },
+    {
+      "silk_component": "C53",
+      "silk_type": "reference",
+      "pad_component": "C73"
+    },
+    {
+      "silk_component": "C30",
+      "silk_type": "reference",
+      "pad_component": "U47"
+    },
+    {
+      "silk_component": "C30",
+      "silk_type": "reference",
+      "pad_component": "U47"
+    },
+    {
+      "silk_component": "C30",
+      "silk_type": "reference",
+      "pad_component": "U47"
+    },
+    {
+      "silk_component": "C38",
+      "silk_type": "reference",
+      "pad_component": "U47"
+    },
+    {
+      "silk_component": "C38",
+      "silk_type": "reference",
+      "pad_component": "U47"
+    },
+    {
+      "silk_component": "C38",
+      "silk_type": "reference",
+      "pad_component": "U47"
+    },
+    {
+      "silk_component": "U60",
+      "silk_type": "reference",
+      "pad_component": "C60"
+    },
+    {
+      "silk_component": "C39",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C39",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C39",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C39",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C39",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C39",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C39",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C39",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C39",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C36",
+      "silk_type": "reference",
+      "pad_component": "U21"
+    },
+    {
+      "silk_component": "C86",
+      "silk_type": "reference",
+      "pad_component": "U21"
+    },
+    {
+      "silk_component": "C86",
+      "silk_type": "reference",
+      "pad_component": "U21"
+    },
+    {
+      "silk_component": "C86",
+      "silk_type": "reference",
+      "pad_component": "U21"
+    },
+    {
+      "silk_component": "R102",
+      "silk_type": "reference",
+      "pad_component": "R103"
+    },
+    {
+      "silk_component": "U2",
+      "silk_type": "reference",
+      "pad_component": "C2"
+    },
+    {
+      "silk_component": "R118",
+      "silk_type": "reference",
+      "pad_component": "C122"
+    },
+    {
+      "silk_component": "R118",
+      "silk_type": "reference",
+      "pad_component": "C122"
+    },
+    {
+      "silk_component": "C24",
+      "silk_type": "reference",
+      "pad_component": "C32"
+    },
+    {
+      "silk_component": "C24",
+      "silk_type": "reference",
+      "pad_component": "U20"
+    },
+    {
+      "silk_component": "C124",
+      "silk_type": "reference",
+      "pad_component": "C123"
+    },
+    {
+      "silk_component": "C124",
+      "silk_type": "reference",
+      "pad_component": "U7"
+    },
+    {
+      "silk_component": "U7",
+      "silk_type": "reference",
+      "pad_component": "C5"
+    },
+    {
+      "silk_component": "C20",
+      "silk_type": "reference",
+      "pad_component": "C35"
+    },
+    {
+      "silk_component": "U46",
+      "silk_type": "reference",
+      "pad_component": "U44"
+    },
+    {
+      "silk_component": "U46",
+      "silk_type": "reference",
+      "pad_component": "U44"
+    },
+    {
+      "silk_component": "U46",
+      "silk_type": "reference",
+      "pad_component": "U44"
+    },
+    {
+      "silk_component": "U46",
+      "silk_type": "reference",
+      "pad_component": "U44"
+    },
+    {
+      "silk_component": "U46",
+      "silk_type": "reference",
+      "pad_component": "U44"
+    },
+    {
+      "silk_component": "U46",
+      "silk_type": "reference",
+      "pad_component": "U44"
+    },
+    {
+      "silk_component": "C52",
+      "silk_type": "reference",
+      "pad_component": "C120"
+    },
+    {
+      "silk_component": "C52",
+      "silk_type": "reference",
+      "pad_component": "C120"
+    },
+    {
+      "silk_component": "C35",
+      "silk_type": "reference",
+      "pad_component": "C36"
+    },
+    {
+      "silk_component": "C35",
+      "silk_type": "reference",
+      "pad_component": "C36"
+    },
+    {
+      "silk_component": "U1",
+      "silk_type": "reference",
+      "pad_component": "R1"
+    },
+    {
+      "silk_component": "U1",
+      "silk_type": "reference",
+      "pad_component": "R1"
+    },
+    {
+      "silk_component": "U91",
+      "silk_type": "reference",
+      "pad_component": "C119"
+    },
+    {
+      "silk_component": "U79",
+      "silk_type": "reference",
+      "pad_component": "C88"
+    },
+    {
+      "silk_component": "U79",
+      "silk_type": "reference",
+      "pad_component": "C88"
+    },
+    {
+      "silk_component": "R61",
+      "silk_type": "reference",
+      "pad_component": "U90"
+    }
+  ],
+  "silkscreen_text_overlaps": [
+    {
+      "text_a_component": "U45",
+      "text_a_type": "reference",
+      "text_b_component": "R53",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "U21",
+      "text_a_type": "reference",
+      "text_b_component": "C50",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "U21",
+      "text_a_type": "reference",
+      "text_b_component": "R20",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "R31",
+      "text_a_type": "reference",
+      "text_b_component": "R30",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "U30",
+      "text_a_type": "reference",
+      "text_b_component": "R130",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "R53",
+      "text_a_type": "reference",
+      "text_b_component": "C55",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C3",
+      "text_a_type": "reference",
+      "text_b_component": "U3",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "R35",
+      "text_a_type": "reference",
+      "text_b_component": "R34",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C112",
+      "text_a_type": "reference",
+      "text_b_component": "C118",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "L20",
+      "text_a_type": "reference",
+      "text_b_component": "R23",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "L20",
+      "text_a_type": "reference",
+      "text_b_component": "R22",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C55",
+      "text_a_type": "reference",
+      "text_b_component": "U47",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "R122",
+      "text_a_type": "reference",
+      "text_b_component": "R117",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "U66",
+      "text_a_type": "reference",
+      "text_b_component": "R64",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "R14",
+      "text_a_type": "reference",
+      "text_b_component": "C7",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "U71",
+      "text_a_type": "reference",
+      "text_b_component": "C80",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "R11",
+      "text_a_type": "reference",
+      "text_b_component": "C40",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "R11",
+      "text_a_type": "reference",
+      "text_b_component": "C10",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "U93",
+      "text_a_type": "reference",
+      "text_b_component": "R114",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C117",
+      "text_a_type": "reference",
+      "text_b_component": "C75",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "Q5",
+      "text_a_type": "reference",
+      "text_b_component": "C88",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C111",
+      "text_a_type": "reference",
+      "text_b_component": "R112",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C88",
+      "text_a_type": "reference",
+      "text_b_component": "U79",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C28",
+      "text_a_type": "reference",
+      "text_b_component": "C29",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "R1",
+      "text_a_type": "reference",
+      "text_b_component": "U1",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "R24",
+      "text_a_type": "reference",
+      "text_b_component": "C25",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "D130",
+      "text_a_type": "reference",
+      "text_b_component": null,
+      "text_b_type": "standalone"
+    },
+    {
+      "text_a_component": "D130",
+      "text_a_type": "reference",
+      "text_b_component": null,
+      "text_b_type": "standalone"
+    },
+    {
+      "text_a_component": "U94",
+      "text_a_type": "reference",
+      "text_b_component": "R118",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "U90",
+      "text_a_type": "reference",
+      "text_b_component": "R60",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "R23",
+      "text_a_type": "reference",
+      "text_b_component": "R22",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C29",
+      "text_a_type": "reference",
+      "text_b_component": "C39",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "U78",
+      "text_a_type": "reference",
+      "text_b_component": "C87",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C34",
+      "text_a_type": "reference",
+      "text_b_component": "C20",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C34",
+      "text_a_type": "reference",
+      "text_b_component": "C35",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "U98",
+      "text_a_type": "reference",
+      "text_b_component": "C126",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C73",
+      "text_a_type": "reference",
+      "text_b_component": "C53",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "R5",
+      "text_a_type": "reference",
+      "text_b_component": "R102",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "R7",
+      "text_a_type": "reference",
+      "text_b_component": "R8",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C25",
+      "text_a_type": "reference",
+      "text_b_component": "C23",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C50",
+      "text_a_type": "reference",
+      "text_b_component": "R20",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C23",
+      "text_a_type": "reference",
+      "text_b_component": "C24",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C36",
+      "text_a_type": "reference",
+      "text_b_component": "C35",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C1",
+      "text_a_type": "reference",
+      "text_b_component": "C125",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "C40",
+      "text_a_type": "reference",
+      "text_b_component": "C41",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "R105",
+      "text_a_type": "reference",
+      "text_b_component": null,
+      "text_b_type": "standalone"
+    },
+    {
+      "text_a_component": "C20",
+      "text_a_type": "reference",
+      "text_b_component": "C35",
+      "text_b_type": "reference"
+    },
+    {
+      "text_a_component": "D132",
+      "text_a_type": "reference",
+      "text_b_component": null,
+      "text_b_type": "standalone"
+    },
+    {
+      "text_a_component": "D132",
+      "text_a_type": "reference",
+      "text_b_component": null,
+      "text_b_type": "standalone"
+    },
+    {
+      "text_a_component": "J31",
+      "text_a_type": "reference",
+      "text_b_component": null,
+      "text_b_type": "standalone"
+    },
+    {
+      "text_a_component": "D131",
+      "text_a_type": "reference",
+      "text_b_component": null,
+      "text_b_type": "standalone"
+    },
+    {
+      "text_a_component": "D131",
+      "text_a_type": "reference",
+      "text_b_component": null,
+      "text_b_type": "standalone"
+    }
+  ],
+  "summary": "29 footprint overlap(s), 10 keepout/boundary issue(s), 103 silkscreen-over-pad overlap(s), 52 silkscreen text-to-text overlap(s)"
+}

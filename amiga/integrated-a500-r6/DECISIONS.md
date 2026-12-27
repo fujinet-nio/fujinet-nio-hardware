@@ -15,3 +15,11 @@ U20 at (58,60), 180 degrees, sends address pins toward the east buffers. The pad
 USB-C, ESP antenna and microSD retain proven edge-access placement; service headers moved and remain provisional. USB muxes moved to (46,73)/(36,73). RP support was rigidly rotated; flash bypass and USB resistors then placed with pad/courtyard clearance. Core regulator/crystal cells retained their relative geometry; routing is not signed off. Power and control cells occupy separate lower and upper bands. J40 and outline unchanged; no board extension proposed.
 
 Trial 01 excludes the twelve USB nets rather than treating them as unqualified single-ended routing. It includes power, GND, QSPI and all other open nets. This will test broad bus routability but cannot alone pass the USB criterion. Native ground-reference rules forbid non-GND inner-layer tracks. --force explicitly preserves any invalid experimental copper for review; native validation governs acceptance.
+
+Trial power routes use the inherited Default 0.20 mm track preference (0.45/0.20 mm vias); this is NOT a current-capacity qualification for the 1.2 A main allocation. Review power widths, copper area and regulator/decoupling loop lengths separately. Both inner ground references are reserved; this first trial intentionally tests outer-layer routing capacity rather than solving production power distribution.
+
+Actual pad comparison: each data TX/RX pair changes from 28 ordering inversions to zero. Overall bus HPWL rises from 4008.100 to 4082.795 mm (~1.9%); this is a conscious crossing/order trade-off, not a shorter-total-wire claim. See evidence/bus-comparison.json.
+
+Retained mechanical limits: ESP antenna all-layer exclusion x=-26.75..-5.75, y=6..54 mm; J30 ejected-card envelope x=-10.525..-5.125, y=54.575..65.575 mm. U30/J30 and their artwork are unchanged. The 0.575 mm antenna/card separation is not a validated finger-access allowance. Enclosure walls, push-push travel and grip access remain to be physically checked. Source: ../integrated-a500-r5/review/esp-sd/acceptance.md.
+
+Milestone 1 outcome: retain provisional placement; do not freeze. Trial 01 hit the external 600 s cap with no saved result, so no physical failure area or justified second placement trial can be inferred. A partial-result test plan must be reviewed next.

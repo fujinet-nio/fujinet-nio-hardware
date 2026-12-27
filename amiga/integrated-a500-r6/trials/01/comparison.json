@@ -1,0 +1,24 @@
+{
+  "input_checkpoint": "22e9d0ea",
+  "initial_full_joins": 736,
+  "final_full_joins": 736,
+  "saved_board_unchanged": true,
+  "newly_connected_nets": [],
+  "modified_copper_nets": [],
+  "failed_routes_by_area": "Unknown: timeout before Kelvin emitted any diagnostics or saved intermediate copper. Do not label all pending connections failed.",
+  "excluded_nets": [
+    "/ESP32-S3 module and microSD/ESP_USB_DM",
+    "/ESP32-S3 module and microSD/ESP_USB_DP",
+    "/ESP_DM",
+    "/ESP_DP",
+    "/RP2350B and support/RP_USB_DM",
+    "/RP2350B and support/RP_USB_DP",
+    "/RP_DM",
+    "/RP_DP",
+    "/USB routing and physical recovery/LINK_DM",
+    "/USB routing and physical recovery/LINK_DP",
+    "/USB routing and physical recovery/PC_DM",
+    "/USB routing and physical recovery/PC_DP"
+  ],
+  "new_drc_findings_vs_placement": []
+}
