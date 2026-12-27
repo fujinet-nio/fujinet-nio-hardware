@@ -1,0 +1,22 @@
+> load integrated-a500-r5.kicad_pcb
+ok loaded: 6173 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.2 0
+ok
+> start 2.8625 81.05 F.Cu
+ok start on /USB routing and physical recovery/PC_DP, width 0.2000 gap 0.1500 via 0.600/0.300
+> move 4 81.05
+ok
+> finish 5.1375 81.05
+ok staged placement end at 5.1375 81.0500; commit required
+> save must-not-exist.kicad_pcb
+FAIL pending route: commit or abort before start/save
+> move 4 81.05
+FAIL placement ended: commit or abort before continuing
+> commit
+ok committed (+1 -0 items)
+> save guard-committed.kicad_pcb
+ok saved guard-committed.kicad_pcb (+1 -0 items)

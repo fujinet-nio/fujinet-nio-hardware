@@ -5,7 +5,7 @@ size 0 0
 start 10 20 F.Cu TEST_DP
 follow 25 52
 finish 80 55
-abort
+commit
 length TEST_DP
 length TEST_DN
 save routed.kicad_pcb

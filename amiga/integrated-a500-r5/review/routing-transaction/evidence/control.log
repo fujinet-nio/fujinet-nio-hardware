@@ -1,0 +1,26 @@
+> load integrated-a500-r5.kicad_pcb
+ok loaded: 6173 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.2 0
+ok
+> start 2.8625 81.05 F.Cu
+ok start on /USB routing and physical recovery/PC_DP, width 0.2000 gap 0.1500 via 0.600/0.300
+> follow 4 81.05
+FAIL follow: stuck at 2.862 81.050 heading for 4.000 81.050
+> finish 5.1375 81.05
+ok fixed, continuing (+0 items)
+> abort
+ok
+> start 2.8625 82.95 F.Cu
+ok start on /USB routing and physical recovery/PC_DN, width 0.2000 gap 0.1500 via 0.600/0.300
+> follow 4 82.95
+FAIL follow: stuck at 2.862 82.950 heading for 4.000 82.950
+> finish 5.1375 82.95
+ok fixed, continuing (+0 items)
+> abort
+ok
+> save control.kicad_pcb
+ok saved control.kicad_pcb (+0 -0 items)

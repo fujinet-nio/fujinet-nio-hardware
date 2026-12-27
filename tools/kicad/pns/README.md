@@ -1,9 +1,9 @@
 # Native KiCad PNS qualification
 
 This is a pinned headless bridge to **KiCad 10.0.8's native push-and-shove
-router**, not another routing algorithm. Qualification is limited: the existing
-fixture passes; the R5 constrained USB trial remains incomplete. Do not use an
-exit code or `ok` response as connectivity acceptance.
+router**, not another routing algorithm. Qualification is limited: the existing fixture and D2 transaction regression
+pass; the complete R5 board remains unfinished. Do not use an exit code or `ok`
+response as connectivity acceptance.
 
 ## Installation and execution
 
@@ -26,7 +26,7 @@ the API schemas are mounted from the same pinned KiCad source.
 | [KiCad](https://gitlab.com/kicad/code/kicad) 10.0.8 | `e432beac2668303194ba2040274f9e5efe773fc0` |
 | [Upstream pns_drive bridge](https://github.com/PabloSoage/kicad-pcb-routing-tools/tree/0e080ddfaf3833b3b4bcd2acc21182fd9bb23331/layout/pnsdrive) | `0e080ddfaf3833b3b4bcd2acc21182fd9bb23331` |
 | Tested build image ID | `sha256:2148481d0eca201351f239e3592ca021a13e079385dc5b91a8d44e0b87bffff9` |
-| Tested executable SHA256 | `e29674e21fa6727a8c8e28cbbd59ba278f6a99f0c1446f0734275c6197cf7b61` |
+| Tested executable SHA256 | `4125aba9e5d52ed4ce25c3ac551e6f10c2ac1329a56f7b985f37c6aa54bcab02` |
 
 The Dockerfile's distribution dependencies are not snapshot-pinned, so rebuilding
 is not claimed to reproduce the binary byte-for-byte. Routing may also depend
@@ -34,20 +34,48 @@ on object iteration order. Always repeat independent acceptance checks.
 
 ## Local adaptations
 
-`prepare_source.py` applies two narrow bridge additions, without changing PNS:
+`prepare_source.py` applies narrow bridge additions and transaction handling fixes,
+without changing KiCad routing algorithms:
 
 - `stackup FILE`: KiCad's native C++ stackup API, because the Python interface
   exposes an opaque descriptor. See `stackup_command.h` for the input format.
 - `click X Y`: direct native `Move`/`FixRoute`, with endpoint selection restricted
   to the active net. This avoids the upstream `fix` command's simulated cursor
   replay from the last *requested* waypoint. KiCad's `FixRoute(false)` can mean
-  successful intermediate placement; the added-item count is reported too.
+  successful intermediate placement. Progress is now read from provisional
+  placement state rather than the unchanged BOARD object.
 
-Neither command makes the bridge a fully qualified replacement for the GUI.
-In R5, `move` and final `click complete` responses still failed to establish an
-end-to-end route. Saved connectivity, DRC and visual inspection take precedence.
-Do not enable `violate on`. Keep `run`'s raw output; the upstream filtered shell
-wrapper is not used.
+### Routing transactions (required)
+
+KiCad 10.0.8's line placer stages geometry in `FixRoute()`. `CommitRouting()`
+publishes it through `CommitPlacement()` and ends the transaction. `StopRouting()`
+alone discards it. **`finish` followed by `abort` cancels the staged route.**
+
+Use `start`, `move`/`follow` and `fix`/`finish`, then **`commit`**, then `save`.
+Intermediate fixes are provisional; `follow` now measures actual placement
+progress, retaining the existing published-copper test for the differential
+placer. Logs distinguish staged coordinates from committed item counts. A
+forced finish can stop short of the requested endpoint: verify saved connectivity.
+
+The bridge rejects `start`/`save` with a pending transaction and further moves
+once a placement has ended. Commit or abort first. A via that ends placement
+must be committed before starting the next leg on its other layer, using the
+**actual** via position. `abort` deliberately remains cancellation.
+
+The previous R5 zero-copper observations were partly lifecycle errors, not proof
+of a physical routing obstruction. The controlled pre-D2 test saves zero new
+items with the old sequence and two with explicit commit, reducing native open
+joins from 78 to 76. Corrected `follow` plus commit gives the same geometry;
+`follow` plus abort still saves none. See the
+[transaction regression and evidence](../../../amiga/integrated-a500-r5/review/routing-transaction/README.md).
+
+Use independent DRC and guarded copper-only import into a candidate to preserve
+reviewed non-routing metadata. Raw test outputs had the same 29 extra-footprint
+parity findings in both control and commit cases; these are not accepted for
+transfer. The retained R5 candidate has zero parity findings. No serialization
+or routing-algorithm changes were made to address that separate boundary.
+Do not enable `violate on`. Keep `run`'s raw output. Tuning and dragging have not
+been newly qualified by this focused routing transaction fix.
 
 ## Fixture result
 

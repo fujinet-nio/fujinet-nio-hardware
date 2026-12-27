@@ -1,0 +1,131 @@
+{
+  "control": {
+    "saved_items": 6173,
+    "added_items": [],
+    "changed_or_removed_input_items": [],
+    "sha256": "f52f64a2d611666ae92d457cab1fb751dcdfdf539e1f4701fe00a00c112eb910",
+    "unconnected": 78,
+    "raw_parity_findings": 29,
+    "drc": {
+      "hole_clearance": 4,
+      "lib_footprint_mismatch": 1,
+      "track_dangling": 50,
+      "via_dangling": 13
+    }
+  },
+  "explicit-commit": {
+    "saved_items": 6175,
+    "added_items": [
+      [
+        "/USB routing and physical recovery/PC_DP",
+        "F.Cu",
+        2.8625,
+        81.05,
+        5.1375,
+        81.05,
+        0.2,
+        false
+      ],
+      [
+        "/USB routing and physical recovery/PC_DN",
+        "F.Cu",
+        2.8625,
+        82.95,
+        5.1375,
+        82.95,
+        0.2,
+        false
+      ]
+    ],
+    "changed_or_removed_input_items": [],
+    "sha256": "6c151cbf35aaba6334a59024de0c0d800859f5557784eef3b588870f4a6decd5",
+    "unconnected": 76,
+    "raw_parity_findings": 29,
+    "drc": {
+      "hole_clearance": 4,
+      "lib_footprint_mismatch": 1,
+      "track_dangling": 50,
+      "via_dangling": 13
+    }
+  },
+  "patched-explicit": {
+    "saved_items": 6175,
+    "added_items": [
+      [
+        "/USB routing and physical recovery/PC_DP",
+        "F.Cu",
+        2.8625,
+        81.05,
+        5.1375,
+        81.05,
+        0.2,
+        false
+      ],
+      [
+        "/USB routing and physical recovery/PC_DN",
+        "F.Cu",
+        2.8625,
+        82.95,
+        5.1375,
+        82.95,
+        0.2,
+        false
+      ]
+    ],
+    "changed_or_removed_input_items": [],
+    "sha256": "768ad51f200026be4dabba146aa87abd58076345ea0a8728e8303f134c36dbc2"
+  },
+  "patched-follow": {
+    "saved_items": 6175,
+    "added_items": [
+      [
+        "/USB routing and physical recovery/PC_DP",
+        "F.Cu",
+        2.8625,
+        81.05,
+        5.1375,
+        81.05,
+        0.2,
+        false
+      ],
+      [
+        "/USB routing and physical recovery/PC_DN",
+        "F.Cu",
+        2.8625,
+        82.95,
+        5.1375,
+        82.95,
+        0.2,
+        false
+      ]
+    ],
+    "changed_or_removed_input_items": [],
+    "sha256": "a0bf1b472b2f9b871ed9994fe8e0c31ee7d9e597a4988aaa0c51261ecfb74f99"
+  },
+  "patched-cancel": {
+    "saved_items": 6173,
+    "added_items": [],
+    "changed_or_removed_input_items": [],
+    "sha256": "f52f64a2d611666ae92d457cab1fb751dcdfdf539e1f4701fe00a00c112eb910"
+  },
+  "guard-committed": {
+    "saved_items": 6174,
+    "added_items": [
+      [
+        "/USB routing and physical recovery/PC_DP",
+        "F.Cu",
+        2.8625,
+        81.05,
+        5.1375,
+        81.05,
+        0.2,
+        false
+      ]
+    ],
+    "changed_or_removed_input_items": [],
+    "sha256": "773936d576d1ca337efe9c8076a781432d5d471274a6d8a8698da5517264ccc3"
+  },
+  "input_items": 6173,
+  "pending_save_rejected": true,
+  "binary_sha256": "4125aba9e5d52ed4ce25c3ac551e6f10c2ac1329a56f7b985f37c6aa54bcab02"
+}
