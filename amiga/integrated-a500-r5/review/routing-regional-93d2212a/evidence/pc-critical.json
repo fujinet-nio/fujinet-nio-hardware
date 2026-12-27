@@ -1,0 +1,18 @@
+{
+  "critical_copper_changes": [],
+  "pad_net_map_equal": true,
+  "open_join_changes": {
+    "/USB routing and physical recovery/PC_DP": [
+      1,
+      0
+    ],
+    "/USB routing and physical recovery/PC_DN": [
+      1,
+      0
+    ]
+  },
+  "new_open_regressions": {},
+  "front_footprints": 214,
+  "rules_unchanged": false,
+  "non_ground_In1_tracks": 0
+}

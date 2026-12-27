@@ -1,0 +1,24 @@
+{
+  "regional_removed_items": 248,
+  "regional_failed_U20_pads": [
+    "25",
+    "26",
+    "27",
+    "28",
+    "37",
+    "39"
+  ],
+  "salvage_unconnected": 18,
+  "salvage_drc": {
+    "shorting_items": 23,
+    "clearance": 20,
+    "tracks_crossing": 4,
+    "hole_clearance": 11,
+    "lib_footprint_mismatch": 1,
+    "hole_to_hole": 2,
+    "via_dangling": 17,
+    "track_dangling": 62
+  },
+  "accepted": false,
+  "reason": "Regional trial did not recover displaced endpoints; selective D6 import conflicts with retained copper."
+}

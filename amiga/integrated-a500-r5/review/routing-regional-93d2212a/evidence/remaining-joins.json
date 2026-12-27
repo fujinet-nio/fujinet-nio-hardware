@@ -1,0 +1,363 @@
+[
+  {
+    "net": "/AMIGA_D9",
+    "endpoints": [
+      {
+        "description": "Track [/AMIGA_D9] on F.Cu, length 0.1924 mm",
+        "position_mm": {
+          "x": 82.391666,
+          "y": 72.275
+        }
+      },
+      {
+        "description": "Track [/AMIGA_D9] on F.Cu, length 0.0353 mm",
+        "position_mm": {
+          "x": 81.8,
+          "y": 72.724264
+        }
+      }
+    ]
+  },
+  {
+    "net": "/ESP_DN",
+    "endpoints": [
+      {
+        "description": "Pad 2 [/ESP_DN] of R31 on F.Cu",
+        "position_mm": {
+          "x": 10.5,
+          "y": 42.825
+        }
+      },
+      {
+        "description": "Pad 6 [/ESP_DN] of U2 on F.Cu",
+        "position_mm": {
+          "x": 24.1,
+          "y": 76.5
+        }
+      }
+    ]
+  },
+  {
+    "net": "/Z_A2",
+    "endpoints": [
+      {
+        "description": "Track [/Z_A2] on B.Cu, length 2.1000 mm",
+        "position_mm": {
+          "x": 51.1,
+          "y": 46.6
+        }
+      },
+      {
+        "description": "Pad 79 [/Z_A2] of U20 on F.Cu",
+        "position_mm": {
+          "x": 38.6,
+          "y": 55.1
+        }
+      }
+    ]
+  },
+  {
+    "net": "/Z_A1",
+    "endpoints": [
+      {
+        "description": "Pad 78 [/Z_A1] of U20 on F.Cu",
+        "position_mm": {
+          "x": 39.0,
+          "y": 55.1
+        }
+      },
+      {
+        "description": "Track [/Z_A1] on F.Cu, length 0.2828 mm",
+        "position_mm": {
+          "x": 77.1,
+          "y": 26.6
+        }
+      }
+    ]
+  },
+  {
+    "net": "/Z_A23",
+    "endpoints": [
+      {
+        "description": "Track [/Z_A23] on F.Cu, length 0.6511 mm",
+        "position_mm": {
+          "x": 63.8625,
+          "y": 48.95
+        }
+      },
+      {
+        "description": "Track [/Z_A23] on F.Cu, length 0.0157 mm",
+        "position_mm": {
+          "x": 39.0,
+          "y": 64.293205
+        }
+      }
+    ]
+  },
+  {
+    "net": "/Z_A23",
+    "endpoints": [
+      {
+        "description": "Track [/Z_A23] on F.Cu, length 0.1414 mm",
+        "position_mm": {
+          "x": 64.513603,
+          "y": 48.95
+        }
+      },
+      {
+        "description": "Track [/Z_A23] on F.Cu, length 0.6000 mm",
+        "position_mm": {
+          "x": 76.5,
+          "y": 44.7
+        }
+      }
+    ]
+  },
+  {
+    "net": "/Z_A19",
+    "endpoints": [
+      {
+        "description": "Track [/Z_A19] on In2.Cu, length 0.1225 mm",
+        "position_mm": {
+          "x": 43.252911,
+          "y": 64.048131
+        }
+      },
+      {
+        "description": "Track [/Z_A19] on In2.Cu, length 0.0052 mm",
+        "position_mm": {
+          "x": 47.287497,
+          "y": 60.71213
+        }
+      }
+    ]
+  },
+  {
+    "net": "/Z_AS_N",
+    "endpoints": [
+      {
+        "description": "Track [/Z_AS_N] on F.Cu, length 0.1326 mm",
+        "position_mm": {
+          "x": 39.4,
+          "y": 54.631586
+        }
+      },
+      {
+        "description": "Track [/Z_AS_N] on B.Cu, length 1.1000 mm",
+        "position_mm": {
+          "x": 44.6,
+          "y": 48.0
+        }
+      }
+    ]
+  },
+  {
+    "net": "/WAIT_SINK",
+    "endpoints": [
+      {
+        "description": "Pad 8 [/WAIT_SINK] of U71 on F.Cu",
+        "position_mm": {
+          "x": 42.8625,
+          "y": 84.95
+        }
+      },
+      {
+        "description": "Pad 2 [/WAIT_SINK] of U93 on F.Cu",
+        "position_mm": {
+          "x": 54.6,
+          "y": 38.75
+        }
+      }
+    ]
+  },
+  {
+    "net": "/ESP_DP",
+    "endpoints": [
+      {
+        "description": "Pad 2 [/ESP_DP] of R30 on F.Cu",
+        "position_mm": {
+          "x": 12.5,
+          "y": 42.825
+        }
+      },
+      {
+        "description": "Pad 4 [/ESP_DP] of U2 on F.Cu",
+        "position_mm": {
+          "x": 19.9,
+          "y": 76.0
+        }
+      }
+    ]
+  },
+  {
+    "net": "/DATA_DRIVE",
+    "endpoints": [
+      {
+        "description": "Track [/DATA_DRIVE] on F.Cu, length 0.2828 mm",
+        "position_mm": {
+          "x": 47.8,
+          "y": 80.4
+        }
+      },
+      {
+        "description": "Track [/DATA_DRIVE] on In2.Cu, length 0.5570 mm",
+        "position_mm": {
+          "x": 43.380699,
+          "y": 64.680481
+        }
+      }
+    ]
+  },
+  {
+    "net": "/ACK_REQ",
+    "endpoints": [
+      {
+        "description": "Track [/ACK_REQ] on In2.Cu, length 0.0177 mm",
+        "position_mm": {
+          "x": 46.749997,
+          "y": 58.886601
+        }
+      },
+      {
+        "description": "Track [/ACK_REQ] on In2.Cu, length 1.4389 mm",
+        "position_mm": {
+          "x": 48.188909,
+          "y": 67.398959
+        }
+      }
+    ]
+  },
+  {
+    "net": "/ACK_REQ",
+    "endpoints": [
+      {
+        "description": "Track [/ACK_REQ] on F.Cu, length 0.0364 mm",
+        "position_mm": {
+          "x": 47.85,
+          "y": 79.874264
+        }
+      },
+      {
+        "description": "Pad 6 [/ACK_REQ] of U98 on F.Cu",
+        "position_mm": {
+          "x": 53.4,
+          "y": 80.25
+        }
+      }
+    ]
+  },
+  {
+    "net": "/RUN_MODE_C",
+    "endpoints": [
+      {
+        "description": "Pad 5 [/RUN_MODE_C] of U97 on F.Cu",
+        "position_mm": {
+          "x": 62.4,
+          "y": 70.75
+        }
+      },
+      {
+        "description": "Track [/RUN_MODE_C] on F.Cu, length 1.1375 mm",
+        "position_mm": {
+          "x": 49.9375,
+          "y": 48.5
+        }
+      }
+    ]
+  },
+  {
+    "net": "/Z_D3",
+    "endpoints": [
+      {
+        "description": "Track [/Z_D3] on F.Cu, length 0.2828 mm",
+        "position_mm": {
+          "x": 76.85,
+          "y": 95.3
+        }
+      },
+      {
+        "description": "Track [/Z_D3] on F.Cu, length 0.0907 mm",
+        "position_mm": {
+          "x": 40.915,
+          "y": 65.263959
+        }
+      }
+    ]
+  },
+  {
+    "net": "/Z_D6",
+    "endpoints": [
+      {
+        "description": "Track [/Z_D6] on F.Cu, length 0.0280 mm",
+        "position_mm": {
+          "x": 76.8625,
+          "y": 97.275
+        }
+      },
+      {
+        "description": "Track [/Z_D6] on F.Cu, length 0.0707 mm",
+        "position_mm": {
+          "x": 45.0,
+          "y": 65.563605
+        }
+      }
+    ]
+  },
+  {
+    "net": "/Z_D7",
+    "endpoints": [
+      {
+        "description": "Track [/Z_D7] on F.Cu, length 0.0800 mm",
+        "position_mm": {
+          "x": 45.4,
+          "y": 65.380241
+        }
+      },
+      {
+        "description": "Track [/Z_D7] on F.Cu, length 0.7000 mm",
+        "position_mm": {
+          "x": 77.05,
+          "y": 97.7
+        }
+      }
+    ]
+  },
+  {
+    "net": "/USB routing and physical recovery/LINK_DP",
+    "endpoints": [
+      {
+        "description": "Pad 2 [/USB routing and physical recovery/LINK_DP] of U2 on F.Cu",
+        "position_mm": {
+          "x": 19.9,
+          "y": 75.0
+        }
+      },
+      {
+        "description": "Pad 2 [/USB routing and physical recovery/LINK_DP] of U1 on F.Cu",
+        "position_mm": {
+          "x": 32.1,
+          "y": 76.0
+        }
+      }
+    ]
+  },
+  {
+    "net": "/USB routing and physical recovery/LINK_DN",
+    "endpoints": [
+      {
+        "description": "Pad 8 [/USB routing and physical recovery/LINK_DN] of U2 on F.Cu",
+        "position_mm": {
+          "x": 24.1,
+          "y": 75.5
+        }
+      },
+      {
+        "description": "Pad 8 [/USB routing and physical recovery/LINK_DN] of U1 on F.Cu",
+        "position_mm": {
+          "x": 27.9,
+          "y": 75.5
+        }
+      }
+    ]
+  }
+]
