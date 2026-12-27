@@ -1,0 +1,86 @@
+{
+  "before": {
+    "/Z_A6": {
+      "samples": 2022,
+      "outside": 348
+    },
+    "/Z_A5": {
+      "samples": 1854,
+      "outside": 269
+    },
+    "/Z_A4": {
+      "samples": 1839,
+      "outside": 306
+    },
+    "/Z_A3": {
+      "samples": 3660,
+      "outside": 654
+    },
+    "/BUS_PERMIT": {
+      "samples": 14367,
+      "outside": 2971
+    },
+    "/A500 socket and input buffers/AMIGA_A19": {
+      "samples": 8070,
+      "outside": 1236
+    },
+    "/RP2350B and support/RP_SWDIO": {
+      "samples": 11394,
+      "outside": 1406
+    },
+    "/Z_A10": {
+      "samples": 2307,
+      "outside": 293
+    },
+    "/Z_A9": {
+      "samples": 2379,
+      "outside": 339
+    }
+  },
+  "after": {
+    "/Z_A8": {
+      "samples": 1968,
+      "outside": 292
+    },
+    "/Z_A7": {
+      "samples": 2160,
+      "outside": 354
+    },
+    "/Z_A6": {
+      "samples": 1878,
+      "outside": 277
+    },
+    "/Z_A5": {
+      "samples": 1878,
+      "outside": 361
+    },
+    "/Z_A4": {
+      "samples": 1863,
+      "outside": 335
+    },
+    "/Z_A3": {
+      "samples": 3732,
+      "outside": 543
+    },
+    "/BUS_PERMIT": {
+      "samples": 14580,
+      "outside": 2973
+    },
+    "/A500 socket and input buffers/AMIGA_A19": {
+      "samples": 8133,
+      "outside": 1239
+    },
+    "/RP2350B and support/RP_SWDIO": {
+      "samples": 11418,
+      "outside": 1392
+    },
+    "/Z_A10": {
+      "samples": 2310,
+      "outside": 298
+    },
+    "/Z_A9": {
+      "samples": 2394,
+      "outside": 469
+    }
+  }
+}

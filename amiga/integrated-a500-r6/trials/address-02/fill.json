@@ -1,0 +1,68 @@
+{
+  "/Z_A10": {
+    "mm": 6.684,
+    "vias": 1,
+    "outside_mm": 1.091,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_A9": {
+    "mm": 6.679,
+    "vias": 1,
+    "outside_mm": 2.276,
+    "outside_beyond_0_8mm": 0.895
+  },
+  "/Z_A8": {
+    "mm": 15.959,
+    "vias": 2,
+    "outside_mm": 2.123,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_A7": {
+    "mm": 17.555,
+    "vias": 2,
+    "outside_mm": 2.776,
+    "outside_beyond_0_8mm": 0.623
+  },
+  "/Z_A6": {
+    "mm": 9.098,
+    "vias": 1,
+    "outside_mm": 1.62,
+    "outside_beyond_0_8mm": 0.523
+  },
+  "/Z_A5": {
+    "mm": 9.079,
+    "vias": 1,
+    "outside_mm": 2.278,
+    "outside_beyond_0_8mm": 0.796
+  },
+  "/Z_A4": {
+    "mm": 8.419,
+    "vias": 1,
+    "outside_mm": 1.785,
+    "outside_beyond_0_8mm": 0.524
+  },
+  "/Z_A3": {
+    "mm": 8.788,
+    "vias": 0,
+    "outside_mm": 1.074,
+    "outside_beyond_0_8mm": 1.074
+  },
+  "/RP2350B and support/RP_SWDIO": {
+    "mm": 15.952,
+    "vias": 2,
+    "outside_mm": 2.891,
+    "outside_beyond_0_8mm": 0.525
+  },
+  "/A500 socket and input buffers/AMIGA_A19": {
+    "mm": 7.003,
+    "vias": 1,
+    "outside_mm": 2.056,
+    "outside_beyond_0_8mm": 1.019
+  },
+  "/BUS_PERMIT": {
+    "mm": 3.832,
+    "vias": 0,
+    "outside_mm": 1.086,
+    "outside_beyond_0_8mm": 1.086
+  }
+}
