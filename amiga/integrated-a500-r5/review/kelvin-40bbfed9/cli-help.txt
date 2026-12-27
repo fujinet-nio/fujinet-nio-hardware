@@ -1,0 +1,12 @@
+usage: kelvin pcb autoroute BOARD [--net NAME]... [--pairs] [--shove] [--no-vias] [--via-cost MM]
+[--max-seconds N] [--retry] [--check fast|full] [--explain]
+[-o FILE.kicad_pcb] [--dry-run] [--json] [--require-complete] [--force]
+
+Routes the open connections of a board (of the given nets with --net, repeated) with the board router,
+then saves the board in place (or to -o). --dry-run routes but writes nothing. With --json the full
+result is printed as JSON and nothing else; its written list names the files that were saved.
+--retry tries checked alternatives within the time limit. Lengths are in millimetres. Ctrl-C ends the run at once;
+the board file is written only at the end, so it stays untouched. Exit code 2 with --require-complete
+when a connection stays open, is skipped, or was not tried, and when the run stopped before its end.
+Nothing is written then, nor when the checks that do {save: true} runs hold the change (new DRC or ERC
+errors, changed rules, pads off their nets; exit code 1). --force writes anyway.
