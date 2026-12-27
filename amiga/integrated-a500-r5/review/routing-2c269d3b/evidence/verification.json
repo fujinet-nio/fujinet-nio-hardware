@@ -1,15 +1,12 @@
 {
   "baseline_unconnected": 36,
-  "unconnected": 27,
+  "unconnected": 24,
   "open_nets": {
-    "/3V3": 1,
     "/ACK_REQ": 2,
     "/AMIGA_D9": 1,
     "/DATA_DRIVE": 1,
     "/ESP_DN": 1,
     "/ESP_DP": 1,
-    "/Hardware bus interlocks/HI_ACTIVE": 1,
-    "/Hardware bus interlocks/READ_DRIVE": 1,
     "/RUN_MODE_C": 1,
     "/USB routing and physical recovery/LINK_DN": 1,
     "/USB routing and physical recovery/LINK_DP": 1,
@@ -28,7 +25,7 @@
   "drc": {
     "hole_clearance": 4,
     "lib_footprint_mismatch": 1,
-    "track_dangling": 69,
+    "track_dangling": 63,
     "via_dangling": 14
   },
   "parity": 0,
@@ -56,11 +53,11 @@
       ]
     }
   },
-  "vias": 1374,
+  "vias": 1378,
   "filled_or_capped": [],
   "paste_drill_intersections": [],
   "via_sizes": {
-    "(0.45, 0.2)": 1365,
+    "(0.45, 0.2)": 1369,
     "(0.6, 0.3)": 9
   },
   "all_through_vias": true,

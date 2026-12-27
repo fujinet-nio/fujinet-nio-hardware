@@ -1,0 +1,13 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on
+start 54.6 38.75 F.Cu WAIT_SINK
+finish 54 40.3
+commit
+save output.kicad_pcb
+start 54 40.3 B.Cu WAIT_SINK
+finish 41.5 86.3
+commit
+save output.kicad_pcb

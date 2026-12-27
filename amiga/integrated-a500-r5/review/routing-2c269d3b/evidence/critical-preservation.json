@@ -12,7 +12,7 @@
     ],
     "/3V3": [
       3,
-      1
+      0
     ],
     "/USB routing and physical recovery/PC_DP": [
       3,
@@ -21,6 +21,14 @@
     "/USB routing and physical recovery/PC_DN": [
       3,
       2
+    ],
+    "/Hardware bus interlocks/HI_ACTIVE": [
+      1,
+      0
+    ],
+    "/Hardware bus interlocks/READ_DRIVE": [
+      1,
+      0
     ],
     "/Host interface power guard/IRQ_OE_N": [
       1,
@@ -33,13 +41,13 @@
   },
   "open_join_regressions": {},
   "new_track_layers": {
-    "F.Cu": 171,
-    "B.Cu": 80,
-    "In2.Cu": 16
+    "F.Cu": 204,
+    "B.Cu": 70,
+    "In2.Cu": 26
   },
   "non_ground_tracks_on_In1": [],
   "front_side_footprints": 214,
   "baseline_copper_items": 7025,
-  "candidate_copper_items": 7159,
+  "candidate_copper_items": 7187,
   "rules_unchanged": false
 }

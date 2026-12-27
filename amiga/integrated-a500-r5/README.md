@@ -5,8 +5,8 @@ for a shareable explanation of what this board does and why its circuitry exists
 
 Open [integrated-a500-r5.kicad_pro](integrated-a500-r5.kicad_pro).
 The latest [routing continuation candidate](review/routing-2c269d3b/README.md)
-is separate from this authoritative placement PCB: 27 joins remain after closing
-9 joins from `2c269d3b`. It is not ready for fabrication.
+is separate from this authoritative placement PCB: 24 joins remain after closing
+12 joins from `2c269d3b`. It is not ready for fabrication.
 Electrical baseline: authoritative R4 at hardware commit `46e0bb7a`, **not** the
 CadMust trial. R4 was copied without regenerating the board or schematic.
 

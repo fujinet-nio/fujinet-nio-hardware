@@ -1,15 +1,21 @@
 # R5 routing continuation from 2c269d3b
 
-Recovery checkpoint: **27 open joins**, down from 36. This candidate is unfinished
+Latest recovery checkpoint: **24 open joins**, down from 36.
+The intermediate 27-join checkpoint is `48d6dbcf`. This candidate is unfinished
 and is not for fabrication. The authoritative PCB is unchanged.
 
 ## Retained work
 
-- Connected U1 and U71 supplies while restoring adjacent control signals.
+- Connected U1, U71 and U43 supplies while restoring adjacent control signals.
+  No power or ground opens remain. U43 uses a local 0.25 mm In2 connection
+  between its escape via and the existing supply via near C53. Its bypass-loop
+  geometry still requires the final power-layout review; connectivity alone is
+  not decoupling sign-off.
 - Connected both interleaved J1 data polarities to D2; PC_DP also reaches U2.
 - Replaced obstructing CC1/CC2 front sections with local back-layer connections.
-- Completed Z_D8, Z_D9, Z_D5 and IRQ_OE_N using conventional via escapes.
-- Removed 41 independently checked redundant copper items. Cleanup proposals
+- Completed Z_D8, Z_D9, Z_D5, IRQ_OE_N, READ_DRIVE and HI_ACTIVE using conventional via escapes.
+- Removed 69 independently checked redundant copper items.
+  Each accepted cleanup pass preserved per-net connectivity. Cleanup proposals
   that reopened connections were rejected; partial routes on open nets remain.
 
 | Requirement | Implementation | Verification / remaining condition |
@@ -55,8 +61,8 @@ Final pair geometry, skew, return-path review and prototype USB testing remain.
 remaining nets and comparisons against 2c269d3b. Existing RP USB, QSPI, core supply,
 crystal and ground copper are preserved. In1 contains no signal tracks.
 
-DRC retains four pre-existing J1 footprint hole-clearance findings, the intentional
-U30 library mismatch, and unfinished/dangling copper. ERC remains 31 findings;
+DRC retains 63 dangling-track and 14 dangling-via findings, plus four pre-existing J1 footprint hole-clearance findings, the intentional
+U30 library mismatch, and incomplete routing. ERC remains 31 findings;
 use the existing [dispositions](../routing-foundation/ERC-DISPOSITIONS.md), which
 must be closed or explicitly accepted before fabrication. Zero schematic parity
 findings. No electrical or manufacturing sign-off is claimed while opens remain.
@@ -68,9 +74,34 @@ PNS operations use explicit commit/save and saved endpoint read-back. MCP filled
 zones; native pcbnew handled checked vias/copper import because MCP add_via has the
 previously documented KiCad enum failure. No router or bridge development.
 
-Next: complete the remaining supply, shared USB and bus/control escapes, remove
-redundant partial branches after their nets connect, and finish full-board
-validation. No authoritative transfer or fabrication submission.
+The remaining **24 joins are seven USB and 17 other signals**. Final native
+checks find no clearance, short-circuit, crossing, new hole-spacing or parity
+regressions. All 1,446 protected baseline copper items remain unchanged. The RP
+USB reference comparison samples 4,458 positions and finds no newly missing
+In1 ground (six samples were already absent in the baseline).
+
+Work stopped after the remaining bounded alternatives ceased adding connections:
+
+- D2 PC_DN escape: the existing VBUS via/diagonal and CC2 branch block the direct
+  front exit. The tested VBUS move infringed the crossover reference region and
+  was reverted. Complete this escape together with those local branches.
+- Shared U1/U2 PC/LINK and ESP USB branches: still seven USB joins overall;
+  the new connector crossover does not solve mux fan-out or final pair matching.
+- U20 A2 and AS terminal escapes: native front routing made no progress toward
+  checked off-pad via sites. Back-layer approaches also stopped short. Both
+  trial vias and partial routes were discarded. These need coordinated local
+  escape rework, not another identical point-to-point retry.
+- U44/U46 and control: Z_D3 and AMIGA_D9 retain short front terminal gaps;
+  WAIT_SINK remains obstructed at the U93 approach. Native reverse/guided/layer
+  alternatives and the final three-net KRT pass completed HI_ACTIVE but not
+  WAIT_SINK or Z_D3. Other outstanding nets are listed in verification.json.
+
+These results do not prove physical impossibility and do not require an
+architecture change. The next work is coordinated local rip-up of those terminal
+escape groups, followed by complete USB matching/reference and power-loop review.
+Remaining partial routes are preserved where still useful. Native dangling
+warnings alone were not treated as permission to delete required anchors.
+No authoritative transfer, fabrication submission or manufacturing sign-off.
 
 ## Open these files
 

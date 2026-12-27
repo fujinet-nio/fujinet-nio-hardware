@@ -1,0 +1,21 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on
+start 38.80621 54.465615 F.Cu Z_A2
+finish 37.7 54.6
+commit
+save output.kicad_pcb
+start 39.4 54.631586 F.Cu Z_AS_N
+finish 39.8 56.2
+commit
+save output.kicad_pcb
+start 37.7 54.6 B.Cu Z_A2
+finish 51.1 46.6
+commit
+save output.kicad_pcb
+start 39.8 56.2 B.Cu Z_AS_N
+finish 44.6 48
+commit
+save output.kicad_pcb
