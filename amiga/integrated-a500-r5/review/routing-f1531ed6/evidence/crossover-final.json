@@ -1,0 +1,47 @@
+{
+  "reference_samples": 563,
+  "missing_reference_samples": [],
+  "return_stitches": [
+    {
+      "signal_via": [
+        1.5,
+        81.75
+      ],
+      "ground_via": [
+        1.8,
+        83.3
+      ],
+      "distance_mm": 1.578765,
+      "ground_in_both_planes": true
+    },
+    {
+      "signal_via": [
+        6.1,
+        81.05
+      ],
+      "ground_via": [
+        5.1,
+        79.9
+      ],
+      "distance_mm": 1.523975,
+      "ground_in_both_planes": true
+    }
+  ],
+  "signal_via_paste_margin_failures": [],
+  "B_track_widths_mm": [
+    0.35
+  ],
+  "B_length_mm": 4.972792206135786,
+  "signal_via_count": 2,
+  "all_through": true,
+  "via_diameter_drill_mm": [
+    [
+      0.45,
+      0.2
+    ],
+    [
+      0.45,
+      0.2
+    ]
+  ]
+}

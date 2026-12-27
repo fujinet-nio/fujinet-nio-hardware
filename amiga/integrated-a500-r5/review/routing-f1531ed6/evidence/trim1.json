@@ -1,0 +1,224 @@
+[
+  {
+    "uuid": "14bc2ad4-894d-4d05-a0a6-b4670e641790",
+    "net": "/Z_D12",
+    "type": "PCB_TRACK",
+    "length_mm": 1.4142135623730951
+  },
+  {
+    "uuid": "b1d7ee1f-dbc5-4580-9d6c-76e67d9d5432",
+    "net": "/Z_D13",
+    "type": "PCB_TRACK",
+    "length_mm": 0.35
+  },
+  {
+    "uuid": "39873429-bf68-41a0-95d0-3deff1da455d",
+    "net": "/Z_D14",
+    "type": "PCB_VIA",
+    "length_mm": 0.0
+  },
+  {
+    "uuid": "b7216ecd-3753-446c-bf96-a9bba1bb72f0",
+    "net": "/AMIGA_D11",
+    "type": "PCB_TRACK",
+    "length_mm": 2.121320343559643
+  },
+  {
+    "uuid": "0ae923ba-9ba0-4452-93f3-fc8ac167769d",
+    "net": "/AMIGA_D10",
+    "type": "PCB_TRACK",
+    "length_mm": 0.1
+  },
+  {
+    "uuid": "3d8863c7-0ecb-4393-af06-d0629ccc70a3",
+    "net": "/AMIGA_D8",
+    "type": "PCB_TRACK",
+    "length_mm": 8.62670273047588
+  },
+  {
+    "uuid": "98d901ae-5f13-4536-9e79-2814d7df71b5",
+    "net": "/CC2",
+    "type": "PCB_VIA",
+    "length_mm": 0.0
+  },
+  {
+    "uuid": "01f4624a-a400-44d6-82ff-7e91334e1e1b",
+    "net": "/ESP_BOOT_N",
+    "type": "PCB_VIA",
+    "length_mm": 0.0
+  },
+  {
+    "uuid": "3a831f87-1431-4ab2-9ab2-06cd77c3fa8e",
+    "net": "/Z_A6",
+    "type": "PCB_TRACK",
+    "length_mm": 4.030508652763321
+  },
+  {
+    "uuid": "075cb605-d7d7-4545-8fb4-e270a1c2beea",
+    "net": "/Z_A5",
+    "type": "PCB_TRACK",
+    "length_mm": 2.121320343559643
+  },
+  {
+    "uuid": "5b9d1f0b-de9c-4d0b-aa22-3d4bcecd85e0",
+    "net": "/Hardware bus interlocks/WAIT_PENDING",
+    "type": "PCB_TRACK",
+    "length_mm": 2.4
+  },
+  {
+    "uuid": "9037cd55-94b3-4ad5-96d0-4f31da2413c6",
+    "net": "/Hardware bus interlocks/WAIT_PENDING",
+    "type": "PCB_TRACK",
+    "length_mm": 0.7
+  },
+  {
+    "uuid": "c7f7664e-bfa8-43d2-96da-c32ce792aa59",
+    "net": "/Z_AS_N",
+    "type": "PCB_TRACK",
+    "length_mm": 1.1
+  },
+  {
+    "uuid": "5186b603-b31d-4304-b5c3-dc8a7f9161c8",
+    "net": "/Z_AS_N",
+    "type": "PCB_TRACK",
+    "length_mm": 1.457952359430856
+  },
+  {
+    "uuid": "e89ae176-f7da-481e-b599-97f932c9d83c",
+    "net": "/Z_AS_N",
+    "type": "PCB_TRACK",
+    "length_mm": 0.437021
+  },
+  {
+    "uuid": "43557c3c-7fe8-48c7-a5c7-c9d999409907",
+    "net": "/Z_A20",
+    "type": "PCB_TRACK",
+    "length_mm": 0.745219
+  },
+  {
+    "uuid": "20ea8a46-a2cb-425c-b0de-44375e5e696e",
+    "net": "/Z_A18",
+    "type": "PCB_TRACK",
+    "length_mm": 5.174531057190787
+  },
+  {
+    "uuid": "af796709-7aa2-4460-8a69-b18b9cd847cf",
+    "net": "/Z_A18",
+    "type": "PCB_TRACK",
+    "length_mm": 0.661082
+  },
+  {
+    "uuid": "95162484-4e47-4bcc-8cdc-b66f252eeb74",
+    "net": "/Hardware bus interlocks/WRITE_CYCLE",
+    "type": "PCB_TRACK",
+    "length_mm": 0.7
+  },
+  {
+    "uuid": "1dfbdb24-5f70-4db7-a5d6-1472ad3341b0",
+    "net": "/Hardware bus interlocks/READ_DRIVE",
+    "type": "PCB_VIA",
+    "length_mm": 0.0
+  },
+  {
+    "uuid": "913b03a4-58fb-4bd8-ad37-3e434b8105a2",
+    "net": "/USB routing and physical recovery/FLASH_RP",
+    "type": "PCB_TRACK",
+    "length_mm": 1.1
+  },
+  {
+    "uuid": "b467cb14-454e-4c45-9542-6d7e023523f4",
+    "net": "/Z_A14",
+    "type": "PCB_TRACK",
+    "length_mm": 14.7
+  },
+  {
+    "uuid": "a72571c4-16f2-48c5-86a0-1278d93f9f2c",
+    "net": "/Z_A14",
+    "type": "PCB_TRACK",
+    "length_mm": 8.199494269127092
+  },
+  {
+    "uuid": "b6fb5730-01f3-42c2-8648-8392b709771d",
+    "net": "/Z_A14",
+    "type": "PCB_TRACK",
+    "length_mm": 3.425636
+  },
+  {
+    "uuid": "cbce217e-a1cd-4612-9461-5bbb9f4fea6c",
+    "net": "/Z_A13",
+    "type": "PCB_TRACK",
+    "length_mm": 0.4
+  },
+  {
+    "uuid": "34474d15-74bf-442a-b310-97e3a2743c7d",
+    "net": "/Z_A13",
+    "type": "PCB_TRACK",
+    "length_mm": 1.0200410000004902
+  },
+  {
+    "uuid": "9f240690-2dfa-4bae-813e-56ea655e4b31",
+    "net": "/Z_A13",
+    "type": "PCB_TRACK",
+    "length_mm": 0.8250026948137806
+  },
+  {
+    "uuid": "0a1e7c84-182c-43c5-afbc-7326d4ba74eb",
+    "net": "/Z_A10",
+    "type": "PCB_TRACK",
+    "length_mm": 0.5656854249492381
+  },
+  {
+    "uuid": "2fd3d016-ee87-477c-904d-7c995af54386",
+    "net": "/Z_A10",
+    "type": "PCB_TRACK",
+    "length_mm": 1.5556349186104048
+  },
+  {
+    "uuid": "178f3c42-5664-499e-b91e-38135a584008",
+    "net": "/AMIGA_D4",
+    "type": "PCB_TRACK",
+    "length_mm": 0.5656854249492381
+  },
+  {
+    "uuid": "767892fe-4d22-4df5-a76e-8896f0f32c34",
+    "net": "/RP_RUN_C",
+    "type": "PCB_TRACK",
+    "length_mm": 0.24748737341529164
+  },
+  {
+    "uuid": "c326edb2-7b4c-479d-867f-622e1a6bde31",
+    "net": "/RP_RUN_C",
+    "type": "PCB_TRACK",
+    "length_mm": 0.16808
+  },
+  {
+    "uuid": "c082af7c-28ba-4807-8631-f18990353bc0",
+    "net": "/Z_D0",
+    "type": "PCB_TRACK",
+    "length_mm": 0.42426406871192857
+  },
+  {
+    "uuid": "bedd3691-ab6b-4b8d-95c0-83124983a2a4",
+    "net": "/Z_D5",
+    "type": "PCB_VIA",
+    "length_mm": 0.0
+  },
+  {
+    "uuid": "c619fe55-82fb-4134-8980-a9ff7011a011",
+    "net": "/Z_D5",
+    "type": "PCB_TRACK",
+    "length_mm": 1.401041
+  },
+  {
+    "uuid": "257215f6-04c1-41a2-981d-b9792046109c",
+    "net": "/Z_CFGIN_N",
+    "type": "PCB_TRACK",
+    "length_mm": 11.803984
+  },
+  {
+    "uuid": "2c33cdf0-c261-4df2-b4ea-8954ed57f012",
+    "net": "/Z_CFGIN_N",
+    "type": "PCB_TRACK",
+    "length_mm": 0.071951
+  }
+]

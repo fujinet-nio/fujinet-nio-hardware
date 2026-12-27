@@ -1,0 +1,20 @@
+> load input.kicad_pcb
+ok loaded: 7211 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.20 0
+ok
+> fixall on
+ok
+> start 7.2 81.3 F.Cu PC_DN
+ok start on /USB routing and physical recovery/PC_DN, width 0.2000 gap 0.1500 via 0.600/0.300
+> follow 6.45 80.55
+ok follow staged 6.450 80.550; commit required
+> finish 6.45 79.045
+ok staged placement end at 6.4500 79.0450; commit required
+> commit
+ok committed (+2 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+2 -0 items)

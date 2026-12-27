@@ -1,0 +1,60 @@
+> load input.kicad_pcb
+ok loaded: 7206 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.125 0
+ok
+> fixall on
+ok
+> start 81.775018 72.699282 F.Cu AMIGA_D9
+ok start on /AMIGA_D9, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 82.199264 72.275000
+FAIL move: head at 81.784 72.690, 0.588 mm short (ok)
+> finish 82.199264 72.275000
+ok staged placement end at 81.7838 72.6904; commit required
+> commit
+ok committed (+2 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+2 -0 items)
+> start 76.500000 44.700000 F.Cu Z_A23
+ok start on /Z_A23, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 64.613603 48.850000
+FAIL move: head at 76.500 44.700, 12.590 mm short (ok)
+> finish 64.613603 48.850000
+ok staged placement end at 76.5000 44.7000; commit required
+> commit
+ok committed (+0 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+2 -0 items)
+> start 47.287497 60.717306 In2.Cu Z_A19
+ok start on /Z_A19, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 43.252911 63.925666
+FAIL move: head at 47.287 60.717, 5.155 mm short (ok)
+> finish 43.252911 63.925666
+ok staged placement end at 47.1293 60.8431; commit required
+> commit
+ok committed (+30 -24 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+32 -24 items)
+> start 46.749997 67.398959 In2.Cu ACK_REQ
+ok start on /ACK_REQ, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 46.762497 58.899101
+FAIL move: head at 46.762 67.386, 8.487 mm short (ok)
+> finish 46.762497 58.899101
+ok staged placement end at 46.7501 67.2978; commit required
+> commit
+ok committed (+31 -25 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+63 -49 items)
+> start 53.400000 80.250000 F.Cu ACK_REQ
+ok start on /ACK_REQ, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 47.875736 79.900000
+FAIL move: head at 50.919 81.688, 3.529 mm short (ok)
+> finish 47.875736 79.900000
+ok staged placement end at 50.9191 81.6875; commit required
+> commit
+ok committed (+4 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+67 -49 items)

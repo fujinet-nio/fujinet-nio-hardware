@@ -1,0 +1,80 @@
+> load input.kicad_pcb
+ok loaded: 7213 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 82.199264 72.275000 F.Cu AMIGA_D9
+ok start on /AMIGA_D9, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 81.775018 72.699282
+FAIL move: head at 82.199 72.275, 0.600 mm short (ok)
+> finish 81.775018 72.699282
+FAIL fix: no provisional progress (blocked or zero length)
+> commit
+ok committed (+0 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+0 -0 items)
+> start 64.601688 48.861915 F.Cu Z_A23
+ok start on /Z_A23, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 76.500000 44.700000
+FAIL move: head at 64.602 48.862, 12.605 mm short (ok)
+> finish 76.500000 44.700000
+ok staged placement end at 64.6136 48.8500; commit required
+> commit
+ok committed (+2 -2 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+2 -2 items)
+> start 42.066268 64.869301 In2.Cu Z_A19
+ok start on /Z_A19, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 47.287497 60.717306
+FAIL move: head at 42.066 64.869, 6.671 mm short (ok)
+> finish 47.287497 60.717306
+ok staged placement end at 43.2529 63.9257; commit required
+> commit
+ok committed (+63 -44 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+65 -46 items)
+> start 46.762497 58.899101 In2.Cu ACK_REQ
+ok start on /ACK_REQ, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 46.749997 67.398959
+FAIL move: head at 46.762 58.899, 8.500 mm short (ok)
+> finish 46.749997 67.398959
+ok staged placement end at 46.7625 58.8991; commit required
+> commit
+ok committed (+0 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+65 -46 items)
+> start 47.875736 79.900000 F.Cu ACK_REQ
+ok start on /ACK_REQ, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 53.400000 80.250000
+FAIL move: head at 47.876 79.900, 5.535 mm short (ok)
+> finish 53.400000 80.250000
+ok staged placement end at 47.7757 80.0000; commit required
+> commit
+ok committed (+3 -2 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+68 -48 items)
+> start 41.000000 64.900000 F.Cu Z_D3
+ok start on /Z_D3, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 77.137500 94.675000
+FAIL move: head at 41.000 64.900, 46.824 mm short (ok)
+> finish 77.137500 94.675000
+ok staged placement end at 40.9792 65.3281; commit required
+> commit
+ok committed (+3 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+71 -48 items)
+> start 45.456587 65.436828 F.Cu Z_D7
+ok start on /Z_D7, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 77.100000 97.300000
+FAIL move: head at 45.457 65.437, 44.906 mm short (ok)
+> finish 77.100000 97.300000
+ok staged placement end at 45.4566 65.4368; commit required
+> commit
+ok committed (+5 -3 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+76 -51 items)

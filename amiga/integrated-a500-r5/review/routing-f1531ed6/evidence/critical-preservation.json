@@ -1,0 +1,23 @@
+{
+  "protected_original_copper_items": 1448,
+  "changed_or_missing_protected_items": [
+    "21de3af9-3b71-495b-ba6f-c32784eb4087"
+  ],
+  "open_join_changes": {
+    "/Z_D6": [
+      2,
+      1
+    ]
+  },
+  "open_join_regressions": {},
+  "new_track_layers": {
+    "F.Cu": 55,
+    "B.Cu": 7,
+    "In2.Cu": 79
+  },
+  "non_ground_tracks_on_In1": [],
+  "front_side_footprints": 214,
+  "baseline_copper_items": 7187,
+  "candidate_copper_items": 7178,
+  "rules_unchanged": false
+}
