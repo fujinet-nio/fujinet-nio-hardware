@@ -1,0 +1,150 @@
+{
+  "before": {
+    "/TX_HI_N": {
+      "samples": 14583,
+      "outside": 812
+    },
+    "/Z_D8": {
+      "samples": 2946,
+      "outside": 605
+    },
+    "/Z_D9": {
+      "samples": 2754,
+      "outside": 554
+    },
+    "/Z_D10": {
+      "samples": 2760,
+      "outside": 603
+    },
+    "/Z_D11": {
+      "samples": 3222,
+      "outside": 724
+    },
+    "/Z_D12": {
+      "samples": 3483,
+      "outside": 902
+    },
+    "/Z_D13": {
+      "samples": 2781,
+      "outside": 637
+    },
+    "/Z_D14": {
+      "samples": 2796,
+      "outside": 532
+    },
+    "/Z_D15": {
+      "samples": 3228,
+      "outside": 627
+    },
+    "/AMIGA_D14": {
+      "samples": 318,
+      "outside": 0
+    },
+    "/AMIGA_D13": {
+      "samples": 318,
+      "outside": 0
+    },
+    "/AMIGA_D11": {
+      "samples": 318,
+      "outside": 0
+    },
+    "/AMIGA_D10": {
+      "samples": 318,
+      "outside": 0
+    },
+    "/AMIGA_D9": {
+      "samples": 318,
+      "outside": 0
+    },
+    "/AMIGA_D8": {
+      "samples": 318,
+      "outside": 26
+    },
+    "/RP_RUN": {
+      "samples": 20415,
+      "outside": 2345
+    },
+    "/USB routing and physical recovery/FLASH_RP": {
+      "samples": 14310,
+      "outside": 1961
+    },
+    "/USB routing and physical recovery/FLASH_ESP": {
+      "samples": 17928,
+      "outside": 1596
+    }
+  },
+  "after": {
+    "/TX_HI_N": {
+      "samples": 14589,
+      "outside": 812
+    },
+    "/Z_D8": {
+      "samples": 2952,
+      "outside": 605
+    },
+    "/Z_D9": {
+      "samples": 2760,
+      "outside": 554
+    },
+    "/Z_D10": {
+      "samples": 2766,
+      "outside": 603
+    },
+    "/Z_D11": {
+      "samples": 3228,
+      "outside": 726
+    },
+    "/Z_D12": {
+      "samples": 3585,
+      "outside": 965
+    },
+    "/Z_D13": {
+      "samples": 2787,
+      "outside": 599
+    },
+    "/Z_D14": {
+      "samples": 2802,
+      "outside": 532
+    },
+    "/Z_D15": {
+      "samples": 3234,
+      "outside": 627
+    },
+    "/AMIGA_D14": {
+      "samples": 18783,
+      "outside": 682
+    },
+    "/AMIGA_D13": {
+      "samples": 19128,
+      "outside": 627
+    },
+    "/AMIGA_D11": {
+      "samples": 18786,
+      "outside": 543
+    },
+    "/AMIGA_D10": {
+      "samples": 18609,
+      "outside": 418
+    },
+    "/AMIGA_D9": {
+      "samples": 18693,
+      "outside": 414
+    },
+    "/AMIGA_D8": {
+      "samples": 18798,
+      "outside": 457
+    },
+    "/RP_RUN": {
+      "samples": 20937,
+      "outside": 2172
+    },
+    "/USB routing and physical recovery/FLASH_RP": {
+      "samples": 14562,
+      "outside": 1987
+    },
+    "/USB routing and physical recovery/FLASH_ESP": {
+      "samples": 18537,
+      "outside": 1693
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "source_sha256": "169522858e50c9e0e7ce61b541ee52794a16714bd875c8d8800b72d32ff3daa6",
+  "candidate_sha256": "1218d0cac6824b30c9bce69f5fcc8e216844ec81c162157423b116b4788a8825",
+  "before": {
+    "by_net": {
+      "/RP_RUN": {
+        "vias": 5,
+        "mm": 168.6964
+      },
+      "/Z_D8": {
+        "vias": 4,
+        "mm": 24.1705
+      },
+      "/Z_D9": {
+        "vias": 4,
+        "mm": 22.5735
+      },
+      "/Z_D10": {
+        "vias": 4,
+        "mm": 22.5669
+      },
+      "/Z_D11": {
+        "vias": 4,
+        "mm": 26.3874
+      },
+      "/Z_D12": {
+        "vias": 6,
+        "mm": 28.5753
+      },
+      "/Z_D13": {
+        "vias": 4,
+        "mm": 22.8354
+      },
+      "/Z_D14": {
+        "vias": 4,
+        "mm": 22.9449
+      },
+      "/Z_D15": {
+        "vias": 4,
+        "mm": 26.4861
+      },
+      "/GND": {
+        "vias": 85,
+        "mm": 1116.1392
+      },
+      "/USB routing and physical recovery/FLASH_ESP": {
+        "vias": 7,
+        "mm": 147.9782
+      },
+      "/AMIGA_D8": {
+        "vias": 0,
+        "mm": 2.5442
+      },
+      "/AMIGA_D9": {
+        "vias": 0,
+        "mm": 2.5442
+      },
+      "/AMIGA_D10": {
+        "vias": 0,
+        "mm": 2.5442
+      },
+      "/AMIGA_D11": {
+        "vias": 0,
+        "mm": 2.5442
+      },
+      "/AMIGA_D13": {
+        "vias": 0,
+        "mm": 2.5442
+      },
+      "/AMIGA_D14": {
+        "vias": 0,
+        "mm": 2.5442
+      },
+      "/USB routing and physical recovery/FLASH_RP": {
+        "vias": 11,
+        "mm": 117.4091
+      },
+      "/TX_HI_N": {
+        "vias": 4,
+        "mm": 120.5802
+      }
+    },
+    "vias": 701
+  },
+  "after": {
+    "by_net": {
+      "/RP_RUN": {
+        "vias": 6,
+        "mm": 172.897
+      },
+      "/Z_D8": {
+        "vias": 4,
+        "mm": 24.1705
+      },
+      "/Z_D9": {
+        "vias": 4,
+        "mm": 22.5735
+      },
+      "/Z_D10": {
+        "vias": 4,
+        "mm": 22.5669
+      },
+      "/Z_D11": {
+        "vias": 4,
+        "mm": 26.3874
+      },
+      "/Z_D12": {
+        "vias": 6,
+        "mm": 29.41
+      },
+      "/Z_D13": {
+        "vias": 4,
+        "mm": 22.8354
+      },
+      "/Z_D14": {
+        "vias": 4,
+        "mm": 22.9449
+      },
+      "/Z_D15": {
+        "vias": 4,
+        "mm": 26.4861
+      },
+      "/GND": {
+        "vias": 87,
+        "mm": 1112.2146
+      },
+      "/USB routing and physical recovery/FLASH_ESP": {
+        "vias": 7,
+        "mm": 152.8096
+      },
+      "/AMIGA_D8": {
+        "vias": 3,
+        "mm": 155.8564
+      },
+      "/AMIGA_D9": {
+        "vias": 3,
+        "mm": 155.0137
+      },
+      "/AMIGA_D10": {
+        "vias": 3,
+        "mm": 154.171
+      },
+      "/AMIGA_D11": {
+        "vias": 4,
+        "mm": 155.6223
+      },
+      "/AMIGA_D13": {
+        "vias": 4,
+        "mm": 158.4504
+      },
+      "/AMIGA_D14": {
+        "vias": 4,
+        "mm": 155.5946
+      },
+      "/USB routing and physical recovery/FLASH_RP": {
+        "vias": 11,
+        "mm": 119.4628
+      },
+      "/TX_HI_N": {
+        "vias": 4,
+        "mm": 120.5802
+      }
+    },
+    "vias": 725
+  },
+  "kicad": "10.0.8",
+  "fixed": {
+    "/AMIGA_D14": 1,
+    "/AMIGA_D13": 1,
+    "/AMIGA_D11": 1,
+    "/AMIGA_D10": 1,
+    "/AMIGA_D9": 1,
+    "/AMIGA_D8": 1
+  },
+  "added_items": {
+    "/TX_HI_N": 5,
+    "/Z_D8": 3,
+    "/Z_D9": 3,
+    "/Z_D10": 3,
+    "/Z_D11": 3,
+    "/Z_D12": 5,
+    "/Z_D13": 3,
+    "/Z_D14": 3,
+    "/Z_D15": 3,
+    "/GND": 7,
+    "/AMIGA_D14": 27,
+    "/AMIGA_D13": 29,
+    "/AMIGA_D11": 26,
+    "/AMIGA_D10": 23,
+    "/AMIGA_D9": 23,
+    "/AMIGA_D8": 22,
+    "/RP_RUN": 14,
+    "/USB routing and physical recovery/FLASH_RP": 5,
+    "/USB routing and physical recovery/FLASH_ESP": 13
+  },
+  "removed_items": {
+    "/TX_HI_N": 3,
+    "/Z_D8": 2,
+    "/Z_D9": 2,
+    "/Z_D10": 2,
+    "/Z_D11": 2,
+    "/Z_D12": 5,
+    "/Z_D13": 2,
+    "/Z_D14": 2,
+    "/Z_D15": 2,
+    "/GND": 7,
+    "/RP_RUN": 9,
+    "/USB routing and physical recovery/FLASH_RP": 4,
+    "/USB routing and physical recovery/FLASH_ESP": 8
+  },
+  "remaining": {
+    "/A500 socket and input buffers/AMIGA_A5": 1,
+    "/ACK_REQ_C": 1,
+    "/Hardware bus interlocks/ANY_LANE": 1,
+    "/Z_A23": 2,
+    "/Z_A22": 2,
+    "/Z_A19": 1,
+    "/Z_A21": 1,
+    "/A500 socket and input buffers/AMIGA_A21": 1,
+    "/A500 socket and input buffers/AMIGA_A22": 1,
+    "/A500 socket and input buffers/AMIGA_A23": 1,
+    "/A500 socket and input buffers/AMIGA_AS_N": 1,
+    "/Z_AS_N": 1,
+    "/Z_A20": 1,
+    "/Z_LDS_N": 1,
+    "/Z_UDS_N": 1,
+    "/Z_READ": 1,
+    "/WAIT_SINK": 1,
+    "/IRQ_SINK": 1,
+    "/TX_LO_N": 1,
+    "/ACK_REQ": 1,
+    "/A500 socket and input buffers/AMIGA_UDS_N": 1
+  },
+  "joins": 23,
+  "drc_after": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}

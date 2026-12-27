@@ -1,0 +1,140 @@
+{
+  "/RP_RUN_0": {
+    "mm": 30.613,
+    "vias": 0,
+    "outside_mm": 2.146,
+    "outside_beyond_0_8mm": 2.146
+  },
+  "/RP_RUN_1": {
+    "mm": 84.862,
+    "vias": 1,
+    "outside_mm": 5.403,
+    "outside_beyond_0_8mm": 4.324
+  },
+  "/Z_D8": {
+    "mm": 4.6,
+    "vias": 1,
+    "outside_mm": 1.044,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_D9": {
+    "mm": 4.6,
+    "vias": 1,
+    "outside_mm": 1.044,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_D10": {
+    "mm": 4.6,
+    "vias": 1,
+    "outside_mm": 1.044,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_D11": {
+    "mm": 4.6,
+    "vias": 1,
+    "outside_mm": 1.044,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_D12": {
+    "mm": 7.918,
+    "vias": 1,
+    "outside_mm": 1.12,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_D13": {
+    "mm": 4.6,
+    "vias": 1,
+    "outside_mm": 1.044,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_D14": {
+    "mm": 4.6,
+    "vias": 1,
+    "outside_mm": 1.044,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_D15": {
+    "mm": 4.6,
+    "vias": 1,
+    "outside_mm": 1.044,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/GND_0": {
+    "mm": 2.412,
+    "vias": 1,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/GND_1": {
+    "mm": 1.815,
+    "vias": 1,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/GND_2": {
+    "mm": 1.303,
+    "vias": 1,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/USB routing and physical recovery/FLASH_ESP_0": {
+    "mm": 34.968,
+    "vias": 1,
+    "outside_mm": 1.568,
+    "outside_beyond_0_8mm": 0.525
+  },
+  "/USB routing and physical recovery/FLASH_ESP_1": {
+    "mm": 35.503,
+    "vias": 0,
+    "outside_mm": 2.314,
+    "outside_beyond_0_8mm": 2.314
+  },
+  "/AMIGA_D8": {
+    "mm": 153.312,
+    "vias": 3,
+    "outside_mm": 3.233,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/AMIGA_D9": {
+    "mm": 152.469,
+    "vias": 3,
+    "outside_mm": 3.259,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/AMIGA_D10": {
+    "mm": 151.627,
+    "vias": 3,
+    "outside_mm": 3.271,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/AMIGA_D11": {
+    "mm": 153.078,
+    "vias": 4,
+    "outside_mm": 4.281,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/AMIGA_D13": {
+    "mm": 155.906,
+    "vias": 4,
+    "outside_mm": 5.199,
+    "outside_beyond_0_8mm": 0.673
+  },
+  "/AMIGA_D14": {
+    "mm": 153.05,
+    "vias": 4,
+    "outside_mm": 5.656,
+    "outside_beyond_0_8mm": 1.1
+  },
+  "/USB routing and physical recovery/FLASH_RP": {
+    "mm": 22.37,
+    "vias": 0,
+    "outside_mm": 1.271,
+    "outside_beyond_0_8mm": 1.271
+  },
+  "/TX_HI_N": {
+    "mm": 33.407,
+    "vias": 1,
+    "outside_mm": 1.522,
+    "outside_beyond_0_8mm": 0.475
+  }
+}
