@@ -1,0 +1,72 @@
+> load input.kicad_pcb
+ok loaded: 6873 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.125 0
+ok
+> fixall on
+ok
+> start 35.782696 63.050001 In2.Cu Z_A19
+ok start on /Z_A19, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 47.287497 60.717306
+FAIL move: head at 42.066 64.869, 6.671 mm short (ok)
+> click 47.287497 60.717306
+ok staged placement end at 42.0663 64.8693; commit required
+> commit
+ok committed (+2 -0 items)
+> save cluster-Z_A19.kicad_pcb
+ok saved cluster-Z_A19.kicad_pcb (+2 -0 items)
+> start 39.343041 61.385934 In2.Cu Z_A18
+ok start on /Z_A18, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 37.717885 63.011090
+FAIL move: head at 39.334 61.395, 2.286 mm short (ok)
+> click 37.717885 63.011090
+ok staged placement end at 39.3342 61.3948; commit required
+> commit
+ok committed (+1 -0 items)
+> save cluster-Z_A18.kicad_pcb
+ok saved cluster-Z_A18.kicad_pcb (+3 -0 items)
+> start 36.349998 62.956209 In2.Cu Z_A17
+ok start on /Z_A17, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 56.725000 51.976041
+FAIL move: head at 36.350 62.956, 23.145 mm short (ok)
+> click 56.725000 51.976041
+ok staged placement end at 36.3500 62.9562; commit required
+> commit
+ok committed (+0 -0 items)
+> save cluster-Z_A17.kicad_pcb
+ok saved cluster-Z_A17.kicad_pcb (+3 -0 items)
+> start 32.103404 60.041635 In2.Cu Z_A13
+ok start on /Z_A13, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 31.528880 60.616160
+FAIL move: head at 32.095 60.050, 0.800 mm short (ok)
+> click 31.528880 60.616160
+ok staged placement end at 32.0946 60.0505; commit required
+> commit
+ok committed (+1 -0 items)
+> save cluster-Z_A13.kicad_pcb
+ok saved cluster-Z_A13.kicad_pcb (+4 -0 items)
+> start 49.050000 61.607068 In2.Cu DATA_DRIVE
+ok start on /DATA_DRIVE, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 49.050000 80.200000
+FAIL move: head at 43.381 65.237, 16.001 mm short (ok)
+> click 49.050000 80.200000
+ok staged placement end at 43.3807 65.2375; commit required
+> commit
+ok committed (+5 -0 items)
+> save cluster-DATA_DRIVE.kicad_pcb
+ok saved cluster-DATA_DRIVE.kicad_pcb (+9 -0 items)
+> start 46.749997 58.823959 In2.Cu ACK_REQ
+ok start on /ACK_REQ, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 46.749997 67.398959
+FAIL move: head at 46.762 58.899, 8.500 mm short (ok)
+> click 46.749997 67.398959
+ok staged placement end at 46.7625 58.8991; commit required
+> commit
+ok committed (+2 -0 items)
+> save cluster-ACK_REQ.kicad_pcb
+ok saved cluster-ACK_REQ.kicad_pcb (+11 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+11 -0 items)

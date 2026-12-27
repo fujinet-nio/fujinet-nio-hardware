@@ -2,6 +2,14 @@
   "protected_original_copper_items": 1450,
   "changed_or_missing_protected_items": [],
   "open_join_changes": {
+    "/TX_HI_N": [
+      1,
+      0
+    ],
+    "/Z_D11": [
+      1,
+      0
+    ],
     "/Z_D15": [
       1,
       0
@@ -18,7 +26,43 @@
       4,
       3
     ],
+    "/RX_HI_N": [
+      1,
+      0
+    ],
+    "/Hardware bus interlocks/CYCLE_OK": [
+      2,
+      0
+    ],
+    "/A500 socket and input buffers/AMIGA_AS_N": [
+      1,
+      0
+    ],
+    "/Z_A18": [
+      1,
+      0
+    ],
+    "/Z_A17": [
+      1,
+      0
+    ],
+    "/Z_READ": [
+      1,
+      0
+    ],
     "/Z_A14": [
+      1,
+      0
+    ],
+    "/Z_A13": [
+      1,
+      0
+    ],
+    "/Z_A12": [
+      1,
+      0
+    ],
+    "/Z_A10": [
       1,
       0
     ],
@@ -26,7 +70,15 @@
       1,
       0
     ],
+    "/RP_RUN_C": [
+      1,
+      0
+    ],
     "/Z_D1": [
+      1,
+      0
+    ],
+    "/Z_D4": [
       1,
       0
     ],
@@ -37,13 +89,13 @@
   },
   "open_join_regressions": {},
   "new_track_layers": {
-    "F.Cu": 134,
-    "B.Cu": 29,
-    "In2.Cu": 81
+    "F.Cu": 184,
+    "In2.Cu": 188,
+    "B.Cu": 94
   },
   "non_ground_tracks_on_In1": [],
   "front_side_footprints": 214,
   "baseline_copper_items": 6653,
-  "candidate_copper_items": 6814,
+  "candidate_copper_items": 7025,
   "rules_unchanged": true
 }

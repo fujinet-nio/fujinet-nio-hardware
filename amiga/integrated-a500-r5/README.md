@@ -4,6 +4,9 @@ Start with [board requirements and functional-block rationale](../docs/a500-boar
 for a shareable explanation of what this board does and why its circuitry exists.
 
 Open [integrated-a500-r5.kicad_pro](integrated-a500-r5.kicad_pro).
+The latest [routing continuation candidate](review/routing-10260148/README.md)
+is separate from this authoritative placement PCB: 36 joins remain after closing
+24 joins from `10260148`. It is not ready for fabrication.
 Electrical baseline: authoritative R4 at hardware commit `46e0bb7a`, **not** the
 CadMust trial. R4 was copied without regenerating the board or schematic.
 

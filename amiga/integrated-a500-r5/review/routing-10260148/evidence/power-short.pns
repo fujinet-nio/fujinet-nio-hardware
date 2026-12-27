@@ -1,0 +1,20 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.125 0
+fixall on
+start 28.46538 76.775 F.Cu 3V3
+move 29 77.4
+click 29 77.4
+commit
+save power-short-mux.kicad_pcb
+start 42.125 81.275 F.Cu 3V3
+move 40.8625 82.25
+click 40.8625 82.25
+commit
+save power-short-logic.kicad_pcb
+start 77.1375 60.925 F.Cu 3V3
+move 76.3 62.6
+click 76.3 62.6
+commit
+save output.kicad_pcb

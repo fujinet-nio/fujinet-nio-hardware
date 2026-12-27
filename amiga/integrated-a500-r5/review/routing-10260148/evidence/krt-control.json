@@ -1,0 +1,1496 @@
+{
+ "routed_single": [
+  "/Hardware bus interlocks/CYCLE_OK",
+  "/RP_RUN_C"
+ ],
+ "failed_single": [
+  "/3V3",
+  "/RUN_MODE_C"
+ ],
+ "open_single": [],
+ "failed_multipoint": [],
+ "multipoint_nets": 0,
+ "multipoint_pads_connected": 6,
+ "multipoint_pads_total": 6,
+ "multipoint_edges_routed": 0,
+ "multipoint_edges_failed": 0,
+ "ripup_success_pairs": [],
+ "rerouted_pairs": [],
+ "single_ended_target_swaps": [],
+ "layer_swaps": 0,
+ "successful": 2,
+ "failed": 2,
+ "total_time": 3.0100000000000002,
+ "total_iterations": 2213791,
+ "total_vias": 11,
+ "cleanup_disconnected": [],
+ "min_clearance_used": 0.125,
+ "design_rules": {
+  "escalation_policy": "off",
+  "fab_tier": "standard",
+  "board_floors": {
+   "clearance": 0.125,
+   "track_width": 0.125,
+   "via_diameter": 0.45,
+   "via_drill": 0.2,
+   "hole_to_hole": 0.25,
+   "annular": 0.1,
+   "board_edge": 0.5
+  },
+  "count": 1,
+  "nets": [
+   27
+  ],
+  "narrowed": [
+   {
+    "net": 27,
+    "net_name": "/3V3",
+    "kind": "track_width",
+    "requested": 0.2,
+    "delivered": 0.15,
+    "site": "power copper shipped under width",
+    "count": 1,
+    "length_mm": 0.14
+   }
+  ],
+  "min_delivered": {
+   "track_width": 0.15
+  },
+  "fab_tier_escalations": 0,
+  "fab_tier_contexts": [],
+  "fab_tier_target": "advanced",
+  "unsupported_rules": [
+   "R5_LOCAL_MUX_FANOUT geometry",
+   "R5_LOCAL_R_FANOUT geometry",
+   "R5_USB_U2_ESCAPE geometry",
+   "R5_USB_U1_ESCAPE geometry",
+   "R5_USB_ESP_ESCAPE geometry",
+   "R5_USB_RP_ESCAPE geometry",
+   "R5_USB_CONNECTOR_ESCAPE geometry",
+   "USB no layer transitions in this pass",
+   "In1 continuous ground reference"
+  ],
+  "scoped_clearance": {
+   "rules": [
+    "USB isolated microstrip environment"
+   ],
+   "held_up": []
+  }
+ },
+ "plane_fragility": {
+  "source": "kicad_refill",
+  "islands": 144,
+  "refill_status": "ok",
+  "why": "the KiCad refill succeeded (memo hit)",
+  "machine_dependent": false
+ },
+ "rescue": {
+  "attempted": 2,
+  "recovered": [],
+  "improved": [],
+  "unchanged": [
+   "/3V3",
+   "/RUN_MODE_C"
+  ],
+  "pads_reconnected": 0,
+  "widths": {},
+  "time": 2.92
+ },
+ "preexisting_rips": {
+  "/RP_RUN_C": "original copper restored [was blocking '/RUN_MODE_C']"
+ },
+ "rip_attackers": {
+  "/RP_RUN_C": [
+   "/RUN_MODE_C"
+  ]
+ },
+ "stacked_copper": [
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 51.1,
+   "y": 52.25,
+   "detail": "2 duplicate segments stacked on (51.100, 52.250)-(51.950, 53.100)",
+   "size": 1.2020815280171329
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 51.4,
+   "y": 50.15,
+   "detail": "2 duplicate segments stacked on (51.400, 50.150)-(52.800, 48.750)",
+   "size": 1.9798989873223312
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 51.95,
+   "y": 53.1,
+   "detail": "2 duplicate segments stacked on (51.950, 53.100)-(52.300, 53.100)",
+   "size": 0.3499999999999943
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 52.4,
+   "y": 79.3,
+   "detail": "2 duplicate segments stacked on (52.400, 79.300)-(52.725, 79.300)",
+   "size": 0.32500000000000284
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 53.65,
+   "y": 58.9,
+   "detail": "2 duplicate segments stacked on (53.650, 58.900)-(54.725, 57.825)",
+   "size": 1.5202795795510762
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 54.725,
+   "y": 57.825,
+   "detail": "2 duplicate segments stacked on (54.725, 57.825)-(56.475, 57.825)",
+   "size": 1.75
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 56.05,
+   "y": 75.975,
+   "detail": "2 duplicate segments stacked on (56.050, 75.975)-(58.575, 75.975)",
+   "size": 2.5250000000000057
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 56.475,
+   "y": 57.825,
+   "detail": "2 duplicate segments stacked on (56.475, 57.825)-(56.775, 58.125)",
+   "size": 0.4242640687119245
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 56.625,
+   "y": 63.825,
+   "detail": "2 duplicate segments stacked on (56.625, 63.825)-(56.625, 65.175)",
+   "size": 1.3499999999999943
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 56.625,
+   "y": 63.825,
+   "detail": "2 duplicate segments stacked on (56.625, 63.825)-(56.775, 63.675)",
+   "size": 0.21213203435596728
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 56.625,
+   "y": 65.175,
+   "detail": "2 duplicate segments stacked on (56.625, 65.175)-(56.775, 65.325)",
+   "size": 0.21213203435596728
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 56.775,
+   "y": 58.125,
+   "detail": "2 duplicate segments stacked on (56.775, 58.125)-(56.775, 63.675)",
+   "size": 5.549999999999997
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 56.775,
+   "y": 65.325,
+   "detail": "2 duplicate segments stacked on (56.775, 65.325)-(56.775, 68.925)",
+   "size": 3.5999999999999943
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 59.675,
+   "y": 74.825,
+   "detail": "2 duplicate segments stacked on (59.675, 74.825)-(62.775, 71.725)",
+   "size": 4.384062043356602
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 62.225,
+   "y": 70.675,
+   "detail": "2 duplicate segments stacked on (62.225, 70.675)-(62.775, 71.225)",
+   "size": 0.7778174593051983
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "B.Cu",
+   "x": 62.775,
+   "y": 71.225,
+   "detail": "2 duplicate segments stacked on (62.775, 71.225)-(62.775, 71.725)",
+   "size": 0.5
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "F.Cu",
+   "x": 51.1,
+   "y": 52.25,
+   "detail": "2 duplicate segments stacked on (51.100, 52.250)-(51.400, 51.950)",
+   "size": 0.4242640687119245
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "F.Cu",
+   "x": 51.4,
+   "y": 50.15,
+   "detail": "2 duplicate segments stacked on (51.400, 50.150)-(51.400, 51.950)",
+   "size": 1.8000000000000043
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "F.Cu",
+   "x": 51.5,
+   "y": 53.9,
+   "detail": "2 duplicate segments stacked on (51.500, 53.900)-(51.500, 56.750)",
+   "size": 2.8500000000000014
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "F.Cu",
+   "x": 51.5,
+   "y": 53.9,
+   "detail": "2 duplicate segments stacked on (51.500, 53.900)-(52.300, 53.100)",
+   "size": 1.131370849898472
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "F.Cu",
+   "x": 51.5,
+   "y": 56.75,
+   "detail": "2 duplicate segments stacked on (51.500, 56.750)-(52.975, 58.225)",
+   "size": 2.0859650045003173
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "F.Cu",
+   "x": 52.45,
+   "y": 79.4,
+   "detail": "2 duplicate segments stacked on (52.450, 79.400)-(52.700, 79.650)",
+   "size": 0.3535533905932738
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "F.Cu",
+   "x": 52.7,
+   "y": 79.65,
+   "detail": "2 duplicate segments stacked on (52.700, 79.650)-(52.700, 79.750)",
+   "size": 0.09999999999999432
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "F.Cu",
+   "x": 52.7,
+   "y": 79.75,
+   "detail": "2 duplicate segments stacked on (52.700, 79.750)-(53.400, 79.750)",
+   "size": 0.6999999999999957
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "F.Cu",
+   "x": 52.8,
+   "y": 48.75,
+   "detail": "2 duplicate segments stacked on (52.800, 48.750)-(53.050, 48.500)",
+   "size": 0.3535533905932738
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "F.Cu",
+   "x": 52.975,
+   "y": 58.225,
+   "detail": "2 duplicate segments stacked on (52.975, 58.225)-(53.650, 58.900)",
+   "size": 0.9545941546018352
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "F.Cu",
+   "x": 53.05,
+   "y": 48.5,
+   "detail": "2 duplicate segments stacked on (53.050, 48.500)-(55.400, 48.500)",
+   "size": 2.3500000000000014
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/BUS_READY_C",
+   "layer": "F.Cu",
+   "x": 58.6,
+   "y": 75.9,
+   "detail": "2 duplicate segments stacked on (58.600, 75.900)-(59.675, 74.825)",
+   "size": 1.5202795795510762
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "B.Cu",
+   "x": 39.8,
+   "y": 74.0,
+   "detail": "2 duplicate segments stacked on (39.800, 74.000)-(44.600, 78.800)",
+   "size": 6.788225099390857
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "B.Cu",
+   "x": 55.3,
+   "y": 77.2,
+   "detail": "2 duplicate segments stacked on (55.300, 77.200)-(61.600, 77.200)",
+   "size": 6.300000000000004
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "B.Cu",
+   "x": 61.6,
+   "y": 77.2,
+   "detail": "2 duplicate segments stacked on (61.600, 77.200)-(63.500, 75.300)",
+   "size": 2.6870057685088837
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "B.Cu",
+   "x": 63.5,
+   "y": 70.7,
+   "detail": "2 duplicate segments stacked on (63.500, 70.700)-(63.500, 75.300)",
+   "size": 4.599999999999994
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 44.6,
+   "y": 78.8,
+   "detail": "2 duplicate segments stacked on (44.600, 78.800)-(44.800, 79.000)",
+   "size": 0.282842712474618
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 44.8,
+   "y": 79.0,
+   "detail": "2 duplicate segments stacked on (44.800, 79.000)-(44.800, 81.400)",
+   "size": 2.4000000000000057
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 44.8,
+   "y": 81.4,
+   "detail": "2 duplicate segments stacked on (44.800, 81.400)-(45.500, 82.100)",
+   "size": 0.9899494936611605
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 45.5,
+   "y": 82.1,
+   "detail": "2 duplicate segments stacked on (45.500, 82.100)-(50.100, 82.100)",
+   "size": 4.600000000000001
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 49.9,
+   "y": 47.8,
+   "detail": "2 duplicate segments stacked on (49.900, 47.800)-(49.938, 47.850)",
+   "size": 0.06280127387243603
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 49.9,
+   "y": 47.8,
+   "detail": "2 duplicate segments stacked on (49.900, 47.800)-(50.100, 48.000)",
+   "size": 0.282842712474623
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 50.1,
+   "y": 48.0,
+   "detail": "2 duplicate segments stacked on (50.100, 48.000)-(50.700, 48.000)",
+   "size": 0.6000000000000014
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 50.1,
+   "y": 82.1,
+   "detail": "2 duplicate segments stacked on (50.100, 82.100)-(51.000, 81.200)",
+   "size": 1.2727922061357786
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 50.7,
+   "y": 48.0,
+   "detail": "2 duplicate segments stacked on (50.700, 48.000)-(51.400, 48.700)",
+   "size": 0.9899494936611656
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 51.0,
+   "y": 81.2,
+   "detail": "2 duplicate segments stacked on (51.000, 81.200)-(51.300, 81.200)",
+   "size": 0.29999999999999716
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 51.3,
+   "y": 81.2,
+   "detail": "2 duplicate segments stacked on (51.300, 81.200)-(52.300, 80.200)",
+   "size": 1.4142135623730951
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 51.4,
+   "y": 48.7,
+   "detail": "2 duplicate segments stacked on (51.400, 48.700)-(51.800, 48.700)",
+   "size": 0.3999999999999986
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 62.4,
+   "y": 69.75,
+   "detail": "2 duplicate segments stacked on (62.400, 69.750)-(62.400, 69.800)",
+   "size": 0.04999999999999716
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 62.4,
+   "y": 69.8,
+   "detail": "2 duplicate segments stacked on (62.400, 69.800)-(63.100, 69.800)",
+   "size": 0.7000000000000028
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 63.1,
+   "y": 69.8,
+   "detail": "2 duplicate segments stacked on (63.100, 69.800)-(63.500, 70.200)",
+   "size": 0.565685424949241
+  },
+  {
+   "category": "stacked-copper",
+   "net": "/RP_RUN_C",
+   "layer": "F.Cu",
+   "x": 63.5,
+   "y": 70.2,
+   "detail": "2 duplicate segments stacked on (63.500, 70.200)-(63.500, 70.700)",
+   "size": 0.5
+  }
+ ],
+ "oracle_check": "disabled",
+ "protected_skipped": {
+  "pre-existing rip candidacy": {
+   "/Z_D13": "locked",
+   "/Z_D14": "locked",
+   "/Z_D15": "locked",
+   "/AMIGA_D15": "locked",
+   "/AMIGA_D14": "locked",
+   "/AMIGA_D13": "locked",
+   "/AMIGA_D12": "locked",
+   "/AMIGA_D11": "locked",
+   "/AMIGA_D9": "locked",
+   "/AMIGA_D8": "locked",
+   "/RP_BOOT_N": "locked",
+   "/RP2350B and support/QSPI_SD1": "locked",
+   "/RP2350B and support/QSPI_SD2": "locked",
+   "/RP2350B and support/QSPI_SD0": "locked",
+   "/RP2350B and support/QSPI_SCLK": "locked",
+   "/RP2350B and support/QSPI_SD3": "locked",
+   "/VBUS_C": "locked",
+   "/CC1": "locked",
+   "/USB routing and physical recovery/PC_DP": "locked",
+   "/USB routing and physical recovery/PC_DN": "locked",
+   "/CC2": "locked",
+   "/ESP32-S3 module and microSD/ESP_USB_DN": "locked",
+   "/ESP32-S3 module and microSD/LED_NET_GPIO": "locked",
+   "/ESP32-S3 module and microSD/LED_DISK_GPIO": "locked",
+   "/ESP32-S3 module and microSD/ESP_USB_DP": "locked",
+   "/ESP32-S3 module and microSD/ESP_STRAP46": "locked",
+   "/ESP32-S3 module and microSD/SD_MISO": "locked",
+   "/ESP32-S3 module and microSD/SD_CS": "locked",
+   "/ESP32-S3 module and microSD/SD_MOSI": "locked",
+   "/ESP32-S3 module and microSD/SD_CLK": "locked",
+   "/ESP32-S3 module and microSD/ESP_VBUS_VALID": "locked",
+   "/ESP32-S3 module and microSD/ESP_STRAP45": "locked",
+   "/ESP32-S3 module and microSD/ESP_RXD0": "locked",
+   "/ESP32-S3 module and microSD/ESP_TXD0": "locked",
+   "/RX_HI_N": "locked",
+   "/ESP32-S3 module and microSD/LED_NET_A": "locked",
+   "/ESP32-S3 module and microSD/LED_DISK_A": "locked",
+   "/A500 socket and input buffers/AMIGA_A1": "locked",
+   "/A500 socket and input buffers/AMIGA_A2": "locked",
+   "/A500 socket and input buffers/AMIGA_A3": "locked",
+   "/A500 socket and input buffers/AMIGA_A4": "locked",
+   "/A500 socket and input buffers/AMIGA_A5": "locked",
+   "/A500 socket and input buffers/AMIGA_A6": "locked",
+   "/A500 socket and input buffers/AMIGA_A7": "locked",
+   "/A500 socket and input buffers/AMIGA_A8": "locked",
+   "/Z_A8": "locked",
+   "/Z_A7": "locked",
+   "/Z_A5": "locked",
+   "/Z_A3": "locked",
+   "/Z_A2": "locked",
+   "/Z_A1": "locked",
+   "/USB-C power and qualification/CC_PORT": "locked",
+   "/USB-C power and qualification/CC_VBUS_DET": "locked",
+   "/USB-C power and qualification/CC_LOW_CURRENT": "locked",
+   "/Host interface power guard/MAIN_SENSE": "locked",
+   "/Protected USB input/EFUSE_UVLO": "locked",
+   "/RP2350B and support/RP_LX": "locked",
+   "/RX_LO_N": "locked",
+   "/Hardware bus interlocks/WRITE_RECEIVE": "locked",
+   "/ACK_REQ_C": "locked",
+   "/Hardware bus interlocks/ANY_LANE": "locked",
+   "/Hardware bus interlocks/WAIT_PENDING": "locked",
+   "/Host interface power guard/GUARD_RESET_BASE": "locked",
+   "/Z_A23": "locked",
+   "/Hardware bus interlocks/IO_TOP": "locked",
+   "/Hardware bus interlocks/A20_LOW": "locked",
+   "/Hardware bus interlocks/IO_WINDOW": "locked",
+   "/Hardware bus interlocks/AS_ACTIVE": "locked",
+   "/Host interface power guard/HOST_LDO_IN": "locked",
+   "/Host interface power guard/HOST_5V_LIMITED": "locked",
+   "/A500 socket and input buffers/AMIGA_A17": "locked",
+   "/A500 socket and input buffers/AMIGA_A18": "locked",
+   "/A500 socket and input buffers/AMIGA_A19": "locked",
+   "/A500 socket and input buffers/AMIGA_A20": "locked",
+   "/A500 socket and input buffers/AMIGA_A21": "locked",
+   "/A500 socket and input buffers/AMIGA_A22": "locked",
+   "/A500 socket and input buffers/AMIGA_A23": "locked",
+   "/Z_A18": "locked",
+   "/Z_A17": "locked",
+   "/Host interface power guard/HOST_ILIM": "locked",
+   "/USB-C power and qualification/DISCHARGE": "locked",
+   "/USB-C power and qualification/5V_MAIN": "locked",
+   "/AMIGA_5V": "locked",
+   "/RP2350B and support/RP_XIN": "locked",
+   "/Protected USB input/EFUSE_OVLO": "locked",
+   "/Z_LDS_N": "locked",
+   "/Z_UDS_N": "locked",
+   "/Hardware bus interlocks/DATA_RECEIVE": "locked",
+   "/Hardware bus interlocks/DATA_VALID": "locked",
+   "/Host interface power guard/BUS_CT": "locked",
+   "/ESP32-S3 module and microSD/SD_CLK_CARD": "locked",
+   "/Hardware bus interlocks/READ_DRIVE": "locked",
+   "/ESP32-S3 module and microSD/SD_DAT2": "locked",
+   "/ESP32-S3 module and microSD/SD_DAT1": "locked",
+   "/Host interface power guard/IRQ_OE_N": "locked",
+   "/IRQ_SINK": "locked",
+   "/Host interface power guard/WAIT_OE_N": "locked",
+   "/USB-C power and qualification/POWER_ALLOW": "locked",
+   "/USB-C power and qualification/SOFT_START": "locked",
+   "/BUS_ARM": "locked",
+   "/ESP32-S3 module and microSD/LED_PWR_A": "locked",
+   "/Host interface power guard/BUS_SENSE": "locked",
+   "/RP2350B and support/XTAL_OUT": "locked",
+   "/Host interface power guard/MAIN_CT": "locked",
+   "/TX_LO_N": "locked",
+   "/A500 socket and input buffers/AMIGA_A9": "locked",
+   "/A500 socket and input buffers/AMIGA_A10": "locked",
+   "/A500 socket and input buffers/AMIGA_A11": "locked",
+   "/A500 socket and input buffers/AMIGA_A12": "locked",
+   "/A500 socket and input buffers/AMIGA_A13": "locked",
+   "/A500 socket and input buffers/AMIGA_A14": "locked",
+   "/A500 socket and input buffers/AMIGA_A15": "locked",
+   "/A500 socket and input buffers/AMIGA_A16": "locked",
+   "/Z_A15": "locked",
+   "/Z_A12": "locked",
+   "/Z_A11": "locked",
+   "/Z_A10": "locked",
+   "/Z_A9": "locked",
+   "/Protected USB input/VBUS_LIMITED": "locked",
+   "/USB-C power and qualification/BUCK_SS": "locked",
+   "/RP2350B and support/RP_VREG_AVDD": "locked",
+   "/Host interface power guard/HOST_CT": "locked",
+   "/AMIGA_INT2_N": "locked",
+   "/AMIGA_RESET_N": "locked",
+   "/AMIGA_DTACK_N_C": "locked",
+   "/AMIGA_BERR_N": "locked",
+   "/AMIGA_BERR_N_C": "locked",
+   "/AMIGA_DTACK_N": "locked",
+   "/AMIGA_RESET_N_C": "locked",
+   "/Host interface power guard/GUARD_OK_RAW": "locked",
+   "/USB-C power and qualification/BUCK_SW": "locked",
+   "/USB-C power and qualification/BUCK_FB": "locked",
+   "/Protected USB input/EFUSE_ILM": "locked",
+   "/RP2350B and support/RP_USB_DN": "locked",
+   "/RP_DN": "locked",
+   "/IRQ_REQ_C": "locked",
+   "/RP2350B and support/RP_XOUT": "locked",
+   "/BUS_READY": "locked",
+   "/DATA_DRIVE": "locked",
+   "/DATA_DRIVE_C": "locked",
+   "/ACK_REQ": "locked",
+   "/A500 socket and input buffers/AMIGA_READ": "locked",
+   "/A500 socket and input buffers/AMIGA_UDS_N": "locked",
+   "/AMIGA_D0": "locked",
+   "/AMIGA_D1": "locked",
+   "/AMIGA_D2": "locked",
+   "/AMIGA_D3": "locked",
+   "/AMIGA_D7": "locked",
+   "/AMIGA_D4": "locked",
+   "/AMIGA_D6": "locked",
+   "/AMIGA_D5": "locked",
+   "/Host interface power guard/HOST_SENSE": "locked",
+   "/Protected USB input/EFUSE_DVDT": "locked",
+   "/BUS_ARM_C": "locked",
+   "/RP2350B and support/RP_USB_DP": "locked",
+   "/RP_DP": "locked",
+   "/Z_D3": "locked",
+   "/Z_D6": "locked",
+   "/Z_D7": "locked",
+   "/HOST_BERR_N": "locked",
+   "/HOST_RESET_N": "locked",
+   "/Z_CFGIN_N": "locked",
+   "/Protected USB input/EFUSE_FAULT_N": "locked",
+   "/Hardware bus interlocks/SAFE_MODE": "locked",
+   "/Hardware bus interlocks/SAFE_BASE": "locked",
+   "/Hardware bus interlocks/SAFE_POWER": "locked"
+  }
+ },
+ "blockers": [
+  {
+   "net": "/RUN_MODE_C",
+   "stage": "preexisting",
+   "blocked_by": [
+    {
+     "net": "/BUS_READY_C",
+     "preexisting": true
+    },
+    {
+     "net": "/Z_D8",
+     "preexisting": true
+    },
+    {
+     "net": "/Hardware bus interlocks/HI_ACTIVE",
+     "preexisting": true
+    },
+    {
+     "net": "/Hardware bus interlocks/CYCLE_OK",
+     "preexisting": true
+    },
+    {
+     "net": "/Z_D14",
+     "preexisting": true
+    },
+    {
+     "net": "/BUS_PERMIT",
+     "preexisting": true
+    },
+    {
+     "net": "/BUS_ARM",
+     "preexisting": true
+    }
+   ]
+  },
+  {
+   "net": "/3V3",
+   "stage": "preexisting",
+   "blocked_by": [
+    {
+     "net": "/Hardware bus interlocks/WAIT_PENDING",
+     "preexisting": true
+    },
+    {
+     "net": "/Hardware bus interlocks/WRITE_CYCLE",
+     "preexisting": true
+    },
+    {
+     "net": "/Hardware bus interlocks/ANY_LANE",
+     "preexisting": true
+    },
+    {
+     "net": "/USB routing and physical recovery/FLASH_ESP",
+     "preexisting": true
+    },
+    {
+     "net": "/IRQ_REQ",
+     "preexisting": true
+    },
+    {
+     "net": "/ACK_REQ",
+     "preexisting": true
+    }
+   ]
+  }
+ ],
+ "boxed_in": [
+  {
+   "verdict": "boxed_in_static",
+   "iterations": 5051,
+   "geometry": {
+    "grid_step": 0.1,
+    "clearance": 0.125,
+    "track_width": 0.15,
+    "via_diameter": null
+   },
+   "pads_off_grid": 2,
+   "pads": 2,
+   "on_grid_step": 0.05,
+   "on_grid_axes": "y",
+   "net": "/RUN_MODE_C"
+  },
+  {
+   "verdict": "boxed_in_static",
+   "iterations": 2,
+   "geometry": {
+    "grid_step": 0.05,
+    "clearance": 0.125,
+    "track_width": 0.15,
+    "via_diameter": null
+   },
+   "pads_off_grid": 87,
+   "pads": 117,
+   "on_grid_step": 0.025,
+   "on_grid_axes": "",
+   "net": "/3V3"
+  }
+ ],
+ "sealed_by_snpc": [
+  {
+   "verdict": "sealed_by_snpc",
+   "pad": "C29.1",
+   "aperture": [],
+   "same_net_pad_clearance": 0.125,
+   "required_surround_mm": 0.375,
+   "escape_reach_mm": 1.0,
+   "net": "/3V3"
+  }
+ ],
+ "pad_pairs_connected": 119,
+ "pad_pairs_total": 123,
+ "pad_pairs_open": [
+  {
+   "net": "/3V3",
+   "pairs_connected": 113,
+   "pairs_total": 116,
+   "outcome": "open",
+   "open_subtype": "unrouted"
+  },
+  {
+   "net": "/RUN_MODE_C",
+   "pairs_connected": 0,
+   "pairs_total": 1,
+   "outcome": "open",
+   "open_subtype": "unrouted"
+  }
+ ],
+ "power_trace_ampacity": [
+  {
+   "net": "/3V3",
+   "bottleneck_width_mm": 0.15,
+   "bottleneck_layer": "F.Cu",
+   "copper_oz": 1.0000000000000002,
+   "max_current_a": 0.6,
+   "max_current_ipc2152_a": 0.6,
+   "temp_rise_c": 10.0,
+   "trace_length_mm": 829.0
+  }
+ ],
+ "scope": "merged",
+ "board_scoped_keys": [
+  "stacked_copper",
+  "power_trace_ampacity",
+  "min_clearance_used"
+ ],
+ "env_knobs": {},
+ "finalize_excluded_nets": [
+  "/GND"
+ ],
+ "power_widths": {
+  "/3V3": {
+   "requested_mm": 0.2,
+   "length_mm": 828.97,
+   "under_mm": 0.14,
+   "under_share": 0.0002,
+   "min_mm": 0.15,
+   "by_width_mm": {
+    "0.15": 0.14,
+    "0.2": 253.37,
+    "0.25": 3.92,
+    "0.28": 0.07,
+    "0.3": 2.46,
+    "0.35": 2.05,
+    "0.36": 0.1,
+    "0.4": 15.8,
+    "0.42": 0.03,
+    "0.44": 0.07,
+    "0.48": 0.03,
+    "0.52": 0.07,
+    "0.54": 0.03,
+    "0.6": 541.61,
+    "1.2": 9.21
+   },
+   "branch_mm": 0.0,
+   "in_run_scope": true
+  }
+ },
+ "power_widths_measured_on": "written board",
+ "power_widths_run_scope": [
+  "/3V3"
+ ],
+ "regrade": {
+  "board": "file",
+  "graded_nets": 4,
+  "seconds": 2.61,
+  "unowned_broken": [],
+  "recovered": [],
+  "broken_by_run": [],
+  "pour_fill": {
+   "graded_on": "kicad_refill",
+   "islands": {
+    "/3V3 on B.Cu": 33,
+    "/3V3 on F.Cu": 86,
+    "/GND on In1.Cu": 1,
+    "/GND on In2.Cu": 24
+   },
+   "poured_nothing": []
+  }
+ },
+ "via_in_pad": {
+  "count": 9,
+  "sites": [
+   "C1.1 F.Paste (pad)",
+   "R64.3 F.Paste (pad)",
+   "U20.18 F.Paste (pad)",
+   "U20.23 F.Paste (pad)",
+   "U20.28 F.Paste (pad)",
+   "U20.55 F.Paste (pad)",
+   "U40.2 F.Paste (pad)",
+   "U43.14 F.Paste (pad)",
+   "U44.4 F.Paste (pad)"
+  ],
+  "stamped": 0,
+  "restored": 0,
+  "protected": 0,
+  "unstampable": 0,
+  "site_created": 0,
+  "unprotected": [
+   {
+    "site": "C1.1 F.Paste (pad)",
+    "x": 27.2,
+    "y": 78.4,
+    "why": "at the spot of an input via, kept as the input had it"
+   },
+   {
+    "site": "U40.2 F.Paste (pad)",
+    "x": 83.7,
+    "y": 27.4,
+    "why": "at the spot of an input via, kept as the input had it"
+   },
+   {
+    "site": "U20.23 F.Paste (pad)",
+    "x": 39.0111,
+    "y": 64.2821,
+    "why": "at the spot of an input via, kept as the input had it"
+   },
+   {
+    "site": "U20.18 F.Paste (pad)",
+    "x": 37.7179,
+    "y": 63.0111,
+    "why": "at the spot of an input via, kept as the input had it"
+   },
+   {
+    "site": "U20.55 F.Paste (pad)",
+    "x": 46.2821,
+    "y": 58.1889,
+    "why": "at the spot of an input via, kept as the input had it"
+   },
+   {
+    "site": "R64.3 F.Paste (pad)",
+    "x": 47.2997,
+    "y": 79.3353,
+    "why": "at the spot of an input via, kept as the input had it"
+   },
+   {
+    "site": "U44.4 F.Paste (pad)",
+    "x": 76.2627,
+    "y": 94.0899,
+    "why": "at the spot of an input via, kept as the input had it"
+   },
+   {
+    "site": "U20.28 F.Paste (pad)",
+    "x": 41.0005,
+    "y": 64.2961,
+    "why": "at the spot of an input via, kept as the input had it"
+   },
+   {
+    "site": "U43.14 F.Paste (pad)",
+    "x": 76.2562,
+    "y": 57.1148,
+    "why": "at the spot of an input via, kept as the input had it"
+   }
+  ],
+  "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"
+ },
+ "tap_vias": {
+  "pads": 104,
+  "vias": 100,
+  "shared_vias": 41,
+  "max_pads_per_via": 5,
+  "pads_on_shared_vias": 58,
+  "shared": [
+   {
+    "net": "/3V3",
+    "at": [
+     45.5,
+     56.3
+    ],
+    "pads": [
+     "C24.1",
+     "C33.1",
+     "U20.59",
+     "U20.60",
+     "U20.64"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     48.2,
+     56.5
+    ],
+    "pads": [
+     "C24.1",
+     "C33.1",
+     "U20.59",
+     "U20.60",
+     "U20.64"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     -1.2,
+     22.6
+    ],
+    "pads": [
+     "C40.1",
+     "C41.1",
+     "R11.1",
+     "U30.2"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     18.1,
+     59.1
+    ],
+    "pads": [
+     "R37.1",
+     "R37.2",
+     "R37.3",
+     "R37.4"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     32.7,
+     98.5
+    ],
+    "pads": [
+     "C117.1",
+     "C8.1",
+     "L1.2",
+     "R7.1"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     32.9,
+     84.8
+    ],
+    "pads": [
+     "C117.1",
+     "C8.1",
+     "L1.2",
+     "R7.1"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     48.7,
+     97.4
+    ],
+    "pads": [
+     "C117.1",
+     "C8.1",
+     "L1.2",
+     "R7.1"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     66.9,
+     100.3
+    ],
+    "pads": [
+     "C86.1",
+     "U46.20",
+     "U77.5",
+     "U77.6"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     75.9,
+     105.7
+    ],
+    "pads": [
+     "C86.1",
+     "U46.20",
+     "U77.5",
+     "U77.6"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     59.5,
+     94.3
+    ],
+    "pads": [
+     "C82.1",
+     "U73.5",
+     "U73.6"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     63.9,
+     98.1
+    ],
+    "pads": [
+     "C87.1",
+     "U78.5",
+     "U78.6"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     66.8,
+     97.8
+    ],
+    "pads": [
+     "C87.1",
+     "U78.5",
+     "U78.6"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     67.1,
+     94.3
+    ],
+    "pads": [
+     "C81.1",
+     "U72.5",
+     "U72.6"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     71.9,
+     94.2
+    ],
+    "pads": [
+     "C81.1",
+     "U72.5",
+     "U72.6"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     18.6,
+     67.8
+    ],
+    "pads": [
+     "C2.1",
+     "U2.10"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     22.8,
+     76.0
+    ],
+    "pads": [
+     "C2.1",
+     "U2.10"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     29.1,
+     47.9
+    ],
+    "pads": [
+     "C20.1",
+     "U21.8"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     30.1,
+     17.1
+    ],
+    "pads": [
+     "C127.1",
+     "U99.5"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     30.4,
+     39.4
+    ],
+    "pads": [
+     "C20.1",
+     "U21.8"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     31.5,
+     53.5
+    ],
+    "pads": [
+     "C36.1",
+     "U20.76"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     34.1,
+     40.7
+    ],
+    "pads": [
+     "C20.1",
+     "U21.8"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     35.5,
+     17.7
+    ],
+    "pads": [
+     "C127.1",
+     "U99.5"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     36.1,
+     57.8
+    ],
+    "pads": [
+     "C26.1",
+     "U20.5"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     36.9,
+     18.1
+    ],
+    "pads": [
+     "C91.1",
+     "U82.5"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     37.1,
+     53.2
+    ],
+    "pads": [
+     "C36.1",
+     "U20.76"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     39.3,
+     19.1
+    ],
+    "pads": [
+     "C91.1",
+     "U82.5"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     42.8,
+     56.15
+    ],
+    "pads": [
+     "U20.68",
+     "U20.69"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     48.6,
+     60.85
+    ],
+    "pads": [
+     "C31.1",
+     "U20.50"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     49.2,
+     60.8
+    ],
+    "pads": [
+     "C31.1",
+     "U20.50"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     53.4,
+     91.9
+    ],
+    "pads": [
+     "U86.7",
+     "U86.8"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     56.6,
+     87.2
+    ],
+    "pads": [
+     "U86.7",
+     "U86.8"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     58.6,
+     93.4
+    ],
+    "pads": [
+     "U86.7",
+     "U86.8"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     61.425,
+     69.55
+    ],
+    "pads": [
+     "C125.1",
+     "U97.8"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     72.9,
+     61.6
+    ],
+    "pads": [
+     "C53.1",
+     "R51.1"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     74.4,
+     54.0
+    ],
+    "pads": [
+     "C52.1",
+     "U42.20"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     75.6,
+     86.5
+    ],
+    "pads": [
+     "C57.1",
+     "U47.20"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     76.2,
+     107.1
+    ],
+    "pads": [
+     "C56.1",
+     "R52.1"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     76.3,
+     62.6
+    ],
+    "pads": [
+     "C53.1",
+     "R51.1"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     76.3,
+     66.3
+    ],
+    "pads": [
+     "C53.1",
+     "R51.1"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     78.8,
+     43.5
+    ],
+    "pads": [
+     "C52.1",
+     "U42.20"
+    ]
+   },
+   {
+    "net": "/3V3",
+    "at": [
+     80.0,
+     88.8
+    ],
+    "pads": [
+     "C57.1",
+     "U47.20"
+    ]
+   }
+  ]
+ },
+ "rail_widths": {
+  "under_mm": 0.14,
+  "room_mm": 0.14
+ },
+ "net_keepouts": [],
+ "rule_area_keepouts": [],
+ "improvement_gate": {
+  "lost": [],
+  "gained": [
+   "/Hardware bus interlocks/CYCLE_OK",
+   "/RP_RUN_C"
+  ],
+  "lost_zone": [],
+  "gained_zone": [],
+  "worsened": [],
+  "fragmented": [],
+  "disconnected_pads_before": 52,
+  "disconnected_pads_after": 49,
+  "joins_needed_before": 50,
+  "joins_needed_after": 47,
+  "joins_compared": 223,
+  "nets_compared": 223,
+  "verdict": "accept"
+ }
+}

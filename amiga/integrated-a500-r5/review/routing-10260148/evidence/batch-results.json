@@ -1,0 +1,146 @@
+[
+  {
+    "batch": "power/data",
+    "decision": "accepted",
+    "opens": 52,
+    "parity": 0,
+    "drc": {
+      "hole_clearance": 4,
+      "lib_footprint_mismatch": 1,
+      "track_dangling": 69,
+      "via_dangling": 21
+    }
+  },
+  {
+    "batch": "data",
+    "decision": "accepted",
+    "opens": 51,
+    "parity": 0,
+    "drc": {
+      "hole_clearance": 4,
+      "lib_footprint_mismatch": 1,
+      "track_dangling": 68,
+      "via_dangling": 21
+    }
+  },
+  {
+    "batch": "native local",
+    "decision": "accepted",
+    "opens": 50,
+    "parity": 0,
+    "drc": {
+      "hole_clearance": 4,
+      "lib_footprint_mismatch": 1,
+      "track_dangling": 69,
+      "via_dangling": 21
+    }
+  },
+  {
+    "batch": "control",
+    "decision": "accepted",
+    "opens": 47,
+    "parity": 0,
+    "drc": {
+      "hole_clearance": 4,
+      "lib_footprint_mismatch": 1,
+      "track_dangling": 69,
+      "via_dangling": 20
+    }
+  },
+  {
+    "batch": "native minimum-width",
+    "decision": "partial retained",
+    "opens": 47,
+    "parity": 0,
+    "drc": {
+      "hole_clearance": 4,
+      "lib_footprint_mismatch": 1,
+      "track_dangling": 70,
+      "via_dangling": 19
+    }
+  },
+  {
+    "batch": "address",
+    "decision": "accepted",
+    "opens": 44,
+    "parity": 0,
+    "drc": {
+      "hole_clearance": 4,
+      "lib_footprint_mismatch": 1,
+      "track_dangling": 68,
+      "via_dangling": 18
+    }
+  },
+  {
+    "batch": "buffer",
+    "decision": "accepted",
+    "opens": 41,
+    "parity": 0,
+    "drc": {
+      "hole_clearance": 4,
+      "lib_footprint_mismatch": 1,
+      "track_dangling": 66,
+      "via_dangling": 18
+    }
+  },
+  {
+    "batch": "address second group",
+    "decision": "accepted after native refill",
+    "opens": 39,
+    "parity": 0,
+    "drc": {
+      "hole_clearance": 4,
+      "lib_footprint_mismatch": 1,
+      "track_dangling": 66,
+      "via_dangling": 17
+    }
+  },
+  {
+    "batch": "data second group",
+    "decision": "accepted",
+    "opens": 38,
+    "parity": 0,
+    "drc": {
+      "hole_clearance": 4,
+      "lib_footprint_mismatch": 1,
+      "track_dangling": 67,
+      "via_dangling": 17
+    }
+  },
+  {
+    "batch": "control third group",
+    "decision": "accepted",
+    "opens": 36,
+    "parity": 0,
+    "drc": {
+      "hole_clearance": 4,
+      "lib_footprint_mismatch": 1,
+      "track_dangling": 67,
+      "via_dangling": 17
+    }
+  },
+  {
+    "batch": "narrow supply necks",
+    "decision": "reverted; no gain",
+    "opens": 36,
+    "parity": 0,
+    "drc": {
+      "hole_clearance": 4,
+      "lib_footprint_mismatch": 1,
+      "track_dangling": 69,
+      "via_dangling": 17
+    }
+  },
+  {
+    "batch": "tail cleanup",
+    "decision": "accepted",
+    "opens": 36,
+    "parity": 0,
+    "drc": {
+      "hole_clearance": 4,
+      "lib_footprint_mismatch": 1,
+      "track_dangling": 64,
+      "via_dangling": 17
+    }
+  }
+]

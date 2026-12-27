@@ -1,0 +1,843 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route.py /tmp/r5-10260148/input.kicad_pcb /tmp/r5-10260148/krt-address2.kicad_pcb --nets /Z_A1 /Z_A2 /Z_A10 /Z_A12 /Z_AS_N --layers F.Cu In2.Cu B.Cu --track-width 0.125 --clearance 0.125 --via-size 0.45 --via-drill 0.2 --hole-to-hole-clearance 0.25 --board-edge-clearance 0.5 --same-net-pad-clearance 0.125 --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard --max-ripup 1 --keep-input-copper --no-stub-layer-swap --max-iterations 200000 --json-out /tmp/r5-10260148/krt-address2.json
+ENV KNOBS: none
+--clearance 0.125: the Default net class routes at it this run; other classes are honoured (pass --clearance-ceiling to cap every class).
+Loading /tmp/r5-10260148/input.kicad_pcb to expand net patterns...
+Routing 5 nets: ['/Z_A1', '/Z_A2', '/Z_A10', '/Z_A12', '/Z_AS_N']
+Netclass clearances for 12 net(s), honored in full (no --clearance-ceiling) (mm: [0.125]); cross-class max(A,B) respected.
+Loading /tmp/r5-10260148/input.kicad_pcb...
+Using 3 routing layers: ['F.Cu', 'In2.Cu', 'B.Cu']
+  Full-stack: appended 1 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu
+  Layer costs: F.Cu=1.0x, In2.Cu=3.0x, B.Cu=3.0x, In1.Cu=-1x
+No BGA components detected - no exclusion zones needed
+Same-net pad via clearance 0.125mm (from flag, #581): vias stay off same-net pads
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 10 rule(s) KiCad grades that the router does not model (10 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+  .kicad_dru: rule 'USB isolated microstrip environment': clearance 0.6mm scoped by net class / item type / net name -- handled by the scoped channel (#1491)
+  .kicad_dru: rule 'R5_LOCAL_MUX_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_LOCAL_R_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U2_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U1_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_ESP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_RP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_CONNECTOR_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+Class/type-scoped clearance rule from the board's .kicad_dru (#1491): 'USB isolated microstrip environment' 0.6mm when "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()" -- replaces the class value; a relaxing one only as far as every routed net allows
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 5 nets with 5 crossing conflicts detected
+WARNING: Could not find pads for both stub groups in /Z_A10 (found 1 pads)
+WARNING: Could not find pads for both stub groups in /Z_AS_N (found 1 pads)
+MPS Round 1: 3 units: /Z_A10, /Z_A2, /Z_A1
+MPS Round 2: 1 units: /Z_AS_N
+MPS Round 3: 1 units: /Z_A12
+
+Routing 5 single-ended net(s)...
+============================================================
+Building base obstacle map...
+  162 PROTECTED net(s) excluded from pre-existing rip candidacy (locked: /Z_D13, /Z_D14, /Z_D15, /AMIGA_D15...) -- KiCad-locked copper has no override; unlock it in the board
+Pour guard (#1260): /3V3 pour on B.Cu is outside this run's nets, and no routed net has a pad inside 24 of its island(s) (863.0 mm^2) -- blocked, so no track cuts them (KICAD_POUR_GUARD=0 reverts)
+Pour guard (#1260): /3V3 pour on B.Cu: islands left crossable -- 4 hold a routed net's terminal; 4 are below the minimum island area on one anchor
+Pour guard (#1260): /3V3 pour on F.Cu is outside this run's nets, and no routed net has a pad inside 76 of its island(s) (3659.4 mm^2) -- blocked, so no track cuts them (KICAD_POUR_GUARD=0 reverts)
+Pour guard (#1260): /3V3 pour on F.Cu: islands left crossable -- 2 hold a routed net's terminal; 11 are below the minimum island area on one anchor
+Pour guard (#1260): /GND pour on In1.Cu: islands left crossable -- 1 hold a routed net's terminal
+Pour guard (#1260): /GND pour on In2.Cu is outside this run's nets, and no routed net has a pad inside 8 of its island(s) (145.1 mm^2) -- blocked, so no track cuts them (KICAD_POUR_GUARD=0 reverts)
+Pour guard (#1260): /GND pour on In2.Cu: islands left crossable -- 4 hold a routed net's terminal; 14 are below the minimum island area on one anchor
+  [setup] pour guard (KiCad zone refill + island scan): 3.8s (run clock 5s)
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Base obstacle map built in 4.36s
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.18s (223 nets)
+Plane fragility: exact-fill geometry (148 filled island(s) from KiCad refill)
+Plane fragility field: 2036641 cells near the edges of 4 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 5.8s (run clock 7s); routing starts
+
+[1/5] Routing /Z_A10 (id=190)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Existing copper joins 3 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=44.40mm)
+  Phase 1 routed in 158082 iterations, 40 segments
+  SUCCESS: 40 segments, 3 vias, 158082 iterations, length=81.05mm (stubs=20.45mm) (0.15s)
+
+[2/5] Routing /Z_A2 (id=92)
+backward stuck (12 < 5000), forward=5000
+  backward cell (386, 547, layer=0): ok, 7/8 neighbors blocked
+    Blocking obstacles: /Z_A3(2 track, 1 pad), /Z_A1(1 pad)
+No route found after 5012 iterations (both directions)
+  FAILED: Could not find route (0.86s)
+  Backward direction failed fastest (12 iterations, 34 blocked cells)
+  No previously-routed nets blocking
+  Static blockers: pads: /Z_A3 (U20); pre-existing tracks: /3V3, /RP2350B and support/QSPI_SD2, /RP_BOOT_N (+1 more)
+  Via-in-pad decline blamed PROTECTED net(s) '/Z_A3' (locked) - not ripped (#521)
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 5012 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion. For fine-pitch parts try a finer grid and/or smaller clearance/track, e.g. --grid-step 0.025 scoped to just the failing nets via --nets (board-global it is ~21M cells/layer and may exhaust memory) (current: grid 0.1, clearance 0.125, track 0.125 mm); 1 of its 2 pad(s) sit off the 0.1 mm grid, and --grid-step 0.025 puts them on grid in y
+  Hint: the blocking copper belongs to 9 pre-existing net(s) committed by an earlier run/step; 2 of them this run may not rip. Retry with --rip-existing-nets '/Z_A1' '/Z_AS_N' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 7 blocking net(s) ('/RP2350B and support/QSPI_SD1' '/RP_BOOT_N' '/Z_A3' '/BUS_DISABLE' '/Z_A13' '/BUS_PERMIT' '/Z_A4') carry KiCad-locked copper, which no flag can rip (#521): unlock it in the board, or plan around it. 1 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+Hint: the box also includes PROTECTED net(s) '/BUS_DISABLE' (locked), '/RP2350B and support/QSPI_SD1' (locked), '/RP2350B and support/QSPI_SCLK' (locked), '/RP2350B and support/QSPI_SD3' (locked), '/3V3' (locked), '/Z_A6' (locked), '/Z_A5' (locked), '/BUS_PERMIT' (locked), '/Z_A16' (locked), '/Z_A13' (locked), '/Z_A9' (locked), '/BUS_READY_C' (locked), '/RP_BOOT_N' (locked), '/RP2350B and support/QSPI_SD2' (locked), '/RP2350B and support/QSPI_SD0' (locked), '/Z_A4' (locked), '/Z_A3' (locked), '/BUS_ARM_C' (locked), '/RUN_MODE_C' (locked), '/RP_RUN_C' (locked), '/Z_A18' (locked), '/RP2350B and support/RP_SWCLK' (locked) within 3mm of the failing endpoint(s). The router will NEVER rip these (#521). If one is the decisive wall, the fixes are plan-level: reorder so this net routes BEFORE them; KiCad-locked copper has no override -- unlock it in the board.
+
+[3/5 (1 failed)] Routing /Z_A1 (id=93)
+Both directions stuck (forward=11, backward=99 < 5000)
+  forward cell (390, 551, layer=0): ok, 5/8 neighbors blocked
+    Blocking obstacles: /Z_A2(1 pad), /Z_AS_N(1 pad)
+  backward cell (769, 268, layer=0): ok, 3/8 neighbors blocked
+No route found after 110 iterations (both directions)
+  FAILED: Could not find route (1.75s)
+  Forward direction failed fastest (11 iterations, 32 blocked cells)
+  No previously-routed nets blocking
+  Static blockers: pre-existing tracks: /3V3, /RP2350B and support/QSPI_SD2, /RP_BOOT_N
+  Via-in-pad decline blamed PRE-EXISTING net(s) '/Z_A2' - not rippable this run; retry with --rip-existing-nets to authorize
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 110 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion.  [rationale as above]
+  Hint: the blocking copper belongs to 8 pre-existing net(s) committed by an earlier run/step; 2 of them this run may not rip. Retry with --rip-existing-nets '/Z_A2' '/Z_AS_N' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. 6 blocking net(s) ('/RP2350B and support/QSPI_SD1' '/RP_BOOT_N' '/Z_A3' '/RP2350B and support/RP_SWCLK' '/RP2350B and support/QSPI_SD3' '/RP2350B and support/QSPI_SD2') carry KiCad-locked copper, which no flag can rip (#521): unlock it in the board, or plan around it.  [rationale as above]
+Hint: the box also includes PROTECTED net(s) '/RP2350B and support/QSPI_SD1' (locked), '/RP2350B and support/QSPI_SCLK' (locked), '/RP2350B and support/QSPI_SD3' (locked), '/3V3' (locked), '/Z_A5' (locked), '/RP2350B and support/RP_DVDD' (locked), '/Z_A16' (locked), '/GND' (locked), '/RP_BOOT_N' (locked), '/RP2350B and support/QSPI_SD2' (locked), '/RP2350B and support/QSPI_SD0' (locked), '/Z_A7' (locked), '/Z_A6' (locked), '/Z_A4' (locked), '/Z_A3' (locked), '/Z_A11' (locked), '/Z_A9' (locked), '/RP2350B and support/RP_SWCLK' (locked) within 3mm of the failing endpoint(s).  [rationale as above]
+
+[4/5 (2 failed)] Routing /Z_AS_N (id=134)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Existing copper joins 4 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=11.83mm)
+  Phase 1 edge (pads 0,1) failed after 5009 iterations
+  Phase 1 exhausted from the pads; deferring 1 edge(s) to Phase 3's island-copper sources (base component: 3 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 5009 iterations, length=80.92mm (stubs=80.92mm) (0.66s)
+
+[5/5 (2 failed)] Routing /Z_A12 (id=188)
+forward stuck (41 < 5000), backward=5000
+  forward cell (360, 601, layer=0): ok, 8/8 neighbors blocked
+    Blocking obstacles: /Z_A13(3 track), /RP2350B and support/RP_DVDD(1 track, 1 pad)
+No route found after 5041 iterations (both directions)
+  FAILED: Could not find route (0.64s)
+  Forward direction failed fastest (41 iterations, 58 blocked cells)
+  No previously-routed nets blocking
+  Static blockers: pads: /RP2350B and support/RP_DVDD (C37, U20), /Z_A13 (U20); pre-existing tracks: /RP2350B and support/RP_DVDD, /Z_A13, /Z_A14
+  Via-in-pad decline blamed PROTECTED net(s) '/Z_A16' (locked) - not ripped (#521)
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 5041 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion.  [rationale as above]
+  Hint: the blocking copper belongs to pre-existing net(s) committed by an earlier run/step. 8 blocking net(s) ('/RP2350B and support/RP_DVDD' '/Z_A16' '/IRQ_REQ' '/Z_A6' '/Z_A14' '/RP2350B and support/RP_SWCLK' '/Z_A13' '/Z_A11') carry KiCad-locked copper, which no flag can rip (#521): unlock it in the board, or plan around it.  [rationale as above]
+Hint: the box also includes PROTECTED net(s) '/RP2350B and support/QSPI_SCLK' (locked), '/3V3' (locked), '/Z_A8' (locked), '/Z_A6' (locked), '/RP2350B and support/RP_DVDD' (locked), '/Z_A18' (locked), '/RP2350B and support/RP_SWDIO' (locked), '/Z_A16' (locked), '/Z_A13' (locked), '/Z_A11' (locked), '/IRQ_REQ' (locked), '/GND' (locked), '/Z_A7' (locked), '/Z_A19' (locked), '/Z_A17' (locked), '/Z_A15' (locked), '/Z_A14' (locked), '/Z_A9' (locked), '/AMIGA_XRDY' (locked), '/RP2350B and support/RP_SWCLK' (locked) within 3mm of the failing endpoint(s).  [rationale as above]
+
+Sync pcb_data: 5638 -> 5598 (kept stubs) -> 5638 (after adding 40)
+
+============================================================
+Multi-point Phase 3: Routing 1 tap connections
+============================================================
+Phase 3 order (boxed-in risk first): /Z_AS_N, /Z_A10
+
+/Z_AS_N (net 134):
+  Seeding tap sources from the base island's existing copper (735 cell(s) across 2 island(s))
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [1/1] Routing MST edge: pad 1 -> pad 0 (length=11.83mm) target=(39.31, 54.54)
+      backward stuck (9 < 5000), forward=5000
+        backward cell (393, 545, layer=0): ok, 8/8 neighbors blocked
+          Blocking obstacles: /Z_A1(1 track, 1 pad), /3V3(1 track)
+      Failed to route MST edge after 5009 iterations (0.01s)
+    Fallback: attempting orphaned pad 0 directly from connected copper
+    [2/1] (1 failed) Routing MST edge: pad 1 -> pad 0 (length=11.83mm) target=(39.31, 54.54)
+      backward stuck (9 < 5000), forward=5000
+        backward cell (393, 545, layer=0): ok, 8/8 neighbors blocked
+          Blocking obstacles: /Z_A1(1 track, 1 pad), /3V3(1 track)
+      Failed to route MST edge after 5009 iterations (0.00s)
+  Warning: 1 pad(s) not connected (1 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  NOT CONNECTED (so far): /Z_AS_N - ? pad  at (39.31, 54.54) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.07s, 15027 iterations
+
+/Z_A10 (net 190):
+  No remaining MST edges to route in Phase 3
+  Net total time: 0.05s, 158082 iterations
+
+Per-net fine-parameter rescue (#331/#371): 4 candidate net(s)
+  Rescuing /Z_A1 (failed, 2 disconnected parts)
+Both directions stuck (forward=61, backward=470 < 5000)
+  forward cell (780, 1102, layer=0): ok, 0/8 neighbors blocked
+  backward cell (1542, 532, layer=0): ok, 0/8 neighbors blocked
+No route found after 531 iterations (both directions)
+Both directions stuck (forward=61, backward=470 < 5000)
+  forward cell (780, 1102, layer=0): ok, 0/8 neighbors blocked
+  backward cell (1542, 532, layer=0): ok, 0/8 neighbors blocked
+No route found after 531 iterations (both directions)
+    gap 1/2 (39.056, 54.288) -> (76.900, 26.800), 46.77 mm: no route in its own window; 2 search(es), 1062 iterations, 0.4s
+Both directions stuck (forward=309, backward=2077 < 5000)
+  forward cell (1560, 2204, layer=0): ok, 0/8 neighbors blocked
+  backward cell (3084, 1064, layer=0): ok, 0/8 neighbors blocked
+No route found after 2386 iterations (both directions)
+Both directions stuck (forward=309, backward=2077 < 5000)
+  forward cell (1560, 2204, layer=0): ok, 0/8 neighbors blocked
+  backward cell (3084, 1064, layer=0): ok, 0/8 neighbors blocked
+No route found after 2386 iterations (both directions)
+Both directions stuck (forward=309, backward=2077 < 5000)
+  forward cell (1560, 2204, layer=0): ok, 0/8 neighbors blocked
+  backward cell (3084, 1064, layer=0): ok, 0/8 neighbors blocked
+No route found after 2386 iterations (both directions)
+Both directions stuck (forward=309, backward=2077 < 5000)
+  forward cell (1560, 2204, layer=0): ok, 0/8 neighbors blocked
+  backward cell (3084, 1064, layer=0): ok, 0/8 neighbors blocked
+No route found after 2386 iterations (both directions)
+    gap 1/2 (39.056, 54.288) -> (76.900, 26.800), 46.77 mm: no route; 2 search(es), 4772 iterations, 1.7s
+    rescue failed (2.1s)
+  Rescuing /Z_A12 (failed, 2 disconnected parts)
+forward stuck (260 < 5000), backward=5000
+  forward cell (741, 1203, layer=0): ok, 3/8 neighbors blocked
+    Blocking obstacles: /RP2350B and support/RP_DVDD(1 pad)
+No route found after 5260 iterations (both directions)
+forward stuck (260 < 5000), backward=5000
+  forward cell (741, 1203, layer=0): ok, 3/8 neighbors blocked
+    Blocking obstacles: /RP2350B and support/RP_DVDD(1 pad)
+No route found after 5260 iterations (both directions)
+    gap 1/2 (37.100, 60.200) -> (77.100, 35.700), 46.91 mm: no route in its own window; 2 search(es), 10520 iterations, 0.4s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No route found after 1000000 iterations (forward), trying backward...
+No route found after 2010000 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No route found after 1000000 iterations (forward), trying backward...
+No route found after 2010000 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+dynamic iterations (#529): search extended to 3034379 (base 1000000)
+Route found in 4044379 iterations, path length: 2264
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+Route found in 63556 iterations, path length: 26
+    gap 1/2 (37.100, 60.200) -> (77.100, 35.700), 46.91 mm: joined (2 -> 1 parts) by moving /Z_A10's route (1 piece(s) taken, 5 laid); 2 search(es), 4020000 iterations, 4.9s
+    rescued a gap: grid 0.025, clearance 0.125, track 0.125 (57 segs, 8 vias, 4044379 iters)
+    fully reconnected (2 -> 1 parts, 5.3s)
+  Rescuing /Z_A2 (failed, 2 disconnected parts)
+forward stuck (311 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 5311 iterations (both directions)
+forward stuck (311 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 5311 iterations (both directions)
+    gap 1/2 (38.806, 54.300) -> (49.000, 46.600), 12.78 mm: no route in its own window; 2 search(es), 10622 iterations, 0.2s
+forward stuck (311 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 5311 iterations (both directions)
+forward stuck (311 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 5311 iterations (both directions)
+forward stuck (311 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 5311 iterations (both directions)
+forward stuck (311 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 5311 iterations (both directions)
+    gap 1/2 (38.806, 54.300) -> (49.000, 46.600), 12.78 mm: no route; 2 search(es), 10622 iterations, 1.5s
+    rescue failed (1.7s)
+  Rescuing /Z_AS_N (partial, 2 disconnected parts)
+backward stuck (347 < 5000), forward=5000
+  backward cell (1576, 2186, layer=0): ok, 3/8 neighbors blocked
+    Blocking obstacles: /3V3(1 track)
+No route found after 5347 iterations (both directions)
+backward stuck (347 < 5000), forward=5000
+  backward cell (1576, 2186, layer=0): ok, 3/8 neighbors blocked
+    Blocking obstacles: /3V3(1 track)
+No route found after 5347 iterations (both directions)
+    gap 1/2 (44.600, 49.100) -> (39.306, 54.538), 7.59 mm: no route in its own window; 2 search(es), 10694 iterations, 0.2s
+backward stuck (312 < 5000), forward=5000
+  backward cell (1576, 2186, layer=0): ok, 3/8 neighbors blocked
+    Blocking obstacles: /3V3(1 track)
+No route found after 5312 iterations (both directions)
+backward stuck (312 < 5000), forward=5000
+  backward cell (1576, 2186, layer=0): ok, 3/8 neighbors blocked
+    Blocking obstacles: /3V3(1 track)
+No route found after 5312 iterations (both directions)
+backward stuck (312 < 5000), forward=5000
+  backward cell (1576, 2186, layer=0): ok, 3/8 neighbors blocked
+    Blocking obstacles: /3V3(1 track)
+No route found after 5312 iterations (both directions)
+backward stuck (312 < 5000), forward=5000
+  backward cell (1576, 2186, layer=0): ok, 3/8 neighbors blocked
+    Blocking obstacles: /3V3(1 track)
+No route found after 5312 iterations (both directions)
+    gap 1/2 (44.600, 49.100) -> (39.306, 54.538), 7.59 mm: no route; 2 search(es), 10624 iterations, 1.5s
+    rescue failed (1.6s)
+Rescue pass: 1 recovered, 0 improved, 3 unchanged (10.8s)
+Octolinear smoothing: pour check 0.94 s on the kicad_refill fill
+Octolinear smoothing: collapsed 7 staircase span(s) on 2 net(s), -4.96 mm of copper (#536)
+
+WARNING: 48 stacked-copper finding(s) on the write model (same-net duplicates KiCad will not flag):
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (51.100, 52.250)-(51.950, 53.100)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (51.400, 50.150)-(52.800, 48.750)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (51.950, 53.100)-(52.300, 53.100)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (52.400, 79.300)-(52.725, 79.300)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (53.650, 58.900)-(54.725, 57.825)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (54.725, 57.825)-(56.475, 57.825)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (56.050, 75.975)-(58.575, 75.975)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (56.475, 57.825)-(56.775, 58.125)
+  ... and 40 more
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  2/5 routed (2 FAILED)
+  Multi-point:   4/5 pads connected (1 FAILED)
+  Total vias:    11
+  Search time:   4.06s (net search only, not the whole run)
+  Iterations:    173,254
+  Fragility refresh (#466): 2 windows, 0.06s total
+  History congestion (#590): 0 contest + 0 rip + 4 blocked-frontier event(s) over 150 cell(s), peak 0.05mm-equiv (inc 0.1mm, cap 0.5, escalate 0.0, rip weight 1.0, frontier weight 0.25), 0.00s of field upkeep
+
+Failed single-ended nets:
+  /Z_A2
+  /Z_A1
+
+Failed multi-point connections:
+  /Z_AS_N: U20 pad 77 at (39.40, 55.10) not connected
+
+============================================================
+FAILED NET HISTORIES
+============================================================
+
+/Z_A2:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 5012 iteration(s) (grid 0.1, clearance 0.125, track 0.125 mm); 1 pad(s) off the run grid -- re-route this net scoped (--nets) at --grid-step 0.025, which puts them on grid in y
+  [0] Blocked by pre-existing copper: /RP2350B and support/QSPI_SD1, /Z_A1, /RP_BOOT_N (+6 more)
+         Hint: the blocking copper belongs to 9 pre-existing net(s) committed by an earlier run/step; 2 of them this run may not rip. Retry with --rip-existing-nets '/Z_A1' '/Z_AS_N' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 7 blocking net(s) ('/RP2350B and support/QSPI_SD1' '/RP_BOOT_N' '/Z_A3' '/BUS_DISABLE' '/Z_A13' '/BUS_PERMIT' '/Z_A4') carry KiCad-locked copper, which no flag can rip (#521): unlock it in the board, or plan around it. 1 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+  Hint: the box also includes PROTECTED net(s) '/BUS_DISABLE' (locked), '/RP2350B and support/QSPI_SD1' (locked), '/RP2350B and support/QSPI_SCLK' (locked), '/RP2350B and support/QSPI_SD3' (locked), '/3V3' (locked), '/Z_A6' (locked), '/Z_A5' (locked), '/BUS_PERMIT' (locked), '/Z_A16' (locked), '/Z_A13' (locked), '/Z_A9' (locked), '/BUS_READY_C' (locked), '/RP_BOOT_N' (locked), '/RP2350B and support/QSPI_SD2' (locked), '/RP2350B and support/QSPI_SD0' (locked), '/Z_A4' (locked), '/Z_A3' (locked), '/BUS_ARM_C' (locked), '/RUN_MODE_C' (locked), '/RP_RUN_C' (locked), '/Z_A18' (locked), '/RP2350B and support/RP_SWCLK' (locked) within 3mm of the failing endpoint(s). The router will NEVER rip these (#521). If one is the decisive wall, the fixes are plan-level: reorder so this net routes BEFORE them; KiCad-locked copper has no override -- unlock it in the board.
+  [0] rescue_failed
+
+/Z_A1:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 110 iteration(s) (grid 0.1, clearance 0.125, track 0.125 mm); 1 pad(s) off the run grid -- re-route this net scoped (--nets) at --grid-step 0.025, which puts them on grid in y
+  [0] Blocked by pre-existing copper: /RP2350B and support/QSPI_SD1, /Z_A2, /Z_AS_N (+5 more)
+         Hint: the blocking copper belongs to 8 pre-existing net(s) committed by an earlier run/step; 2 of them this run may not rip. Retry with --rip-existing-nets '/Z_A2' '/Z_AS_N' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 6 blocking net(s) ('/RP2350B and support/QSPI_SD1' '/RP_BOOT_N' '/Z_A3' '/RP2350B and support/RP_SWCLK' '/RP2350B and support/QSPI_SD3' '/RP2350B and support/QSPI_SD2') carry KiCad-locked copper, which no flag can rip (#521): unlock it in the board, or plan around it. 1 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+  Hint: the box also includes PROTECTED net(s) '/RP2350B and support/QSPI_SD1' (locked), '/RP2350B and support/QSPI_SCLK' (locked), '/RP2350B and support/QSPI_SD3' (locked), '/3V3' (locked), '/Z_A5' (locked), '/RP2350B and support/RP_DVDD' (locked), '/Z_A16' (locked), '/GND' (locked), '/RP_BOOT_N' (locked), '/RP2350B and support/QSPI_SD2' (locked), '/RP2350B and support/QSPI_SD0' (locked), '/Z_A7' (locked), '/Z_A6' (locked), '/Z_A4' (locked), '/Z_A3' (locked), '/Z_A11' (locked), '/Z_A9' (locked), '/RP2350B and support/RP_SWCLK' (locked) within 3mm of the failing endpoint(s). The router will NEVER rip these (#521). If one is the decisive wall, the fixes are plan-level: reorder so this net routes BEFORE them; KiCad-locked copper has no override -- unlock it in the board.
+  [0] rescue_failed
+JSON_SUMMARY: {"routed_single": ["/Z_A10", "/Z_A12"], "failed_single": ["/Z_A2", "/Z_A1"], "open_single": [], "failed_multipoint": [{"net_name": "/Z_AS_N", "failed_pads": [{"component_ref": "U20", "pad_number": "77", "x": 39.4, "y": 55.1}]}], "multipoint_nets": 2, "multipoint_pads_connected": 4, "multipoint_pads_total": 5, "multipoint_edges_routed": 1, "multipoint_edges_failed": 1, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 2, "failed": 3, "total_time": 4.06, "total_iterations": 173254, "total_vias": 11, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "R5_USB_U2_ESCAPE geometry", "R5_USB_U1_ESCAPE geometry", "R5_USB_ESP_ESCAPE geometry", "R5_USB_RP_ESCAPE geometry", "R5_USB_CONNECTOR_ESCAPE geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 148, "refill_status": "ok", "why": "the KiCad refill succeeded (memo hit)", "machine_dependent": false}, "pour_guard": {"source": "kicad_refill", "why": "", "pours": [{"net": "/3V3", "layer": "B.Cu", "blocked_islands": 24, "blocked_mm2": 863.0, "crossable_islands": 4, "minor_islands": 4}, {"net": "/3V3", "layer": "F.Cu", "blocked_islands": 76, "blocked_mm2": 3659.4, "crossable_islands": 2, "minor_islands": 11}, {"net": "/GND", "layer": "In1.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}, {"net": "/GND", "layer": "In2.Cu", "blocked_islands": 8, "blocked_mm2": 145.1, "crossable_islands": 4, "minor_islands": 14}]}, "rescue": {"attempted": 4, "recovered": ["/Z_A12"], "improved": [], "unchanged": ["/Z_A1", "/Z_A2", "/Z_AS_N"], "pads_reconnected": 0, "widths": {"/Z_A12": {"requested_mm": 0.125, "delivered_mm": 0.125, "rescue_min_mm": 0.125, "rescue_max_mm": 0.125, "rescue_segments_emitted": 57, "rescue_by_width": {"0.125": 57}, "scope": "THIS RESCUE ONLY -- not the net. Counts are as EMITTED, before cycle-prune drops redundant loop segments, so the board can carry fewer. For the net's whole width profile, measure the board."}}, "time": 10.76, "exchanges": [{"net": "/Z_A12", "moved": ["/Z_A10"]}]}, "stacked_copper": [{"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 51.1, "y": 52.25, "detail": "2 duplicate segments stacked on (51.100, 52.250)-(51.950, 53.100)", "size": 1.2020815280171329}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 51.4, "y": 50.15, "detail": "2 duplicate segments stacked on (51.400, 50.150)-(52.800, 48.750)", "size": 1.9798989873223312}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 51.95, "y": 53.1, "detail": "2 duplicate segments stacked on (51.950, 53.100)-(52.300, 53.100)", "size": 0.3499999999999943}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 52.4, "y": 79.3, "detail": "2 duplicate segments stacked on (52.400, 79.300)-(52.725, 79.300)", "size": 0.32500000000000284}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 53.65, "y": 58.9, "detail": "2 duplicate segments stacked on (53.650, 58.900)-(54.725, 57.825)", "size": 1.5202795795510762}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 54.725, "y": 57.825, "detail": "2 duplicate segments stacked on (54.725, 57.825)-(56.475, 57.825)", "size": 1.75}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.05, "y": 75.975, "detail": "2 duplicate segments stacked on (56.050, 75.975)-(58.575, 75.975)", "size": 2.5250000000000057}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.475, "y": 57.825, "detail": "2 duplicate segments stacked on (56.475, 57.825)-(56.775, 58.125)", "size": 0.4242640687119245}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.625, "y": 63.825, "detail": "2 duplicate segments stacked on (56.625, 63.825)-(56.625, 65.175)", "size": 1.3499999999999943}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.625, "y": 63.825, "detail": "2 duplicate segments stacked on (56.625, 63.825)-(56.775, 63.675)", "size": 0.21213203435596728}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.625, "y": 65.175, "detail": "2 duplicate segments stacked on (56.625, 65.175)-(56.775, 65.325)", "size": 0.21213203435596728}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.775, "y": 58.125, "detail": "2 duplicate segments stacked on (56.775, 58.125)-(56.775, 63.675)", "size": 5.549999999999997}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.775, "y": 65.325, "detail": "2 duplicate segments stacked on (56.775, 65.325)-(56.775, 68.925)", "size": 3.5999999999999943}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 59.675, "y": 74.825, "detail": "2 duplicate segments stacked on (59.675, 74.825)-(62.775, 71.725)", "size": 4.384062043356602}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 62.225, "y": 70.675, "detail": "2 duplicate segments stacked on (62.225, 70.675)-(62.775, 71.225)", "size": 0.7778174593051983}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 62.775, "y": 71.225, "detail": "2 duplicate segments stacked on (62.775, 71.225)-(62.775, 71.725)", "size": 0.5}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.1, "y": 52.25, "detail": "2 duplicate segments stacked on (51.100, 52.250)-(51.400, 51.950)", "size": 0.4242640687119245}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.4, "y": 50.15, "detail": "2 duplicate segments stacked on (51.400, 50.150)-(51.400, 51.950)", "size": 1.8000000000000043}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.5, "y": 53.9, "detail": "2 duplicate segments stacked on (51.500, 53.900)-(51.500, 56.750)", "size": 2.8500000000000014}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.5, "y": 53.9, "detail": "2 duplicate segments stacked on (51.500, 53.900)-(52.300, 53.100)", "size": 1.131370849898472}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.5, "y": 56.75, "detail": "2 duplicate segments stacked on (51.500, 56.750)-(52.975, 58.225)", "size": 2.0859650045003173}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.45, "y": 79.4, "detail": "2 duplicate segments stacked on (52.450, 79.400)-(52.700, 79.650)", "size": 0.3535533905932738}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.7, "y": 79.65, "detail": "2 duplicate segments stacked on (52.700, 79.650)-(52.700, 79.750)", "size": 0.09999999999999432}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.7, "y": 79.75, "detail": "2 duplicate segments stacked on (52.700, 79.750)-(53.400, 79.750)", "size": 0.6999999999999957}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.8, "y": 48.75, "detail": "2 duplicate segments stacked on (52.800, 48.750)-(53.050, 48.500)", "size": 0.3535533905932738}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.975, "y": 58.225, "detail": "2 duplicate segments stacked on (52.975, 58.225)-(53.650, 58.900)", "size": 0.9545941546018352}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 53.05, "y": 48.5, "detail": "2 duplicate segments stacked on (53.050, 48.500)-(55.400, 48.500)", "size": 2.3500000000000014}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 58.6, "y": 75.9, "detail": "2 duplicate segments stacked on (58.600, 75.900)-(59.675, 74.825)", "size": 1.5202795795510762}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "B.Cu", "x": 39.8, "y": 74.0, "detail": "2 duplicate segments stacked on (39.800, 74.000)-(44.600, 78.800)", "size": 6.788225099390857}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "B.Cu", "x": 55.3, "y": 77.2, "detail": "2 duplicate segments stacked on (55.300, 77.200)-(61.600, 77.200)", "size": 6.300000000000004}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "B.Cu", "x": 61.6, "y": 77.2, "detail": "2 duplicate segments stacked on (61.600, 77.200)-(63.500, 75.300)", "size": 2.6870057685088837}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "B.Cu", "x": 63.5, "y": 70.7, "detail": "2 duplicate segments stacked on (63.500, 70.700)-(63.500, 75.300)", "size": 4.599999999999994}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 44.6, "y": 78.8, "detail": "2 duplicate segments stacked on (44.600, 78.800)-(44.800, 79.000)", "size": 0.282842712474618}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 44.8, "y": 79.0, "detail": "2 duplicate segments stacked on (44.800, 79.000)-(44.800, 81.400)", "size": 2.4000000000000057}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 44.8, "y": 81.4, "detail": "2 duplicate segments stacked on (44.800, 81.400)-(45.500, 82.100)", "size": 0.9899494936611605}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 45.5, "y": 82.1, "detail": "2 duplicate segments stacked on (45.500, 82.100)-(50.100, 82.100)", "size": 4.600000000000001}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 49.9, "y": 47.8, "detail": "2 duplicate segments stacked on (49.900, 47.800)-(49.938, 47.850)", "size": 0.06280127387243603}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 49.9, "y": 47.8, "detail": "2 duplicate segments stacked on (49.900, 47.800)-(50.100, 48.000)", "size": 0.282842712474623}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 50.1, "y": 48.0, "detail": "2 duplicate segments stacked on (50.100, 48.000)-(50.700, 48.000)", "size": 0.6000000000000014}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 50.1, "y": 82.1, "detail": "2 duplicate segments stacked on (50.100, 82.100)-(51.000, 81.200)", "size": 1.2727922061357786}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 50.7, "y": 48.0, "detail": "2 duplicate segments stacked on (50.700, 48.000)-(51.400, 48.700)", "size": 0.9899494936611656}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 51.0, "y": 81.2, "detail": "2 duplicate segments stacked on (51.000, 81.200)-(51.300, 81.200)", "size": 0.29999999999999716}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 51.3, "y": 81.2, "detail": "2 duplicate segments stacked on (51.300, 81.200)-(52.300, 80.200)", "size": 1.4142135623730951}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 51.4, "y": 48.7, "detail": "2 duplicate segments stacked on (51.400, 48.700)-(51.800, 48.700)", "size": 0.3999999999999986}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 62.4, "y": 69.75, "detail": "2 duplicate segments stacked on (62.400, 69.750)-(62.400, 69.800)", "size": 0.04999999999999716}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 62.4, "y": 69.8, "detail": "2 duplicate segments stacked on (62.400, 69.800)-(63.100, 69.800)", "size": 0.7000000000000028}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 63.1, "y": 69.8, "detail": "2 duplicate segments stacked on (63.100, 69.800)-(63.500, 70.200)", "size": 0.565685424949241}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 63.5, "y": 70.2, "detail": "2 duplicate segments stacked on (63.500, 70.200)-(63.500, 70.700)", "size": 0.5}], "oracle_check": "disabled", "protected_skipped": {"pre-existing rip candidacy": {"/Z_D13": "locked", "/Z_D14": "locked", "/Z_D15": "locked", "/AMIGA_D15": "locked", "/AMIGA_D14": "locked", "/AMIGA_D13": "locked", "/AMIGA_D12": "locked", "/AMIGA_D11": "locked", "/AMIGA_D9": "locked", "/AMIGA_D8": "locked", "/RP_BOOT_N": "locked", "/RP2350B and support/QSPI_SD1": "locked", "/RP2350B and support/QSPI_SD2": "locked", "/RP2350B and support/QSPI_SD0": "locked", "/RP2350B and support/QSPI_SCLK": "locked", "/RP2350B and support/QSPI_SD3": "locked", "/VBUS_C": "locked", "/CC1": "locked", "/USB routing and physical recovery/PC_DP": "locked", "/USB routing and physical recovery/PC_DN": "locked", "/CC2": "locked", "/ESP32-S3 module and microSD/ESP_USB_DN": "locked", "/ESP32-S3 module and microSD/LED_NET_GPIO": "locked", "/ESP32-S3 module and microSD/LED_DISK_GPIO": "locked", "/ESP32-S3 module and microSD/ESP_USB_DP": "locked", "/ESP32-S3 module and microSD/ESP_STRAP46": "locked", "/ESP32-S3 module and microSD/SD_MISO": "locked", "/ESP32-S3 module and microSD/SD_CS": "locked", "/ESP32-S3 module and microSD/SD_MOSI": "locked", "/ESP32-S3 module and microSD/SD_CLK": "locked", "/ESP32-S3 module and microSD/ESP_VBUS_VALID": "locked", "/ESP32-S3 module and microSD/ESP_STRAP45": "locked", "/ESP32-S3 module and microSD/ESP_RXD0": "locked", "/ESP32-S3 module and microSD/ESP_TXD0": "locked", "/RX_HI_N": "locked", "/ESP32-S3 module and microSD/LED_NET_A": "locked", "/ESP32-S3 module and microSD/LED_DISK_A": "locked", "/A500 socket and input buffers/AMIGA_A1": "locked", "/A500 socket and input buffers/AMIGA_A2": "locked", "/A500 socket and input buffers/AMIGA_A3": "locked", "/A500 socket and input buffers/AMIGA_A4": "locked", "/A500 socket and input buffers/AMIGA_A5": "locked", "/A500 socket and input buffers/AMIGA_A6": "locked", "/A500 socket and input buffers/AMIGA_A7": "locked", "/A500 socket and input buffers/AMIGA_A8": "locked", "/Z_A8": "locked", "/Z_A7": "locked", "/Z_A5": "locked", "/Z_A3": "locked", "/USB-C power and qualification/CC_PORT": "locked", "/USB-C power and qualification/CC_VBUS_DET": "locked", "/USB-C power and qualification/CC_LOW_CURRENT": "locked", "/Host interface power guard/MAIN_SENSE": "locked", "/Protected USB input/EFUSE_UVLO": "locked", "/RP2350B and support/RP_LX": "locked", "/RX_LO_N": "locked", "/Hardware bus interlocks/WRITE_RECEIVE": "locked", "/ACK_REQ_C": "locked", "/Hardware bus interlocks/ANY_LANE": "locked", "/Hardware bus interlocks/WAIT_PENDING": "locked", "/Host interface power guard/GUARD_RESET_BASE": "locked", "/Z_A23": "locked", "/Hardware bus interlocks/IO_TOP": "locked", "/Hardware bus interlocks/A20_LOW": "locked", "/Hardware bus interlocks/IO_WINDOW": "locked", "/Hardware bus interlocks/AS_ACTIVE": "locked", "/Host interface power guard/HOST_LDO_IN": "locked", "/Host interface power guard/HOST_5V_LIMITED": "locked", "/A500 socket and input buffers/AMIGA_A17": "locked", "/A500 socket and input buffers/AMIGA_A18": "locked", "/A500 socket and input buffers/AMIGA_A19": "locked", "/A500 socket and input buffers/AMIGA_A20": "locked", "/A500 socket and input buffers/AMIGA_A21": "locked", "/A500 socket and input buffers/AMIGA_A22": "locked", "/A500 socket and input buffers/AMIGA_A23": "locked", "/Z_A18": "locked", "/Host interface power guard/HOST_ILIM": "locked", "/USB-C power and qualification/DISCHARGE": "locked", "/USB-C power and qualification/5V_MAIN": "locked", "/AMIGA_5V": "locked", "/RP2350B and support/RP_XIN": "locked", "/Protected USB input/EFUSE_OVLO": "locked", "/Z_LDS_N": "locked", "/Z_UDS_N": "locked", "/Hardware bus interlocks/DATA_RECEIVE": "locked", "/Hardware bus interlocks/DATA_VALID": "locked", "/Host interface power guard/BUS_CT": "locked", "/ESP32-S3 module and microSD/SD_CLK_CARD": "locked", "/Hardware bus interlocks/READ_DRIVE": "locked", "/ESP32-S3 module and microSD/SD_DAT2": "locked", "/ESP32-S3 module and microSD/SD_DAT1": "locked", "/Host interface power guard/IRQ_OE_N": "locked", "/IRQ_SINK": "locked", "/Host interface power guard/WAIT_OE_N": "locked", "/USB-C power and qualification/POWER_ALLOW": "locked", "/USB-C power and qualification/SOFT_START": "locked", "/BUS_ARM": "locked", "/ESP32-S3 module and microSD/LED_PWR_A": "locked", "/Host interface power guard/BUS_SENSE": "locked", "/RP2350B and support/XTAL_OUT": "locked", "/Host interface power guard/MAIN_CT": "locked", "/TX_LO_N": "locked", "/A500 socket and input buffers/AMIGA_A9": "locked", "/A500 socket and input buffers/AMIGA_A10": "locked", "/A500 socket and input buffers/AMIGA_A11": "locked", "/A500 socket and input buffers/AMIGA_A12": "locked", "/A500 socket and input buffers/AMIGA_A13": "locked", "/A500 socket and input buffers/AMIGA_A14": "locked", "/A500 socket and input buffers/AMIGA_A15": "locked", "/A500 socket and input buffers/AMIGA_A16": "locked", "/Z_A15": "locked", "/Z_A11": "locked", "/Z_A9": "locked", "/Protected USB input/VBUS_LIMITED": "locked", "/USB-C power and qualification/BUCK_SS": "locked", "/RP2350B and support/RP_VREG_AVDD": "locked", "/Host interface power guard/HOST_CT": "locked", "/AMIGA_INT2_N": "locked", "/AMIGA_RESET_N": "locked", "/AMIGA_DTACK_N_C": "locked", "/AMIGA_BERR_N": "locked", "/AMIGA_BERR_N_C": "locked", "/AMIGA_DTACK_N": "locked", "/AMIGA_RESET_N_C": "locked", "/Host interface power guard/GUARD_OK_RAW": "locked", "/USB-C power and qualification/BUCK_SW": "locked", "/USB-C power and qualification/BUCK_FB": "locked", "/Protected USB input/EFUSE_ILM": "locked", "/RP2350B and support/RP_USB_DN": "locked", "/RP_DN": "locked", "/IRQ_REQ_C": "locked", "/RP2350B and support/RP_XOUT": "locked", "/BUS_READY": "locked", "/DATA_DRIVE": "locked", "/DATA_DRIVE_C": "locked", "/ACK_REQ": "locked", "/A500 socket and input buffers/AMIGA_READ": "locked", "/A500 socket and input buffers/AMIGA_UDS_N": "locked", "/AMIGA_D0": "locked", "/AMIGA_D1": "locked", "/AMIGA_D2": "locked", "/AMIGA_D3": "locked", "/AMIGA_D7": "locked", "/AMIGA_D4": "locked", "/AMIGA_D6": "locked", "/AMIGA_D5": "locked", "/Host interface power guard/HOST_SENSE": "locked", "/Protected USB input/EFUSE_DVDT": "locked", "/BUS_ARM_C": "locked", "/RUN_MODE_C": "locked", "/RP2350B and support/RP_USB_DP": "locked", "/RP_DP": "locked", "/Z_D3": "locked", "/Z_D6": "locked", "/Z_D7": "locked", "/HOST_BERR_N": "locked", "/HOST_RESET_N": "locked", "/Z_CFGIN_N": "locked", "/Protected USB input/EFUSE_FAULT_N": "locked", "/Hardware bus interlocks/SAFE_MODE": "locked", "/Hardware bus interlocks/SAFE_BASE": "locked", "/Hardware bus interlocks/SAFE_POWER": "locked"}}, "blockers": [{"net": "/Z_A2", "stage": "preexisting", "blocked_by": [{"net": "/RP2350B and support/QSPI_SD1", "preexisting": true}, {"net": "/Z_A1", "preexisting": true}, {"net": "/RP_BOOT_N", "preexisting": true}, {"net": "/Z_A3", "preexisting": true}, {"net": "/BUS_DISABLE", "preexisting": true}, {"net": "/Z_A13", "preexisting": true}, {"net": "/BUS_PERMIT", "preexisting": true}, {"net": "/Z_A4", "preexisting": true}, {"net": "/Z_AS_N", "preexisting": true}]}, {"net": "/Z_A1", "stage": "preexisting", "blocked_by": [{"net": "/RP2350B and support/QSPI_SD1", "preexisting": true}, {"net": "/Z_A2", "preexisting": true}, {"net": "/Z_AS_N", "preexisting": true}, {"net": "/RP_BOOT_N", "preexisting": true}, {"net": "/Z_A3", "preexisting": true}, {"net": "/RP2350B and support/RP_SWCLK", "preexisting": true}, {"net": "/RP2350B and support/QSPI_SD3", "preexisting": true}, {"net": "/RP2350B and support/QSPI_SD2", "preexisting": true}]}, {"net": "/Z_AS_N", "stage": "phase3", "blocked_by": [{"net": "/RP2350B and support/QSPI_SD1", "blocked_count": 1, "unique_cells": 1, "track_cells": 1, "via_cells": 0, "near_target_cells": 1, "near_source_cells": 0}]}], "boxed_in": [{"verdict": "boxed_in_static", "iterations": 5012, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.125, "via_diameter": null}, "pads_off_grid": 1, "pads": 2, "on_grid_step": 0.025, "on_grid_axes": "y", "net": "/Z_A2"}, {"verdict": "boxed_in_static", "iterations": 110, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.125, "via_diameter": null}, "pads_off_grid": 1, "pads": 2, "on_grid_step": 0.025, "on_grid_axes": "y", "net": "/Z_A1"}], "pad_pairs_connected": 3, "pad_pairs_total": 6, "pad_pairs_open": [{"net": "/Z_A1", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/Z_A2", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/Z_AS_N", "pairs_connected": 1, "pairs_total": 2, "outcome": "open", "open_subtype": "partial"}], "net_keepouts": [], "rule_area_keepouts": [], "scope": "run", "env_knobs": {}}
+
+Writing output to /tmp/r5-10260148/krt-address2.kicad_pcb...
+Successfully wrote /tmp/r5-10260148/krt-address2.kicad_pcb
+  Plane finalize: zone net(s) /3V3, /GND are OUTSIDE this route's --nets scope -- excluded from the finalize BY PLAN. Since #562 a pour alone connects nothing: unless a later route step covers these nets, their pads ship disconnected.
+
+Final reconciliation: retrying 3 incomplete/custody net(s) against the finished board: /Z_A2, /Z_A1, /Z_AS_N
+  Reconciliation rip authority (#103): --rip-existing-nets over hinted blockers /Z_A1, /Z_AS_N, /Z_A2
+  Preserving routed width 0.2mm for reconciled net /Z_A2 (original copper was wider than this run's 0.125mm default)
+  Preserving routed width 0.2mm for reconciled net /Z_AS_N (original copper was wider than this run's 0.125mm default)
+Loading /tmp/r5-10260148/krt-address2.kicad_pcb...
+Using 3 routing layers: ['F.Cu', 'In2.Cu', 'B.Cu']
+  Full-stack: appended 1 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu
+  Layer costs: F.Cu=1.0x, In2.Cu=3.0x, B.Cu=3.0x, In1.Cu=-1x
+No BGA components detected - no exclusion zones needed
+Same-net pad via clearance 0.125mm (from flag, #581): vias stay off same-net pads
+
+Power net width assignments (2 nets):
+  0.2mm: /Z_A2, /Z_AS_N
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 10 rule(s) KiCad grades that the router does not model (10 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 3 nets with 2 crossing conflicts detected
+WARNING: Could not find pads for both stub groups in /Z_AS_N (found 1 pads)
+MPS Round 1: 2 units: /Z_A2, /Z_A1
+MPS Round 2: 1 units: /Z_AS_N
+
+Routing 3 single-ended net(s)...
+============================================================
+Building base obstacle map...
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Base obstacle map built in 0.48s
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.17s (223 nets)
+Plane fragility: exact-fill geometry (153 filled island(s) from KiCad refill)
+Plane fragility field: 2037084 cells near the edges of 4 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+  [setup] plane fragility field: 2.5s (run clock 28s)
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 3.6s (run clock 28s); routing starts
+
+[1/3] Routing /Z_A2 (id=92)
+backward stuck (6 < 5000), forward=5000
+  backward cell (386, 547, layer=0): ok, 8/8 neighbors blocked (margin=2)
+    Blocking obstacles: /Z_A3(3 track, 1 pad), /Z_A1(2 track, 1 pad), /GND(1 track)  [x2]
+forward stuck (6 < 5000), backward=5000
+  forward cell (386, 547, layer=0): ok, 8/8 neighbors blocked (margin=2)
+backward stuck (12 < 5000), forward=5000
+  backward cell (386, 547, layer=0): ok, 7/8 neighbors blocked
+    Blocking obstacles: /Z_A3(2 track, 1 pad), /Z_A1(1 pad)
+No route found after 15024 iterations (both directions)
+  FAILED: Could not find route (0.86s)
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 5006 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion. For fine-pitch parts try a finer grid and/or smaller clearance/track, e.g. --grid-step 0.025 scoped to just the failing nets via --nets (board-global it is ~21M cells/layer and may exhaust memory) (current: grid 0.1, clearance 0.125, track 0.125 mm); 1 of its 2 pad(s) sit off the 0.1 mm grid, and --grid-step 0.025 puts them on grid in y
+  Hint: the blocking copper belongs to 10 pre-existing net(s) committed by an earlier run/step; 3 of them this run may not rip. Retry with --rip-existing-nets '/Z_A1' '/Z_AS_N' '/Z_A12' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 7 blocking net(s) ('/Z_A4' '/Z_A13' '/RP2350B and support/QSPI_SD1' '/RP_BOOT_N' '/Z_A3' '/BUS_DISABLE' '/BUS_PERMIT') carry KiCad-locked copper, which no flag can rip (#521): unlock it in the board, or plan around it. 1 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+Hint: the box also includes PROTECTED net(s) '/BUS_DISABLE' (locked), '/RP2350B and support/QSPI_SD1' (locked), '/RP2350B and support/QSPI_SCLK' (locked), '/RP2350B and support/QSPI_SD3' (locked), '/3V3' (locked), '/Z_A6' (locked), '/Z_A5' (locked), '/BUS_PERMIT' (locked), '/Z_A16' (locked), '/Z_A13' (locked), '/Z_A9' (locked), '/BUS_READY_C' (locked), '/RP_BOOT_N' (locked), '/RP2350B and support/QSPI_SD2' (locked), '/RP2350B and support/QSPI_SD0' (locked), '/Z_A4' (locked), '/Z_A3' (locked), '/BUS_ARM_C' (locked), '/RUN_MODE_C' (locked), '/RP_RUN_C' (locked), '/Z_A18' (locked), '/RP2350B and support/RP_SWCLK' (locked) within 3mm of the failing endpoint(s). The router will NEVER rip these (#521). If one is the decisive wall, the fixes are plan-level: reorder so this net routes BEFORE them; KiCad-locked copper has no override -- unlock it in the board.
+
+[2/3 (1 failed)] Routing /Z_A1 (id=93)
+Both directions stuck (forward=11, backward=99 < 5000)
+  forward cell (390, 551, layer=0): ok, 5/8 neighbors blocked
+    Blocking obstacles: /Z_A2(1 pad), /Z_AS_N(1 pad)
+  backward cell (769, 268, layer=0): ok, 3/8 neighbors blocked
+No route found after 110 iterations (both directions)
+  FAILED: Could not find route (1.69s)
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 110 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion.  [rationale as above]
+  Hint: the blocking copper belongs to 9 pre-existing net(s) committed by an earlier run/step; 3 of them this run may not rip. Retry with --rip-existing-nets '/Z_A2' '/Z_AS_N' '/Z_A12' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. 6 blocking net(s) ('/RP2350B and support/QSPI_SD1' '/RP_BOOT_N' '/Z_A3' '/RP2350B and support/RP_SWCLK' '/RP2350B and support/QSPI_SD3' '/RP2350B and support/QSPI_SD2') carry KiCad-locked copper, which no flag can rip (#521): unlock it in the board, or plan around it.  [rationale as above]
+Hint: the box also includes PROTECTED net(s) '/RP2350B and support/QSPI_SD1' (locked), '/RP2350B and support/QSPI_SCLK' (locked), '/RP2350B and support/QSPI_SD3' (locked), '/3V3' (locked), '/Z_A5' (locked), '/RP2350B and support/RP_DVDD' (locked), '/Z_A16' (locked), '/GND' (locked), '/RP_BOOT_N' (locked), '/RP2350B and support/QSPI_SD2' (locked), '/RP2350B and support/QSPI_SD0' (locked), '/Z_A7' (locked), '/Z_A6' (locked), '/Z_A4' (locked), '/Z_A3' (locked), '/Z_A11' (locked), '/Z_A9' (locked), '/RP2350B and support/RP_SWCLK' (locked) within 3mm of the failing endpoint(s).  [rationale as above]
+
+[3/3 (2 failed)] Routing /Z_AS_N (id=134)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Existing copper joins 4 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=11.83mm)
+  Phase 1 edge (pads 0,1) failed after 20793 iterations
+  Phase 1 exhausted from the pads; deferring 1 edge(s) to Phase 3's island-copper sources (base component: 3 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 20793 iterations, length=80.92mm (stubs=80.92mm) (0.68s)
+
+Sync pcb_data: 5655 -> 5655 (kept stubs) -> 5655 (after adding 0)
+
+============================================================
+Multi-point Phase 3: Routing 1 tap connections
+============================================================
+
+/Z_AS_N (net 134):
+  Seeding tap sources from the base island's existing copper (735 cell(s) across 2 island(s))
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [1/1] Routing MST edge: pad 1 -> pad 0 (length=11.83mm) target=(39.31, 54.54)
+      backward stuck (5 < 5000), forward=5000
+        backward cell (393, 545, layer=0): ok, 8/8 neighbors blocked (margin=2)
+          Blocking obstacles: /3V3(2 track, 1 pad), /Z_A1(2 track, 1 pad), /Z_A2(2 track), /RP2350B and support/QSPI_SD2(1 track)
+      backward stuck (771 < 5000), forward=5000
+        backward cell (394, 561, layer=0): ok, 6/8 neighbors blocked (margin=2)
+          Blocking obstacles: /RP_BOOT_N(1 track)
+      backward stuck (9 < 5000), forward=5000
+        backward cell (393, 545, layer=0): ok, 8/8 neighbors blocked
+          Blocking obstacles: /Z_A1(1 track, 1 pad), /3V3(1 track)
+      Failed to route MST edge after 15785 iterations (0.02s)
+    Fallback: attempting orphaned pad 0 directly from connected copper
+    [2/1] (1 failed) Routing MST edge: pad 1 -> pad 0 (length=11.83mm) target=(39.31, 54.54)
+      backward stuck (5 < 5000), forward=5000
+        backward cell (393, 545, layer=0): ok, 8/8 neighbors blocked (margin=2)
+          Blocking obstacles: /3V3(2 track, 1 pad), /Z_A1(2 track, 1 pad), /Z_A2(2 track), /RP2350B and support/QSPI_SD2(1 track)
+      backward stuck (754 < 5000), forward=5000
+        backward cell (394, 561, layer=0): ok, 6/8 neighbors blocked (margin=2)
+          Blocking obstacles: /RP_BOOT_N(1 track)
+      backward stuck (9 < 5000), forward=5000
+        backward cell (393, 545, layer=0): ok, 8/8 neighbors blocked
+          Blocking obstacles: /Z_A1(1 track, 1 pad), /3V3(1 track)
+      Failed to route MST edge after 15768 iterations (0.01s)
+  Warning: 1 pad(s) not connected (1 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  NOT CONNECTED (so far): /Z_AS_N - ? pad  at (39.31, 54.54) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.09s, 52346 iterations
+
+Per-net fine-parameter rescue (#331/#371): 3 candidate net(s)
+  Rescuing /Z_A1 (failed, 2 disconnected parts)
+Both directions stuck (forward=61, backward=470 < 5000)
+  forward cell (780, 1102, layer=0): ok, 0/8 neighbors blocked
+  backward cell (1542, 532, layer=0): ok, 0/8 neighbors blocked
+No route found after 531 iterations (both directions)
+Both directions stuck (forward=61, backward=470 < 5000)
+  forward cell (780, 1102, layer=0): ok, 0/8 neighbors blocked
+  backward cell (1542, 532, layer=0): ok, 0/8 neighbors blocked
+No route found after 531 iterations (both directions)
+    gap 1/2 (39.056, 54.288) -> (76.900, 26.800), 46.77 mm: no route in its own window; 2 search(es), 1062 iterations, 0.4s
+Both directions stuck (forward=309, backward=2077 < 5000)
+  forward cell (1560, 2204, layer=0): ok, 0/8 neighbors blocked
+  backward cell (3084, 1064, layer=0): ok, 0/8 neighbors blocked
+No route found after 2386 iterations (both directions)
+Both directions stuck (forward=309, backward=2077 < 5000)
+  forward cell (1560, 2204, layer=0): ok, 0/8 neighbors blocked
+  backward cell (3084, 1064, layer=0): ok, 0/8 neighbors blocked
+No route found after 2386 iterations (both directions)
+    gap 1/2 (39.056, 54.288) -> (76.900, 26.800), 46.77 mm: no route; 2 search(es), 4772 iterations, 0.8s
+    rescue failed (1.2s)
+  Rescuing /Z_A2 (failed, 2 disconnected parts)
+forward stuck (104 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 6/8 neighbors blocked (margin=3)
+    Blocking obstacles: /Z_A3(1 pad), /Z_A1(1 pad)
+forward stuck (104 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 6/8 neighbors blocked (margin=3)
+    Blocking obstacles: /Z_A3(1 pad), /Z_A1(1 pad)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the forward side's search ran out of states in 713657 iterations
+forward stuck (311 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 739176 iterations (both directions)
+forward stuck (196 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 5196 iterations (both directions)
+    gap 1/2 (38.806, 54.300) -> (49.000, 46.600), 12.78 mm: no route in its own window; 2 search(es), 744372 iterations, 0.6s
+forward stuck (104 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 6/8 neighbors blocked (margin=3)
+    Blocking obstacles: /Z_A3(1 pad), /Z_A1(1 pad)
+forward stuck (104 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 6/8 neighbors blocked (margin=3)
+    Blocking obstacles: /Z_A3(1 pad), /Z_A1(1 pad)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No route found after 1000000 iterations (forward), trying backward...
+forward stuck (311 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 1051180 iterations (both directions)
+forward stuck (196 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 5196 iterations (both directions)
+    gap 1/2 (38.806, 54.300) -> (49.000, 46.600), 12.78 mm: no route; 2 search(es), 1056376 iterations, 1.8s
+    rescue failed (2.4s)
+  Rescuing /Z_AS_N (partial, 2 disconnected parts)
+backward stuck (122 < 5000), forward=5000
+  backward cell (1576, 2186, layer=0): ok, 8/8 neighbors blocked (margin=3)
+    Blocking obstacles: /3V3(1 track, 1 pad), /Z_A1(1 track, 1 pad)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the forward side's search ran out of states in 419685 iterations
+forward stuck (122 < 5000), backward=5000
+  forward cell (1576, 2186, layer=0): ok, 8/8 neighbors blocked (margin=3)
+    Blocking obstacles: /3V3(1 track, 1 pad), /Z_A1(1 track, 1 pad)
+backward stuck (347 < 5000), forward=5000
+  backward cell (1576, 2186, layer=0): ok, 3/8 neighbors blocked
+    Blocking obstacles: /3V3(1 track)
+No route found after 445276 iterations (both directions)
+backward stuck (252 < 5000), forward=5000
+  backward cell (1576, 2185, layer=0): ok, 8/8 neighbors blocked
+    Blocking obstacles: /3V3(1 track), /Z_A1(1 track)
+No route found after 5252 iterations (both directions)
+    gap 1/2 (44.600, 49.100) -> (39.306, 54.538), 7.59 mm: no route in its own window; 2 search(es), 450528 iterations, 0.4s
+backward stuck (108 < 5000), forward=5000
+  backward cell (1576, 2186, layer=0): ok, 8/8 neighbors blocked (margin=3)
+    Blocking obstacles: /3V3(1 track, 1 pad), /Z_A1(1 track, 1 pad)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No route found after 1000000 iterations (forward), trying backward...
+forward stuck (122 < 5000), backward=5000
+  forward cell (1576, 2186, layer=0): ok, 8/8 neighbors blocked (margin=3)
+    Blocking obstacles: /3V3(1 track, 1 pad), /Z_A1(1 track, 1 pad)
+backward stuck (312 < 5000), forward=5000
+  backward cell (1576, 2186, layer=0): ok, 3/8 neighbors blocked
+    Blocking obstacles: /3V3(1 track)
+No route found after 1051257 iterations (both directions)
+backward stuck (200 < 5000), forward=5000
+  backward cell (1576, 2185, layer=0): ok, 8/8 neighbors blocked
+    Blocking obstacles: /3V3(1 track), /Z_A1(1 track)
+No route found after 5200 iterations (both directions)
+    gap 1/2 (44.600, 49.100) -> (39.306, 54.538), 7.59 mm: no route; 2 search(es), 1056457 iterations, 1.8s
+    rescue failed (2.2s)
+Rescue pass: 0 recovered, 0 improved, 3 unchanged (5.8s)
+
+WARNING: 48 stacked-copper finding(s) on the write model (same-net duplicates KiCad will not flag):
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (51.100, 52.250)-(51.950, 53.100)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (51.400, 50.150)-(52.800, 48.750)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (51.950, 53.100)-(52.300, 53.100)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (52.400, 79.300)-(52.725, 79.300)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (53.650, 58.900)-(54.725, 57.825)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (54.725, 57.825)-(56.475, 57.825)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (56.050, 75.975)-(58.575, 75.975)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (56.475, 57.825)-(56.775, 58.125)
+  ... and 40 more
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  0/3 routed (2 FAILED)
+  Multi-point:   2/3 pads connected (1 FAILED)
+  Total vias:    0
+  Search time:   3.23s (net search only, not the whole run)
+  Iterations:    35,927
+  History congestion (#590): 0 contest + 0 rip + 1 blocked-frontier event(s) over 33 cell(s), peak 0.03mm-equiv (inc 0.1mm, cap 0.5, escalate 0.0, rip weight 1.0, frontier weight 0.25), 0.00s of field upkeep
+
+Failed single-ended nets:
+  /Z_A2
+  /Z_A1
+
+Failed multi-point connections:
+  /Z_AS_N: U20 pad 77 at (39.40, 55.10) not connected
+
+============================================================
+FAILED NET HISTORIES
+============================================================
+
+/Z_A2:
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 5006 iteration(s) (grid 0.1, clearance 0.125, track 0.125 mm); 1 pad(s) off the run grid -- re-route this net scoped (--nets) at --grid-step 0.025, which puts them on grid in y
+  [0] Blocked by pre-existing copper: /Z_A4, /Z_A13, /RP2350B and support/QSPI_SD1 (+7 more)
+         Hint: the blocking copper belongs to 10 pre-existing net(s) committed by an earlier run/step; 3 of them this run may not rip. Retry with --rip-existing-nets '/Z_A1' '/Z_AS_N' '/Z_A12' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 7 blocking net(s) ('/Z_A4' '/Z_A13' '/RP2350B and support/QSPI_SD1' '/RP_BOOT_N' '/Z_A3' '/BUS_DISABLE' '/BUS_PERMIT') carry KiCad-locked copper, which no flag can rip (#521): unlock it in the board, or plan around it. 1 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+  Hint: the box also includes PROTECTED net(s) '/BUS_DISABLE' (locked), '/RP2350B and support/QSPI_SD1' (locked), '/RP2350B and support/QSPI_SCLK' (locked), '/RP2350B and support/QSPI_SD3' (locked), '/3V3' (locked), '/Z_A6' (locked), '/Z_A5' (locked), '/BUS_PERMIT' (locked), '/Z_A16' (locked), '/Z_A13' (locked), '/Z_A9' (locked), '/BUS_READY_C' (locked), '/RP_BOOT_N' (locked), '/RP2350B and support/QSPI_SD2' (locked), '/RP2350B and support/QSPI_SD0' (locked), '/Z_A4' (locked), '/Z_A3' (locked), '/BUS_ARM_C' (locked), '/RUN_MODE_C' (locked), '/RP_RUN_C' (locked), '/Z_A18' (locked), '/RP2350B and support/RP_SWCLK' (locked) within 3mm of the failing endpoint(s). The router will NEVER rip these (#521). If one is the decisive wall, the fixes are plan-level: reorder so this net routes BEFORE them; KiCad-locked copper has no override -- unlock it in the board.
+  [0] rescue_failed
+
+/Z_A1:
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 110 iteration(s) (grid 0.1, clearance 0.125, track 0.125 mm); 1 pad(s) off the run grid -- re-route this net scoped (--nets) at --grid-step 0.025, which puts them on grid in y
+  [0] Blocked by pre-existing copper: /Z_A2, /RP2350B and support/QSPI_SD1, /Z_AS_N (+6 more)
+         Hint: the blocking copper belongs to 9 pre-existing net(s) committed by an earlier run/step; 3 of them this run may not rip. Retry with --rip-existing-nets '/Z_A2' '/Z_AS_N' '/Z_A12' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 6 blocking net(s) ('/RP2350B and support/QSPI_SD1' '/RP_BOOT_N' '/Z_A3' '/RP2350B and support/RP_SWCLK' '/RP2350B and support/QSPI_SD3' '/RP2350B and support/QSPI_SD2') carry KiCad-locked copper, which no flag can rip (#521): unlock it in the board, or plan around it. 1 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+  Hint: the box also includes PROTECTED net(s) '/RP2350B and support/QSPI_SD1' (locked), '/RP2350B and support/QSPI_SCLK' (locked), '/RP2350B and support/QSPI_SD3' (locked), '/3V3' (locked), '/Z_A5' (locked), '/RP2350B and support/RP_DVDD' (locked), '/Z_A16' (locked), '/GND' (locked), '/RP_BOOT_N' (locked), '/RP2350B and support/QSPI_SD2' (locked), '/RP2350B and support/QSPI_SD0' (locked), '/Z_A7' (locked), '/Z_A6' (locked), '/Z_A4' (locked), '/Z_A3' (locked), '/Z_A11' (locked), '/Z_A9' (locked), '/RP2350B and support/RP_SWCLK' (locked) within 3mm of the failing endpoint(s). The router will NEVER rip these (#521). If one is the decisive wall, the fixes are plan-level: reorder so this net routes BEFORE them; KiCad-locked copper has no override -- unlock it in the board.
+  [0] rescue_failed
+
+Power trace ampacity (bottleneck segment, IPC-2152):
+  /Z_A2: 0.53A max (0.125mm on F.Cu (1 oz copper, 10°C rise), IPC-2221: 0.53A)
+  /Z_AS_N: 0.53A max (0.125mm on F.Cu (1 oz copper, 10°C rise), IPC-2221: 0.53A)
+JSON_SUMMARY: {"routed_single": [], "failed_single": ["/Z_A2", "/Z_A1"], "open_single": [], "failed_multipoint": [{"net_name": "/Z_AS_N", "failed_pads": [{"component_ref": "U20", "pad_number": "77", "x": 39.4, "y": 55.1}]}], "multipoint_nets": 1, "multipoint_pads_connected": 2, "multipoint_pads_total": 3, "multipoint_edges_routed": 0, "multipoint_edges_failed": 1, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 0, "failed": 3, "total_time": 3.23, "total_iterations": 35927, "total_vias": 0, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "R5_USB_U2_ESCAPE geometry", "R5_USB_U1_ESCAPE geometry", "R5_USB_ESP_ESCAPE geometry", "R5_USB_RP_ESCAPE geometry", "R5_USB_CONNECTOR_ESCAPE geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 153, "refill_status": "ok", "why": "the KiCad refill succeeded", "machine_dependent": false}, "rescue": {"attempted": 3, "recovered": [], "improved": [], "unchanged": ["/Z_A1", "/Z_A2", "/Z_AS_N"], "pads_reconnected": 0, "widths": {}, "time": 5.8}, "stacked_copper": [{"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 51.1, "y": 52.25, "detail": "2 duplicate segments stacked on (51.100, 52.250)-(51.950, 53.100)", "size": 1.2020815280171329}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 51.4, "y": 50.15, "detail": "2 duplicate segments stacked on (51.400, 50.150)-(52.800, 48.750)", "size": 1.9798989873223312}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 51.95, "y": 53.1, "detail": "2 duplicate segments stacked on (51.950, 53.100)-(52.300, 53.100)", "size": 0.3499999999999943}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 52.4, "y": 79.3, "detail": "2 duplicate segments stacked on (52.400, 79.300)-(52.725, 79.300)", "size": 0.32500000000000284}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 53.65, "y": 58.9, "detail": "2 duplicate segments stacked on (53.650, 58.900)-(54.725, 57.825)", "size": 1.5202795795510762}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 54.725, "y": 57.825, "detail": "2 duplicate segments stacked on (54.725, 57.825)-(56.475, 57.825)", "size": 1.75}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.05, "y": 75.975, "detail": "2 duplicate segments stacked on (56.050, 75.975)-(58.575, 75.975)", "size": 2.5250000000000057}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.475, "y": 57.825, "detail": "2 duplicate segments stacked on (56.475, 57.825)-(56.775, 58.125)", "size": 0.4242640687119245}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.625, "y": 63.825, "detail": "2 duplicate segments stacked on (56.625, 63.825)-(56.625, 65.175)", "size": 1.3499999999999943}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.625, "y": 63.825, "detail": "2 duplicate segments stacked on (56.625, 63.825)-(56.775, 63.675)", "size": 0.21213203435596728}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.625, "y": 65.175, "detail": "2 duplicate segments stacked on (56.625, 65.175)-(56.775, 65.325)", "size": 0.21213203435596728}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.775, "y": 58.125, "detail": "2 duplicate segments stacked on (56.775, 58.125)-(56.775, 63.675)", "size": 5.549999999999997}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.775, "y": 65.325, "detail": "2 duplicate segments stacked on (56.775, 65.325)-(56.775, 68.925)", "size": 3.5999999999999943}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 59.675, "y": 74.825, "detail": "2 duplicate segments stacked on (59.675, 74.825)-(62.775, 71.725)", "size": 4.384062043356602}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 62.225, "y": 70.675, "detail": "2 duplicate segments stacked on (62.225, 70.675)-(62.775, 71.225)", "size": 0.7778174593051983}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 62.775, "y": 71.225, "detail": "2 duplicate segments stacked on (62.775, 71.225)-(62.775, 71.725)", "size": 0.5}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.1, "y": 52.25, "detail": "2 duplicate segments stacked on (51.100, 52.250)-(51.400, 51.950)", "size": 0.4242640687119245}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.4, "y": 50.15, "detail": "2 duplicate segments stacked on (51.400, 50.150)-(51.400, 51.950)", "size": 1.8000000000000043}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.5, "y": 53.9, "detail": "2 duplicate segments stacked on (51.500, 53.900)-(51.500, 56.750)", "size": 2.8500000000000014}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.5, "y": 53.9, "detail": "2 duplicate segments stacked on (51.500, 53.900)-(52.300, 53.100)", "size": 1.131370849898472}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.5, "y": 56.75, "detail": "2 duplicate segments stacked on (51.500, 56.750)-(52.975, 58.225)", "size": 2.0859650045003173}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.45, "y": 79.4, "detail": "2 duplicate segments stacked on (52.450, 79.400)-(52.700, 79.650)", "size": 0.3535533905932738}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.7, "y": 79.65, "detail": "2 duplicate segments stacked on (52.700, 79.650)-(52.700, 79.750)", "size": 0.09999999999999432}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.7, "y": 79.75, "detail": "2 duplicate segments stacked on (52.700, 79.750)-(53.400, 79.750)", "size": 0.6999999999999957}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.8, "y": 48.75, "detail": "2 duplicate segments stacked on (52.800, 48.750)-(53.050, 48.500)", "size": 0.3535533905932738}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.975, "y": 58.225, "detail": "2 duplicate segments stacked on (52.975, 58.225)-(53.650, 58.900)", "size": 0.9545941546018352}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 53.05, "y": 48.5, "detail": "2 duplicate segments stacked on (53.050, 48.500)-(55.400, 48.500)", "size": 2.3500000000000014}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 58.6, "y": 75.9, "detail": "2 duplicate segments stacked on (58.600, 75.900)-(59.675, 74.825)", "size": 1.5202795795510762}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "B.Cu", "x": 39.8, "y": 74.0, "detail": "2 duplicate segments stacked on (39.800, 74.000)-(44.600, 78.800)", "size": 6.788225099390857}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "B.Cu", "x": 55.3, "y": 77.2, "detail": "2 duplicate segments stacked on (55.300, 77.200)-(61.600, 77.200)", "size": 6.300000000000004}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "B.Cu", "x": 61.6, "y": 77.2, "detail": "2 duplicate segments stacked on (61.600, 77.200)-(63.500, 75.300)", "size": 2.6870057685088837}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "B.Cu", "x": 63.5, "y": 70.7, "detail": "2 duplicate segments stacked on (63.500, 70.700)-(63.500, 75.300)", "size": 4.599999999999994}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 44.6, "y": 78.8, "detail": "2 duplicate segments stacked on (44.600, 78.800)-(44.800, 79.000)", "size": 0.282842712474618}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 44.8, "y": 79.0, "detail": "2 duplicate segments stacked on (44.800, 79.000)-(44.800, 81.400)", "size": 2.4000000000000057}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 44.8, "y": 81.4, "detail": "2 duplicate segments stacked on (44.800, 81.400)-(45.500, 82.100)", "size": 0.9899494936611605}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 45.5, "y": 82.1, "detail": "2 duplicate segments stacked on (45.500, 82.100)-(50.100, 82.100)", "size": 4.600000000000001}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 49.9, "y": 47.8, "detail": "2 duplicate segments stacked on (49.900, 47.800)-(49.938, 47.850)", "size": 0.06280127387243603}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 49.9, "y": 47.8, "detail": "2 duplicate segments stacked on (49.900, 47.800)-(50.100, 48.000)", "size": 0.282842712474623}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 50.1, "y": 48.0, "detail": "2 duplicate segments stacked on (50.100, 48.000)-(50.700, 48.000)", "size": 0.6000000000000014}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 50.1, "y": 82.1, "detail": "2 duplicate segments stacked on (50.100, 82.100)-(51.000, 81.200)", "size": 1.2727922061357786}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 50.7, "y": 48.0, "detail": "2 duplicate segments stacked on (50.700, 48.000)-(51.400, 48.700)", "size": 0.9899494936611656}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 51.0, "y": 81.2, "detail": "2 duplicate segments stacked on (51.000, 81.200)-(51.300, 81.200)", "size": 0.29999999999999716}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 51.3, "y": 81.2, "detail": "2 duplicate segments stacked on (51.300, 81.200)-(52.300, 80.200)", "size": 1.4142135623730951}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 51.4, "y": 48.7, "detail": "2 duplicate segments stacked on (51.400, 48.700)-(51.800, 48.700)", "size": 0.3999999999999986}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 62.4, "y": 69.75, "detail": "2 duplicate segments stacked on (62.400, 69.750)-(62.400, 69.800)", "size": 0.04999999999999716}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 62.4, "y": 69.8, "detail": "2 duplicate segments stacked on (62.400, 69.800)-(63.100, 69.800)", "size": 0.7000000000000028}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 63.1, "y": 69.8, "detail": "2 duplicate segments stacked on (63.100, 69.800)-(63.500, 70.200)", "size": 0.565685424949241}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 63.5, "y": 70.2, "detail": "2 duplicate segments stacked on (63.500, 70.200)-(63.500, 70.700)", "size": 0.5}], "oracle_check": "skipped", "protected_skipped": {"pre-existing rip candidacy": {"/Z_D13": "locked", "/Z_D14": "locked", "/Z_D15": "locked", "/AMIGA_D15": "locked", "/AMIGA_D14": "locked", "/AMIGA_D13": "locked", "/AMIGA_D12": "locked", "/AMIGA_D11": "locked", "/AMIGA_D9": "locked", "/AMIGA_D8": "locked", "/RP_BOOT_N": "locked", "/RP2350B and support/QSPI_SD1": "locked", "/RP2350B and support/QSPI_SD2": "locked", "/RP2350B and support/QSPI_SD0": "locked", "/RP2350B and support/QSPI_SCLK": "locked", "/RP2350B and support/QSPI_SD3": "locked", "/VBUS_C": "locked", "/CC1": "locked", "/USB routing and physical recovery/PC_DP": "locked", "/USB routing and physical recovery/PC_DN": "locked", "/CC2": "locked", "/ESP32-S3 module and microSD/ESP_USB_DN": "locked", "/ESP32-S3 module and microSD/LED_NET_GPIO": "locked", "/ESP32-S3 module and microSD/LED_DISK_GPIO": "locked", "/ESP32-S3 module and microSD/ESP_USB_DP": "locked", "/ESP32-S3 module and microSD/ESP_STRAP46": "locked", "/ESP32-S3 module and microSD/SD_MISO": "locked", "/ESP32-S3 module and microSD/SD_CS": "locked", "/ESP32-S3 module and microSD/SD_MOSI": "locked", "/ESP32-S3 module and microSD/SD_CLK": "locked", "/ESP32-S3 module and microSD/ESP_VBUS_VALID": "locked", "/ESP32-S3 module and microSD/ESP_STRAP45": "locked", "/ESP32-S3 module and microSD/ESP_RXD0": "locked", "/ESP32-S3 module and microSD/ESP_TXD0": "locked", "/RX_HI_N": "locked", "/ESP32-S3 module and microSD/LED_NET_A": "locked", "/ESP32-S3 module and microSD/LED_DISK_A": "locked", "/A500 socket and input buffers/AMIGA_A1": "locked", "/A500 socket and input buffers/AMIGA_A2": "locked", "/A500 socket and input buffers/AMIGA_A3": "locked", "/A500 socket and input buffers/AMIGA_A4": "locked", "/A500 socket and input buffers/AMIGA_A5": "locked", "/A500 socket and input buffers/AMIGA_A6": "locked", "/A500 socket and input buffers/AMIGA_A7": "locked", "/A500 socket and input buffers/AMIGA_A8": "locked", "/Z_A8": "locked", "/Z_A7": "locked", "/Z_A5": "locked", "/Z_A3": "locked", "/USB-C power and qualification/CC_PORT": "locked", "/USB-C power and qualification/CC_VBUS_DET": "locked", "/USB-C power and qualification/CC_LOW_CURRENT": "locked", "/Host interface power guard/MAIN_SENSE": "locked", "/Protected USB input/EFUSE_UVLO": "locked", "/RP2350B and support/RP_LX": "locked", "/RX_LO_N": "locked", "/Hardware bus interlocks/WRITE_RECEIVE": "locked", "/ACK_REQ_C": "locked", "/Hardware bus interlocks/ANY_LANE": "locked", "/Hardware bus interlocks/WAIT_PENDING": "locked", "/Host interface power guard/GUARD_RESET_BASE": "locked", "/Z_A23": "locked", "/Hardware bus interlocks/IO_TOP": "locked", "/Hardware bus interlocks/A20_LOW": "locked", "/Hardware bus interlocks/IO_WINDOW": "locked", "/Hardware bus interlocks/AS_ACTIVE": "locked", "/Host interface power guard/HOST_LDO_IN": "locked", "/Host interface power guard/HOST_5V_LIMITED": "locked", "/A500 socket and input buffers/AMIGA_A17": "locked", "/A500 socket and input buffers/AMIGA_A18": "locked", "/A500 socket and input buffers/AMIGA_A19": "locked", "/A500 socket and input buffers/AMIGA_A20": "locked", "/A500 socket and input buffers/AMIGA_A21": "locked", "/A500 socket and input buffers/AMIGA_A22": "locked", "/A500 socket and input buffers/AMIGA_A23": "locked", "/Z_A18": "locked", "/Host interface power guard/HOST_ILIM": "locked", "/USB-C power and qualification/DISCHARGE": "locked", "/USB-C power and qualification/5V_MAIN": "locked", "/AMIGA_5V": "locked", "/RP2350B and support/RP_XIN": "locked", "/Protected USB input/EFUSE_OVLO": "locked", "/Z_LDS_N": "locked", "/Z_UDS_N": "locked", "/Hardware bus interlocks/DATA_RECEIVE": "locked", "/Hardware bus interlocks/DATA_VALID": "locked", "/Host interface power guard/BUS_CT": "locked", "/ESP32-S3 module and microSD/SD_CLK_CARD": "locked", "/Hardware bus interlocks/READ_DRIVE": "locked", "/ESP32-S3 module and microSD/SD_DAT2": "locked", "/ESP32-S3 module and microSD/SD_DAT1": "locked", "/Host interface power guard/IRQ_OE_N": "locked", "/IRQ_SINK": "locked", "/Host interface power guard/WAIT_OE_N": "locked", "/USB-C power and qualification/POWER_ALLOW": "locked", "/USB-C power and qualification/SOFT_START": "locked", "/BUS_ARM": "locked", "/ESP32-S3 module and microSD/LED_PWR_A": "locked", "/Host interface power guard/BUS_SENSE": "locked", "/RP2350B and support/XTAL_OUT": "locked", "/Host interface power guard/MAIN_CT": "locked", "/TX_LO_N": "locked", "/A500 socket and input buffers/AMIGA_A9": "locked", "/A500 socket and input buffers/AMIGA_A10": "locked", "/A500 socket and input buffers/AMIGA_A11": "locked", "/A500 socket and input buffers/AMIGA_A12": "locked", "/A500 socket and input buffers/AMIGA_A13": "locked", "/A500 socket and input buffers/AMIGA_A14": "locked", "/A500 socket and input buffers/AMIGA_A15": "locked", "/A500 socket and input buffers/AMIGA_A16": "locked", "/Z_A15": "locked", "/Z_A11": "locked", "/Z_A9": "locked", "/Protected USB input/VBUS_LIMITED": "locked", "/USB-C power and qualification/BUCK_SS": "locked", "/RP2350B and support/RP_VREG_AVDD": "locked", "/Host interface power guard/HOST_CT": "locked", "/AMIGA_INT2_N": "locked", "/AMIGA_RESET_N": "locked", "/AMIGA_DTACK_N_C": "locked", "/AMIGA_BERR_N": "locked", "/AMIGA_BERR_N_C": "locked", "/AMIGA_DTACK_N": "locked", "/AMIGA_RESET_N_C": "locked", "/Host interface power guard/GUARD_OK_RAW": "locked", "/USB-C power and qualification/BUCK_SW": "locked", "/USB-C power and qualification/BUCK_FB": "locked", "/Protected USB input/EFUSE_ILM": "locked", "/RP2350B and support/RP_USB_DN": "locked", "/RP_DN": "locked", "/IRQ_REQ_C": "locked", "/RP2350B and support/RP_XOUT": "locked", "/BUS_READY": "locked", "/DATA_DRIVE": "locked", "/DATA_DRIVE_C": "locked", "/ACK_REQ": "locked", "/A500 socket and input buffers/AMIGA_READ": "locked", "/A500 socket and input buffers/AMIGA_UDS_N": "locked", "/AMIGA_D0": "locked", "/AMIGA_D1": "locked", "/AMIGA_D2": "locked", "/AMIGA_D3": "locked", "/AMIGA_D7": "locked", "/AMIGA_D4": "locked", "/AMIGA_D6": "locked", "/AMIGA_D5": "locked", "/Host interface power guard/HOST_SENSE": "locked", "/Protected USB input/EFUSE_DVDT": "locked", "/BUS_ARM_C": "locked", "/RUN_MODE_C": "locked", "/RP2350B and support/RP_USB_DP": "locked", "/RP_DP": "locked", "/Z_D3": "locked", "/Z_D6": "locked", "/Z_D7": "locked", "/HOST_BERR_N": "locked", "/HOST_RESET_N": "locked", "/Z_CFGIN_N": "locked", "/Protected USB input/EFUSE_FAULT_N": "locked", "/Hardware bus interlocks/SAFE_MODE": "locked", "/Hardware bus interlocks/SAFE_BASE": "locked", "/Hardware bus interlocks/SAFE_POWER": "locked"}}, "blockers": [{"net": "/Z_A2", "stage": "preexisting", "blocked_by": [{"net": "/Z_A4", "preexisting": true}, {"net": "/Z_A13", "preexisting": true}, {"net": "/RP2350B and support/QSPI_SD1", "preexisting": true}, {"net": "/Z_A1", "preexisting": true}, {"net": "/RP_BOOT_N", "preexisting": true}, {"net": "/Z_A3", "preexisting": true}, {"net": "/BUS_DISABLE", "preexisting": true}, {"net": "/BUS_PERMIT", "preexisting": true}, {"net": "/Z_AS_N", "preexisting": true}, {"net": "/Z_A12", "preexisting": true}]}, {"net": "/Z_A1", "stage": "preexisting", "blocked_by": [{"net": "/Z_A2", "preexisting": true}, {"net": "/RP2350B and support/QSPI_SD1", "preexisting": true}, {"net": "/Z_AS_N", "preexisting": true}, {"net": "/Z_A12", "preexisting": true}, {"net": "/RP_BOOT_N", "preexisting": true}, {"net": "/Z_A3", "preexisting": true}, {"net": "/RP2350B and support/RP_SWCLK", "preexisting": true}, {"net": "/RP2350B and support/QSPI_SD3", "preexisting": true}, {"net": "/RP2350B and support/QSPI_SD2", "preexisting": true}]}, {"net": "/Z_AS_N", "stage": "phase3", "blocked_by": [{"net": "/Z_A12", "blocked_count": 1, "unique_cells": 1, "track_cells": 1, "via_cells": 0, "near_target_cells": 1, "near_source_cells": 0}]}], "boxed_in": [{"verdict": "boxed_in_static", "iterations": 5006, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.125, "via_diameter": null}, "pads_off_grid": 1, "pads": 2, "on_grid_step": 0.025, "on_grid_axes": "y", "net": "/Z_A2"}, {"verdict": "boxed_in_static", "iterations": 110, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.125, "via_diameter": null}, "pads_off_grid": 1, "pads": 2, "on_grid_step": 0.025, "on_grid_axes": "y", "net": "/Z_A1"}], "pad_pairs_connected": 1, "pad_pairs_total": 4, "pad_pairs_open": [{"net": "/Z_A1", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/Z_A2", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/Z_AS_N", "pairs_connected": 1, "pairs_total": 2, "outcome": "open", "open_subtype": "partial"}], "power_trace_ampacity": [{"net": "/Z_A2", "bottleneck_width_mm": 0.125, "bottleneck_layer": "F.Cu", "copper_oz": 1.0000000000000002, "max_current_a": 0.53, "max_current_ipc2152_a": 0.53, "temp_rise_c": 10.0, "trace_length_mm": 45.0}, {"net": "/Z_AS_N", "bottleneck_width_mm": 0.125, "bottleneck_layer": "F.Cu", "copper_oz": 1.0000000000000002, "max_current_a": 0.53, "max_current_ipc2152_a": 0.53, "temp_rise_c": 10.0, "trace_length_mm": 80.9}], "scope": "reconciliation-subset", "board_scoped_keys": ["stacked_copper", "power_trace_ampacity", "min_clearance_used"], "env_knobs": {}}
+
+Writing output to /tmp/r5-10260148/krt-address2.kicad_pcb...
+Successfully wrote /tmp/r5-10260148/krt-address2.kicad_pcb
+  Finer-grid rung (#1763): 2 net(s) still boxed in at grid 0.1 -- one more lap at grid 0.05 (20.8M cells) with rip authority over /Z_A12: /Z_A2, /Z_A1
+Loading /tmp/r5-10260148/krt-address2.kicad_pcb...
+Using 3 routing layers: ['F.Cu', 'In2.Cu', 'B.Cu']
+  Full-stack: appended 1 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu
+  Layer costs: F.Cu=1.0x, In2.Cu=3.0x, B.Cu=3.0x, In1.Cu=-1x
+No BGA components detected - no exclusion zones needed
+Same-net pad via clearance 0.125mm (from flag, #581): vias stay off same-net pads
+
+Power net width assignments (2 nets):
+  0.2mm: /Z_A2, /Z_AS_N
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 2 nets with 0 crossing conflicts detected
+MPS Round 1: 2 units: /Z_A2, /Z_A1
+
+Routing 2 single-ended net(s)...
+============================================================
+2 pre-existing net(s) eligible for rip-up: /Z_AS_N, /Z_A12
+Building base obstacle map...
+Base obstacle map built in 0.75s
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.37s (223 nets)
+Plane fragility: exact-fill geometry (153 filled island(s) from KiCad refill)
+Plane fragility field: 8153597 cells near the edges of 4 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+  [setup] plane fragility field: 4.2s (run clock 44s)
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 5.8s (run clock 44s); routing starts
+
+[1/2] Routing /Z_A2 (id=92)
+backward stuck (16 < 5000), forward=5000
+  backward cell (773, 1094, layer=0): ok, 8/8 neighbors blocked (margin=2)
+    Blocking obstacles: /Z_A3(2 track, 1 pad), /Z_A1(2 track, 1 pad)  [x2]
+backward stuck (12 < 5000), forward=5000
+  backward cell (772, 1096, layer=0): ok, 8/8 neighbors blocked (margin=2)
+    Blocking obstacles: /Z_A3(3 track, 1 pad), /Z_A1(1 track, 1 pad)
+forward stuck (16 < 5000), backward=5000
+  forward cell (773, 1094, layer=0): ok, 8/8 neighbors blocked (margin=2)
+backward stuck (58 < 5000), forward=5000
+  backward cell (773, 1094, layer=0): ok, 6/8 neighbors blocked
+    Blocking obstacles: /Z_A3(1 track), /Z_A1(1 pad)
+No route found after 20102 iterations (both directions)
+  FAILED: Could not find route (1.13s)
+  Backward direction failed fastest (16 iterations, 86 blocked cells)
+  No previously-routed nets blocking
+  Static blockers: pads: /Z_A3 (U20); pre-existing tracks: /3V3, /RP2350B and support/QSPI_SD2
+  Via-in-pad decline blamed PROTECTED net(s) '/Z_A3' (locked) - not ripped (#521)
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 5016 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion. For fine-pitch parts try a finer grid and/or smaller clearance/track, e.g. --grid-step 0.025 scoped to just the failing nets via --nets (board-global it is ~21M cells/layer and may exhaust memory) (current: grid 0.05, clearance 0.125, track 0.125 mm); 1 of its 2 pad(s) sit off the 0.05 mm grid, and --grid-step 0.025 puts them on grid in y
+  Hint: the blocking copper belongs to 8 pre-existing net(s) committed by an earlier run/step; 1 of them this run may not rip. Retry with --rip-existing-nets '/Z_A1' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 7 blocking net(s) ('/RP2350B and support/QSPI_SD1' '/RP_BOOT_N' '/Z_A3' '/BUS_DISABLE' '/Z_A13' '/BUS_PERMIT' '/Z_A4') carry KiCad-locked copper, which no flag can rip (#521): unlock it in the board, or plan around it. 1 of this net's 2 pad(s) sit off the 0.05 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+Hint: the box also includes PROTECTED net(s) '/BUS_DISABLE' (locked), '/RP2350B and support/QSPI_SD1' (locked), '/RP2350B and support/QSPI_SCLK' (locked), '/RP2350B and support/QSPI_SD3' (locked), '/3V3' (locked), '/Z_A6' (locked), '/Z_A5' (locked), '/BUS_PERMIT' (locked), '/Z_A16' (locked), '/Z_A13' (locked), '/Z_A9' (locked), '/BUS_READY_C' (locked), '/RP_BOOT_N' (locked), '/RP2350B and support/QSPI_SD2' (locked), '/RP2350B and support/QSPI_SD0' (locked), '/Z_A4' (locked), '/Z_A3' (locked), '/BUS_ARM_C' (locked), '/RUN_MODE_C' (locked), '/RP_RUN_C' (locked), '/Z_A18' (locked), '/RP2350B and support/RP_SWCLK' (locked) within 3mm of the failing endpoint(s). The router will NEVER rip these (#521). If one is the decisive wall, the fixes are plan-level: reorder so this net routes BEFORE them; KiCad-locked copper has no override -- unlock it in the board.
+
+[2/2 (1 failed)] Routing /Z_A1 (id=93)
+Both directions stuck (forward=61, backward=488 < 5000)
+  forward cell (780, 1102, layer=0): ok, 0/8 neighbors blocked
+  backward cell (1538, 536, layer=0): ok, 0/8 neighbors blocked
+No route found after 549 iterations (both directions)
+  FAILED: Could not find route (1.93s)
+  Forward direction failed fastest (61 iterations, 58 blocked cells)
+  Frontier blocked by 1 nets (7 cells, 7 unique; near: 7 src, 0 tgt)
+  Coverage: 7/58 frontier cells attributed to routed nets; 51 static/unrippable
+  Top blockers:
+    1. /Z_AS_N: 7 (100.0%), 7 uniq (100%), near: 7 src, 0 tgt
+  Via-in-pad decline blamed PRE-EXISTING net(s) '/Z_A2' - not rippable this run; retry with --rip-existing-nets to authorize
+  Ripping up /Z_AS_N to retry...
+      PRE-EXISTING rip: '/Z_AS_N' (earlier-step copper) removed -- queued for reroute this run; original restored if the reroute fails
+    Ripped /Z_AS_N
+Both directions stuck (forward=88, backward=488 < 5000)
+  forward cell (780, 1102, layer=0): ok, 0/8 neighbors blocked
+  backward cell (1538, 536, layer=0): ok, 0/8 neighbors blocked
+No route found after 576 iterations (both directions)
+  RETRY FAILED (N=1)
+    Retry had 148 blocked cells
+  All rip-up attempts failed: Restoring 1 net(s)
+  ROUTE FAILED - ripping 1 blocker net(s) (/Z_AS_N) did not free a path
+  Hint: the blocking copper belongs to 7 pre-existing net(s) committed by an earlier run/step; 1 of them this run may not rip. Retry with --rip-existing-nets '/Z_A2' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. 6 blocking net(s) ('/RP2350B and support/QSPI_SD1' '/RP_BOOT_N' '/Z_A3' '/RP2350B and support/RP_SWCLK' '/RP2350B and support/QSPI_SD3' '/RP2350B and support/QSPI_SD2') carry KiCad-locked copper, which no flag can rip (#521): unlock it in the board, or plan around it.  [rationale as above]
+Hint: the box also includes PROTECTED net(s) '/RP2350B and support/QSPI_SD1' (locked), '/RP2350B and support/QSPI_SCLK' (locked), '/RP2350B and support/QSPI_SD3' (locked), '/3V3' (locked), '/Z_A5' (locked), '/RP2350B and support/RP_DVDD' (locked), '/Z_A16' (locked), '/GND' (locked), '/RP_BOOT_N' (locked), '/RP2350B and support/QSPI_SD2' (locked), '/RP2350B and support/QSPI_SD0' (locked), '/Z_A7' (locked), '/Z_A6' (locked), '/Z_A4' (locked), '/Z_A3' (locked), '/Z_A11' (locked), '/Z_A9' (locked), '/RP2350B and support/RP_SWCLK' (locked) within 3mm of the failing endpoint(s).  [rationale as above]
+
+Sync pcb_data: 5655 -> 5655 (kept stubs) -> 5655 (after adding 0)
+
+Per-net fine-parameter rescue (#331/#371): 2 candidate net(s)
+  Rescuing /Z_A1 (failed, 2 disconnected parts)
+Both directions stuck (forward=61, backward=470 < 5000)
+  forward cell (780, 1102, layer=0): ok, 0/8 neighbors blocked
+  backward cell (1542, 532, layer=0): ok, 0/8 neighbors blocked
+No route found after 531 iterations (both directions)
+    gap 1/2 (39.056, 54.288) -> (76.900, 26.800), 46.77 mm: no route in its own window; 1 search(es), 531 iterations, 0.4s
+Both directions stuck (forward=309, backward=2077 < 5000)
+  forward cell (1560, 2204, layer=0): ok, 0/8 neighbors blocked
+  backward cell (3084, 1064, layer=0): ok, 0/8 neighbors blocked
+No route found after 2386 iterations (both directions)
+Both directions stuck (forward=309, backward=2077 < 5000)
+  forward cell (1560, 2204, layer=0): ok, 0/8 neighbors blocked
+  backward cell (3084, 1064, layer=0): ok, 0/8 neighbors blocked
+No route found after 2386 iterations (both directions)
+    gap 1/2 (39.056, 54.288) -> (76.900, 26.800), 46.77 mm: no route; 2 search(es), 4772 iterations, 0.8s
+    rescue failed (1.2s)
+  Rescuing /Z_A2 (failed, 2 disconnected parts)
+forward stuck (104 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 6/8 neighbors blocked (margin=3)
+    Blocking obstacles: /Z_A3(1 pad), /Z_A1(1 pad)
+forward stuck (104 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 6/8 neighbors blocked (margin=3)
+    Blocking obstacles: /Z_A3(1 pad), /Z_A1(1 pad)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the forward side's search ran out of states in 713657 iterations
+forward stuck (311 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 739176 iterations (both directions)
+forward stuck (196 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 5196 iterations (both directions)
+    gap 1/2 (38.806, 54.300) -> (49.000, 46.600), 12.78 mm: no route in its own window; 2 search(es), 744372 iterations, 0.6s
+forward stuck (104 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 6/8 neighbors blocked (margin=3)
+    Blocking obstacles: /Z_A3(1 pad), /Z_A1(1 pad)
+forward stuck (104 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 6/8 neighbors blocked (margin=3)
+    Blocking obstacles: /Z_A3(1 pad), /Z_A1(1 pad)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No route found after 1000000 iterations (forward), trying backward...
+forward stuck (311 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 1051180 iterations (both directions)
+forward stuck (196 < 5000), backward=5000
+  forward cell (1544, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 5196 iterations (both directions)
+    gap 1/2 (38.806, 54.300) -> (49.000, 46.600), 12.78 mm: no route; 2 search(es), 1056376 iterations, 1.8s
+    rescue failed (2.4s)
+Rescue pass: 0 recovered, 0 improved, 2 unchanged (3.5s)
+
+Pre-existing rip outcome(s) (1 net(s)):
+  '/Z_AS_N' (was blocking '/Z_A1'): original copper restored
+
+WARNING: 48 stacked-copper finding(s) on the write model (same-net duplicates KiCad will not flag):
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (51.100, 52.250)-(51.950, 53.100)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (51.400, 50.150)-(52.800, 48.750)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (51.950, 53.100)-(52.300, 53.100)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (52.400, 79.300)-(52.725, 79.300)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (53.650, 58.900)-(54.725, 57.825)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (54.725, 57.825)-(56.475, 57.825)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (56.050, 75.975)-(58.575, 75.975)
+  /BUS_READY_C B.Cu: 2 duplicate segments stacked on (56.475, 57.825)-(56.775, 58.125)
+  ... and 40 more
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  0/2 routed (2 FAILED)
+  Total vias:    0
+  Search time:   3.06s (net search only, not the whole run)
+  Iterations:    20,651
+  Fragility refresh (#466): 2 windows, 0.23s total
+  History congestion (#590): 1 contest + 1 rip + 2 blocked-frontier event(s) over 27895 cell(s), peak 0.23mm-equiv (inc 0.1mm, cap 0.5, escalate 0.0, rip weight 1.0, frontier weight 0.25), 0.00s of field upkeep
+
+Failed single-ended nets:
+  /Z_A2
+  /Z_A1
+
+Failed multi-point connections:
+  /Z_AS_N: U20 pad 77 at (39.40, 55.10) not connected
+
+============================================================
+FAILED NET HISTORIES
+============================================================
+
+/Z_A2:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 5016 iteration(s) (grid 0.05, clearance 0.125, track 0.125 mm); 1 pad(s) off the run grid -- re-route this net scoped (--nets) at --grid-step 0.025, which puts them on grid in y
+  [0] Blocked by pre-existing copper: /RP2350B and support/QSPI_SD1, /Z_A1, /RP_BOOT_N (+5 more)
+         Hint: the blocking copper belongs to 8 pre-existing net(s) committed by an earlier run/step; 1 of them this run may not rip. Retry with --rip-existing-nets '/Z_A1' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 7 blocking net(s) ('/RP2350B and support/QSPI_SD1' '/RP_BOOT_N' '/Z_A3' '/BUS_DISABLE' '/Z_A13' '/BUS_PERMIT' '/Z_A4') carry KiCad-locked copper, which no flag can rip (#521): unlock it in the board, or plan around it. 1 of this net's 2 pad(s) sit off the 0.05 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+  Hint: the box also includes PROTECTED net(s) '/BUS_DISABLE' (locked), '/RP2350B and support/QSPI_SD1' (locked), '/RP2350B and support/QSPI_SCLK' (locked), '/RP2350B and support/QSPI_SD3' (locked), '/3V3' (locked), '/Z_A6' (locked), '/Z_A5' (locked), '/BUS_PERMIT' (locked), '/Z_A16' (locked), '/Z_A13' (locked), '/Z_A9' (locked), '/BUS_READY_C' (locked), '/RP_BOOT_N' (locked), '/RP2350B and support/QSPI_SD2' (locked), '/RP2350B and support/QSPI_SD0' (locked), '/Z_A4' (locked), '/Z_A3' (locked), '/BUS_ARM_C' (locked), '/RUN_MODE_C' (locked), '/RP_RUN_C' (locked), '/Z_A18' (locked), '/RP2350B and support/RP_SWCLK' (locked) within 3mm of the failing endpoint(s). The router will NEVER rip these (#521). If one is the decisive wall, the fixes are plan-level: reorder so this net routes BEFORE them; KiCad-locked copper has no override -- unlock it in the board.
+  [0] rescue_failed
+
+/Z_A1:
+  [0] blocked_by
+  [0] Re-route FAILED: all rip-up attempts failed
+         Blocked by: /Z_AS_N
+  [0] Blocked by pre-existing copper: /RP2350B and support/QSPI_SD1, /Z_A2, /RP_BOOT_N (+4 more)
+         Hint: the blocking copper belongs to 7 pre-existing net(s) committed by an earlier run/step; 1 of them this run may not rip. Retry with --rip-existing-nets '/Z_A2' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 6 blocking net(s) ('/RP2350B and support/QSPI_SD1' '/RP_BOOT_N' '/Z_A3' '/RP2350B and support/RP_SWCLK' '/RP2350B and support/QSPI_SD3' '/RP2350B and support/QSPI_SD2') carry KiCad-locked copper, which no flag can rip (#521): unlock it in the board, or plan around it. 1 of this net's 2 pad(s) sit off the 0.05 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+  Hint: the box also includes PROTECTED net(s) '/RP2350B and support/QSPI_SD1' (locked), '/RP2350B and support/QSPI_SCLK' (locked), '/RP2350B and support/QSPI_SD3' (locked), '/3V3' (locked), '/Z_A5' (locked), '/RP2350B and support/RP_DVDD' (locked), '/Z_A16' (locked), '/GND' (locked), '/RP_BOOT_N' (locked), '/RP2350B and support/QSPI_SD2' (locked), '/RP2350B and support/QSPI_SD0' (locked), '/Z_A7' (locked), '/Z_A6' (locked), '/Z_A4' (locked), '/Z_A3' (locked), '/Z_A11' (locked), '/Z_A9' (locked), '/RP2350B and support/RP_SWCLK' (locked) within 3mm of the failing endpoint(s). The router will NEVER rip these (#521). If one is the decisive wall, the fixes are plan-level: reorder so this net routes BEFORE them; KiCad-locked copper has no override -- unlock it in the board.
+  [0] rescue_failed
+
+Power trace ampacity (bottleneck segment, IPC-2152):
+  /Z_A2: 0.53A max (0.125mm on F.Cu (1 oz copper, 10°C rise), IPC-2221: 0.53A)
+  /Z_AS_N: 0.53A max (0.125mm on F.Cu (1 oz copper, 10°C rise), IPC-2221: 0.53A)
+JSON_SUMMARY: {"routed_single": [], "failed_single": ["/Z_A2", "/Z_A1"], "open_single": [], "failed_multipoint": [{"net_name": "/Z_AS_N", "failed_pads": [{"component_ref": "U20", "pad_number": "77", "x": 39.4, "y": 55.1}]}], "multipoint_nets": 0, "multipoint_pads_connected": 0, "multipoint_pads_total": 0, "multipoint_edges_routed": 0, "multipoint_edges_failed": 0, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 0, "failed": 2, "total_time": 3.06, "total_iterations": 20651, "total_vias": 0, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "R5_USB_U2_ESCAPE geometry", "R5_USB_U1_ESCAPE geometry", "R5_USB_ESP_ESCAPE geometry", "R5_USB_RP_ESCAPE geometry", "R5_USB_CONNECTOR_ESCAPE geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 153, "refill_status": "ok", "why": "the KiCad refill succeeded", "machine_dependent": false}, "rescue": {"attempted": 2, "recovered": [], "improved": [], "unchanged": ["/Z_A1", "/Z_A2"], "pads_reconnected": 0, "widths": {}, "time": 3.54}, "preexisting_rips": {"/Z_AS_N": "original copper restored [was blocking '/Z_A1']"}, "rip_attackers": {"/Z_AS_N": ["/Z_A1"]}, "stacked_copper": [{"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 51.1, "y": 52.25, "detail": "2 duplicate segments stacked on (51.100, 52.250)-(51.950, 53.100)", "size": 1.2020815280171329}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 51.4, "y": 50.15, "detail": "2 duplicate segments stacked on (51.400, 50.150)-(52.800, 48.750)", "size": 1.9798989873223312}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 51.95, "y": 53.1, "detail": "2 duplicate segments stacked on (51.950, 53.100)-(52.300, 53.100)", "size": 0.3499999999999943}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 52.4, "y": 79.3, "detail": "2 duplicate segments stacked on (52.400, 79.300)-(52.725, 79.300)", "size": 0.32500000000000284}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 53.65, "y": 58.9, "detail": "2 duplicate segments stacked on (53.650, 58.900)-(54.725, 57.825)", "size": 1.5202795795510762}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 54.725, "y": 57.825, "detail": "2 duplicate segments stacked on (54.725, 57.825)-(56.475, 57.825)", "size": 1.75}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.05, "y": 75.975, "detail": "2 duplicate segments stacked on (56.050, 75.975)-(58.575, 75.975)", "size": 2.5250000000000057}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.475, "y": 57.825, "detail": "2 duplicate segments stacked on (56.475, 57.825)-(56.775, 58.125)", "size": 0.4242640687119245}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.625, "y": 63.825, "detail": "2 duplicate segments stacked on (56.625, 63.825)-(56.625, 65.175)", "size": 1.3499999999999943}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.625, "y": 63.825, "detail": "2 duplicate segments stacked on (56.625, 63.825)-(56.775, 63.675)", "size": 0.21213203435596728}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.625, "y": 65.175, "detail": "2 duplicate segments stacked on (56.625, 65.175)-(56.775, 65.325)", "size": 0.21213203435596728}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.775, "y": 58.125, "detail": "2 duplicate segments stacked on (56.775, 58.125)-(56.775, 63.675)", "size": 5.549999999999997}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 56.775, "y": 65.325, "detail": "2 duplicate segments stacked on (56.775, 65.325)-(56.775, 68.925)", "size": 3.5999999999999943}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 59.675, "y": 74.825, "detail": "2 duplicate segments stacked on (59.675, 74.825)-(62.775, 71.725)", "size": 4.384062043356602}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 62.225, "y": 70.675, "detail": "2 duplicate segments stacked on (62.225, 70.675)-(62.775, 71.225)", "size": 0.7778174593051983}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "B.Cu", "x": 62.775, "y": 71.225, "detail": "2 duplicate segments stacked on (62.775, 71.225)-(62.775, 71.725)", "size": 0.5}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.1, "y": 52.25, "detail": "2 duplicate segments stacked on (51.100, 52.250)-(51.400, 51.950)", "size": 0.4242640687119245}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.4, "y": 50.15, "detail": "2 duplicate segments stacked on (51.400, 50.150)-(51.400, 51.950)", "size": 1.8000000000000043}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.5, "y": 53.9, "detail": "2 duplicate segments stacked on (51.500, 53.900)-(51.500, 56.750)", "size": 2.8500000000000014}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.5, "y": 53.9, "detail": "2 duplicate segments stacked on (51.500, 53.900)-(52.300, 53.100)", "size": 1.131370849898472}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 51.5, "y": 56.75, "detail": "2 duplicate segments stacked on (51.500, 56.750)-(52.975, 58.225)", "size": 2.0859650045003173}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.45, "y": 79.4, "detail": "2 duplicate segments stacked on (52.450, 79.400)-(52.700, 79.650)", "size": 0.3535533905932738}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.7, "y": 79.65, "detail": "2 duplicate segments stacked on (52.700, 79.650)-(52.700, 79.750)", "size": 0.09999999999999432}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.7, "y": 79.75, "detail": "2 duplicate segments stacked on (52.700, 79.750)-(53.400, 79.750)", "size": 0.6999999999999957}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.8, "y": 48.75, "detail": "2 duplicate segments stacked on (52.800, 48.750)-(53.050, 48.500)", "size": 0.3535533905932738}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 52.975, "y": 58.225, "detail": "2 duplicate segments stacked on (52.975, 58.225)-(53.650, 58.900)", "size": 0.9545941546018352}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 53.05, "y": 48.5, "detail": "2 duplicate segments stacked on (53.050, 48.500)-(55.400, 48.500)", "size": 2.3500000000000014}, {"category": "stacked-copper", "net": "/BUS_READY_C", "layer": "F.Cu", "x": 58.6, "y": 75.9, "detail": "2 duplicate segments stacked on (58.600, 75.900)-(59.675, 74.825)", "size": 1.5202795795510762}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "B.Cu", "x": 39.8, "y": 74.0, "detail": "2 duplicate segments stacked on (39.800, 74.000)-(44.600, 78.800)", "size": 6.788225099390857}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "B.Cu", "x": 55.3, "y": 77.2, "detail": "2 duplicate segments stacked on (55.300, 77.200)-(61.600, 77.200)", "size": 6.300000000000004}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "B.Cu", "x": 61.6, "y": 77.2, "detail": "2 duplicate segments stacked on (61.600, 77.200)-(63.500, 75.300)", "size": 2.6870057685088837}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "B.Cu", "x": 63.5, "y": 70.7, "detail": "2 duplicate segments stacked on (63.500, 70.700)-(63.500, 75.300)", "size": 4.599999999999994}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 44.6, "y": 78.8, "detail": "2 duplicate segments stacked on (44.600, 78.800)-(44.800, 79.000)", "size": 0.282842712474618}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 44.8, "y": 79.0, "detail": "2 duplicate segments stacked on (44.800, 79.000)-(44.800, 81.400)", "size": 2.4000000000000057}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 44.8, "y": 81.4, "detail": "2 duplicate segments stacked on (44.800, 81.400)-(45.500, 82.100)", "size": 0.9899494936611605}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 45.5, "y": 82.1, "detail": "2 duplicate segments stacked on (45.500, 82.100)-(50.100, 82.100)", "size": 4.600000000000001}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 49.9, "y": 47.8, "detail": "2 duplicate segments stacked on (49.900, 47.800)-(49.938, 47.850)", "size": 0.06280127387243603}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 49.9, "y": 47.8, "detail": "2 duplicate segments stacked on (49.900, 47.800)-(50.100, 48.000)", "size": 0.282842712474623}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 50.1, "y": 48.0, "detail": "2 duplicate segments stacked on (50.100, 48.000)-(50.700, 48.000)", "size": 0.6000000000000014}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 50.1, "y": 82.1, "detail": "2 duplicate segments stacked on (50.100, 82.100)-(51.000, 81.200)", "size": 1.2727922061357786}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 50.7, "y": 48.0, "detail": "2 duplicate segments stacked on (50.700, 48.000)-(51.400, 48.700)", "size": 0.9899494936611656}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 51.0, "y": 81.2, "detail": "2 duplicate segments stacked on (51.000, 81.200)-(51.300, 81.200)", "size": 0.29999999999999716}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 51.3, "y": 81.2, "detail": "2 duplicate segments stacked on (51.300, 81.200)-(52.300, 80.200)", "size": 1.4142135623730951}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 51.4, "y": 48.7, "detail": "2 duplicate segments stacked on (51.400, 48.700)-(51.800, 48.700)", "size": 0.3999999999999986}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 62.4, "y": 69.75, "detail": "2 duplicate segments stacked on (62.400, 69.750)-(62.400, 69.800)", "size": 0.04999999999999716}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 62.4, "y": 69.8, "detail": "2 duplicate segments stacked on (62.400, 69.800)-(63.100, 69.800)", "size": 0.7000000000000028}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 63.1, "y": 69.8, "detail": "2 duplicate segments stacked on (63.100, 69.800)-(63.500, 70.200)", "size": 0.565685424949241}, {"category": "stacked-copper", "net": "/RP_RUN_C", "layer": "F.Cu", "x": 63.5, "y": 70.2, "detail": "2 duplicate segments stacked on (63.500, 70.200)-(63.500, 70.700)", "size": 0.5}], "oracle_check": "skipped", "ripped_open": ["/Z_AS_N"], "ripped_open_uncounted": ["/Z_AS_N"], "ripped_open_note": "ripped_open nets are OUTSIDE this run's --nets scope, so they move neither failed_single nor open_single. Those listed in ripped_open_uncounted are additionally not in either scoped term: if they are also outside the multipoint pad deficit, the run's open-net verdict is understated by that many.", "protected_skipped": {"pre-existing rip candidacy": {"/Z_D13": "locked", "/Z_D14": "locked", "/Z_D15": "locked", "/AMIGA_D15": "locked", "/AMIGA_D14": "locked", "/AMIGA_D13": "locked", "/AMIGA_D12": "locked", "/AMIGA_D11": "locked", "/AMIGA_D9": "locked", "/AMIGA_D8": "locked", "/RP_BOOT_N": "locked", "/RP2350B and support/QSPI_SD1": "locked", "/RP2350B and support/QSPI_SD2": "locked", "/RP2350B and support/QSPI_SD0": "locked", "/RP2350B and support/QSPI_SCLK": "locked", "/RP2350B and support/QSPI_SD3": "locked", "/VBUS_C": "locked", "/CC1": "locked", "/USB routing and physical recovery/PC_DP": "locked", "/USB routing and physical recovery/PC_DN": "locked", "/CC2": "locked", "/ESP32-S3 module and microSD/ESP_USB_DN": "locked", "/ESP32-S3 module and microSD/LED_NET_GPIO": "locked", "/ESP32-S3 module and microSD/LED_DISK_GPIO": "locked", "/ESP32-S3 module and microSD/ESP_USB_DP": "locked", "/ESP32-S3 module and microSD/ESP_STRAP46": "locked", "/ESP32-S3 module and microSD/SD_MISO": "locked", "/ESP32-S3 module and microSD/SD_CS": "locked", "/ESP32-S3 module and microSD/SD_MOSI": "locked", "/ESP32-S3 module and microSD/SD_CLK": "locked", "/ESP32-S3 module and microSD/ESP_VBUS_VALID": "locked", "/ESP32-S3 module and microSD/ESP_STRAP45": "locked", "/ESP32-S3 module and microSD/ESP_RXD0": "locked", "/ESP32-S3 module and microSD/ESP_TXD0": "locked", "/RX_HI_N": "locked", "/ESP32-S3 module and microSD/LED_NET_A": "locked", "/ESP32-S3 module and microSD/LED_DISK_A": "locked", "/A500 socket and input buffers/AMIGA_A1": "locked", "/A500 socket and input buffers/AMIGA_A2": "locked", "/A500 socket and input buffers/AMIGA_A3": "locked", "/A500 socket and input buffers/AMIGA_A4": "locked", "/A500 socket and input buffers/AMIGA_A5": "locked", "/A500 socket and input buffers/AMIGA_A6": "locked", "/A500 socket and input buffers/AMIGA_A7": "locked", "/A500 socket and input buffers/AMIGA_A8": "locked", "/Z_A8": "locked", "/Z_A7": "locked", "/Z_A5": "locked", "/Z_A3": "locked", "/USB-C power and qualification/CC_PORT": "locked", "/USB-C power and qualification/CC_VBUS_DET": "locked", "/USB-C power and qualification/CC_LOW_CURRENT": "locked", "/Host interface power guard/MAIN_SENSE": "locked", "/Protected USB input/EFUSE_UVLO": "locked", "/RP2350B and support/RP_LX": "locked", "/RX_LO_N": "locked", "/Hardware bus interlocks/WRITE_RECEIVE": "locked", "/ACK_REQ_C": "locked", "/Hardware bus interlocks/ANY_LANE": "locked", "/Hardware bus interlocks/WAIT_PENDING": "locked", "/Host interface power guard/GUARD_RESET_BASE": "locked", "/Z_A23": "locked", "/Hardware bus interlocks/IO_TOP": "locked", "/Hardware bus interlocks/A20_LOW": "locked", "/Hardware bus interlocks/IO_WINDOW": "locked", "/Hardware bus interlocks/AS_ACTIVE": "locked", "/Host interface power guard/HOST_LDO_IN": "locked", "/Host interface power guard/HOST_5V_LIMITED": "locked", "/A500 socket and input buffers/AMIGA_A17": "locked", "/A500 socket and input buffers/AMIGA_A18": "locked", "/A500 socket and input buffers/AMIGA_A19": "locked", "/A500 socket and input buffers/AMIGA_A20": "locked", "/A500 socket and input buffers/AMIGA_A21": "locked", "/A500 socket and input buffers/AMIGA_A22": "locked", "/A500 socket and input buffers/AMIGA_A23": "locked", "/Z_A18": "locked", "/Host interface power guard/HOST_ILIM": "locked", "/USB-C power and qualification/DISCHARGE": "locked", "/USB-C power and qualification/5V_MAIN": "locked", "/AMIGA_5V": "locked", "/RP2350B and support/RP_XIN": "locked", "/Protected USB input/EFUSE_OVLO": "locked", "/Z_LDS_N": "locked", "/Z_UDS_N": "locked", "/Hardware bus interlocks/DATA_RECEIVE": "locked", "/Hardware bus interlocks/DATA_VALID": "locked", "/Host interface power guard/BUS_CT": "locked", "/ESP32-S3 module and microSD/SD_CLK_CARD": "locked", "/Hardware bus interlocks/READ_DRIVE": "locked", "/ESP32-S3 module and microSD/SD_DAT2": "locked", "/ESP32-S3 module and microSD/SD_DAT1": "locked", "/Host interface power guard/IRQ_OE_N": "locked", "/IRQ_SINK": "locked", "/Host interface power guard/WAIT_OE_N": "locked", "/USB-C power and qualification/POWER_ALLOW": "locked", "/USB-C power and qualification/SOFT_START": "locked", "/BUS_ARM": "locked", "/ESP32-S3 module and microSD/LED_PWR_A": "locked", "/Host interface power guard/BUS_SENSE": "locked", "/RP2350B and support/XTAL_OUT": "locked", "/Host interface power guard/MAIN_CT": "locked", "/TX_LO_N": "locked", "/A500 socket and input buffers/AMIGA_A9": "locked", "/A500 socket and input buffers/AMIGA_A10": "locked", "/A500 socket and input buffers/AMIGA_A11": "locked", "/A500 socket and input buffers/AMIGA_A12": "locked", "/A500 socket and input buffers/AMIGA_A13": "locked", "/A500 socket and input buffers/AMIGA_A14": "locked", "/A500 socket and input buffers/AMIGA_A15": "locked", "/A500 socket and input buffers/AMIGA_A16": "locked", "/Z_A15": "locked", "/Z_A11": "locked", "/Z_A9": "locked", "/Protected USB input/VBUS_LIMITED": "locked", "/USB-C power and qualification/BUCK_SS": "locked", "/RP2350B and support/RP_VREG_AVDD": "locked", "/Host interface power guard/HOST_CT": "locked", "/AMIGA_INT2_N": "locked", "/AMIGA_RESET_N": "locked", "/AMIGA_DTACK_N_C": "locked", "/AMIGA_BERR_N": "locked", "/AMIGA_BERR_N_C": "locked", "/AMIGA_DTACK_N": "locked", "/AMIGA_RESET_N_C": "locked", "/Host interface power guard/GUARD_OK_RAW": "locked", "/USB-C power and qualification/BUCK_SW": "locked", "/USB-C power and qualification/BUCK_FB": "locked", "/Protected USB input/EFUSE_ILM": "locked", "/RP2350B and support/RP_USB_DN": "locked", "/RP_DN": "locked", "/IRQ_REQ_C": "locked", "/RP2350B and support/RP_XOUT": "locked", "/BUS_READY": "locked", "/DATA_DRIVE": "locked", "/DATA_DRIVE_C": "locked", "/ACK_REQ": "locked", "/A500 socket and input buffers/AMIGA_READ": "locked", "/A500 socket and input buffers/AMIGA_UDS_N": "locked", "/AMIGA_D0": "locked", "/AMIGA_D1": "locked", "/AMIGA_D2": "locked", "/AMIGA_D3": "locked", "/AMIGA_D7": "locked", "/AMIGA_D4": "locked", "/AMIGA_D6": "locked", "/AMIGA_D5": "locked", "/Host interface power guard/HOST_SENSE": "locked", "/Protected USB input/EFUSE_DVDT": "locked", "/BUS_ARM_C": "locked", "/RUN_MODE_C": "locked", "/RP2350B and support/RP_USB_DP": "locked", "/RP_DP": "locked", "/Z_D3": "locked", "/Z_D6": "locked", "/Z_D7": "locked", "/HOST_BERR_N": "locked", "/HOST_RESET_N": "locked", "/Z_CFGIN_N": "locked", "/Protected USB input/EFUSE_FAULT_N": "locked", "/Hardware bus interlocks/SAFE_MODE": "locked", "/Hardware bus interlocks/SAFE_BASE": "locked", "/Hardware bus interlocks/SAFE_POWER": "locked"}}, "blockers": [{"net": "/Z_A2", "stage": "preexisting", "blocked_by": [{"net": "/RP2350B and support/QSPI_SD1", "preexisting": true}, {"net": "/Z_A1", "preexisting": true}, {"net": "/RP_BOOT_N", "preexisting": true}, {"net": "/Z_A3", "preexisting": true}, {"net": "/BUS_DISABLE", "preexisting": true}, {"net": "/Z_A13", "preexisting": true}, {"net": "/BUS_PERMIT", "preexisting": true}, {"net": "/Z_A4", "preexisting": true}]}, {"net": "/Z_A1", "stage": "single_ended", "blocked_by": [{"net": "/Z_AS_N", "blocked_count": 7, "unique_cells": 7, "track_cells": 7, "via_cells": 0, "near_target_cells": 0, "near_source_cells": 7}]}, {"net": "/Z_A1", "stage": "preexisting", "blocked_by": [{"net": "/RP2350B and support/QSPI_SD1", "preexisting": true}, {"net": "/Z_A2", "preexisting": true}, {"net": "/RP_BOOT_N", "preexisting": true}, {"net": "/Z_A3", "preexisting": true}, {"net": "/RP2350B and support/RP_SWCLK", "preexisting": true}, {"net": "/RP2350B and support/QSPI_SD3", "preexisting": true}, {"net": "/RP2350B and support/QSPI_SD2", "preexisting": true}]}], "boxed_in": [{"verdict": "boxed_in_static", "iterations": 5016, "geometry": {"grid_step": 0.05, "clearance": 0.125, "track_width": 0.125, "via_diameter": null}, "pads_off_grid": 1, "pads": 2, "on_grid_step": 0.025, "on_grid_axes": "y", "net": "/Z_A2"}], "pad_pairs_connected": 1, "pad_pairs_total": 4, "pad_pairs_open": [{"net": "/Z_A1", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/Z_A2", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/Z_AS_N", "pairs_connected": 1, "pairs_total": 2, "outcome": "open", "open_subtype": "partial"}], "power_trace_ampacity": [{"net": "/Z_A2", "bottleneck_width_mm": 0.125, "bottleneck_layer": "F.Cu", "copper_oz": 1.0000000000000002, "max_current_a": 0.53, "max_current_ipc2152_a": 0.53, "temp_rise_c": 10.0, "trace_length_mm": 45.0}, {"net": "/Z_AS_N", "bottleneck_width_mm": 0.125, "bottleneck_layer": "F.Cu", "copper_oz": 1.0000000000000002, "max_current_a": 0.53, "max_current_ipc2152_a": 0.53, "temp_rise_c": 10.0, "trace_length_mm": 80.9}], "scope": "reconciliation-subset", "board_scoped_keys": ["stacked_copper", "power_trace_ampacity", "min_clearance_used"], "env_knobs": {}}
+Note: the JSON_SUMMARY above covers only the reconciliation subset (it carries scope="reconciliation-subset"). The run's tally is the final re-grade of the shipped board (JSON_REGRADE, folded into JSON_SUMMARY_MIN and --json-out). Never scrape the LAST JSON_SUMMARY of a route log.
+  Reconciliation boards (open nets, joins missing, vias, track mm): before 29, 40, 1344, 10237.6; lap 1 29, 40, 1344, 10237.6; lap 2 29, 40, 1344, 10237.6
+  Reconciliation hands on the board of lap 2 (the last)
+  Strict collapse (#1063, end of run): removed 3 redundant segment(s) on 2 net(s)
+
+  FAB NOTE (route): 9 via(s) in a pad or paste opening [C1.1 F.Paste (pad), R64.3 F.Paste (pad), U20.18 F.Paste (pad), U20.23 F.Paste (pad), U20.28 F.Paste (pad), U20.55 F.Paste (pad), U40.2 F.Paste (pad), U43.14 F.Paste (pad), +1 more] -- 0 stamped (capping yes) (filling yes), 0 already filled+capped, 9 shipped WITHOUT Type VII. via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel.
+VIA_IN_PAD_JSON: {"count": 9, "sites": ["C1.1 F.Paste (pad)", "R64.3 F.Paste (pad)", "U20.18 F.Paste (pad)", "U20.23 F.Paste (pad)", "U20.28 F.Paste (pad)", "U20.55 F.Paste (pad)", "U40.2 F.Paste (pad)", "U43.14 F.Paste (pad)", "U44.4 F.Paste (pad)"], "stamped": 0, "restored": 0, "protected": 0, "unstampable": 0, "site_created": 0, "unprotected": [{"site": "C1.1 F.Paste (pad)", "x": 27.2, "y": 78.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U40.2 F.Paste (pad)", "x": 83.7, "y": 27.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U20.23 F.Paste (pad)", "x": 39.0111, "y": 64.2821, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U20.18 F.Paste (pad)", "x": 37.7179, "y": 63.0111, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U20.55 F.Paste (pad)", "x": 46.2821, "y": 58.1889, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R64.3 F.Paste (pad)", "x": 47.2997, "y": 79.3353, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.4 F.Paste (pad)", "x": 76.2627, "y": 94.0899, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U20.28 F.Paste (pad)", "x": 41.0005, "y": 64.2961, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U43.14 F.Paste (pad)", "x": 76.2562, "y": 57.1148, "why": "at the spot of an input via, kept as the input had it"}], "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"}
+JSON_REGRADE: {"board": "file", "graded_nets": 5, "seconds": 2.32, "routed_single": ["/Z_A10", "/Z_A12"], "failed_single": ["/Z_A1", "/Z_A2"], "open_single": [], "failed_multipoint": [{"net_name": "/Z_AS_N", "failed_pads": [{"x": 39.4, "y": 55.1, "component_ref": "U20", "pad_number": "77"}]}], "multipoint_pads_total": 3, "multipoint_pads_connected": 2, "successful": 2, "failed": 3, "unowned_broken": [], "recovered": [], "pad_pairs": {"/Z_A2": {"total": 1, "connected": 0, "copper": true}, "/Z_A1": {"total": 1, "connected": 0, "copper": true}, "/Z_AS_N": {"total": 2, "connected": 1, "copper": true}}, "broken_by_run": [], "pour_fill": {"graded_on": "kicad_refill", "islands": {"/3V3 on B.Cu": 33, "/3V3 on F.Cu": 91, "/GND on In1.Cu": 1, "/GND on In2.Cu": 28}, "poured_nothing": []}}
+
+============================================================
+Run complete -- whole run, re-graded on the written board (5 net(s), 2.3s)
+============================================================
+  Single-ended:  2/5 routed (2 FAILED)
+  Multi-point:   2/3 pads connected (1 FAILED)
+  Ships broken: 3 net(s) -- the `failed` count, over every net the run owns
+
+  Pour cut (#1260): /3V3 (3 -> 4 open pads) -- this run's copper cut the pour of a zone net outside its nets, where a routed net's pad inside the pour kept it crossable; nothing in this run repairs it, so route that net in a later step or reroute the crossing
+  Net-filtered keep-outs: no bound-net copper inside a region on the shipped board
+  Keep-out rule areas: no forbidden copper inside an area on the shipped board
+JSON_SHIPPED_AUDIT: {"net_keepouts": [], "rule_area_keepouts": []}
+  route summary written to /tmp/r5-10260148/krt-address2.json
+JSON_IMPROVEMENT_GATE: {"lost": [], "gained": ["/Z_A10", "/Z_A12"], "lost_zone": [], "gained_zone": [], "worsened": [["/3V3", 3, 4]], "fragmented": [["/3V3", 4, 5]], "disconnected_pads_before": 43, "disconnected_pads_after": 42, "joins_needed_before": 41, "joins_needed_after": 40, "joins_compared": 223, "nets_compared": 223, "excluded_plane_nets": ["/3V3"], "rejected_on_excluded_plane_nets_alone": false, "verdict": "accept"}
+JSON_SUMMARY_MIN: {"escalations": 0, "failed": 3, "failed_single": ["/Z_A1", "/Z_A2"], "finalize_excluded_nets": ["/3V3", "/GND"], "main_loop_time_s": 10.35, "min_clearance_used": 0.125, "multipoint_deficit": 1, "open_single": [], "pad_pairs_open": {"count": 3, "nets": ["/Z_A1", "/Z_A2", "/Z_AS_N"]}, "pour_cuts": ["/3V3"], "regraded_nets": 5, "routed": 2, "scope": "merged", "terminal_restores_broken": [], "vias": 11}
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+  Power-net widths (measured by board_score): 2 recorded in krt-address2.kicad_pro (+2 this step)
+  Same-net pad via clearance 0.125mm recorded in krt-address2.kicad_pro (later steps keep vias off same-net pads)
+  Route-step trade recorded for the next step's gate: lost 0, gained 2 (accept)
+Wall time: 57.1s (whole run)
+EXIT=0
