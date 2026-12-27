@@ -1,0 +1,30 @@
+{
+  "removed": [
+    "1589c1b3-4ce8-42d4-9233-c727eeaf0609",
+    "943dbd60-ea9f-4ec3-a9cd-694eb3105a70",
+    "7347d593-2b37-4571-a2ab-6d1a207cbd29",
+    "f0f08146-1aa1-42b9-8c05-1d147eec7754",
+    "d5133e93-9e6d-4c9e-907d-622b5bfe53cc",
+    "51b624fc-3a0c-4acb-b950-0a47c5a5b0d6",
+    "cccae54f-9aae-4c39-affb-1eb048f9fffd",
+    "45e0a40c-8b53-4c99-aef3-2092fae4c77d",
+    "3f58d12b-89f9-41d4-8946-3ac59fddf646",
+    "dc917356-eeea-4c15-b990-75cf93d1d6fd",
+    "f79310b3-88db-4e47-b13a-bbf17edfc83b",
+    "f412a04f-f6e0-486d-8ac4-8ca85b6d441e",
+    "1a544aa8-34c5-4725-978b-d717750d7d62",
+    "4cf6f4fe-9a51-4694-a04a-e55fb5afcb9d",
+    "52f78699-f348-41be-b43f-cda8d3d6b08a",
+    "3d65421f-db50-4287-83ff-dfab4749f2bb"
+  ],
+  "nets": [
+    "/A500 socket and input buffers/AMIGA_A1",
+    "/A500 socket and input buffers/AMIGA_A9",
+    "/AMIGA_INT2_N",
+    "/AMIGA_XRDY",
+    "/BUS_DISABLE",
+    "/BUS_READY_C",
+    "/Z_A10",
+    "/Z_CFGIN_N"
+  ]
+}

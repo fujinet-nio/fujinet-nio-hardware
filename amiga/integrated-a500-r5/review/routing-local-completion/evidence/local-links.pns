@@ -1,0 +1,19 @@
+load integrated-a500-r5.kicad_pcb
+policy walk
+mode single
+size 0.2 0
+start 19.9 75 F.Cu
+click 21.5 75
+click 21.5 77
+click 30.5 77
+click 30.5 76
+click 32.1 76
+abort
+start 24.1 75.5 F.Cu
+click 25 75.5
+click 25 76.65
+click 30.15 76.65
+click 30.15 75.5
+click 27.9 75.5
+abort
+save native-links.kicad_pcb

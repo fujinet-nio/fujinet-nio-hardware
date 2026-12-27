@@ -1,0 +1,72 @@
+[
+  {
+    "ref": "U40",
+    "via": [
+      "59c75692-74a6-4eb3-9364-5ffbb64f9ee4"
+    ],
+    "xy": [
+      84.05,
+      27.925
+    ],
+    "tracks": [
+      "a01dd442-9b02-49f1-91c0-1ebb7fa6d935"
+    ],
+    "record": "Final native read-back"
+  },
+  {
+    "ref": "U41",
+    "via": [
+      "d67f3f20-7ce1-425c-9de2-ec934f61fad2"
+    ],
+    "xy": [
+      84.05,
+      38.925
+    ],
+    "tracks": [
+      "b0ae967b-09da-4505-8a2d-b206bac2f54c"
+    ],
+    "record": "Final native read-back"
+  },
+  {
+    "ref": "U64",
+    "via": [
+      "458e2fe8-ddbe-4757-9bb8-fcdc6c922003"
+    ],
+    "xy": [
+      53.95,
+      59.95
+    ],
+    "tracks": [
+      "e9696ffe-768e-4ecb-a489-1644fa1b5a98"
+    ],
+    "record": "Final native read-back"
+  },
+  {
+    "ref": "U97",
+    "via": [
+      "8679a22e-9c3d-4fd3-a58f-78c59638af50"
+    ],
+    "xy": [
+      58.55,
+      70.75
+    ],
+    "tracks": [
+      "e70cac4d-9f3c-4810-83ff-2a3ab4c37a25"
+    ],
+    "record": "Final native read-back"
+  },
+  {
+    "ref": "U94",
+    "via": [
+      "8197bb27-669b-41e5-ba32-e4421676843d"
+    ],
+    "xy": [
+      67.45,
+      39.75
+    ],
+    "tracks": [
+      "4b855c48-180d-447c-8984-c69751e33129"
+    ],
+    "record": "Final native read-back"
+  }
+]

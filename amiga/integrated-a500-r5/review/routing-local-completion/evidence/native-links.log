@@ -1,0 +1,38 @@
+> load integrated-a500-r5.kicad_pcb
+ok loaded: 6071 tracks, 214 footprints, rules yes
+> policy walk
+ok
+> mode single
+ok
+> size 0.2 0
+ok
+> start 19.9 75 F.Cu
+ok start on /USB routing and physical recovery/LINK_DP, width 0.2000 gap 0.1500 via 0.600/0.300
+> click 21.5 75
+FAIL click blocked or partial; inspect saved copper
+> click 21.5 77
+FAIL click blocked or partial; inspect saved copper
+> click 30.5 77
+FAIL click blocked or partial; inspect saved copper
+> click 30.5 76
+FAIL click blocked or partial; inspect saved copper
+> click 32.1 76
+FAIL click blocked or partial; inspect saved copper
+> abort
+ok
+> start 24.1 75.5 F.Cu
+ok start on /USB routing and physical recovery/LINK_DN, width 0.2000 gap 0.1500 via 0.600/0.300
+> click 25 75.5
+FAIL click blocked or partial; inspect saved copper
+> click 25 76.65
+FAIL click blocked or partial; inspect saved copper
+> click 30.15 76.65
+FAIL click blocked or partial; inspect saved copper
+> click 30.15 75.5
+FAIL click blocked or partial; inspect saved copper
+> click 27.9 75.5
+ok click complete (+0 items)
+> abort
+ok
+> save native-links.kicad_pcb
+ok saved native-links.kicad_pcb (+0 -0 items)

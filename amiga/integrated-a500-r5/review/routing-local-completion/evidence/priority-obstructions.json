@@ -1,0 +1,25 @@
+{
+  "nets": [
+    "/3V3",
+    "/AMIGA_XRDY",
+    "/Host interface power guard/WAIT_OE_N",
+    "/Z_A10",
+    "/Z_A9"
+  ],
+  "removed": [
+    "90549503-5d9f-440f-95ec-fd4560cda46d",
+    "8586734e-8a62-4fe1-9c01-56ecf8201a31",
+    "12109cd3-8d7d-40c1-a471-5e6cbc47a2fe",
+    "17d555a3-cc73-4dfc-bbb5-3e099f5c1208",
+    "0eb3161a-b9e3-4281-96e3-4f49771a52e5",
+    "25522125-a094-4bd3-be43-98aec5401997",
+    "c12b1ab4-c734-4039-8582-ffd3a31266b2",
+    "94bcbda4-04e5-4a85-8edb-acf199c1d5da",
+    "6890a1be-e35d-4623-b652-efa90a333812",
+    "5e6b661c-91ef-400b-b859-4c2ad94985bf",
+    "40244a7a-0a0b-43cc-b0e6-b54ec1f45b1b",
+    "60d53a2e-4680-464a-bf6c-0a1f86cdae75",
+    "2c1d95cb-784d-4151-9014-620b6b026ba3",
+    "04a5d5b9-f210-4cea-b76f-8954407c741a"
+  ]
+}

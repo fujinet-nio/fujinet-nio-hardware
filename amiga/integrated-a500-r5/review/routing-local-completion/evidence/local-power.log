@@ -1,0 +1,264 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route.py repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-local-completion/candidate/integrated-a500-r5.kicad_pcb --output repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-local-completion/candidate/local-power.kicad_pcb --nets "/RP2350B and support/RP_DVDD" /3V3_BUS /3V3 /GND --layers F.Cu B.Cu --track-width .2 --clearance .125 --via-size .45 --via-drill .2 --same-net-pad-clearance .1 --no-bga-zone --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard --max-ripup 0 --keep-input-copper --quick 1 --grid-step .05 --max-iterations 100000
+ENV KNOBS: none
+--clearance 0.125: the Default net class routes at it this run; other classes are honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-local-completion/candidate/integrated-a500-r5.kicad_pcb to expand net patterns...
+Routing 4 nets: ['/RP2350B and support/RP_DVDD', '/3V3_BUS', '/3V3', '/GND']
+Netclass clearances for 12 net(s), honored in full (no --clearance-ceiling) (mm: [0.125]); cross-class max(A,B) respected.
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-local-completion/candidate/integrated-a500-r5.kicad_pcb...
+Using 2 routing layers: ['F.Cu', 'B.Cu']
+  Full-stack: appended 2 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu, In2.Cu
+  Layer costs: F.Cu=1.0x, B.Cu=3.0x, In1.Cu=-1x, In2.Cu=-1x
+BGA exclusion zones disabled (all)
+Same-net pad via clearance 0.1mm (from flag, #581): vias stay off same-net pads
+
+Skipping 1 already-routed net(s): Already fully connected
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 10 rule(s) KiCad grades that the router does not model (10 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+  .kicad_dru: rule 'USB isolated microstrip environment': clearance 0.6mm scoped by net class / item type / net name -- handled by the scoped channel (#1491)
+  .kicad_dru: rule 'R5_LOCAL_MUX_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_LOCAL_R_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U2_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U1_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_ESP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_RP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_CONNECTOR_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+Class/type-scoped clearance rule from the board's .kicad_dru (#1491): 'USB isolated microstrip environment' 0.6mm when "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()" -- replaces the class value; a relaxing one only as far as every routed net allows
+
+Analyzing layer swaps for 3 multi-point net(s) spanning layers...
+  No common layer found for 1 multi-point net(s) (left as-is)
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 3 nets with 1 crossing conflicts detected
+WARNING: Could not find pads for both stub groups in /RP2350B and support/RP_DVDD (found 1 pads)
+MPS Round 1: 2 units: /RP2350B and support/RP_DVDD, /3V3_BUS
+MPS Round 2: 1 units: /3V3
+
+Routing 3 single-ended net(s)...
+============================================================
+Building base obstacle map...
+6 pre-existing net(s) left out of rip candidacy: a clearance rule in the .kicad_dru prices them apart from the nets routed here, and re-routing them would widen this call's stamps (/ESP32-S3 module and microSD/ESP_USB_DN, /ESP32-S3 module and microSD/ESP_USB_DP, /RP2350B and support/RP_USB_DN, /RP2350B and support/RP_USB_DP, /RP_DN, /RP_DP)
+165 unprotected pre-existing net(s) registered as main-pass rip candidates (<=30 seg/<=6 via, custody-backed; KICAD_RIP_PREEXISTING=0 disables)
+  [setup] rules, nets and layer setup: 1.6s (run clock 2s)
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Plan: 0 of 0 net(s) routed by a plan made of them together (1 round(s), 0 via(s), 2.4 s)
+Plan: 4 of 10 supply pad(s) with no via given one by the same plan; 7 of them on an island of their own layer's pour (3V3 at R10.1, 3V3 at U71.14, 3V3 at U98.8, 3V3 at U97.8, 3V3 at U43.20, 3V3 at U20.50, 3V3 at U1.10); left to the plane step: 3V3 at C26.1 piece, 3V3 at U71.14, 3V3 at U98.8, 3V3 at U97.8, 3V3 at U43.20, 3V3 at U1.10
+Plan: 2 of 3 piece(s) of a pour off its main body joined to it by the same plan (3V3 at C27.1 piece, 3V3 at C32.1 piece, 3V3 at C26.1 piece)
+Plan: pass 1 over the pads not joined with the plan's routes laid: 9 island(s), 7 with no via and no way of its own to one (3V3 at U71.14, 3V3 at U98.8, 3V3 at U97.8, 3V3 at U43.20, 3V3 at U20.50, 3V3 at U1.10, 3V3 at R10.1)
+Plan: pass 2 over the pads not joined with the plan's routes laid: 7 island(s), 0 with no via and no way of its own to one
+Plan: 4 supply pad(s) tapped by the plan laid (69 track(s), 5 via(s))
+Base obstacle map built in 2.46s
+  [setup] base obstacle map: 2.5s (run clock 5s)
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.48s (223 nets)
+Plane fragility: exact-fill geometry (97 filled island(s) from KiCad refill)
+Plane fragility field: 8262191 cells near the edges of 4 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+  [setup] plane fragility field: 3.9s (run clock 9s)
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 8.5s (run clock 9s); routing starts
+
+[1/3] Routing /RP2350B and support/RP_DVDD (id=104)
+  Detected multi-point net with 6 pads (Phase 1: main route only)
+  Existing copper joins 6 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 4 and 5, length=2.83mm)
+  Phase 1 routed in 4104 iterations, 4 segments
+  SUCCESS: 4 segments, 0 vias, 4104 iterations, length=40.04mm (stubs=37.85mm) (0.25s)
+
+[2/3] Routing /3V3_BUS (id=20)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=35.90mm)
+  Phase 1 routed in 49613 iterations, 4 segments
+  SUCCESS: 4 segments, 1 vias, 49613 iterations, length=244.79mm (stubs=239.45mm) (0.19s)
+
+[3/3] Routing /3V3 (id=27)
+  Detected multi-point net with 57 pads (Phase 1: main route only)
+  Existing copper joins 57 terminals into 9 group(s)
+  POUR-LAUNCH v3: +402 region-laddered target(s) across 7 component(s) (phase 1)
+  Multi-point net Phase 1: routing longest MST edge (pads 32 and 28, length=10.79mm)
+  Phase 1 edge (pads 32,28) failed after 5291 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/8) (pads 44 and 47, length=9.00mm)
+  Phase 1 edge (pads 44,47) failed after 9074 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (3/8) (pads 8 and 9, length=5.60mm)
+  Phase 1 edge (pads 8,9) failed after 5253 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (4/8) (pads 18 and 17, length=5.58mm)
+  Phase 1 edge (pads 18,17) failed after 8577 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (5/8) (pads 38 and 36, length=4.80mm)
+  Phase 1 edge (pads 38,36) failed after 5163 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (6/8) (pads 26 and 29, length=3.25mm)
+  Phase 1 routed in 33513 iterations, 4 segments
+  SUCCESS: 4 segments, 0 vias, 33513 iterations, length=758.37mm (stubs=756.62mm) (0.81s)
+
+Sync pcb_data: 4805 -> 4793 (kept stubs) -> 4805 (after adding 12)
+
+============================================================
+Multi-point Phase 3: Routing 9 tap connections
+============================================================
+Phase 3 order (boxed-in risk first): /3V3, /RP2350B and support/RP_DVDD, /3V3_BUS
+
+/3V3 (net 27):
+  POUR-LAUNCH v3: +377 region-laddered target(s) across 6 component(s) (phase 3)
+  Multi-point net Phase 3: routing 7 remaining MST edges (longest first)
+    [1/9] Routing MST edge: pad 32 -> pad 28 (length=10.79mm) target=(42.86, 81.05)
+      backward stuck (293 < 5000), forward=5000
+        backward cell (857, 1621, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5293 iterations (0.01s)
+    [2/9] (1 failed) Routing MST edge: pad 44 -> pad 47 (length=9.00mm) target=(62.40, 69.25)
+      backward stuck (4059 < 5000), forward=5000
+        backward cell (1248, 1385, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 9059 iterations (0.01s)
+    [3/9] (2 failed) Routing MST edge: pad 8 -> pad 9 (length=5.60mm) target=(27.90, 76.50)
+      backward stuck (235 < 5000), forward=5000
+        backward cell (558, 1530, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5235 iterations (0.01s)
+    [4/9] (3 failed) Routing MST edge: pad 18 -> pad 17 (length=5.58mm) target=(36.10, 57.80)
+      backward stuck (3506 < 5000), forward=5000
+        backward cell (722, 1156, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 8506 iterations (0.01s)
+    [5/9] (4 failed) Routing MST edge: pad 38 -> pad 36 (length=4.80mm) target=(53.40, 79.25)
+      backward stuck (123 < 5000), forward=5000
+        backward cell (1068, 1585, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5123 iterations (0.01s)
+    [6/9] (5 failed) Routing MST edge: pad 41 -> pad 40 (length=0.27mm) target=(58.14, 49.22)
+      Routed in 142518 iterations (0.04s)
+    [7/9] (5 failed) Routing MST edge: pad 55 -> pad 56 (length=0.20mm) target=(77.14, 60.92)
+      backward stuck (261 < 5000), forward=5000
+        backward cell (1543, 1218, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5261 iterations (0.02s)
+    Fallback: attempting orphaned pad 17 directly from connected copper
+    [8/9] (6 failed) Routing MST edge: pad 26 -> pad 17 (length=10.52mm) target=(36.10, 57.80)
+      backward stuck (3506 < 5000), forward=5000
+        backward cell (722, 1156, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 8506 iterations (0.01s)
+    Fallback: attempting orphaned pad 47 directly from connected copper
+    [9/9] (7 failed) Routing MST edge: pad 40 -> pad 47 (length=24.29mm) target=(62.40, 69.25)
+      backward stuck (4059 < 5000), forward=5000
+        backward cell (1248, 1385, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 9059 iterations (0.01s)
+    Fallback: attempting orphaned pad 28 directly from connected copper
+    [10/9] (8 failed) Routing MST edge: pad 29 -> pad 28 (length=28.73mm) target=(42.86, 81.05)
+      backward stuck (293 < 5000), forward=5000
+        backward cell (857, 1621, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5293 iterations (0.01s)
+    Fallback: attempting orphaned pad 56 directly from connected copper
+    [11/9] (9 failed) Routing MST edge: pad 40 -> pad 56 (length=30.71mm) target=(77.14, 60.92)
+      backward stuck (261 < 5000), forward=5000
+        backward cell (1543, 1218, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5261 iterations (0.01s)
+    Fallback: attempting orphaned pad 36 directly from connected copper
+    [12/9] (10 failed) Routing MST edge: pad 29 -> pad 36 (length=34.23mm) target=(53.40, 79.25)
+      backward stuck (123 < 5000), forward=5000
+        backward cell (1068, 1585, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5123 iterations (0.01s)
+    Fallback: attempting orphaned pad 9 directly from connected copper
+    [13/9] (11 failed) Routing MST edge: pad 26 -> pad 9 (length=37.43mm) target=(27.90, 76.50)
+      backward stuck (235 < 5000), forward=5000
+        backward cell (558, 1530, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5235 iterations (0.01s)
+  Warning: 6 pad(s) not connected (12 MST edge(s) failed)
+  Phase 3 routing complete: 1 edges, 14 total segments, 1 total vias
+  NOT CONNECTED (so far): /3V3 - U1 pad 10 at (27.90, 76.50) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - ? pad  at (36.10, 57.80) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - U71 pad 14 at (42.86, 81.05) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - U98 pad 8 at (53.40, 79.25) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - U97 pad 8 at (62.40, 69.25) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - U43 pad 20 at (77.14, 60.92) - may still be recovered; final verdict in the end-of-run summary
+  Added 10 tap segments, 1 tap vias
+  Net total time: 0.72s, 252985 iterations
+
+/RP2350B and support/RP_DVDD (net 104):
+  No remaining MST edges to route in Phase 3
+  Net total time: 0.13s, 4104 iterations
+
+/3V3_BUS (net 20):
+  Multi-point net Phase 3: routing 2 remaining MST edges (longest first)
+    [14/9] (12 failed) Routing MST edge: pad 1 -> pad 2 (length=9.15mm) target=(67.35, 38.00)
+      Routed in 9192 iterations (0.00s)
+    [15/9] (12 failed) Routing MST edge: pad 2 -> pad 3 (length=3.45mm) target=(68.80, 40.00)
+      Routed in 12 iterations (0.00s)
+  Phase 3 routing complete: 2 edges, 27 total segments, 1 total vias
+  Added 23 tap segments, 0 tap vias
+  Net total time: 0.17s, 58817 iterations
+Closed 1 stub gap(s) to same-net copper
+Octolinear smoothing: pour check 0.32 s on the kicad_refill fill
+Octolinear smoothing: collapsed 4 staircase span(s) on 2 net(s), -0.34 mm of copper (#536)
+Bridged 2 same-net soft joint(s) with a tiny connector
+Merged 1 collinear joint(s) on 1 net(s): -1 redundant segment(s) (#811)
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  2/3 routed
+  Multi-point:   146/154 pads connected (8 FAILED)
+  Total vias:    2
+  Search time:   1.25s (net search only, not the whole run)
+  Iterations:    87,230
+  Fragility refresh (#466): 6 windows, 0.18s total
+
+Failed multi-point connections:
+  /3V3: C26 pad 1 at (35.27, 57.80) not connected
+  /3V3: U71 pad 14 at (42.86, 81.05) not connected
+  /3V3: U98 pad 8 at (53.40, 79.25) not connected
+  /3V3: U97 pad 8 at (62.40, 69.25) not connected
+  /3V3: U43 pad 20 at (77.14, 60.92) not connected
+  /3V3: U20 pad 5 at (37.10, 57.80) not connected
+  /3V3: C125 pad 1 at (64.42, 69.25) not connected
+  /3V3: U1 pad 10 at (27.90, 76.50) not connected
+JSON_SUMMARY: {"routed_single": ["/RP2350B and support/RP_DVDD", "/3V3_BUS"], "failed_single": [], "open_single": [], "failed_multipoint": [{"net_name": "/3V3", "failed_pads": [{"component_ref": "C26", "pad_number": "1", "x": 35.275, "y": 57.8}, {"component_ref": "U71", "pad_number": "14", "x": 42.8625, "y": 81.05}, {"component_ref": "U98", "pad_number": "8", "x": 53.4, "y": 79.25}, {"component_ref": "U97", "pad_number": "8", "x": 62.4, "y": 69.25}, {"component_ref": "U43", "pad_number": "20", "x": 77.1375, "y": 60.925}, {"component_ref": "U20", "pad_number": "5", "x": 37.1, "y": 57.8}, {"component_ref": "C125", "pad_number": "1", "x": 64.425, "y": 69.25}, {"component_ref": "U1", "pad_number": "10", "x": 27.9, "y": 76.5}]}], "multipoint_nets": 3, "multipoint_pads_connected": 146, "multipoint_pads_total": 154, "multipoint_edges_routed": 6, "multipoint_edges_failed": 12, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 2, "failed": 1, "total_time": 1.25, "total_iterations": 87230, "total_vias": 2, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "R5_USB_U2_ESCAPE geometry", "R5_USB_U1_ESCAPE geometry", "R5_USB_ESP_ESCAPE geometry", "R5_USB_RP_ESCAPE geometry", "R5_USB_CONNECTOR_ESCAPE geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 97, "refill_status": "ok", "why": "the KiCad refill succeeded", "machine_dependent": false}, "quick": {"level": 1, "skipped": ["net_rescue", "terminal_escalation", "plane_finalize", "reconciliation"], "why": "a placement review first round: what is open and what cost most names what to move; route again to ship"}, "oracle_check": "disabled", "pad_pairs_connected": 145, "pad_pairs_total": 151, "pad_pairs_open": [{"net": "/3V3", "pairs_connected": 110, "pairs_total": 116, "outcome": "open", "open_subtype": "partial"}], "net_keepouts": [], "rule_area_keepouts": [], "scope": "run", "env_knobs": {}}
+
+Writing output to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-local-completion/candidate/local-power.kicad_pcb...
+Adding 5 via(s) from stub layer swapping
+Adding 69 stub segment(s) from bare-pad target swaps
+Successfully wrote repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-local-completion/candidate/local-power.kicad_pcb
+  Strict collapse (#1063, end of run): removed 1 redundant segment(s) on 1 net(s)
+  Pour-redundant tracks (end of run): none removed -- the run leaves 1 of its net(s) open (/3V3), which a later step routes across the pour
+VIA_IN_PAD_JSON: {"count": 0, "sites": [], "stamped": 0, "restored": 0, "protected": 0, "unstampable": 0, "site_created": 0, "unprotected": [], "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"}
+JSON_REGRADE: {"board": "file", "graded_nets": 3, "seconds": 2.19, "routed_single": ["/RP2350B and support/RP_DVDD", "/3V3_BUS"], "failed_single": [], "open_single": [], "failed_multipoint": [{"net_name": "/3V3", "failed_pads": [{"x": 35.275, "y": 57.8, "component_ref": "C26", "pad_number": "1"}, {"x": 42.8625, "y": 81.05, "component_ref": "U71", "pad_number": "14"}, {"x": 53.4, "y": 79.25, "component_ref": "U98", "pad_number": "8"}, {"x": 62.4, "y": 69.25, "component_ref": "U97", "pad_number": "8"}, {"x": 77.1375, "y": 60.925, "component_ref": "U43", "pad_number": "20"}, {"x": 37.1, "y": 57.8, "component_ref": "U20", "pad_number": "5"}, {"x": 64.425, "y": 69.25, "component_ref": "C125", "pad_number": "1"}, {"x": 27.9, "y": 76.5, "component_ref": "U1", "pad_number": "10"}]}], "multipoint_pads_total": 154, "multipoint_pads_connected": 146, "successful": 2, "failed": 1, "unowned_broken": [], "recovered": [], "pad_pairs": {"/3V3": {"total": 116, "connected": 110, "copper": true}}, "broken_by_run": [], "pour_fill": {"graded_on": "kicad_refill", "islands": {"/3V3 on B.Cu": 27, "/3V3 on F.Cu": 77, "/GND on In1.Cu": 1, "/GND on In2.Cu": 1}, "poured_nothing": []}}
+
+============================================================
+Run complete -- whole run, re-graded on the written board (3 net(s), 2.2s)
+============================================================
+  Single-ended:  2/3 routed
+  Multi-point:   146/154 pads connected (8 FAILED)
+  Ships broken: 1 net(s) -- the `failed` count, over every net the run owns
+  Net-filtered keep-outs: no bound-net copper inside a region on the shipped board
+  Keep-out rule areas: no forbidden copper inside an area on the shipped board
+JSON_SHIPPED_AUDIT: {"net_keepouts": [], "rule_area_keepouts": []}
+JSON_IMPROVEMENT_GATE: {"lost": [], "gained": ["/3V3_BUS", "/RP2350B and support/RP_DVDD"], "lost_zone": [], "gained_zone": [], "worsened": [], "fragmented": [], "disconnected_pads_before": 104, "disconnected_pads_after": 89, "joins_needed_before": 95, "joins_needed_after": 87, "joins_compared": 223, "nets_compared": 223, "verdict": "accept"}
+JSON_SUMMARY_MIN: {"escalations": 0, "failed": 1, "failed_single": [], "main_loop_time_s": 1.25, "min_clearance_used": 0.125, "multipoint_deficit": 8, "open_single": [], "pad_pairs_open": {"count": 1, "nets": ["/3V3"]}, "regraded_nets": 3, "routed": 2, "scope": "merged", "terminal_restores_broken": [], "vias": 2}
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+  Route-step trade recorded for the next step's gate: lost 0, gained 2 (accept)
+Wall time: 19.0s (whole run)
+EXIT=0

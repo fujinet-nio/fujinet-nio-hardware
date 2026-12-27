@@ -1,0 +1,66 @@
+[
+  {
+    "uuid": "3339d99e-1148-42cf-ae9d-76603010553b",
+    "net": "/Z_A10"
+  },
+  {
+    "uuid": "d4f209f2-5cb1-446d-acf2-9cadef4fa9da",
+    "net": "/Z_A10"
+  },
+  {
+    "uuid": "2b8d1e47-247e-48d4-852c-6e3af003f8a4",
+    "net": "/BUS_DISABLE"
+  },
+  {
+    "uuid": "587e95b9-87a5-48ba-9185-362de645a6c8",
+    "net": "/Z_A10"
+  },
+  {
+    "uuid": "252eb959-8bf3-4b2d-a9e3-0d304183c1e6",
+    "net": "/Z_A10"
+  },
+  {
+    "uuid": "cc4bb9f1-27a6-4fff-9bfb-c9249fb96c82",
+    "net": "/Z_A10"
+  },
+  {
+    "uuid": "8299f326-bda3-46bd-b012-694a71f0e0fd",
+    "net": "/Z_A10"
+  },
+  {
+    "uuid": "465125c5-5aa9-4b4b-a14f-c3ac206e657e",
+    "net": "/Z_A10"
+  },
+  {
+    "uuid": "23da440d-7203-41f0-ac45-411647851976",
+    "net": "/Z_A10"
+  },
+  {
+    "uuid": "3921d300-9408-4bf4-9fe9-7264e8e78a2e",
+    "net": "/Z_A10"
+  },
+  {
+    "uuid": "0bdef454-6c55-401c-af06-e9e361743b44",
+    "net": "/BUS_DISABLE"
+  },
+  {
+    "uuid": "16197ae1-47d0-44bb-aa12-deddea9ea84c",
+    "net": "/Z_A10"
+  },
+  {
+    "uuid": "17bf4869-8d46-4845-b8da-a7c587088c78",
+    "net": "/Z_A10"
+  },
+  {
+    "uuid": "8cae57bb-8e21-4893-85d3-5346bc562455",
+    "net": "/BUS_DISABLE"
+  },
+  {
+    "uuid": "b6cb04bb-2eaa-4df7-8b9d-f7607b2bc4a5",
+    "net": "/Z_A10"
+  },
+  {
+    "uuid": "602b9989-d76b-46e0-96c6-fbd7ec9f526f",
+    "net": "/Z_A10"
+  }
+]

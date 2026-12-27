@@ -1,0 +1,296 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route.py repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-local-completion/candidate/integrated-a500-r5.kicad_pcb --output repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-local-completion/candidate/local-ground-repair.kicad_pcb --nets "/A500 socket and input buffers/AMIGA_A1" "/A500 socket and input buffers/AMIGA_A9" /AMIGA_INT2_N /AMIGA_XRDY /BUS_DISABLE /BUS_READY_C /Z_A10 /Z_CFGIN_N --layers F.Cu B.Cu --track-width .2 --clearance .125 --via-size .45 --via-drill .2 --same-net-pad-clearance .1 --no-bga-zone --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard --max-ripup 0 --keep-input-copper --quick 1
+ENV KNOBS: none
+--clearance 0.125: the Default net class routes at it this run; other classes are honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-local-completion/candidate/integrated-a500-r5.kicad_pcb to expand net patterns...
+Routing 8 nets: ['/A500 socket and input buffers/AMIGA_A1', '/A500 socket and input buffers/AMIGA_A9', '/AMIGA_INT2_N', '/AMIGA_XRDY', '/BUS_DISABLE']...
+Netclass clearances for 12 net(s), honored in full (no --clearance-ceiling) (mm: [0.125]); cross-class max(A,B) respected.
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-local-completion/candidate/integrated-a500-r5.kicad_pcb...
+Using 2 routing layers: ['F.Cu', 'B.Cu']
+  Full-stack: appended 2 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu, In2.Cu
+  Layer costs: F.Cu=1.0x, B.Cu=3.0x, In1.Cu=-1x, In2.Cu=-1x
+BGA exclusion zones disabled (all)
+Same-net pad via clearance 0.1mm (from flag, #581): vias stay off same-net pads
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 10 rule(s) KiCad grades that the router does not model (10 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+  .kicad_dru: rule 'USB isolated microstrip environment': clearance 0.6mm scoped by net class / item type / net name -- handled by the scoped channel (#1491)
+  .kicad_dru: rule 'R5_LOCAL_MUX_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_LOCAL_R_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U2_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U1_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_ESP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_RP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_CONNECTOR_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+Class/type-scoped clearance rule from the board's .kicad_dru (#1491): 'USB isolated microstrip environment' 0.6mm when "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()" -- replaces the class value; a relaxing one only as far as every routed net allows
+
+Analyzing layer swaps for 3 multi-point net(s) spanning layers...
+  No common layer found for 1 multi-point net(s) (left as-is)
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 8 nets with 6 crossing conflicts detected
+WARNING: Could not find pads for both stub groups in /AMIGA_XRDY (found 1 pads)
+WARNING: Could not find pads for both stub groups in /BUS_READY_C (found 0 pads)
+MPS Round 1: 5 units: /A500 socket and input buffers/AMIGA_A1, /A500 socket and input buffers/AMIGA_A9, /AMIGA_XRDY, /Z_CFGIN_N, /Z_A10
+MPS Round 2: 2 units: /BUS_READY_C, /AMIGA_INT2_N
+MPS Round 3: 1 units: /BUS_DISABLE
+
+Routing 8 single-ended net(s)...
+============================================================
+Building base obstacle map...
+4 pre-existing net(s) left out of rip candidacy: a clearance rule in the .kicad_dru prices them apart from the nets routed here, and re-routing them would widen this call's stamps (/ESP32-S3 module and microSD/ESP_USB_DN, /ESP32-S3 module and microSD/ESP_USB_DP, /RP_DN, /RP_DP)
+159 unprotected pre-existing net(s) registered as main-pass rip candidates (<=30 seg/<=6 via, custody-backed; KICAD_RIP_PREEXISTING=0 disables)
+Pour guard (#1260): /3V3 pour on B.Cu is outside this run's nets, and no routed net has a pad inside 3 of its island(s) (11.6 mm^2) -- blocked, so no track cuts them (KICAD_POUR_GUARD=0 reverts)
+Pour guard (#1260): /3V3 pour on B.Cu: islands left crossable -- 18 hold a routed net's terminal; 2 are below the minimum island area on one anchor
+Pour guard (#1260): /3V3 pour on F.Cu is outside this run's nets, and no routed net has a pad inside 54 of its island(s) (1182.2 mm^2) -- blocked, so no track cuts them (KICAD_POUR_GUARD=0 reverts)
+Pour guard (#1260): /3V3 pour on F.Cu: islands left crossable -- 13 hold a routed net's terminal; 3 are below the minimum island area on one anchor
+Pour guard (#1260): /GND pour on In1.Cu: islands left crossable -- 1 hold a routed net's terminal
+Pour guard (#1260): /GND pour on In2.Cu: islands left crossable -- 1 hold a routed net's terminal
+  [setup] pour guard (KiCad zone refill + island scan): 3.3s (run clock 4s)
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Base obstacle map built in 3.53s
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.24s (223 nets)
+Plane fragility: exact-fill geometry (95 filled island(s) from KiCad refill)
+Plane fragility field: 2064836 cells near the edges of 4 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 4.9s (run clock 5s); routing starts
+
+[1/8] Routing /A500 socket and input buffers/AMIGA_A1 (id=78)
+backward stuck (89 < 5000), forward=5000
+  backward cell (829, 273, layer=0): ok, 0/8 neighbors blocked
+No route found after 5089 iterations (both directions)
+  FAILED: Could not find route (0.65s)
+  Backward direction failed fastest (89 iterations, 50 blocked cells)
+  Frontier blocked by 2 nets (21 cells, 21 unique; near: 21 src, 21 tgt)
+  Coverage: 21/50 frontier cells attributed to routed nets; 29 static/unrippable
+  Top blockers:
+    1. /A500 socket and input buffers/AMIGA_A2: 15 (71.4%), 15 uniq (100%), near: 15 src, 15 tgt
+    2. /A500 socket and input buffers/AMIGA_A3: 6 (28.6%), 6 uniq (100%), near: 6 src, 6 tgt
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 5089 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion. For fine-pitch parts try a finer grid and/or smaller clearance/track, e.g. --grid-step 0.025 scoped to just the failing nets via --nets (board-global it is ~21M cells/layer and may exhaust memory) --track-width 0.15 (current: grid 0.1, clearance 0.125, track 0.2 mm); 2 of its 2 pad(s) sit off the 0.1 mm grid, and --grid-step 0.025 puts them closer to the grid
+      PRE-EXISTING rip: '/A500 socket and input buffers/AMIGA_A3' (earlier-step copper) removed -- queued for reroute this run; original restored if the reroute fails
+      PRE-EXISTING rip: '/A500 socket and input buffers/AMIGA_A3' (earlier-step copper) removed -- queued for reroute this run; original restored if the reroute fails
+
+[2/8 (1 failed)] Routing /A500 socket and input buffers/AMIGA_A9 (id=176)
+  SUCCESS: 5 segments, 2 vias, 7200 iterations, length=24.91mm (stubs=11.08mm) (0.05s)
+
+[3/8 (1 failed)] Routing /AMIGA_XRDY (id=198)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Existing copper joins 4 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=3.10mm)
+  Phase 1 routed in 120 iterations, 7 segments
+  SUCCESS: 7 segments, 0 vias, 120 iterations, length=43.11mm (stubs=39.54mm) (0.04s)
+
+[4/8 (1 failed)] Routing /Z_CFGIN_N (id=277)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No route found after 200000 iterations (forward), trying backward...
+No route found after 410000 iterations (both directions)
+  FAILED: Could not find route (0.17s)
+  Forward direction failed fastest (205000 iterations, 10000 blocked cells)
+  Frontier blocked by 51 nets (4044 cells, 4044 unique; near: 4 src, 0 tgt)
+  Coverage: 4044/10000 frontier cells attributed to routed nets; 5956 static/unrippable
+  Top blockers:
+    1. /A500 socket and input buffers/AMIGA_READ: 345 (8.5%), 345 uniq (100%)
+    2. /A500 socket and input buffers/AMIGA_A21: 308 (7.6%), 308 uniq (100%)
+    3. /AMIGA_DTACK_N: 220 (5.4%), 220 uniq (100%)
+    4. /A500 socket and input buffers/AMIGA_A16: 178 (4.4%), 178 uniq (100%)
+    5. /A500 socket and input buffers/AMIGA_A23: 170 (4.2%), 170 uniq (100%)
+    6. /A500 socket and input buffers/AMIGA_A20: 166 (4.1%), 166 uniq (100%)
+    7. /A500 socket and input buffers/AMIGA_A17: 159 (3.9%), 159 uniq (100%)
+    8. /AMIGA_D14: 138 (3.4%), 138 uniq (100%)
+    9. /Z_D14: 137 (3.4%), 137 uniq (100%)
+    10. /AMIGA_BERR_N: 134 (3.3%), 134 uniq (100%)
+    ... and 41 more nets (2089 cells)
+  ROUTE FAILED - no rippable blockers found
+  Hint: the blocking copper belongs to 7 pre-existing net(s) committed by an earlier run/step; 7 of them this run may not rip. Retry with --rip-existing-nets '/Z_D12' '/Z_A22' '/Z_D11' '/Z_A21' '/Hardware bus interlocks/LO_ACTIVE' '/BUS_DISABLE' '/IRQ_REQ' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 1 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+      PRE-EXISTING rip: '/Z_LDS_N' (earlier-step copper) removed -- queued for reroute this run; original restored if the reroute fails
+      PRE-EXISTING rip: '/AMIGA_RESET_N' (earlier-step copper) removed -- queued for reroute this run; original restored if the reroute fails
+
+[5/8 (2 failed)] Routing /Z_A10 (id=190)
+  SUCCESS: 17 segments, 2 vias, 27275 iterations, length=75.57mm (stubs=44.01mm) (0.05s)
+
+[6/8 (2 failed)] Routing /BUS_READY_C (id=220)
+  Detected multi-point net with 5 pads (Phase 1: main route only)
+  Existing copper joins 5 terminals into 3 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 3 and 1, length=21.65mm)
+  Phase 1 edge (pads 3,1) failed after 221826 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/2) (pads 0 and 3, length=9.20mm)
+  Phase 1 routed in 236937 iterations, 11 segments
+  SUCCESS: 11 segments, 1 vias, 236937 iterations, length=48.28mm (stubs=38.37mm) (0.09s)
+
+[7/8 (2 failed)] Routing /AMIGA_INT2_N (id=197)
+  SUCCESS: 7 segments, 0 vias, 16430 iterations, length=44.34mm (stubs=39.43mm) (0.04s)
+
+[8/8 (2 failed)] Routing /BUS_DISABLE (id=19)
+  Detected multi-point net with 7 pads (Phase 1: main route only)
+  Existing copper joins 7 terminals into 4 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 1 and 2, length=14.90mm)
+  Phase 1 edge (pads 1,2) failed after 5266 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/3) (pads 2 and 3, length=5.80mm)
+  Phase 1 edge (pads 2,3) failed after 5254 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (3/3) (pads 3 and 4, length=5.20mm)
+  Phase 1 routed in 11489 iterations, 2 segments
+  SUCCESS: 2 segments, 0 vias, 11489 iterations, length=113.57mm (stubs=111.53mm) (0.06s)
+
+Sync pcb_data: 4728 -> 4679 (kept stubs) -> 4728 (after adding 49)
+
+============================================================
+Multi-point Phase 3: Routing 3 tap connections
+============================================================
+Phase 3 order (boxed-in risk first): /BUS_READY_C, /BUS_DISABLE, /AMIGA_XRDY
+
+/BUS_READY_C (net 220):
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [1/3] Routing MST edge: pad 3 -> pad 1 (length=21.65mm) target=(52.40, 79.30)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 200000 iterations (forward), trying backward...
+      Failed to route MST edge after 221843 iterations (0.04s)
+    Fallback: attempting orphaned pad 1 directly from connected copper
+    [2/3] (1 failed) Routing MST edge: pad 3 -> pad 1 (length=21.65mm) target=(52.40, 79.30)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 200000 iterations (forward), trying backward...
+      Failed to route MST edge after 221843 iterations (0.04s)
+    Fallback: attempting orphaned pad 2 directly from connected copper
+    [2/3] (1 failed) Routing MST edge: pad 3 -> pad 2 (length=21.70mm) target=(52.45, 79.40)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 200000 iterations (forward), trying backward...
+      Failed to route MST edge after 221847 iterations (0.04s)
+    Fallback: attempting orphaned pad 4 directly from connected copper
+    [3/3] (2 failed) Routing MST edge: pad 3 -> pad 4 (length=22.00mm) target=(58.60, 75.95)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 200000 iterations (forward), trying backward...
+      Failed to route MST edge after 221834 iterations (0.04s)
+  Warning: 3 pad(s) not connected (3 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 11 total segments, 1 total vias
+  NOT CONNECTED (so far): /BUS_READY_C - ? pad  at (52.40, 79.30) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /BUS_READY_C - ? pad  at (52.45, 79.40) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /BUS_READY_C - ? pad  at (58.60, 75.95) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.21s, 1124304 iterations
+
+/BUS_DISABLE (net 19):
+  Multi-point net Phase 3: routing 2 remaining MST edges (longest first)
+    [4/3] (3 failed) Routing MST edge: pad 3 -> pad 2 (length=5.80mm) target=(52.10, 56.70)
+      backward stuck (260 < 5000), forward=5000
+        backward cell (521, 567, layer=0): ok, 7/8 neighbors blocked
+          Blocking obstacles: /Z_D11(2 track), /BUS_READY_C(1 track)
+      Failed to route MST edge after 5260 iterations (0.01s)
+    Fallback: attempting orphaned pad 2 directly from connected copper
+    [5/3] (4 failed) Routing MST edge: pad 3 -> pad 2 (length=5.80mm) target=(52.10, 56.70)
+      backward stuck (260 < 5000), forward=5000
+        backward cell (521, 567, layer=0): ok, 7/8 neighbors blocked
+          Blocking obstacles: /Z_D11(2 track), /BUS_READY_C(1 track)
+      Failed to route MST edge after 5260 iterations (0.00s)
+    Fallback: attempting orphaned pad 1 directly from connected copper
+    [5/3] (4 failed) Routing MST edge: pad 3 -> pad 1 (length=20.70mm) target=(48.40, 45.50)
+      Routed in 280924 iterations (0.05s)
+    [6/3] (4 failed) Routing MST edge: pad 1 -> pad 2 (length=14.90mm) target=(52.10, 56.70)
+      backward stuck (166 < 5000), forward=5000
+        backward cell (521, 567, layer=0): ok, 7/8 neighbors blocked
+          Blocking obstacles: /Z_D11(2 track), /BUS_READY_C(1 track)
+      Failed to route MST edge after 5166 iterations (0.00s)
+  Warning: 1 pad(s) not connected (2 MST edge(s) failed)
+  Phase 3 routing complete: 1 edges, 47 total segments, 9 total vias
+  NOT CONNECTED (so far): /BUS_DISABLE - ? pad  at (52.10, 56.70) - may still be recovered; final verdict in the end-of-run summary
+  Added 45 tap segments, 9 tap vias
+  Net total time: 0.13s, 308099 iterations
+
+/AMIGA_XRDY (net 198):
+  No remaining MST edges to route in Phase 3
+  Net total time: 0.04s, 120 iterations
+
+Pre-existing rip outcome(s) (3 net(s)):
+  '/A500 socket and input buffers/AMIGA_A3': original copper restored
+  '/Z_LDS_N': original copper restored
+  '/AMIGA_RESET_N': original copper restored
+Octolinear smoothing: pour check 0.42 s on the kicad_refill fill
+Octolinear smoothing: collapsed 15 staircase span(s) on 5 net(s), -3.08 mm of copper (#536)
+  Fragment sweep: /BUS_DISABLE grades pad-connected and every extra fragment is DEAD copper (3 segment(s), 0 via(s) tied to no pad or pour) -- not a route (#659); not queued for the reconciliation: the late orphan sweep removes it
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  5/8 routed (2 FAILED)
+  Multi-point:   11/12 pads connected (1 FAILED)
+  Total vias:    14
+  Search time:   1.14s (net search only, not the whole run)
+  Iterations:    714,540
+  Fragility refresh (#466): 16 windows, 0.21s total
+  History congestion (#590): 2 contest + 4 rip + 2 blocked-frontier event(s) over 18960 cell(s), peak 0.33mm-equiv (inc 0.1mm, cap 0.5, escalate 0.0, rip weight 1.0, frontier weight 0.25), 0.00s of field upkeep
+
+Failed single-ended nets:
+  /A500 socket and input buffers/AMIGA_A1
+  /Z_CFGIN_N
+
+Failed multi-point connections:
+  /BUS_READY_C: U61 pad 11 at (55.66, 48.50) not connected
+
+============================================================
+FAILED NET HISTORIES
+============================================================
+
+/A500 socket and input buffers/AMIGA_A1:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 5089 iteration(s) (grid 0.1, clearance 0.125, track 0.2 mm); 2 pad(s) off the run grid -- re-route this net scoped (--nets) at --grid-step 0.025, which puts them closer to the grid
+
+/Z_CFGIN_N:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Blocked by pre-existing copper: /Z_D12, /Z_A22, /Z_D11 (+4 more)
+         Hint: the blocking copper belongs to 7 pre-existing net(s) committed by an earlier run/step; 7 of them this run may not rip. Retry with --rip-existing-nets '/Z_D12' '/Z_A22' '/Z_D11' '/Z_A21' '/Hardware bus interlocks/LO_ACTIVE' '/BUS_DISABLE' '/IRQ_REQ' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 1 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+JSON_SUMMARY: {"routed_single": ["/A500 socket and input buffers/AMIGA_A9", "/AMIGA_XRDY", "/Z_A10", "/AMIGA_INT2_N", "/BUS_DISABLE"], "failed_single": ["/A500 socket and input buffers/AMIGA_A1", "/Z_CFGIN_N"], "open_single": [], "failed_multipoint": [{"net_name": "/BUS_READY_C", "failed_pads": [{"component_ref": "U61", "pad_number": "11", "x": 55.6625, "y": 48.5}]}], "multipoint_nets": 3, "multipoint_pads_connected": 11, "multipoint_pads_total": 12, "multipoint_edges_routed": 4, "multipoint_edges_failed": 5, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 5, "failed": 3, "total_time": 1.14, "total_iterations": 714540, "total_vias": 14, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "R5_USB_U2_ESCAPE geometry", "R5_USB_U1_ESCAPE geometry", "R5_USB_ESP_ESCAPE geometry", "R5_USB_RP_ESCAPE geometry", "R5_USB_CONNECTOR_ESCAPE geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 95, "refill_status": "ok", "why": "the KiCad refill succeeded (memo hit)", "machine_dependent": false}, "pour_guard": {"source": "kicad_refill", "why": "", "pours": [{"net": "/3V3", "layer": "B.Cu", "blocked_islands": 3, "blocked_mm2": 11.6, "crossable_islands": 18, "minor_islands": 2}, {"net": "/3V3", "layer": "F.Cu", "blocked_islands": 54, "blocked_mm2": 1182.2, "crossable_islands": 13, "minor_islands": 3}, {"net": "/GND", "layer": "In1.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}, {"net": "/GND", "layer": "In2.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}]}, "quick": {"level": 1, "skipped": ["net_rescue", "terminal_escalation", "plane_finalize", "reconciliation"], "why": "a placement review first round: what is open and what cost most names what to move; route again to ship"}, "preexisting_rips": {"/A500 socket and input buffers/AMIGA_A3": "original copper restored", "/Z_LDS_N": "original copper restored", "/AMIGA_RESET_N": "original copper restored"}, "oracle_check": "disabled", "blockers": [{"net": "/A500 socket and input buffers/AMIGA_A1", "stage": "single_ended", "blocked_by": [{"net": "/A500 socket and input buffers/AMIGA_A2", "blocked_count": 15, "unique_cells": 15, "track_cells": 15, "via_cells": 0, "near_target_cells": 15, "near_source_cells": 15}, {"net": "/A500 socket and input buffers/AMIGA_A3", "blocked_count": 6, "unique_cells": 6, "track_cells": 6, "via_cells": 0, "near_target_cells": 6, "near_source_cells": 6}]}, {"net": "/Z_CFGIN_N", "stage": "single_ended", "blocked_by": [{"net": "/A500 socket and input buffers/AMIGA_READ", "blocked_count": 345, "unique_cells": 345, "track_cells": 304, "via_cells": 43, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/A500 socket and input buffers/AMIGA_A21", "blocked_count": 308, "unique_cells": 308, "track_cells": 271, "via_cells": 43, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/AMIGA_DTACK_N", "blocked_count": 220, "unique_cells": 220, "track_cells": 210, "via_cells": 10, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/A500 socket and input buffers/AMIGA_A16", "blocked_count": 178, "unique_cells": 178, "track_cells": 173, "via_cells": 5, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/A500 socket and input buffers/AMIGA_A23", "blocked_count": 170, "unique_cells": 170, "track_cells": 157, "via_cells": 14, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/A500 socket and input buffers/AMIGA_A20", "blocked_count": 166, "unique_cells": 166, "track_cells": 158, "via_cells": 9, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/A500 socket and input buffers/AMIGA_A17", "blocked_count": 159, "unique_cells": 159, "track_cells": 142, "via_cells": 20, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/AMIGA_D14", "blocked_count": 138, "unique_cells": 138, "track_cells": 131, "via_cells": 8, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/Z_D14", "blocked_count": 137, "unique_cells": 137, "track_cells": 137, "via_cells": 0, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/AMIGA_BERR_N", "blocked_count": 134, "unique_cells": 134, "track_cells": 130, "via_cells": 5, "near_target_cells": 0, "near_source_cells": 0}], "more": 41}, {"net": "/Z_CFGIN_N", "stage": "preexisting", "blocked_by": [{"net": "/Z_D12", "preexisting": true}, {"net": "/Z_A22", "preexisting": true}, {"net": "/Z_D11", "preexisting": true}, {"net": "/Z_A21", "preexisting": true}, {"net": "/Hardware bus interlocks/LO_ACTIVE", "preexisting": true}, {"net": "/BUS_DISABLE", "preexisting": true}, {"net": "/IRQ_REQ", "preexisting": true}]}], "boxed_in": [{"verdict": "boxed_in_static", "iterations": 5089, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.2, "via_diameter": null}, "pads_off_grid": 2, "pads": 2, "on_grid_step": 0.025, "on_grid_axes": "", "net": "/A500 socket and input buffers/AMIGA_A1"}], "pad_pairs_connected": 15, "pad_pairs_total": 18, "pad_pairs_open": [{"net": "/A500 socket and input buffers/AMIGA_A1", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/BUS_READY_C", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "partial"}, {"net": "/Z_CFGIN_N", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}], "net_keepouts": [], "rule_area_keepouts": [], "scope": "run", "env_knobs": {}}
+
+Writing output to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-local-completion/candidate/local-ground-repair.kicad_pcb...
+Successfully wrote repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-local-completion/candidate/local-ground-repair.kicad_pcb
+  Strict collapse (#1063, end of run): removed 1 redundant segment(s) on 1 net(s)
+VIA_IN_PAD_JSON: {"count": 0, "sites": [], "stamped": 0, "restored": 0, "protected": 0, "unstampable": 0, "site_created": 0, "unprotected": [], "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"}
+JSON_REGRADE: {"board": "file", "graded_nets": 11, "seconds": 2.14, "routed_single": ["/A500 socket and input buffers/AMIGA_A9", "/AMIGA_XRDY", "/Z_A10", "/AMIGA_INT2_N", "/BUS_DISABLE"], "failed_single": ["/A500 socket and input buffers/AMIGA_A1", "/Z_CFGIN_N"], "open_single": [], "failed_multipoint": [{"net_name": "/BUS_READY_C", "failed_pads": [{"x": 55.6625, "y": 48.5, "component_ref": "U61", "pad_number": "11"}]}], "multipoint_pads_total": 13, "multipoint_pads_connected": 12, "successful": 5, "failed": 3, "unowned_broken": [], "recovered": [], "pad_pairs": {"/A500 socket and input buffers/AMIGA_A1": {"total": 1, "connected": 0, "copper": true}, "/Z_CFGIN_N": {"total": 1, "connected": 0, "copper": true}, "/BUS_READY_C": {"total": 1, "connected": 0, "copper": true}}, "broken_by_run": [], "pour_fill": {"graded_on": "kicad_refill", "islands": {"/3V3 on B.Cu": 23, "/3V3 on F.Cu": 71, "/GND on In1.Cu": 1, "/GND on In2.Cu": 1}, "poured_nothing": []}}
+
+============================================================
+Run complete -- whole run, re-graded on the written board (11 net(s), 2.1s)
+============================================================
+  Single-ended:  5/8 routed (2 FAILED)
+  Multi-point:   12/13 pads connected (1 FAILED)
+  Ships broken: 3 net(s) -- the `failed` count, over every net the run owns
+  Net-filtered keep-outs: no bound-net copper inside a region on the shipped board
+  Keep-out rule areas: no forbidden copper inside an area on the shipped board
+JSON_SHIPPED_AUDIT: {"net_keepouts": [], "rule_area_keepouts": []}
+JSON_IMPROVEMENT_GATE: {"lost": [], "gained": ["/A500 socket and input buffers/AMIGA_A9", "/AMIGA_INT2_N", "/AMIGA_XRDY", "/BUS_DISABLE", "/Z_A10"], "lost_zone": [], "gained_zone": [], "worsened": [], "fragmented": [], "disconnected_pads_before": 101, "disconnected_pads_after": 93, "joins_needed_before": 96, "joins_needed_after": 90, "joins_compared": 223, "nets_compared": 223, "verdict": "accept"}
+JSON_SUMMARY_MIN: {"escalations": 0, "failed": 3, "failed_single": ["/A500 socket and input buffers/AMIGA_A1", "/Z_CFGIN_N"], "main_loop_time_s": 1.14, "min_clearance_used": 0.125, "multipoint_deficit": 1, "open_single": [], "pad_pairs_open": {"count": 3, "nets": ["/A500 socket and input buffers/AMIGA_A1", "/BUS_READY_C", "/Z_CFGIN_N"]}, "regraded_nets": 11, "routed": 5, "scope": "merged", "terminal_restores_broken": [], "vias": 14}
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+  Route-step trade recorded for the next step's gate: lost 0, gained 5 (accept)
+Wall time: 14.5s (whole run)
+EXIT=0

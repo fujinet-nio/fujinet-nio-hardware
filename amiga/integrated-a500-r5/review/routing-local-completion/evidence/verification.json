@@ -1,0 +1,103 @@
+{
+  "baseline_unconnected": 94,
+  "unconnected": 78,
+  "open_nets": {
+    "/3V3": 8,
+    "/A500 socket and input buffers/AMIGA_A1": 1,
+    "/A500 socket and input buffers/AMIGA_AS_N": 1,
+    "/ACK_REQ": 2,
+    "/AMIGA_D1": 1,
+    "/AMIGA_D9": 1,
+    "/BUS_PERMIT": 1,
+    "/BUS_READY_C": 1,
+    "/DATA_DRIVE": 1,
+    "/ESP_DN": 1,
+    "/ESP_DP": 1,
+    "/HOST_RESET_N": 1,
+    "/Hardware bus interlocks/CYCLE_OK": 2,
+    "/Hardware bus interlocks/HI_ACTIVE": 1,
+    "/Hardware bus interlocks/READ_DRIVE": 1,
+    "/Host interface power guard/IRQ_OE_N": 1,
+    "/RP2350B and support/RP_SWCLK": 1,
+    "/RP_RUN_C": 1,
+    "/RUN_MODE_C": 1,
+    "/RX_HI_N": 1,
+    "/TX_HI_N": 1,
+    "/USB routing and physical recovery/LINK_DN": 1,
+    "/USB routing and physical recovery/LINK_DP": 1,
+    "/USB routing and physical recovery/PC_DN": 5,
+    "/USB routing and physical recovery/PC_DP": 5,
+    "/WAIT_SINK": 1,
+    "/Z_A1": 1,
+    "/Z_A10": 1,
+    "/Z_A12": 1,
+    "/Z_A13": 1,
+    "/Z_A14": 1,
+    "/Z_A15": 1,
+    "/Z_A17": 1,
+    "/Z_A18": 1,
+    "/Z_A19": 1,
+    "/Z_A2": 1,
+    "/Z_A20": 1,
+    "/Z_A21": 1,
+    "/Z_A23": 2,
+    "/Z_A3": 1,
+    "/Z_A4": 1,
+    "/Z_A9": 1,
+    "/Z_AS_N": 1,
+    "/Z_D0": 1,
+    "/Z_D1": 1,
+    "/Z_D11": 1,
+    "/Z_D15": 1,
+    "/Z_D2": 1,
+    "/Z_D3": 2,
+    "/Z_D4": 1,
+    "/Z_D5": 1,
+    "/Z_D6": 2,
+    "/Z_D7": 2,
+    "/Z_D8": 1,
+    "/Z_D9": 1,
+    "/Z_READ": 2
+  },
+  "drc": {
+    "hole_clearance": 4,
+    "lib_footprint_mismatch": 1,
+    "track_dangling": 50,
+    "via_dangling": 13
+  },
+  "parity": 0,
+  "footprints": 214,
+  "changed_footprints": [],
+  "groups_unchanged": true,
+  "existing_USB_exact": true,
+  "new_RP_USB": {
+    "/RP2350B and support/RP_USB_DN": {
+      "length_mm": 6.9357,
+      "widths": [
+        0.15
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    "/RP2350B and support/RP_USB_DP": {
+      "length_mm": 8.0114,
+      "widths": [
+        0.15
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    }
+  },
+  "vias": 1260,
+  "filled_or_capped": [],
+  "paste_drill_intersections": [],
+  "via_sizes": {
+    "(0.45, 0.2)": 1251,
+    "(0.6, 0.3)": 9
+  },
+  "all_through_vias": true,
+  "schematics_identical": true,
+  "authoritative_sha256": "51f08ba681685ddbd199e7bb4e1fdf27f17a219cd9151cb8a131cade5c910895"
+}
