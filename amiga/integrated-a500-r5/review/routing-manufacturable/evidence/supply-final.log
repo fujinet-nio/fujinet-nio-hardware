@@ -1,0 +1,1031 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/repair_planes.py repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb --output repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/supply-final.kicad_pcb --nets /3V3 --track-width .2 --min-track-width .2 --max-track-width 1.2 --max-iterations 50000 --layers F.Cu B.Cu --clearance .125 --via-size .45 --via-drill .2 --same-net-pad-clearance .1 --no-bga-zone --no-fix-drc-settings --fab-tier standard --escalation off --strict-sizes
+ENV KNOBS: none
+--clearance 0.125: the Default net class at it this run; other classes honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Auto-detecting zones from repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb...
+Found 2 zone(s) to process:
+  /3V3 on F.Cu
+  /3V3 on B.Cu
+Loading PCB from repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb...
+Board bounds: (-6.00, 3.50) to (105.00, 120.50)
+  Same-net pad via clearance 0.1mm (#581): repair vias stay off same-net pads
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 10 rule(s) KiCad grades that the router does not model (10 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+  .kicad_dru: rule 'USB isolated microstrip environment': clearance 0.6mm scoped by net class / item type / net name -- handled by the scoped channel (#1491)
+  .kicad_dru: rule 'R5_LOCAL_MUX_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_LOCAL_R_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U2_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U1_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_ESP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_RP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_CONNECTOR_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+Class/type-scoped clearance rule from the board's .kicad_dru (#1491): 'USB isolated microstrip environment' 0.6mm when "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()" -- replaces the class value; a relaxing one only as far as every routed net allows
+Auto-read netclass clearances for 12 net(s) (cross-class max(A,B) respected during plane repair).
+Routing layers: F.Cu, B.Cu
+
+============================================================
+Routing disconnected plane regions
+============================================================
+  WARNING: 63 net(s) still have >=2 pads and ZERO copper (/3V3_BUS, /A500 socket and input buffers/AMIGA_AS_N, /ACK_REQ, /AMIGA_D1, /AMIGA_D9, /BUS_ARM, ...) -- this step's tap vias will crowd their escape channels; route them first if their pads must connect (the pour is a one-way door for bare pads).
+    fill-model: pad C31.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U84.7 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U84.8 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C27.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C26.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U71.14 reaches only a pinched fill island -- queued for repair
+    fill-model: pad R10.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C28.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad R24.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U100.8 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C29.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C34.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U98.8 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C126.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U97.8 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C30.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C32.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C36.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U43.20 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C33.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C24.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.5 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.15 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.24 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.29 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.41 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.50 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.59 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.60 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.64 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.68 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.69 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.76 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U61.14 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C125.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C35.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U1.10 reaches only a pinched fill island -- queued for repair
+  (#517 ordering: net repair order = /3V3[37])
+
+[/3V3] on B.Cu, F.Cu (clearances: B.Cu=0.3mm, F.Cu=0.3mm):
+    fill-model: pad C31.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U84.7 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U84.8 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C27.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C26.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U71.14 reaches only a pinched fill island -- queued for repair
+    fill-model: pad R10.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C28.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad R24.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U100.8 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C29.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C34.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U98.8 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C126.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U97.8 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C30.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C32.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C36.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U43.20 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C33.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C24.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.5 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.15 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.24 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.29 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.41 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.50 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.59 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.60 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.64 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.68 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.69 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U20.76 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U61.14 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C125.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad C35.1 reaches only a pinched fill island -- queued for repair
+    fill-model: pad U1.10 reaches only a pinched fill island -- queued for repair
+  Pad repair: 37 pad(s) with no connection to the /3V3 plane:
+    (plane oracle: 3 floating same-net item(s) excluded as tap targets)
+    Pad C31.1 (F.Cu)... Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+placed via at (49.20, 60.80), 10 trace segment(s)
+    Pad U84.7 (F.Cu)... FAILED
+    Pad U84.8 (F.Cu)... FAILED
+    Pad C27.1 (F.Cu)... placed via at (36.00, 62.50), 8 trace segment(s)
+    Pad C26.1 (F.Cu)... placed via at (36.10, 57.80), 9 trace segment(s)
+    Pad U71.14 (F.Cu)... FAILED
+    Pad R10.1 (F.Cu)... placed via at (51.70, 71.80), 20 trace segment(s)
+    Pad C28.1 (F.Cu)... placed via at (39.40, 66.40), 9 trace segment(s)
+    Pad R24.1 (F.Cu)... placed via at (47.20, 50.50), 7 trace segment(s)
+    Pad U100.8 (F.Cu)... FAILED
+    Pad C29.1 (F.Cu)... placed via at (41.30, 66.40), 9 trace segment(s)
+    Pad C34.1 (F.Cu)... placed via at (42.90, 53.20), 10 trace segment(s)
+    Pad U98.8 (F.Cu)... FAILED
+    Pad C126.1 (F.Cu)... placed via at (57.40, 76.70), 17 trace segment(s)
+    Pad U97.8 (F.Cu)... FAILED
+    Pad C30.1 (F.Cu)... placed via at (49.80, 64.60), 9 trace segment(s)
+    Pad C32.1 (F.Cu)... placed via at (48.40, 55.30), 9 trace segment(s)
+    Pad C36.1 (F.Cu)... placed via at (37.10, 53.20), 10 trace segment(s)
+    Pad U43.20 (F.Cu)... FAILED
+    Pad C33.1 (F.Cu)... placed via at (48.20, 56.50), 11 trace segment(s)
+    Pad C24.1 (F.Cu)... FAILED
+    Pad U20.5 (F.Cu)... FAILED
+    Pad U20.15 (F.Cu)... FAILED
+    Pad U20.24 (F.Cu)... FAILED
+    Pad U20.29 (F.Cu)... FAILED
+    Pad U20.41 (F.Cu)... placed via at (48.10, 66.10), 23 trace segment(s)
+    Pad U20.50 (F.Cu)... FAILED
+    Pad U20.59 (F.Cu)... reused via at (48.20, 56.50), 13 trace segment(s)
+    Pad U20.60 (F.Cu)... reused via at (46.90, 56.60), 4 trace segment(s)
+    Pad U20.64 (F.Cu)... FAILED
+    Pad U20.68 (F.Cu)... placed via at (42.70, 54.00), 11 trace segment(s)
+    Pad U20.69 (F.Cu)... reused via at (42.70, 54.00), 11 trace segment(s)
+    Pad U20.76 (F.Cu)... FAILED
+    Pad U61.14 (F.Cu)... placed via at (54.50, 46.90), 13 trace segment(s)
+    Pad C125.1 (F.Cu)... FAILED
+    Pad C35.1 (F.Cu)... placed via at (38.70, 50.80), 26 trace segment(s)
+    Pad U1.10 (F.Cu)... FAILED
+  Building obstacle map... done
+  Region discovery from fill model: 13 region(s) (141 fill island(s), 4 off-fill anchor(s), 0 orphan island(s))
+  Found 13 disconnected regions (121 total anchors)
+  Joining 13 regions incrementally (closest components first, 12 join(s) needed)...
+    [1/12] Component 7 (1 region(s), 9 pts) <-> Component 12 (1 region(s), 1 pts)... budget-x5 FAILED
+    [2/12] Component 1 (1 region(s), 235 pts) <-> Component 10 (1 region(s), 1 pts)... budget-x5 FAILED
+    [3/12] Component 6 (1 region(s), 10 pts) <-> Component 11 (1 region(s), 1 pts)... budget-x5 FAILED
+    [4/12] Component 2 (1 region(s), 1 pts) <-> Component 11 (1 region(s), 1 pts)... budget-x5 FAILED
+    [5/12] Component 0 (1 region(s), 495 pts) <-> Component 8 (1 region(s), 6 pts)... budget-x5 FAILED
+    [6/12] Component 0 (1 region(s), 495 pts) <-> Component 1 (1 region(s), 235 pts)... OK width=1.20mm, length=4.7mm, 6 seg(s), 2 layer(s), 2 via(s)
+    [7/12] Component 3 (1 region(s), 3 pts) <-> Component 7 (1 region(s), 9 pts)... budget-x5 FAILED
+    [8/12] Component 0 (2 region(s), 737 pts) <-> Component 2 (1 region(s), 1 pts)... OK width=0.20mm, length=6.6mm, 5 seg(s)
+    [9/12] Component 0 (3 region(s), 744 pts) <-> Component 11 (1 region(s), 1 pts)... budget-x5 FAILED
+    [10/12] Component 0 (3 region(s), 744 pts) <-> Component 6 (1 region(s), 10 pts)... OK width=0.20mm, length=4.2mm, 6 seg(s), 2 layer(s), 1 via(s)
+    [11/12] Component 0 (4 region(s), 761 pts) <-> Component 7 (1 region(s), 9 pts)... OK width=0.40mm, length=6.6mm, 5 seg(s), 2 layer(s), 1 via(s)
+    [12/12] Component 3 (1 region(s), 3 pts) <-> Component 12 (1 region(s), 1 pts)... FAILED
+    [13/12] Component 3 (1 region(s), 3 pts) <-> Component 10 (1 region(s), 1 pts)... FAILED
+    [14/12] Component 5 (1 region(s), 1 pts) <-> Component 9 (1 region(s), 1 pts)... FAILED
+    [15/12] Component 0 (5 region(s), 776 pts) <-> Component 4 (1 region(s), 1 pts)... budget-x5 FAILED
+    [16/12] Component 0 (5 region(s), 776 pts) <-> Component 5 (1 region(s), 1 pts)... budget-x5 FAILED
+    [17/12] Component 0 (5 region(s), 776 pts) <-> Component 9 (1 region(s), 1 pts)... budget-x5 FAILED
+    [18/12] Component 10 (1 region(s), 1 pts) <-> Component 12 (1 region(s), 1 pts)... FAILED
+    [19/12] Component 4 (1 region(s), 1 pts) <-> Component 5 (1 region(s), 1 pts)... FAILED
+    [20/12] Component 4 (1 region(s), 1 pts) <-> Component 9 (1 region(s), 1 pts)... FAILED
+  Result: 4/12 join(s) succeeded, 16 attempt(s) failed
+  #611 follow-up join with F.Cu primary (kept island(s) reported there):
+  Region discovery from fill model: 14 region(s) (403 fill island(s), 4 off-fill anchor(s), 0 orphan island(s))
+  Found 14 disconnected regions (217 total anchors)
+  Joining 14 regions incrementally (closest components first, 13 join(s) needed)...
+    [1/13] Component 0 (1 region(s), 592 pts) <-> Component 11 (1 region(s), 1 pts)... budget-x5 FAILED
+    [2/13] Component 0 (1 region(s), 592 pts) <-> Component 4 (1 region(s), 8 pts)... budget-x5 FAILED
+    [3/13] Component 0 (1 region(s), 592 pts) <-> Component 5 (1 region(s), 2 pts)... budget-x5 FAILED
+    [4/13] Component 7 (1 region(s), 1 pts) <-> Component 8 (1 region(s), 1 pts)... OK width=0.20mm, length=2.2mm, 3 seg(s)
+    [5/13] Component 3 (1 region(s), 2 pts) <-> Component 10 (1 region(s), 1 pts)... FAILED
+    [6/13] Component 3 (1 region(s), 2 pts) <-> Component 5 (1 region(s), 2 pts)... FAILED
+    [7/13] Component 1 (1 region(s), 2 pts) <-> Component 11 (1 region(s), 1 pts)... FAILED
+    [8/13] Component 1 (1 region(s), 2 pts) <-> Component 13 (1 region(s), 1 pts)... FAILED
+    [9/13] Component 11 (1 region(s), 1 pts) <-> Component 13 (1 region(s), 1 pts)... FAILED
+    [10/13] Component 2 (1 region(s), 2 pts) <-> Component 3 (1 region(s), 2 pts)... FAILED
+    [11/13] Component 2 (1 region(s), 2 pts) <-> Component 10 (1 region(s), 1 pts)... FAILED
+    [12/13] Component 5 (1 region(s), 2 pts) <-> Component 7 (2 region(s), 6 pts)... FAILED
+    [13/13] Component 12 (1 region(s), 1 pts) <-> Component 13 (1 region(s), 1 pts)... FAILED
+    [14/13] Component 2 (1 region(s), 2 pts) <-> Component 12 (1 region(s), 1 pts)... FAILED
+    [15/13] Component 6 (1 region(s), 1 pts) <-> Component 10 (1 region(s), 1 pts)... FAILED
+    [16/13] Component 1 (1 region(s), 2 pts) <-> Component 12 (1 region(s), 1 pts)... FAILED
+    [17/13] Component 6 (1 region(s), 1 pts) <-> Component 9 (1 region(s), 1 pts)... FAILED
+    [18/13] Component 6 (1 region(s), 1 pts) <-> Component 7 (2 region(s), 6 pts)... FAILED
+    [19/13] Component 4 (1 region(s), 8 pts) <-> Component 7 (2 region(s), 6 pts)... FAILED
+    [20/13] Component 7 (2 region(s), 6 pts) <-> Component 9 (1 region(s), 1 pts)... FAILED
+    [21/13] Component 4 (1 region(s), 8 pts) <-> Component 9 (1 region(s), 1 pts)... FAILED
+  Result: 1/13 join(s) succeeded, 20 attempt(s) failed
+  [/3V3] gate oracle: KiCad reports 19 unconnected link(s) for this net (287 total)
+
+[/3V3] guaranteed-join gate: authoritative check finds 20 component(s) after repair -- routing the remaining gaps as a multipoint net:
+    group 152: 101 pad(s): U21(30.1,44.4), C128(68.8,54.3), C31(49.2,61.7)
+    group 1678: 2 pad(s): U84(61.4,77.8), U84(61.4,77.2)
+    group 1442: 2 pad(s): U97(62.4,69.2), C125(64.4,69.2)
+    group 964: 1 pad(s): C26(35.3,57.8)
+    group 1688: 1 pad(s): U71(42.9,81.0)
+    group 982: 1 pad(s): R10(49.8,70.2)
+    group 1709: 1 pad(s): U100(66.4,55.2)
+    group 1725: 1 pad(s): U98(53.4,79.2)
+    group 1092: 1 pad(s): C126(55.8,78.3)
+    group 1743: 1 pad(s): U43(77.1,60.9)
+Using provided PCB data...
+Using 2 routing layers: ['F.Cu', 'B.Cu']
+  Full-stack: appended 2 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu, In2.Cu
+  Layer costs: F.Cu=1.0x, B.Cu=3.0x, In1.Cu=-1x, In2.Cu=-1x
+BGA exclusion zones disabled (all)
+Same-net pad via clearance 0.1mm (from flag, #581): vias stay off same-net pads
+
+Analyzing layer swaps for 1 multi-point net(s) spanning layers...
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 1 nets with 0 crossing conflicts detected
+MPS Round 1: 1 units: /3V3
+
+Routing 1 single-ended net(s)...
+============================================================
+Building base obstacle map...
+Pour guard (#1260): /GND pour on In1.Cu: islands left crossable -- 1 hold a routed net's terminal
+Pour guard (#1260): /GND pour on In2.Cu: islands left crossable -- 1 hold a routed net's terminal
+  [setup] pour guard (KiCad zone refill + island scan): 2.4s (run clock 13s)
+Base obstacle map built in 2.51s
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.15s (223 nets)
+Plane fragility: exact-fill geometry (82 filled island(s) from KiCad refill)
+Plane fragility field: 2028174 cells near the edges of 4 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 3.8s (run clock 14s); routing starts
+
+[1/1] Routing /3V3 (id=27)
+  Detected multi-point net with 64 pads (Phase 1: main route only)
+  Existing copper joins 64 terminals into 20 group(s)
+  POUR-LAUNCH v3: +694 region-laddered target(s) across 9 component(s) (phase 1)
+  Multi-point net Phase 1: routing longest MST edge (pads 57 and 63, length=16.41mm)
+  Phase 1 edge (pads 57,63) failed after 5100 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/8) (pads 37 and 30, length=10.79mm)
+  Phase 1 edge (pads 37,30) failed after 5076 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (3/8) (pads 41 and 42, length=9.10mm)
+  Phase 1 edge (pads 41,42) failed after 68045 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (4/8) (pads 51 and 55, length=9.00mm)
+  Phase 1 edge (pads 51,55) failed after 604 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (5/8) (pads 46 and 47, length=7.60mm)
+  Phase 1 edge (pads 46,47) failed after 5564 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (6/8) (pads 47 and 43, length=6.55mm)
+  Phase 1 edge (pads 47,43) failed after 677 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (7/8) (pads 48 and 44, length=5.69mm)
+  Phase 1 routed in 153182 iterations, 7 segments
+  SUCCESS: 7 segments, 0 vias, 153182 iterations, length=697.04mm (stubs=687.65mm) (0.87s)
+
+Sync pcb_data: 4897 -> 4890 (kept stubs) -> 4897 (after adding 7)
+
+============================================================
+Multi-point Phase 3: Routing 18 tap connections
+============================================================
+
+/3V3 (net 27):
+  POUR-LAUNCH v3: +585 region-laddered target(s) across 8 component(s) (phase 3)
+  Multi-point net Phase 3: routing 18 remaining MST edges (longest first)
+    [1/18] Routing MST edge: pad 37 -> pad 30 (length=10.79mm) target=(42.86, 81.05)
+      backward stuck (81 < 5000), forward=5000
+        backward cell (429, 810, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5081 iterations (0.01s)
+    [2/18] (1 failed) Routing MST edge: pad 41 -> pad 42 (length=9.10mm) target=(51.70, 71.80)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 50000 iterations (forward), trying backward...
+      Failed to route MST edge after 68049 iterations (0.02s)
+    [3/18] (2 failed) Routing MST edge: pad 46 -> pad 47 (length=7.60mm) target=(57.40, 76.70)
+      backward stuck (532 < 5000), forward=5000
+        backward cell (574, 767, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5532 iterations (0.00s)
+    [4/18] (3 failed) Routing MST edge: pad 8 -> pad 9 (length=5.60mm) target=(27.90, 76.50)
+      backward stuck (59 < 5000), forward=5000
+        backward cell (279, 765, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5059 iterations (0.02s)
+    [5/18] (4 failed) Routing MST edge: pad 56 -> pad 57 (length=5.45mm) target=(66.40, 55.25)
+      Routed in 5554 iterations (0.00s)
+    [6/18] (4 failed) Routing MST edge: pad 57 -> pad 63 (length=16.41mm) target=(77.14, 60.92)
+      backward stuck (64 < 5000), forward=5000
+        backward cell (771, 609, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5064 iterations (0.00s)
+    [7/18] (5 failed) Routing MST edge: pad 29 -> pad 26 (length=4.00mm) target=(39.80, 55.10)
+      backward stuck (9 < 5000), forward=5000
+        backward cell (398, 551, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /RP_BOOT_N(1 track, 1 pad), /Z_AS_N(1 pad)
+      Failed to route MST edge after 5009 iterations (0.02s)
+    [8/18] (6 failed) Routing MST edge: pad 40 -> pad 35 (length=2.90mm) target=(46.90, 60.20)
+      backward stuck (12 < 5000), forward=5000
+        backward cell (469, 602, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /RP2350B and support/RP_DVDD(2 track, 1 pad), /Z_UDS_N(1 track, 1 pad)
+      Failed to route MST edge after 5012 iterations (0.02s)
+    [9/18] (7 failed) Routing MST edge: pad 29 -> pad 32 (length=1.84mm) target=(44.48, 53.94)
+      backward stuck (33 < 5000), forward=5000
+        backward cell (445, 539, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5033 iterations (0.02s)
+    [10/18] (8 failed) Routing MST edge: pad 17 -> pad 20 (length=1.80mm) target=(37.10, 61.80)
+      Routed in 7 iterations (0.00s)
+    [11/18] (8 failed) Routing MST edge: pad 20 -> pad 19 (length=4.00mm) target=(37.10, 57.80)
+      backward stuck (781 < 5000), forward=5000
+        backward cell (371, 578, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_A8(1 track, 1 pad), /Z_A7(1 track, 1 pad)
+      Failed to route MST edge after 5781 iterations (0.02s)
+    [12/18] (9 failed) Routing MST edge: pad 27 -> pad 28 (length=1.60mm) target=(41.40, 64.90)
+      Routed in 7 iterations (0.00s)
+    [13/18] (9 failed) Routing MST edge: pad 25 -> pad 24 (length=1.50mm) target=(39.40, 64.90)
+      Routed in 8 iterations (0.00s)
+    Fallback: attempting orphaned pad 19 directly from connected copper
+    [14/18] (9 failed) Routing MST edge: pad 20 -> pad 19 (length=4.00mm) target=(37.10, 57.80)
+      backward stuck (781 < 5000), forward=5000
+        backward cell (371, 578, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_A8(1 track, 1 pad), /Z_A7(1 track, 1 pad)
+      Failed to route MST edge after 5781 iterations (0.00s)
+    Fallback: attempting orphaned pad 18 directly from connected copper
+    [14/18] (9 failed) Routing MST edge: pad 20 -> pad 18 (length=5.00mm) target=(36.10, 57.80)
+      backward stuck (834 < 5000), forward=5000
+        backward cell (361, 578, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5834 iterations (0.02s)
+    Fallback: attempting orphaned pad 26 directly from connected copper
+    [15/18] (10 failed) Routing MST edge: pad 20 -> pad 26 (length=9.40mm) target=(39.80, 55.10)
+      backward stuck (9 < 5000), forward=5000
+        backward cell (398, 551, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /RP_BOOT_N(1 track, 1 pad), /Z_AS_N(1 pad)
+      Failed to route MST edge after 5009 iterations (0.00s)
+    Fallback: attempting orphaned pad 35 directly from connected copper
+    [16/18] (11 failed) Routing MST edge: pad 28 -> pad 35 (length=10.20mm) target=(46.90, 60.20)
+      backward stuck (12 < 5000), forward=5000
+        backward cell (469, 602, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /RP2350B and support/RP_DVDD(2 track, 1 pad), /Z_UDS_N(1 track, 1 pad)
+      Failed to route MST edge after 5012 iterations (0.00s)
+    Fallback: attempting orphaned pad 33 directly from connected copper
+    [17/18] (12 failed) Routing MST edge: pad 28 -> pad 33 (length=13.00mm) target=(44.60, 55.10)
+      backward stuck (33 < 5000), forward=5000
+        backward cell (446, 551, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /RP2350B and support/RP_DVDD(1 track, 1 pad), /RP2350B and support/RP_LX(1 track, 1 pad)
+      Failed to route MST edge after 5033 iterations (0.02s)
+    Fallback: attempting orphaned pad 32 directly from connected copper
+    [18/18] (13 failed) Routing MST edge: pad 28 -> pad 32 (length=14.05mm) target=(44.48, 53.94)
+      backward stuck (33 < 5000), forward=5000
+        backward cell (445, 539, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5033 iterations (0.00s)
+    Fallback: attempting orphaned pad 63 directly from connected copper
+    [19/18] (14 failed) Routing MST edge: pad 57 -> pad 63 (length=16.41mm) target=(77.14, 60.92)
+      backward stuck (64 < 5000), forward=5000
+        backward cell (771, 609, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5064 iterations (0.00s)
+    Fallback: attempting orphaned pad 42 directly from connected copper
+    [19/18] (14 failed) Routing MST edge: pad 28 -> pad 42 (length=17.20mm) target=(51.70, 71.80)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 50000 iterations (forward), trying backward...
+      Failed to route MST edge after 68049 iterations (0.02s)
+    Fallback: attempting orphaned pad 30 directly from connected copper
+    [20/18] (15 failed) Routing MST edge: pad 28 -> pad 30 (length=17.61mm) target=(42.86, 81.05)
+      backward stuck (81 < 5000), forward=5000
+        backward cell (429, 810, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5081 iterations (0.00s)
+    Fallback: attempting orphaned pad 55 directly from connected copper
+    [21/18] (16 failed) Routing MST edge: pad 57 -> pad 55 (length=18.00mm) target=(62.40, 69.25)
+      backward stuck (295 < 5000), forward=5000
+        backward cell (624, 692, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5295 iterations (0.01s)
+    Fallback: attempting orphaned pad 9 directly from connected copper
+    [22/18] (17 failed) Routing MST edge: pad 24 -> pad 9 (length=23.10mm) target=(27.90, 76.50)
+      backward stuck (59 < 5000), forward=5000
+        backward cell (279, 765, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5059 iterations (0.00s)
+    Fallback: attempting orphaned pad 43 directly from connected copper
+    [23/18] (18 failed) Routing MST edge: pad 28 -> pad 43 (length=26.35mm) target=(53.40, 79.25)
+      backward stuck (24 < 5000), forward=5000
+        backward cell (534, 792, layer=0): ok, 3/8 neighbors blocked
+          Blocking obstacles: /ACK_REQ_C(1 track)
+      Failed to route MST edge after 5024 iterations (0.01s)
+    Fallback: attempting orphaned pad 51 directly from connected copper
+    [24/18] (19 failed) Routing MST edge: pad 57 -> pad 51 (length=27.00mm) target=(61.40, 77.25)
+      backward stuck (166 < 5000), forward=5000
+        backward cell (614, 772, layer=0): ok, 3/8 neighbors blocked
+      Failed to route MST edge after 5166 iterations (0.00s)
+    Fallback: attempting orphaned pad 52 directly from connected copper
+    [25/18] (20 failed) Routing MST edge: pad 57 -> pad 52 (length=27.50mm) target=(61.40, 77.75)
+      backward stuck (164 < 5000), forward=5000
+        backward cell (614, 778, layer=0): ok, 3/8 neighbors blocked
+          Blocking obstacles: /Hardware bus interlocks/CYCLE_OK(2 track, 1 pad)
+      Failed to route MST edge after 5164 iterations (0.02s)
+    Fallback: attempting orphaned pad 47 directly from connected copper
+    [26/18] (21 failed) Routing MST edge: pad 28 -> pad 47 (length=27.80mm) target=(57.40, 76.70)
+      backward stuck (532 < 5000), forward=5000
+        backward cell (574, 767, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5532 iterations (0.00s)
+  Warning: 15 pad(s) not connected (22 MST edge(s) failed)
+  Phase 3 routing complete: 4 edges, 21 total segments, 1 total vias
+  NOT CONNECTED (so far): /3V3 - U1 pad 10 at (27.90, 76.50) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - ? pad  at (36.10, 57.80) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - U20 pad 5 at (37.10, 57.80) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - U20 pad 76 at (39.80, 55.10) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - U71 pad 14 at (42.86, 81.05) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - C24 pad 1 at (44.48, 53.94) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - U20 pad 64 at (44.60, 55.10) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - U20 pad 50 at (46.90, 60.20) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - ? pad  at (51.70, 71.80) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - U98 pad 8 at (53.40, 79.25) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - ? pad  at (57.40, 76.70) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - U84 pad 8 at (61.40, 77.25) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - U84 pad 7 at (61.40, 77.75) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - U97 pad 8 at (62.40, 69.25) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /3V3 - U43 pad 20 at (77.14, 60.92) - may still be recovered; final verdict in the end-of-run summary
+  Added 14 tap segments, 1 tap vias
+  Net total time: 1.02s, 409514 iterations
+
+Per-net fine-parameter rescue (#331/#371): 1 candidate net(s)
+  Rescuing /3V3 (partial, 15 disconnected parts)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U71 (0.65mm pitch; /3V3, /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U71:
+  Pitch: 5.72 x 0.65 mm
+  Grid: 7 rows x 2 columns
+  Center: (40.00, 83.00)
+  Boundary: X[34.28, 45.72], Y[80.72, 85.28]
+  Under-pad: WARNING via 0.45mm is large for 0.65mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 1 plane balls skipped, 9 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U71 (0.65mm pitch; /3V3, /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U71:
+  Pitch: 5.72 x 0.65 mm
+  Grid: 7 rows x 2 columns
+  Center: (40.00, 83.00)
+  Boundary: X[34.28, 45.72], Y[80.72, 85.28]
+  Under-pad: WARNING via 0.45mm is large for 0.65mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 1 plane balls skipped, 9 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+    bare-ball escape: C42.1 dogbone (10 seg(s), 1 via(s)) (#666)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U43 (0.65mm pitch; /3V3, /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U43:
+  Pitch: 5.72 x 0.65 mm
+  Grid: 10 rows x 2 columns
+  Center: (80.00, 58.00)
+  Boundary: X[74.28, 85.72], Y[54.75, 61.25]
+  Under-pad: WARNING via 0.45mm is large for 0.65mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/1 inner balls got a gap via site (1 via-in-pad fallback)
+  Dog-bone escape: 1/1 signals escaped, 1 vias, 5 plane balls skipped, 12 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  Under-pad: WARNING 1 pad(s) smaller than the fab via floor (0.45mm dia); via held at the floor and still bulges past the pad edge
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+
+  FAB NOTE (BGA fanout): 1 via(s) in a pad or paste opening [U43.20 F.Paste (pad)] -- 1 stamped (capping yes) (filling yes), 0 already filled+capped. via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel.
+    bare-ball escape: U43.20 fanout-rescue escape (1 seg(s), 1 via(s)) (#666)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /3V3, /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 11 plane balls skipped, 35 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /3V3, /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 11 plane balls skipped, 35 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /3V3, /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 11 plane balls skipped, 35 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /3V3, /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 11 plane balls skipped, 35 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /3V3, /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 11 plane balls skipped, 35 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /3V3, /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.20, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 11 plane balls skipped, 35 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+    endpoint cell blocked for C36.1 -- seeded 196 free on-pad cell(s)
+Route found in 47 iterations, path length: 47
+    gap 1/26 (44.700, 55.500) -> (44.600, 55.100), 0.41 mm: joined (14 -> 13 parts); 1 search(es), 47 iterations, 0.1s
+    rescued a gap: grid 0.025, clearance 0.125, track 0.2 (3 segs, 0 vias, 47 iters)
+    endpoint cell blocked for C36.1 -- seeded 196 free on-pad cell(s)
+backward stuck (628 < 5000), forward=5000
+  backward cell (1779, 2158, layer=0): ok, 0/8 neighbors blocked
+No route found after 5628 iterations (both directions)
+    endpoint cell blocked for C36.1 -- seeded 196 free on-pad cell(s)
+backward stuck (628 < 5000), forward=5000
+  backward cell (1779, 2158, layer=0): ok, 0/8 neighbors blocked
+No route found after 5628 iterations (both directions)
+    gap 2/26 (44.700, 55.500) -> (44.600, 55.100), 0.41 mm: no route in its own window; 2 search(es), 11256 iterations, 0.1s
+backward stuck (1085 < 5000), forward=5000
+  backward cell (1714, 3242, layer=0): ok, 0/8 neighbors blocked
+No route found after 6085 iterations (both directions)
+backward stuck (1085 < 5000), forward=5000
+  backward cell (1714, 3242, layer=0): ok, 0/8 neighbors blocked
+No route found after 6085 iterations (both directions)
+    gap 3/26 (42.862, 83.000) -> (42.862, 81.050), 1.95 mm: no route in its own window; 2 search(es), 12170 iterations, 0.1s
+Route found in 9868 iterations, path length: 92
+    gap 4/26 (39.800, 53.100) -> (39.800, 55.100), 2.00 mm: joined (13 -> 12 parts); 1 search(es), 9868 iterations, 0.1s
+    rescued a gap: grid 0.025, clearance 0.125, track 0.2 (3 segs, 0 vias, 9868 iters)
+    endpoint cell blocked for C126.1 -- seeded 406 free on-pad cell(s)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+Route found in 30115 iterations, path length: 70
+    gap 5/26 (61.000, 79.000) -> (61.400, 77.750), 1.31 mm: joined (12 -> 11 parts); 1 search(es), 30115 iterations, 0.1s
+    rescued a gap: grid 0.025, clearance 0.125, track 0.2 (4 segs, 1 vias, 30115 iters)
+    endpoint cell blocked for U20.69 -- seeded 1 free on-pad cell(s)
+    endpoint cell blocked for U20.68 -- seeded 1 free on-pad cell(s)
+    endpoint cell blocked for U20.64 -- seeded 1 free on-pad cell(s)
+backward stuck (338 < 5000), forward=5000
+  backward cell (1876, 2408, layer=0): ok, 0/8 neighbors blocked
+No route found after 5338 iterations (both directions)
+    endpoint cell blocked for U20.69 -- seeded 1 free on-pad cell(s)
+    endpoint cell blocked for U20.68 -- seeded 1 free on-pad cell(s)
+    endpoint cell blocked for U20.64 -- seeded 1 free on-pad cell(s)
+backward stuck (338 < 5000), forward=5000
+  backward cell (1876, 2408, layer=0): ok, 0/8 neighbors blocked
+No route found after 5338 iterations (both directions)
+    gap 6/26 (46.000, 61.300) -> (46.900, 60.200), 1.42 mm: no route in its own window; 2 search(es), 10676 iterations, 0.1s
+    endpoint cell blocked for C36.1 -- seeded 56 free on-pad cell(s)
+    endpoint cell blocked for C32.1 -- seeded 300 free on-pad cell(s)
+    endpoint cell blocked for C33.1 -- seeded 310 free on-pad cell(s)
+backward stuck (628 < 5000), forward=5000
+  backward cell (1779, 2158, layer=0): ok, 0/8 neighbors blocked
+No route found after 5628 iterations (both directions)
+    endpoint cell blocked for C36.1 -- seeded 56 free on-pad cell(s)
+    endpoint cell blocked for C32.1 -- seeded 300 free on-pad cell(s)
+    endpoint cell blocked for C33.1 -- seeded 310 free on-pad cell(s)
+backward stuck (628 < 5000), forward=5000
+  backward cell (1779, 2158, layer=0): ok, 0/8 neighbors blocked
+No route found after 5628 iterations (both directions)
+    gap 7/26 (43.000, 54.300) -> (44.475, 53.950), 1.52 mm: no route in its own window; 2 search(es), 11256 iterations, 0.1s
+backward stuck (1085 < 5000), forward=5000
+  backward cell (1714, 3242, layer=0): ok, 0/8 neighbors blocked
+No route found after 6085 iterations (both directions)
+backward stuck (1085 < 5000), forward=5000
+  backward cell (1714, 3242, layer=0): ok, 0/8 neighbors blocked
+No route found after 6085 iterations (both directions)
+    gap 8/26 (42.900, 83.000) -> (42.862, 81.050), 1.95 mm: no route in its own window; 2 search(es), 12170 iterations, 0.0s
+    endpoint cell blocked for U79.5 -- seeded 64 free on-pad cell(s)
+backward stuck (799 < 5000), forward=5000
+  backward cell (1116, 3060, layer=0): ok, 0/8 neighbors blocked
+No route found after 5799 iterations (both directions)
+    endpoint cell blocked for U79.5 -- seeded 64 free on-pad cell(s)
+backward stuck (799 < 5000), forward=5000
+  backward cell (1116, 3060, layer=0): ok, 0/8 neighbors blocked
+No route found after 5799 iterations (both directions)
+    gap 9/26 (26.625, 78.500) -> (27.900, 76.500), 2.37 mm: no route in its own window; 2 search(es), 11598 iterations, 0.0s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+Route found in 233623 iterations, path length: 175
+    gap 10/26 (59.700, 79.400) -> (57.200, 76.900), 3.54 mm: joined (11 -> 10 parts); 1 search(es), 233623 iterations, 0.1s
+    rescued a gap: grid 0.025, clearance 0.125, track 0.2 (7 segs, 3 vias, 233623 iters)
+    endpoint cell blocked for C36.1 -- seeded 112 free on-pad cell(s)
+    endpoint cell blocked for C32.1 -- seeded 240 free on-pad cell(s)
+    endpoint cell blocked for C33.1 -- seeded 248 free on-pad cell(s)
+backward stuck (628 < 5000), forward=5000
+  backward cell (1779, 2158, layer=0): ok, 0/8 neighbors blocked
+No route found after 5628 iterations (both directions)
+    endpoint cell blocked for C36.1 -- seeded 112 free on-pad cell(s)
+    endpoint cell blocked for C32.1 -- seeded 240 free on-pad cell(s)
+    endpoint cell blocked for C33.1 -- seeded 248 free on-pad cell(s)
+backward stuck (628 < 5000), forward=5000
+  backward cell (1779, 2158, layer=0): ok, 0/8 neighbors blocked
+No route found after 5628 iterations (both directions)
+    gap 11/26 (42.900, 54.200) -> (44.475, 53.950), 1.59 mm: no route in its own window; 2 search(es), 11256 iterations, 0.1s
+backward stuck (799 < 5000), forward=5000
+  backward cell (1116, 3060, layer=0): ok, 0/8 neighbors blocked
+No route found after 5799 iterations (both directions)
+backward stuck (799 < 5000), forward=5000
+  backward cell (1116, 3060, layer=0): ok, 0/8 neighbors blocked
+No route found after 5799 iterations (both directions)
+    gap 12/26 (26.300, 78.500) -> (27.900, 76.500), 2.56 mm: no route in its own window; 2 search(es), 11598 iterations, 0.0s
+    endpoint cell blocked for C95.1 -- seeded 240 free on-pad cell(s)
+    endpoint cell blocked for U84.7 -- seeded 96 free on-pad cell(s)
+backward stuck (761 < 5000), forward=5000
+  backward cell (2136, 3170, layer=0): ok, 0/8 neighbors blocked
+No route found after 5761 iterations (both directions)
+    endpoint cell blocked for C95.1 -- seeded 240 free on-pad cell(s)
+    endpoint cell blocked for U84.7 -- seeded 96 free on-pad cell(s)
+backward stuck (761 < 5000), forward=5000
+  backward cell (2136, 3170, layer=0): ok, 0/8 neighbors blocked
+No route found after 5761 iterations (both directions)
+    gap 13/26 (55.900, 78.200) -> (53.400, 79.250), 2.71 mm: no route in its own window; 2 search(es), 11522 iterations, 0.1s
+Route found in 41 iterations, path length: 41
+    gap 14/26 (39.800, 55.100) -> (37.100, 57.800), 3.82 mm: joined (10 -> 9 parts); 1 search(es), 41 iterations, 0.1s
+    rescued a gap: grid 0.025, clearance 0.125, track 0.2 (1 segs, 0 vias, 41 iters)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 10780 iterations
+No route found after 20780 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 10780 iterations
+No route found after 20780 iterations (both directions)
+    gap 15/26 (39.800, 55.100) -> (37.100, 57.800), 3.82 mm: no route in its own window; 2 search(es), 41560 iterations, 0.1s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 13401 iterations
+No route found after 23401 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 13401 iterations
+No route found after 23401 iterations (both directions)
+    gap 16/26 (48.100, 65.900) -> (49.800, 70.200), 4.62 mm: no route in its own window; 2 search(es), 46802 iterations, 0.1s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 5914 iterations
+No route found after 15914 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 5914 iterations
+No route found after 15914 iterations (both directions)
+    gap 17/26 (71.800, 69.900) -> (64.425, 69.250), 7.40 mm: no route in its own window; 2 search(es), 31828 iterations, 0.1s
+backward stuck (338 < 5000), forward=5000
+  backward cell (1876, 2408, layer=0): ok, 0/8 neighbors blocked
+No route found after 5338 iterations (both directions)
+backward stuck (338 < 5000), forward=5000
+  backward cell (1876, 2408, layer=0): ok, 0/8 neighbors blocked
+No route found after 5338 iterations (both directions)
+    gap 17/26 (46.000, 61.300) -> (46.900, 60.200), 1.42 mm: no route; 2 search(es), 10676 iterations, 0.3s
+    endpoint cell blocked for C1.1 -- seeded 392 free on-pad cell(s)
+    endpoint cell blocked for C80.1 -- seeded 60 free on-pad cell(s)
+    endpoint cell blocked for U85.5 -- seeded 16 free on-pad cell(s)
+backward stuck (628 < 5000), forward=5000
+  backward cell (1779, 2158, layer=0): ok, 0/8 neighbors blocked
+No route found after 5628 iterations (both directions)
+    endpoint cell blocked for C1.1 -- seeded 392 free on-pad cell(s)
+    endpoint cell blocked for C80.1 -- seeded 60 free on-pad cell(s)
+    endpoint cell blocked for U85.5 -- seeded 16 free on-pad cell(s)
+backward stuck (628 < 5000), forward=5000
+  backward cell (1779, 2158, layer=0): ok, 0/8 neighbors blocked
+No route found after 5628 iterations (both directions)
+    gap 17/26 (42.900, 54.200) -> (44.475, 53.950), 1.59 mm: no route; 2 search(es), 11256 iterations, 0.4s
+    endpoint cell blocked for C33.1 -- seeded 270 free on-pad cell(s)
+backward stuck (1085 < 5000), forward=5000
+  backward cell (1714, 3242, layer=0): ok, 0/8 neighbors blocked
+No route found after 6085 iterations (both directions)
+    endpoint cell blocked for C33.1 -- seeded 270 free on-pad cell(s)
+backward stuck (1085 < 5000), forward=5000
+  backward cell (1714, 3242, layer=0): ok, 0/8 neighbors blocked
+No route found after 6085 iterations (both directions)
+    gap 17/26 (42.862, 83.000) -> (42.862, 81.050), 1.95 mm: no route; 2 search(es), 12170 iterations, 0.3s
+backward stuck (799 < 5000), forward=5000
+  backward cell (1116, 3060, layer=0): ok, 0/8 neighbors blocked
+No route found after 5799 iterations (both directions)
+backward stuck (799 < 5000), forward=5000
+  backward cell (1116, 3060, layer=0): ok, 0/8 neighbors blocked
+No route found after 5799 iterations (both directions)
+    gap 17/26 (26.300, 78.500) -> (27.900, 76.500), 2.56 mm: no route; 2 search(es), 11598 iterations, 0.2s
+    endpoint cell blocked for C36.1 -- seeded 62 free on-pad cell(s)
+    endpoint cell blocked for C35.1 -- seeded 62 free on-pad cell(s)
+    endpoint cell blocked for C34.1 -- seeded 62 free on-pad cell(s)
+    endpoint cell blocked for C128.1 -- seeded 341 free on-pad cell(s)
+backward stuck (510 < 5000), forward=5000
+  backward cell (2136, 3170, layer=0): ok, 0/8 neighbors blocked
+No route found after 5510 iterations (both directions)
+    endpoint cell blocked for C36.1 -- seeded 62 free on-pad cell(s)
+    endpoint cell blocked for C35.1 -- seeded 62 free on-pad cell(s)
+    endpoint cell blocked for C34.1 -- seeded 62 free on-pad cell(s)
+    endpoint cell blocked for C128.1 -- seeded 341 free on-pad cell(s)
+backward stuck (510 < 5000), forward=5000
+  backward cell (2136, 3170, layer=0): ok, 0/8 neighbors blocked
+No route found after 5510 iterations (both directions)
+    gap 17/26 (55.900, 78.200) -> (53.400, 79.250), 2.71 mm: no route; 2 search(es), 11020 iterations, 0.3s
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 10780 iterations
+No route found after 20780 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 10780 iterations
+No route found after 20780 iterations (both directions)
+    gap 17/26 (39.800, 55.100) -> (37.100, 57.800), 3.82 mm: no route; 2 search(es), 41560 iterations, 0.3s
+    endpoint cell blocked for C2.1 -- seeded 341 free on-pad cell(s)
+    endpoint cell blocked for U2.10 -- seeded 25 free on-pad cell(s)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 141712 iterations
+No route found after 151712 iterations (both directions)
+    endpoint cell blocked for C2.1 -- seeded 341 free on-pad cell(s)
+    endpoint cell blocked for U2.10 -- seeded 25 free on-pad cell(s)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 141712 iterations
+No route found after 151712 iterations (both directions)
+    gap 17/26 (48.100, 65.900) -> (49.800, 70.200), 4.62 mm: no route; 2 search(es), 303424 iterations, 0.3s
+    endpoint cell blocked for C80.1 -- seeded 406 free on-pad cell(s)
+    endpoint cell blocked for U71.11 -- seeded 192 free on-pad cell(s)
+    endpoint cell blocked for C82.1 -- seeded 60 free on-pad cell(s)
+    endpoint cell blocked for C81.1 -- seeded 62 free on-pad cell(s)
+    endpoint cell blocked for U71.14 -- seeded 192 free on-pad cell(s)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 9332 iterations
+No route found after 19332 iterations (both directions)
+    endpoint cell blocked for C80.1 -- seeded 406 free on-pad cell(s)
+    endpoint cell blocked for U71.11 -- seeded 192 free on-pad cell(s)
+    endpoint cell blocked for C82.1 -- seeded 60 free on-pad cell(s)
+    endpoint cell blocked for C81.1 -- seeded 62 free on-pad cell(s)
+    endpoint cell blocked for U71.14 -- seeded 192 free on-pad cell(s)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 9332 iterations
+No route found after 19332 iterations (both directions)
+    gap 17/26 (71.800, 69.900) -> (64.425, 69.250), 7.40 mm: no route; 2 search(es), 38664 iterations, 0.4s
+    improved (14 -> 9 parts, 4.9s)
+Rescue pass: 0 recovered, 1 improved, 0 unchanged (4.9s)
+Closed 2 stub gap(s) to same-net copper
+Octolinear smoothing: collapsed 38 staircase span(s) on 1 net(s), -4.80 mm of copper (#536)
+Merged 100 collinear joint(s) on 1 net(s): -100 redundant segment(s) (#811)
+Stripped 22 stale input segment(s) of ripped/re-routed nets not on the final board (#220)
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  0/1 routed
+  Multi-point:   106/117 pads connected (11 FAILED)
+  Total vias:    7
+  Search time:   0.87s (net search only, not the whole run)
+  Iterations:    153,182
+  Fragility refresh (#466): 4 windows, 0.17s total
+  History congestion (#590): 0 contest + 0 rip + 22 blocked-frontier event(s) over 2652 cell(s), peak 0.08mm-equiv (inc 0.1mm, cap 0.5, escalate 0.0, rip weight 1.0, frontier weight 0.25), 0.00s of field upkeep
+
+Failed multi-point connections:
+  /3V3: C26 pad 1 at (35.27, 57.80) not connected
+  /3V3: U71 pad 14 at (42.86, 81.05) not connected
+  /3V3: R10 pad 1 at (49.80, 70.22) not connected
+  /3V3: U98 pad 8 at (53.40, 79.25) not connected
+  /3V3: U97 pad 8 at (62.40, 69.25) not connected
+  /3V3: C24 pad 1 at (44.48, 53.94) not connected
+  /3V3: U20 pad 5 at (37.10, 57.80) not connected
+  /3V3: U20 pad 50 at (46.90, 60.20) not connected
+  /3V3: U20 pad 64 at (44.60, 55.10) not connected
+  /3V3: C125 pad 1 at (64.42, 69.25) not connected
+  /3V3: U1 pad 10 at (27.90, 76.50) not connected
+JSON_SUMMARY: {"routed_single": [], "failed_single": [], "open_single": [], "failed_multipoint": [{"net_name": "/3V3", "failed_pads": [{"component_ref": "C26", "pad_number": "1", "x": 35.275, "y": 57.8}, {"component_ref": "U71", "pad_number": "14", "x": 42.8625, "y": 81.05}, {"component_ref": "R10", "pad_number": "1", "x": 49.8, "y": 70.225}, {"component_ref": "U98", "pad_number": "8", "x": 53.4, "y": 79.25}, {"component_ref": "U97", "pad_number": "8", "x": 62.4, "y": 69.25}, {"component_ref": "C24", "pad_number": "1", "x": 44.485, "y": 53.94}, {"component_ref": "U20", "pad_number": "5", "x": 37.1, "y": 57.8}, {"component_ref": "U20", "pad_number": "50", "x": 46.9, "y": 60.2}, {"component_ref": "U20", "pad_number": "64", "x": 44.6, "y": 55.1}, {"component_ref": "C125", "pad_number": "1", "x": 64.425, "y": 69.25}, {"component_ref": "U1", "pad_number": "10", "x": 27.9, "y": 76.5}]}], "multipoint_nets": 1, "multipoint_pads_connected": 106, "multipoint_pads_total": 117, "multipoint_edges_routed": 5, "multipoint_edges_failed": 22, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 0, "failed": 1, "total_time": 0.87, "total_iterations": 153182, "total_vias": 7, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "R5_USB_U2_ESCAPE geometry", "R5_USB_U1_ESCAPE geometry", "R5_USB_ESP_ESCAPE geometry", "R5_USB_RP_ESCAPE geometry", "R5_USB_CONNECTOR_ESCAPE geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 82, "refill_status": "ok", "why": "the KiCad refill succeeded (memo hit)", "machine_dependent": false}, "pour_guard": {"source": "kicad_refill", "why": "", "pours": [{"net": "/GND", "layer": "In1.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}, {"net": "/GND", "layer": "In2.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}]}, "rescue": {"attempted": 1, "recovered": [], "improved": ["/3V3"], "unchanged": [], "pads_reconnected": 7, "widths": {"/3V3": {"requested_mm": 0.2, "delivered_mm": 0.2, "rescue_min_mm": 0.2, "rescue_max_mm": 0.2, "rescue_segments_emitted": 29, "rescue_by_width": {"0.2": 29}, "scope": "THIS RESCUE ONLY -- not the net. Counts are as EMITTED, before cycle-prune drops redundant loop segments, so the board can carry fewer. For the net's whole width profile, measure the board."}}, "time": 4.9}, "oracle_check": "skipped (in-memory board)", "blockers": [{"net": "/3V3", "stage": "phase3", "blocked_by": [{"net": "/RP_RUN", "blocked_count": 1, "unique_cells": 1, "track_cells": 1, "via_cells": 0, "near_target_cells": 1, "near_source_cells": 0}, {"net": "/Hardware bus interlocks/WRITE_CYCLE", "blocked_count": 1, "unique_cells": 1, "track_cells": 1, "via_cells": 0, "near_target_cells": 1, "near_source_cells": 0}, {"net": "/RP_RUN_C", "blocked_count": 1, "unique_cells": 1, "track_cells": 1, "via_cells": 0, "near_target_cells": 1, "near_source_cells": 0}]}], "pad_pairs_connected": 108, "pad_pairs_total": 116, "pad_pairs_open": [{"net": "/3V3", "pairs_connected": 108, "pairs_total": 116, "outcome": "open", "open_subtype": "partial"}], "net_keepouts": [], "rule_area_keepouts": [], "scope": "run", "env_knobs": {}}
+  Late orphan sweep (#659): removed 2 pad-less copper island(s) the finalize/reconcile left behind (21 segment(s), 7 via(s))
+  gate: consumed inner strip channel -- dropped 242 superseded write-list piece(s)
+  [/3V3] guaranteed-join gate: 11 pad(s) still disconnected -- ships incomplete
+
+[/3V3] fill-aware re-check: pad(s) reported tapped but still floating (reached an island, not the plane) -- forcing a via:
+    Pad C26.1 (F.Cu)... STILL FLOATING
+    Pad U71.14 (F.Cu)... STILL FLOATING
+    Pad R10.1 (F.Cu)... STILL FLOATING
+    Pad U98.8 (F.Cu)... STILL FLOATING
+    Pad U97.8 (F.Cu)... STILL FLOATING
+    Pad C24.1 (F.Cu)... STILL FLOATING
+    Pad U20.5 (F.Cu)... STILL FLOATING
+    Pad U20.50 (F.Cu)... STILL FLOATING
+    Pad U20.64 (F.Cu)... STILL FLOATING
+    Pad C125.1 (F.Cu)... STILL FLOATING
+    Pad U1.10 (F.Cu)... STILL FLOATING
+
+============================================================
+SUMMARY
+============================================================
+  Zones processed: 2
+  Total routes added: 5
+  Total vias added: 21
+  Pad repair: 18/37 unconnected pad(s) reconnected
+  16 reported-unconnected pad(s) are CONNECTED per KiCad's exact fill (model quantization): U84.7 (/3V3), U84.8 (/3V3), U71.14 (/3V3), U100.8 (/3V3), U97.8 (/3V3), U43.20 (/3V3), C24.1 (/3V3), U20.5 (/3V3), U20.15 (/3V3), U20.24 (/3V3), U20.29 (/3V3), U20.76 (/3V3), C125.1 (/3V3), U1.10 (/3V3), C26.1 (/3V3), R10.1 (/3V3)
+  Pads still unconnected: U98.8 (/3V3), U20.50 (/3V3), U20.64 (/3V3)
+
+Writing output to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/supply-final.kicad_pcb...
+  Stripped 86 in-memory-removed input segment(s) from the output
+  Stripped 7 in-memory-removed input via(s) from the output
+Output written to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/supply-final.kicad_pcb
+Note: Open in KiCad and press 'B' to refill zones
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+  KiCad-oracle recheck: deterministic exact-fill link source (pcbnew refill)
+  KiCad-oracle recheck round 1: KiCad reports 8 missing link(s) on processed nets
+    endpoint cell blocked for U79.5 -- seeded 256 free on-pad cell(s)
+Route found in 276 iterations, path length: 5
+    /3V3: weld escalation REJECTED (emitted copper outside the link corridor -- #570 false-claim guard)
+  KiCad-oracle recheck: fetching exact fill islands (pcbnew refill)...
+    exact fill: 96 island(s) across 4 zone-layer(s)
+    /3V3: exact-fill tier: strapping nearest approach (27.78,76.70)<->(27.36,78.09) [F.Cu]
+forward stuck (1144 < 5000), backward=5000
+  forward cell (1139, 3060, layer=0): ok, 0/8 neighbors blocked
+No route found after 6144 iterations (both directions)
+forward stuck (1144 < 5000), backward=5000
+  forward cell (1139, 3060, layer=0): ok, 0/8 neighbors blocked
+No route found after 6144 iterations (both directions)
+    /3V3: (27.78,76.70)<->(27.36,78.09)  FAILED (exact-fill strap unroutable)
+    /3V3: (37.47,57.59)<->(38.50,56.75)  DECLINED (copper would violate clearance at 0.2mm; left unconnected)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+Route found in 15301 iterations, path length: 99
+    /3V3: weld escalation REJECTED (copper reaches neither/only one gap endpoint on its layer -- unrelated fragment join, #648)
+    /3V3: exact-fill tier: strapping nearest approach (42.31,80.90)<->(42.23,79.70) [F.Cu]
+forward stuck (1359 < 5000), backward=5000
+  forward cell (1729, 3238, layer=0): ok, 0/8 neighbors blocked
+No route found after 6359 iterations (both directions)
+forward stuck (1359 < 5000), backward=5000
+  forward cell (1729, 3238, layer=0): ok, 0/8 neighbors blocked
+No route found after 6359 iterations (both directions)
+    /3V3: (42.31,80.90)<->(42.23,79.70)  FAILED (exact-fill strap unroutable)
+    endpoint cell blocked for C36.1 -- seeded 308 free on-pad cell(s)
+Route found in 2728 iterations, path length: 63
+    /3V3: weld escalation REJECTED (copper reaches neither/only one gap endpoint on its layer -- unrelated fragment join, #648)
+    /3V3: exact-fill tier: strapping nearest approach (44.60,55.10)<->(44.89,56.20) [F.Cu]
+forward stuck (620 < 5000), backward=5000
+  forward cell (1784, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 5620 iterations (both directions)
+forward stuck (620 < 5000), backward=5000
+  forward cell (1784, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 5620 iterations (both directions)
+    /3V3: (44.60,55.10)<->(44.89,56.20)  FAILED (exact-fill strap unroutable)
+    endpoint cell blocked for U20.64 -- seeded 4 free on-pad cell(s)
+    endpoint cell blocked for U20.69 -- seeded 4 free on-pad cell(s)
+    endpoint cell blocked for U20.68 -- seeded 4 free on-pad cell(s)
+    endpoint cell blocked for C29.1 -- seeded 30 free on-pad cell(s)
+Route found in 4756 iterations, path length: 109
+    /3V3: weld escalation REJECTED (copper reaches neither/only one gap endpoint on its layer -- unrelated fragment join, #648)
+    /3V3: exact-fill tier: strapping nearest approach (46.90,60.20)<->(48.03,61.17) [F.Cu]
+forward stuck (554 < 5000), backward=5000
+  forward cell (1876, 2408, layer=0): ok, 0/8 neighbors blocked
+No route found after 5554 iterations (both directions)
+forward stuck (554 < 5000), backward=5000
+  forward cell (1876, 2408, layer=0): ok, 0/8 neighbors blocked
+No route found after 5554 iterations (both directions)
+    /3V3: (46.90,60.20)<->(48.03,61.17)  FAILED (exact-fill strap unroutable)
+    /3V3: (49.03,69.51)<->(49.21,67.50)  DECLINED (copper would violate clearance at 0.2mm; left unconnected)
+    endpoint cell blocked for U86.7 -- seeded 42 free on-pad cell(s)
+    endpoint cell blocked for U86.2 -- seeded 43 free on-pad cell(s)
+Route found in 1134 iterations, path length: 41
+    /3V3: weld escalation REJECTED (emitted copper outside the link corridor -- #570 false-claim guard)
+    /3V3: exact-fill tier: strapping nearest approach (53.40,79.25)<->(55.20,78.61) [F.Cu]
+forward stuck (996 < 5000), backward=5000
+  forward cell (2136, 3170, layer=0): ok, 0/8 neighbors blocked
+No route found after 5996 iterations (both directions)
+forward stuck (996 < 5000), backward=5000
+  forward cell (2136, 3170, layer=0): ok, 0/8 neighbors blocked
+No route found after 5996 iterations (both directions)
+    /3V3: (53.40,79.25)<->(55.20,78.61)  FAILED (exact-fill strap unroutable)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 286403 iterations
+No route found after 296403 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 286403 iterations
+No route found after 296403 iterations (both directions)
+    /3V3: exact-fill tier: strapping nearest approach (65.22,69.65)<->(66.80,71.19) [F.Cu]
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the forward side's search ran out of states in 9450 iterations
+No route found after 19450 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the forward side's search ran out of states in 9450 iterations
+No route found after 19450 iterations (both directions)
+    /3V3: (65.22,69.65)<->(67.93,70.23)  FAILED (exact-fill strap unroutable)
+    /3V3: still two clusters -- a second way, from their copper: (37.10,57.80)<->(39.80,55.10)
+    /3V3: (37.10,57.80)<->(39.80,55.10)  DECLINED (copper would violate clearance at 0.2mm; left unconnected)
+    /3V3: still two clusters -- a second way, from their copper: (49.80,70.20)<->(48.10,66.10)
+    /3V3: (49.80,70.20)<->(48.10,66.10)  DECLINED (copper would violate clearance at 0.2mm; left unconnected)
+    /3V3: still two clusters -- a second way, from their copper: (64.42,69.25)<->(70.70,68.80)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 393298 iterations
+No route found after 403298 iterations (both directions)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No way: the backward side's search ran out of states in 393298 iterations
+No route found after 403298 iterations (both directions)
+    /3V3: exact-fill tier: strapping nearest approach (65.22,69.00)<->(70.45,68.77) [F.Cu]
+forward stuck (4651 < 5000), backward=5000
+  forward cell (2559, 2761, layer=0): ok, 0/8 neighbors blocked
+No route found after 9651 iterations (both directions)
+forward stuck (4651 < 5000), backward=5000
+  forward cell (2559, 2761, layer=0): ok, 0/8 neighbors blocked
+No route found after 9651 iterations (both directions)
+    /3V3: (64.42,69.25)<->(70.70,68.80)  FAILED (exact-fill strap unroutable)
+    /3V3: still two clusters -- a second way, from their copper: (42.86,81.05)<->(42.86,83.00)
+Route found in 373 iterations, path length: 73
+    /3V3: weld escalation REJECTED (copper reaches neither/only one gap endpoint on its layer -- unrelated fragment join, #648)
+    /3V3: exact-fill tier: strapping nearest approach (43.43,81.19)<->(43.86,82.68) [F.Cu]
+forward stuck (1719 < 5000), backward=5000
+  forward cell (1738, 3237, layer=0): ok, 0/8 neighbors blocked
+No route found after 6719 iterations (both directions)
+forward stuck (1719 < 5000), backward=5000
+  forward cell (1738, 3237, layer=0): ok, 0/8 neighbors blocked
+No route found after 6719 iterations (both directions)
+    /3V3: (42.86,81.05)<->(42.86,83.00)  FAILED (exact-fill strap unroutable)
+    /3V3: still two clusters -- a second way, from their copper: (27.90,76.50)<->(26.62,78.50)
+    endpoint cell blocked for U79.5 -- seeded 64 free on-pad cell(s)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+Route found in 32018 iterations, path length: 57
+    /3V3: weld escalation REJECTED (emitted copper outside the link corridor -- #570 false-claim guard)
+    /3V3: exact-fill tier: strapping nearest approach (27.78,76.70)<->(27.36,78.09) [F.Cu]
+forward stuck (1144 < 5000), backward=5000
+  forward cell (1139, 3060, layer=0): ok, 0/8 neighbors blocked
+No route found after 6144 iterations (both directions)
+forward stuck (1144 < 5000), backward=5000
+  forward cell (1139, 3060, layer=0): ok, 0/8 neighbors blocked
+No route found after 6144 iterations (both directions)
+    /3V3: (27.90,76.50)<->(26.62,78.50)  FAILED (exact-fill strap unroutable)
+    /3V3: still two clusters -- a second way, from their copper: (44.60,55.10)<->(45.60,56.20)
+Route found in 2728 iterations, path length: 63
+    /3V3: weld escalation REJECTED (copper reaches neither/only one gap endpoint on its layer -- unrelated fragment join, #648)
+    /3V3: exact-fill tier: strapping nearest approach (44.60,55.10)<->(44.89,56.20) [F.Cu]
+forward stuck (620 < 5000), backward=5000
+  forward cell (1784, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 5620 iterations (both directions)
+forward stuck (620 < 5000), backward=5000
+  forward cell (1784, 2204, layer=0): ok, 0/8 neighbors blocked
+No route found after 5620 iterations (both directions)
+    /3V3: (44.60,55.10)<->(45.60,56.20)  FAILED (exact-fill strap unroutable)
+    /3V3: still two clusters -- a second way, from their copper: (53.40,79.25)<->(55.80,78.30)
+    endpoint cell blocked for C95.1 -- seeded 300 free on-pad cell(s)
+    endpoint cell blocked for U84.7 -- seeded 108 free on-pad cell(s)
+Route found in 1252 iterations, path length: 35
+    /3V3: weld escalation REJECTED (emitted copper outside the link corridor -- #570 false-claim guard)
+    /3V3: exact-fill tier: strapping nearest approach (53.40,79.25)<->(55.20,78.61) [F.Cu]
+forward stuck (996 < 5000), backward=5000
+  forward cell (2136, 3170, layer=0): ok, 0/8 neighbors blocked
+No route found after 5996 iterations (both directions)
+forward stuck (996 < 5000), backward=5000
+  forward cell (2136, 3170, layer=0): ok, 0/8 neighbors blocked
+No route found after 5996 iterations (both directions)
+    /3V3: (53.40,79.25)<->(55.80,78.30)  FAILED (exact-fill strap unroutable)
+    /3V3: still two clusters -- a second way, from their copper: (46.90,60.20)<->(49.20,60.80)
+    endpoint cell blocked for U20.64 -- seeded 11 free on-pad cell(s)
+    endpoint cell blocked for U20.68 -- seeded 11 free on-pad cell(s)
+    endpoint cell blocked for C29.1 -- seeded 380 free on-pad cell(s)
+Route found in 3169 iterations, path length: 45
+    /3V3: weld escalation REJECTED (emitted copper outside the link corridor -- #570 false-claim guard)
+    /3V3: exact-fill tier: strapping nearest approach (46.90,60.20)<->(48.03,61.17) [F.Cu]
+forward stuck (554 < 5000), backward=5000
+  forward cell (1876, 2408, layer=0): ok, 0/8 neighbors blocked
+No route found after 5554 iterations (both directions)
+forward stuck (554 < 5000), backward=5000
+  forward cell (1876, 2408, layer=0): ok, 0/8 neighbors blocked
+No route found after 5554 iterations (both directions)
+    /3V3: (46.90,60.20)<->(49.20,60.80)  FAILED (exact-fill strap unroutable)
+  KiCad-oracle recheck: 8 link(s) still unconnected per KiCad after 1 round(s)
+JSON_ORACLE: {"available": true, "reason": "ok", "why": "the oracle ran", "rounds": 1, "links_routed": 0, "links_failed": 16, "remaining": 8, "collapsed_duplicate_links": 0, "dedup_welded_skipped": 0, "remaining_links": [["/3V3", [37.472084, 57.594407, "B.Cu", "pad"], [38.4971, 56.746827, "B.Cu", "zone"]], ["/3V3", [49.030093, 69.511745, "F.Cu", "pad"], [49.206901, 67.4995, "F.Cu", "zone"]], ["/3V3", [65.218375, 69.648726, "F.Cu", "pad"], [67.9255, 70.230817, "B.Cu", "zone"]], ["/3V3", [42.306901, 80.9005, "F.Cu", "pad"], [42.2255, 79.6995, "F.Cu", "zone"]], ["/3V3", [27.782342, 76.6995, "F.Cu", "pad"], [27.363065, 78.093124, "F.Cu", "zone"]], ["/3V3", [44.6, 55.1, "F.Cu", "pad"], [44.892806, 56.2005, "F.Cu", "zone"]], ["/3V3", [53.4, 79.25, "F.Cu", "pad"], [55.201719, 78.608586, "F.Cu", "zone"]], ["/3V3", [46.9, 60.2, "F.Cu", "pad"], [48.032402, 61.169266, "F.Cu", "zone"]]], "cross_board": 0, "off_board": 0, "removed_segments": [], "removed_vias": []}
+
+  FAB NOTE (repair_planes): 3 via(s) in a pad or paste opening [U43.20 F.Paste (pad), U64.14 F.Paste (pad), U66.14 F.Paste (pad)] -- 1 stamped (capping yes) (filling yes), 2 already filled+capped. via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel.
+VIA_IN_PAD_JSON: {"count": 3, "sites": ["U43.20 F.Paste (pad)", "U64.14 F.Paste (pad)", "U66.14 F.Paste (pad)"], "stamped": 1, "restored": 0, "protected": 2, "unstampable": 0, "site_created": 0, "unprotected": [], "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"}
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+  Tap vias: 90 tap via(s) serve 99 plane-net pad(s); 37 serve more than one pad (52 pad(s), up to 4 on one via): C40.1+C41.1+R11.1+U30.2 at (-1.20, 22.60); R37.1+R37.2+R37.3+R37.4 at (18.10, 59.10); C117.1+C8.1+L1.2+R7.1 at (32.70, 98.50); C117.1+C8.1+L1.2+R7.1 at (32.90, 84.80); C117.1+C8.1+L1.2+R7.1 at (48.70, 97.40); C86.1+U46.20+U77.5+U77.6 at (66.90, 100.30) ...
+JSON_SUMMARY: {"complete": true, "env_knobs": {}, "failed": 1, "failed_multipoint": [{"failed_pads": [{"component_ref": "C26", "pad_number": "1", "x": 35.275, "y": 57.8}, {"component_ref": "U71", "pad_number": "14", "x": 42.8625, "y": 81.05}, {"component_ref": "R10", "pad_number": "1", "x": 49.8, "y": 70.225}, {"component_ref": "U98", "pad_number": "8", "x": 53.4, "y": 79.25}, {"component_ref": "U97", "pad_number": "8", "x": 62.4, "y": 69.25}, {"component_ref": "C24", "pad_number": "1", "x": 44.485, "y": 53.94}, {"component_ref": "U20", "pad_number": "5", "x": 37.1, "y": 57.8}, {"component_ref": "U20", "pad_number": "50", "x": 46.9, "y": 60.2}, {"component_ref": "U20", "pad_number": "64", "x": 44.6, "y": 55.1}, {"component_ref": "C125", "pad_number": "1", "x": 64.425, "y": 69.25}, {"component_ref": "U1", "pad_number": "10", "x": 27.9, "y": 76.5}], "net_name": "/3V3"}], "failed_single": [], "min_clearance_used": 0.125, "multipoint_pads_connected": 106, "multipoint_pads_total": 117, "open_single": [], "plane_nets": ["/3V3"], "ripped_still_open": [], "routed_single": [], "status": "incomplete-pads", "successful": 0, "tap_vias": {"max_pads_per_via": 4, "pads": 99, "pads_on_shared_vias": 52, "shared": [{"at": [-1.2, 22.6], "net": "/3V3", "pads": ["C40.1", "C41.1", "R11.1", "U30.2"]}, {"at": [18.1, 59.1], "net": "/3V3", "pads": ["R37.1", "R37.2", "R37.3", "R37.4"]}, {"at": [32.7, 98.5], "net": "/3V3", "pads": ["C117.1", "C8.1", "L1.2", "R7.1"]}, {"at": [32.9, 84.8], "net": "/3V3", "pads": ["C117.1", "C8.1", "L1.2", "R7.1"]}, {"at": [48.7, 97.4], "net": "/3V3", "pads": ["C117.1", "C8.1", "L1.2", "R7.1"]}, {"at": [66.9, 100.3], "net": "/3V3", "pads": ["C86.1", "U46.20", "U77.5", "U77.6"]}, {"at": [75.9, 105.7], "net": "/3V3", "pads": ["C86.1", "U46.20", "U77.5", "U77.6"]}, {"at": [45.5, 56.3], "net": "/3V3", "pads": ["C33.1", "U20.59", "U20.60"]}, {"at": [48.2, 56.5], "net": "/3V3", "pads": ["C33.1", "U20.59", "U20.60"]}, {"at": [59.5, 94.3], "net": "/3V3", "pads": ["C82.1", "U73.5", "U73.6"]}, {"at": [63.9, 98.1], "net": "/3V3", "pads": ["C87.1", "U78.5", "U78.6"]}, {"at": [66.8, 97.8], "net": "/3V3", "pads": ["C87.1", "U78.5", "U78.6"]}, {"at": [67.1, 94.3], "net": "/3V3", "pads": ["C81.1", "U72.5", "U72.6"]}, {"at": [71.9, 94.2], "net": "/3V3", "pads": ["C81.1", "U72.5", "U72.6"]}, {"at": [18.6, 67.8], "net": "/3V3", "pads": ["C2.1", "U2.10"]}, {"at": [22.8, 76.0], "net": "/3V3", "pads": ["C2.1", "U2.10"]}, {"at": [29.1, 47.9], "net": "/3V3", "pads": ["C20.1", "U21.8"]}, {"at": [30.1, 17.1], "net": "/3V3", "pads": ["C127.1", "U99.5"]}, {"at": [30.4, 39.4], "net": "/3V3", "pads": ["C20.1", "U21.8"]}, {"at": [31.5, 53.5], "net": "/3V3", "pads": ["C36.1", "U20.76"]}, {"at": [34.1, 40.7], "net": "/3V3", "pads": ["C20.1", "U21.8"]}, {"at": [35.5, 17.7], "net": "/3V3", "pads": ["C127.1", "U99.5"]}, {"at": [36.1, 57.8], "net": "/3V3", "pads": ["C26.1", "U20.5"]}, {"at": [36.9, 18.1], "net": "/3V3", "pads": ["C91.1", "U82.5"]}, {"at": [37.1, 53.2], "net": "/3V3", "pads": ["C36.1", "U20.76"]}, {"at": [39.3, 19.1], "net": "/3V3", "pads": ["C91.1", "U82.5"]}, {"at": [42.7, 54.0], "net": "/3V3", "pads": ["U20.68", "U20.69"]}, {"at": [53.4, 91.9], "net": "/3V3", "pads": ["U86.7", "U86.8"]}, {"at": [56.6, 87.2], "net": "/3V3", "pads": ["U86.7", "U86.8"]}, {"at": [58.6, 93.4], "net": "/3V3", "pads": ["U86.7", "U86.8"]}, {"at": [72.9, 61.6], "net": "/3V3", "pads": ["C53.1", "R51.1"]}, {"at": [74.4, 54.0], "net": "/3V3", "pads": ["C52.1", "U42.20"]}, {"at": [75.6, 86.5], "net": "/3V3", "pads": ["C57.1", "U47.20"]}, {"at": [76.2, 107.1], "net": "/3V3", "pads": ["C56.1", "R52.1"]}, {"at": [76.3, 66.3], "net": "/3V3", "pads": ["C53.1", "R51.1"]}, {"at": [78.8, 43.5], "net": "/3V3", "pads": ["C52.1", "U42.20"]}, {"at": [80.0, 88.8], "net": "/3V3", "pads": ["C57.1", "U47.20"]}], "shared_vias": 37, "vias": 90}, "total_regions": 7, "total_routes": 5, "unconnected_pads": ["C26.1 (/3V3)", "U71.14 (/3V3)", "R10.1 (/3V3)", "U98.8 (/3V3)", "U97.8 (/3V3)", "C24.1 (/3V3)", "U20.5 (/3V3)", "U20.50 (/3V3)", "U20.64 (/3V3)", "C125.1 (/3V3)", "U1.10 (/3V3)"]}
+PLANE PADS LEFT UNCONNECTED (11) on the written board: C26.1 (/3V3), U71.14 (/3V3), R10.1 (/3V3), U98.8 (/3V3), U97.8 (/3V3), C24.1 (/3V3), U20.5 (/3V3), U20.50 (/3V3), U20.64 (/3V3), C125.1 (/3V3), U1.10 (/3V3)
+  --escalation off bounds the fine-pitch tap descent; --escalation fab lets it step down to the fab floor.
+EXIT=0

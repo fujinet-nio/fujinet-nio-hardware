@@ -1,0 +1,46 @@
+> load integrated-a500-r5.kicad_pcb
+ok loaded: 5825 tracks, 214 footprints, rules yes
+> policy walk
+ok
+> mode single
+ok
+> size 0.2 0
+ok
+> start 12.25 38.75 F.Cu /ESP32-S3 module and microSD/ESP_USB_DP
+FAIL start: nothing of that net under the point
+> finish 12.5 41.175
+FAIL finish: nothing fixed (head collides)
+> abort
+ok
+> start 10.98 38.75 F.Cu /ESP32-S3 module and microSD/ESP_USB_DN
+FAIL start: nothing of that net under the point
+> finish 10.5 41.175
+FAIL finish: nothing fixed (head collides)
+> abort
+ok
+> start 43.4 55.1 F.Cu /RP2350B and support/RP_USB_DP
+FAIL start: nothing of that net under the point
+> finish 41 49.225
+FAIL finish: nothing fixed (head collides)
+> abort
+ok
+> start 43.8 55.1 F.Cu /RP2350B and support/RP_USB_DN
+FAIL start: nothing of that net under the point
+> finish 42.8 49.225
+FAIL finish: nothing fixed (head collides)
+> abort
+ok
+> start 19.9 76 F.Cu /ESP_DP
+ok start on /ESP_DP, width 0.2000 gap 0.1500 via 0.600/0.300
+> finish 12.5 42.825
+ok fixed, continuing (+0 items)
+> abort
+ok
+> start 24.1 76.5 F.Cu /ESP_DN
+ok start on /ESP_DN, width 0.2000 gap 0.1500 via 0.600/0.300
+> finish 10.5 42.825
+ok fixed, continuing (+0 items)
+> abort
+ok
+> save usb-native.kicad_pcb
+ok saved usb-native.kicad_pcb (+0 -0 items)

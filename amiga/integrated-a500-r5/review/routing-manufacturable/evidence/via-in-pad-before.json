@@ -1,0 +1,827 @@
+[
+  {
+    "uuid": "72ed9e7a-5647-4f03-8531-ecf74454d660",
+    "net": "/Z_D8",
+    "position_mm": [
+      77.1,
+      70.7
+    ],
+    "pads": [
+      "U45.2"
+    ]
+  },
+  {
+    "uuid": "f7ce6e0c-6564-443e-a3cb-f4a4d5fd96e6",
+    "net": "/Z_D8",
+    "position_mm": [
+      77.3,
+      82.6
+    ],
+    "pads": [
+      "U47.18"
+    ]
+  },
+  {
+    "uuid": "46cacec3-651d-46e9-89bc-44b5faf2b31e",
+    "net": "/Z_D9",
+    "position_mm": [
+      77.1,
+      82.0
+    ],
+    "pads": [
+      "U47.17"
+    ]
+  },
+  {
+    "uuid": "545767ff-e10d-4329-8680-18558eb06ba0",
+    "net": "/Z_D9",
+    "position_mm": [
+      76.6,
+      71.4
+    ],
+    "pads": [
+      "U45.3"
+    ]
+  },
+  {
+    "uuid": "3bd709b9-817a-4175-ad0e-b5e89a6c24f8",
+    "net": "/Z_D10",
+    "position_mm": [
+      77.5,
+      72.0
+    ],
+    "pads": [
+      "U45.4"
+    ]
+  },
+  {
+    "uuid": "58be717e-fef9-4771-b5c8-e3865d044dce",
+    "net": "/Z_D11",
+    "position_mm": [
+      77.1,
+      80.7
+    ],
+    "pads": [
+      "U47.15"
+    ]
+  },
+  {
+    "uuid": "6b3f0f22-07a3-4d1b-ad4e-7e8e8fd2b0e4",
+    "net": "/Z_D11",
+    "position_mm": [
+      76.8,
+      72.7
+    ],
+    "pads": [
+      "U45.5"
+    ]
+  },
+  {
+    "uuid": "6bfb4477-4fac-4cc1-83a0-37dc542d4198",
+    "net": "/Z_D12",
+    "position_mm": [
+      77.7,
+      80.0
+    ],
+    "pads": [
+      "U47.14"
+    ]
+  },
+  {
+    "uuid": "cd48a7e0-80f9-4474-ac39-0768a611b410",
+    "net": "/Z_D12",
+    "position_mm": [
+      77.7,
+      73.3
+    ],
+    "pads": [
+      "U45.6"
+    ]
+  },
+  {
+    "uuid": "7e53ffa0-b1db-495f-aa0f-efb1dcdd93de",
+    "net": "/Z_D13",
+    "position_mm": [
+      77.1375,
+      79.375
+    ],
+    "pads": [
+      "U47.13"
+    ]
+  },
+  {
+    "uuid": "e96e1f07-b6c3-40ed-be56-b4bc8a6654a5",
+    "net": "/Z_D15",
+    "position_mm": [
+      77.1,
+      75.3
+    ],
+    "pads": [
+      "U45.9"
+    ]
+  },
+  {
+    "uuid": "5214827f-0c2b-4034-b8e4-adc25b048cbf",
+    "net": "/AMIGA_D14",
+    "position_mm": [
+      82.9,
+      75.3
+    ],
+    "pads": [
+      "U45.12"
+    ]
+  },
+  {
+    "uuid": "7666d1e2-641e-4b53-948a-1ab5bd5e5ae5",
+    "net": "/AMIGA_D14",
+    "position_mm": [
+      82.9,
+      79.4
+    ],
+    "pads": [
+      "U47.8"
+    ]
+  },
+  {
+    "uuid": "9c3a4830-345a-434d-91ac-b9550dec8909",
+    "net": "/AMIGA_D13",
+    "position_mm": [
+      82.8,
+      74.6
+    ],
+    "pads": [
+      "U45.13"
+    ]
+  },
+  {
+    "uuid": "fd0fd5da-64fc-417a-8518-a41801dc7cc5",
+    "net": "/AMIGA_D13",
+    "position_mm": [
+      82.3,
+      80.0
+    ],
+    "pads": [
+      "U47.7"
+    ]
+  },
+  {
+    "uuid": "e459af5b-616e-441f-afe9-c1fd4e469757",
+    "net": "/AMIGA_D12",
+    "position_mm": [
+      83.5,
+      80.7
+    ],
+    "pads": [
+      "U47.6"
+    ]
+  },
+  {
+    "uuid": "e9bedb18-5c39-42ac-9fbb-116253ac3b86",
+    "net": "/AMIGA_D12",
+    "position_mm": [
+      83.0,
+      74.0
+    ],
+    "pads": [
+      "U45.14"
+    ]
+  },
+  {
+    "uuid": "2f789d21-4510-45c3-b680-c7d78cff7ea4",
+    "net": "/AMIGA_D11",
+    "position_mm": [
+      82.3,
+      81.3
+    ],
+    "pads": [
+      "U47.5"
+    ]
+  },
+  {
+    "uuid": "bc850893-afc0-4f8e-81c1-d9e5ca6b2323",
+    "net": "/AMIGA_D11",
+    "position_mm": [
+      82.9,
+      73.3
+    ],
+    "pads": [
+      "U45.15"
+    ]
+  },
+  {
+    "uuid": "9ce34a66-6364-4fd2-86c0-904481f19394",
+    "net": "/AMIGA_D10",
+    "position_mm": [
+      82.7,
+      72.7
+    ],
+    "pads": [
+      "U45.16"
+    ]
+  },
+  {
+    "uuid": "e3b56fda-1533-467e-91d7-64c244764de8",
+    "net": "/AMIGA_D10",
+    "position_mm": [
+      82.3,
+      82.0
+    ],
+    "pads": [
+      "U47.4"
+    ]
+  },
+  {
+    "uuid": "9e35fbd3-372a-4dbb-acd7-6d2ec91f6e77",
+    "net": "/AMIGA_D9",
+    "position_mm": [
+      82.6,
+      72.0
+    ],
+    "pads": [
+      "U45.17"
+    ]
+  },
+  {
+    "uuid": "ecc4d7be-8934-4dd9-91ba-4698cd8f6f8b",
+    "net": "/AMIGA_D9",
+    "position_mm": [
+      82.3,
+      82.6
+    ],
+    "pads": [
+      "U47.3"
+    ]
+  },
+  {
+    "uuid": "3d9e030b-4b52-49ee-94f6-9c4bc043f85a",
+    "net": "/AMIGA_D8",
+    "position_mm": [
+      82.4,
+      71.4
+    ],
+    "pads": [
+      "U45.18"
+    ]
+  },
+  {
+    "uuid": "d8d8231c-12ee-4d23-851a-1d440db8c362",
+    "net": "/AMIGA_D8",
+    "position_mm": [
+      82.3,
+      83.3
+    ],
+    "pads": [
+      "U47.2"
+    ]
+  },
+  {
+    "uuid": "1c2ef33f-1ed2-4d98-8784-fec004334841",
+    "net": "/BUS_DISABLE",
+    "position_mm": [
+      47.9,
+      40.9
+    ],
+    "pads": [
+      "R117.2"
+    ]
+  },
+  {
+    "uuid": "df3d11cc-cb6d-4462-9e99-b37824928bf5",
+    "net": "/BUS_DISABLE",
+    "position_mm": [
+      82.3,
+      70.7
+    ],
+    "pads": [
+      "U45.19"
+    ]
+  },
+  {
+    "uuid": "639b7628-d20a-4c33-ac72-ac332aaac1e6",
+    "net": "/RP_BOOT_N",
+    "position_mm": [
+      30.0,
+      51.6
+    ],
+    "pads": [
+      "U21.1"
+    ]
+  },
+  {
+    "uuid": "57f12d10-6dcc-4123-ae93-efbe2ad5451e",
+    "net": "/ESP32-S3 module and microSD/LED_NET_GPIO",
+    "position_mm": [
+      4.3,
+      16.8
+    ],
+    "pads": [
+      "R131.1"
+    ]
+  },
+  {
+    "uuid": "bd6c71ba-a3b3-4aad-bbaa-e85dc9e5f1eb",
+    "net": "/ESP32-S3 module and microSD/LED_DISK_GPIO",
+    "position_mm": [
+      9.8,
+      16.8
+    ],
+    "pads": [
+      "R132.1"
+    ]
+  },
+  {
+    "uuid": "c837a22b-735e-4d07-bc19-6b227f1a2537",
+    "net": "/ESP_BOOT_N",
+    "position_mm": [
+      12.2,
+      19.3
+    ],
+    "pads": [
+      "R12.2"
+    ]
+  },
+  {
+    "uuid": "013d45f9-3d46-495d-83d2-ebe62776333e",
+    "net": "/RX_HI_N",
+    "position_mm": [
+      83.1,
+      84.1
+    ],
+    "pads": [
+      "U47.1"
+    ]
+  },
+  {
+    "uuid": "4e319b61-72cd-4b6c-b7ec-0e7c2873d4c2",
+    "net": "/RX_HI_N",
+    "position_mm": [
+      82.6,
+      85.7
+    ],
+    "pads": [
+      "R53.2"
+    ]
+  },
+  {
+    "uuid": "70de504f-ee97-4f9d-b949-c8bba48f7ed8",
+    "net": "/ESP32-S3 module and microSD/LED_NET_A",
+    "position_mm": [
+      2.7,
+      16.2
+    ],
+    "pads": [
+      "R131.2"
+    ]
+  },
+  {
+    "uuid": "7acacd74-8320-4891-9081-f4667d375f19",
+    "net": "/Protected USB input/EFUSE_UVLO",
+    "position_mm": [
+      2.7,
+      98.3
+    ],
+    "pads": [
+      "R101.1"
+    ]
+  },
+  {
+    "uuid": "57e35551-6f35-40e7-a929-04b0be8e660e",
+    "net": "/BUS_PERMIT",
+    "position_mm": [
+      49.4,
+      47.1
+    ],
+    "pads": [
+      "U61.2"
+    ]
+  },
+  {
+    "uuid": "0ceeca2a-4179-404e-89cb-45788cf384f6",
+    "net": "/Hardware bus interlocks/WRITE_RECEIVE",
+    "position_mm": [
+      57.3,
+      102.0
+    ],
+    "pads": [
+      "U78.1"
+    ]
+  },
+  {
+    "uuid": "e6797f7f-a1ea-4d17-9b74-8424cf228b70",
+    "net": "/Hardware bus interlocks/WRITE_RECEIVE",
+    "position_mm": [
+      64.4,
+      102.0
+    ],
+    "pads": [
+      "U77.1"
+    ]
+  },
+  {
+    "uuid": "e0668df4-b745-4f5b-91ae-fbcc973b31b7",
+    "net": "/Hardware bus interlocks/LO_ACTIVE",
+    "position_mm": [
+      64.6,
+      96.7
+    ],
+    "pads": [
+      "U72.3"
+    ]
+  },
+  {
+    "uuid": "0b6172dd-136f-4e01-b010-b1ebc6f7881c",
+    "net": "/Hardware bus interlocks/CYCLE_OK",
+    "position_mm": [
+      42.3,
+      84.3
+    ],
+    "pads": [
+      "U71.9"
+    ]
+  },
+  {
+    "uuid": "2038a566-6533-44ac-8ba2-68828b3e2d42",
+    "net": "/Hardware bus interlocks/CYCLE_OK",
+    "position_mm": [
+      37.8,
+      81.0
+    ],
+    "pads": [
+      "U71.1"
+    ]
+  },
+  {
+    "uuid": "3286c732-fdd0-4d6c-9f3c-d04c0697d8af",
+    "net": "/Z_A23",
+    "position_mm": [
+      76.5,
+      44.7
+    ],
+    "pads": [
+      "U42.12"
+    ]
+  },
+  {
+    "uuid": "bb7ac79b-8fee-4e21-bd7f-9c6be7303ff9",
+    "net": "/Z_A23",
+    "position_mm": [
+      63.9,
+      49.0
+    ],
+    "pads": [
+      "U66.1"
+    ]
+  },
+  {
+    "uuid": "5357f31e-13b1-408b-93f8-4c209a098807",
+    "net": "/Z_A22",
+    "position_mm": [
+      76.7,
+      45.4
+    ],
+    "pads": [
+      "U42.13"
+    ]
+  },
+  {
+    "uuid": "3dd85104-9a4e-4594-82d2-f3f8c559adb3",
+    "net": "/Hardware bus interlocks/SAFE",
+    "position_mm": [
+      58.3,
+      45.7
+    ],
+    "pads": [
+      "U66.9"
+    ]
+  },
+  {
+    "uuid": "633c5bfc-b427-46a8-aa3f-dd0615b48e2b",
+    "net": "/Z_A21",
+    "position_mm": [
+      57.6,
+      48.3
+    ],
+    "pads": [
+      "U66.13"
+    ]
+  },
+  {
+    "uuid": "c175413c-179f-4028-92c0-4683c516885c",
+    "net": "/Z_A20",
+    "position_mm": [
+      55.7,
+      57.3
+    ],
+    "pads": [
+      "U64.3"
+    ]
+  },
+  {
+    "uuid": "f2192446-e961-458e-b6cc-bb61d01756ac",
+    "net": "/Hardware bus interlocks/HI_ACTIVE",
+    "position_mm": [
+      60.9,
+      60.0
+    ],
+    "pads": [
+      "U64.8"
+    ]
+  },
+  {
+    "uuid": "15cf243a-8f59-41dc-949c-318096c46e77",
+    "net": "/Z_READ",
+    "position_mm": [
+      60.8625,
+      58.0
+    ],
+    "pads": [
+      "U64.11"
+    ]
+  },
+  {
+    "uuid": "1ab14711-b4d0-4acf-a970-8a501e727ba2",
+    "net": "/Hardware bus interlocks/DATA_VALID",
+    "position_mm": [
+      42.9,
+      81.7
+    ],
+    "pads": [
+      "U71.13"
+    ]
+  },
+  {
+    "uuid": "63355f81-29dc-449b-a73b-6aedabe3b43e",
+    "net": "/USB routing and physical recovery/FLASH_ESP",
+    "position_mm": [
+      52.0625,
+      73.55
+    ],
+    "pads": [
+      "Q2.1"
+    ]
+  },
+  {
+    "uuid": "07bc8e22-a2e8-4a0b-888f-b8cef58254c5",
+    "net": "/TX_LO_N",
+    "position_mm": [
+      77.1,
+      92.1
+    ],
+    "pads": [
+      "U44.1"
+    ]
+  },
+  {
+    "uuid": "7a380056-3f9c-493a-882c-3ab71b7a5090",
+    "net": "/USB routing and physical recovery/RP_BOOT_PULL",
+    "position_mm": [
+      27.9,
+      48.7
+    ],
+    "pads": [
+      "R13.2"
+    ]
+  },
+  {
+    "uuid": "bd6f5435-025e-4e96-9b89-980b539294bb",
+    "net": "/A500 socket and input buffers/AMIGA_LDS_N",
+    "position_mm": [
+      82.3,
+      59.6
+    ],
+    "pads": [
+      "U43.3"
+    ]
+  },
+  {
+    "uuid": "0e5d3631-274c-45f8-bf2b-e99db0df861b",
+    "net": "/A500 socket and input buffers/AMIGA_UDS_N",
+    "position_mm": [
+      82.9,
+      60.3
+    ],
+    "pads": [
+      "U43.2"
+    ]
+  },
+  {
+    "uuid": "6c34b8fa-6b5d-4dff-a572-3dc2d94a3be2",
+    "net": "/AMIGA_D2",
+    "position_mm": [
+      82.9,
+      104.0
+    ],
+    "pads": [
+      "U46.4"
+    ]
+  },
+  {
+    "uuid": "0676ce67-b24a-4297-bc1e-a954121055d7",
+    "net": "/AMIGA_D3",
+    "position_mm": [
+      82.3,
+      103.3
+    ],
+    "pads": [
+      "U46.5"
+    ]
+  },
+  {
+    "uuid": "cb070c21-fcff-49eb-b3b5-be3386937d32",
+    "net": "/AMIGA_D3",
+    "position_mm": [
+      82.9,
+      95.3
+    ],
+    "pads": [
+      "U44.15"
+    ]
+  },
+  {
+    "uuid": "619e2a19-fc0e-4811-b624-39696fa017e6",
+    "net": "/AMIGA_D4",
+    "position_mm": [
+      82.9,
+      96.0
+    ],
+    "pads": [
+      "U44.14"
+    ]
+  },
+  {
+    "uuid": "ead4dd4e-3e9c-4aa6-abc6-dc8319968d07",
+    "net": "/AMIGA_D6",
+    "position_mm": [
+      83.5,
+      101.4
+    ],
+    "pads": [
+      "U46.8"
+    ]
+  },
+  {
+    "uuid": "ec5eb4cc-7de5-4735-99be-5536a051cf80",
+    "net": "/AMIGA_D6",
+    "position_mm": [
+      82.9,
+      97.3
+    ],
+    "pads": [
+      "U44.12"
+    ]
+  },
+  {
+    "uuid": "e9bc9848-994d-4783-856d-e0c4dc8b73f9",
+    "net": "/AMIGA_D5",
+    "position_mm": [
+      82.8,
+      96.6
+    ],
+    "pads": [
+      "U44.13"
+    ]
+  },
+  {
+    "uuid": "46f12e17-0b5f-4ac3-862c-ceef64b9b361",
+    "net": "/Host interface power guard/HOST_SENSE",
+    "position_mm": [
+      35.3,
+      29.0
+    ],
+    "pads": [
+      "R60.2"
+    ]
+  },
+  {
+    "uuid": "9f1cb50e-7aef-4244-8330-2e0e091f98db",
+    "net": "/Z_D0",
+    "position_mm": [
+      77.7,
+      92.7
+    ],
+    "pads": [
+      "U44.2"
+    ]
+  },
+  {
+    "uuid": "52918d79-12a5-4062-82de-0c800be8c044",
+    "net": "/Z_D2",
+    "position_mm": [
+      77.1,
+      103.3
+    ],
+    "pads": [
+      "U46.16"
+    ]
+  },
+  {
+    "uuid": "fd9df6ed-6de7-4906-95e7-d7dab7653fbf",
+    "net": "/Z_D2",
+    "position_mm": [
+      76.7,
+      94.0
+    ],
+    "pads": [
+      "U44.4"
+    ]
+  },
+  {
+    "uuid": "8e7dd47e-d16b-4660-9e9d-7b1a1fd6da65",
+    "net": "/Z_D3",
+    "position_mm": [
+      77.1,
+      94.7
+    ],
+    "pads": [
+      "U44.5"
+    ]
+  },
+  {
+    "uuid": "3912332f-1386-4d45-8c61-24d0422505ff",
+    "net": "/Z_D4",
+    "position_mm": [
+      77.1,
+      102.0
+    ],
+    "pads": [
+      "U46.14"
+    ]
+  },
+  {
+    "uuid": "b3e4b47b-fb36-494b-8f43-d4d5cb07a1c0",
+    "net": "/Z_D4",
+    "position_mm": [
+      76.6,
+      95.3
+    ],
+    "pads": [
+      "U44.6"
+    ]
+  },
+  {
+    "uuid": "2f55f244-d7cd-4a97-b92b-aef3035d8c6d",
+    "net": "/Z_D5",
+    "position_mm": [
+      77.7,
+      101.4
+    ],
+    "pads": [
+      "U46.13"
+    ]
+  },
+  {
+    "uuid": "4108fb83-b8ec-429c-99f4-60e5082c87c8",
+    "net": "/Z_D6",
+    "position_mm": [
+      77.7,
+      100.7
+    ],
+    "pads": [
+      "U46.12"
+    ]
+  },
+  {
+    "uuid": "5df810f7-1db0-4662-815a-ed593651adf0",
+    "net": "/Z_D6",
+    "position_mm": [
+      77.6,
+      96.6
+    ],
+    "pads": [
+      "U44.8"
+    ]
+  },
+  {
+    "uuid": "13c5728b-5e2e-4d03-8c45-f7d3fed71d0b",
+    "net": "/Z_D7",
+    "position_mm": [
+      76.5,
+      97.3
+    ],
+    "pads": [
+      "U44.9"
+    ]
+  },
+  {
+    "uuid": "71943e5d-6fcf-458c-8339-bf23d72fe59e",
+    "net": "/IRQ_REQ",
+    "position_mm": [
+      47.85,
+      78.8
+    ],
+    "pads": [
+      "R64.4"
+    ]
+  },
+  {
+    "uuid": "9c662f1b-83cc-4f12-9541-66a5cabfb36e",
+    "net": "/Hardware bus interlocks/SAFE_BASE",
+    "position_mm": [
+      56.2,
+      50.4
+    ],
+    "pads": [
+      "U61.8"
+    ]
+  }
+]

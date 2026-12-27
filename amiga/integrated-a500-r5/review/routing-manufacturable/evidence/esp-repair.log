@@ -1,0 +1,150 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route.py repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb --output repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/esp-repair.kicad_pcb --nets /ESP_EN "/ESP32-S3 module and microSD/SD_CLK_CARD" --layers F.Cu B.Cu --track-width .2 --clearance .125 --via-size .45 --via-drill .2 --same-net-pad-clearance .1 --no-bga-zone --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard --max-ripup 0 --keep-input-copper --quick 1
+ENV KNOBS: none
+--clearance 0.125: the Default net class routes at it this run; other classes are honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb to expand net patterns...
+Routing 2 nets: ['/ESP_EN', '/ESP32-S3 module and microSD/SD_CLK_CARD']
+Netclass clearances for 12 net(s), honored in full (no --clearance-ceiling) (mm: [0.125]); cross-class max(A,B) respected.
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb...
+Using 2 routing layers: ['F.Cu', 'B.Cu']
+  Full-stack: appended 2 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu, In2.Cu
+  Layer costs: F.Cu=1.0x, B.Cu=3.0x, In1.Cu=-1x, In2.Cu=-1x
+BGA exclusion zones disabled (all)
+Same-net pad via clearance 0.1mm (from flag, #581): vias stay off same-net pads
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 10 rule(s) KiCad grades that the router does not model (10 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+  .kicad_dru: rule 'USB isolated microstrip environment': clearance 0.6mm scoped by net class / item type / net name -- handled by the scoped channel (#1491)
+  .kicad_dru: rule 'R5_LOCAL_MUX_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_LOCAL_R_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U2_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U1_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_ESP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_RP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_CONNECTOR_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+Class/type-scoped clearance rule from the board's .kicad_dru (#1491): 'USB isolated microstrip environment' 0.6mm when "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()" -- replaces the class value; a relaxing one only as far as every routed net allows
+
+Analyzing layer swaps for 2 multi-point net(s) spanning layers...
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 2 nets with 1 crossing conflicts detected
+WARNING: Could not find pads for both stub groups in /ESP32-S3 module and microSD/SD_CLK_CARD (found 1 pads)
+MPS Round 1: 1 units: /ESP32-S3 module and microSD/SD_CLK_CARD
+MPS Round 2: 1 units: /ESP_EN
+
+Routing 2 single-ended net(s)...
+============================================================
+Building base obstacle map...
+4 pre-existing net(s) left out of rip candidacy: a clearance rule in the .kicad_dru prices them apart from the nets routed here, and re-routing them would widen this call's stamps (/ESP32-S3 module and microSD/ESP_USB_DN, /ESP32-S3 module and microSD/ESP_USB_DP, /RP_DN, /RP_DP)
+163 unprotected pre-existing net(s) registered as main-pass rip candidates (<=30 seg/<=6 via, custody-backed; KICAD_RIP_PREEXISTING=0 disables)
+Pour guard (#1260): /3V3 pour on B.Cu is outside this run's nets, and no routed net has a pad inside 3 of its island(s) (11.6 mm^2) -- blocked, so no track cuts them (KICAD_POUR_GUARD=0 reverts)
+Pour guard (#1260): /3V3 pour on B.Cu: islands left crossable -- 18 hold a routed net's terminal; 2 are below the minimum island area on one anchor
+Pour guard (#1260): /3V3 pour on F.Cu is outside this run's nets, and no routed net has a pad inside 55 of its island(s) (1179.9 mm^2) -- blocked, so no track cuts them (KICAD_POUR_GUARD=0 reverts)
+Pour guard (#1260): /3V3 pour on F.Cu: islands left crossable -- 13 hold a routed net's terminal; 3 are below the minimum island area on one anchor
+Pour guard (#1260): /GND pour on In1.Cu: islands left crossable -- 1 hold a routed net's terminal
+Pour guard (#1260): /GND pour on In2.Cu: islands left crossable -- 1 hold a routed net's terminal
+  [setup] pour guard (KiCad zone refill + island scan): 3.2s (run clock 4s)
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Base obstacle map built in 3.51s
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.24s (223 nets)
+Plane fragility: exact-fill geometry (96 filled island(s) from KiCad refill)
+Plane fragility field: 2055733 cells near the edges of 4 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 4.9s (run clock 5s); routing starts
+
+[1/2] Routing /ESP32-S3 module and microSD/SD_CLK_CARD (id=152)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Existing copper joins 3 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=21.80mm)
+  Phase 1 routed in 74063 iterations, 10 segments
+  SUCCESS: 10 segments, 2 vias, 74063 iterations, length=38.57mm (stubs=31.48mm) (0.10s)
+
+[2/2] Routing /ESP_EN (id=37)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Existing copper joins 4 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 2, length=19.30mm)
+  Phase 1 routed in 95458 iterations, 7 segments
+  SUCCESS: 7 segments, 1 vias, 95458 iterations, length=182.05mm (stubs=165.48mm) (0.06s)
+
+Sync pcb_data: 4697 -> 4680 (kept stubs) -> 4697 (after adding 17)
+
+============================================================
+Multi-point Phase 3: Routing 0 tap connections
+============================================================
+
+/ESP32-S3 module and microSD/SD_CLK_CARD (net 152):
+  No remaining MST edges to route in Phase 3
+  Net total time: 0.04s, 74063 iterations
+
+/ESP_EN (net 37):
+  No remaining MST edges to route in Phase 3
+  Net total time: 0.03s, 95458 iterations
+Cycle prune: removed 1 redundant loop segment(s) across 1 net(s)
+Octolinear smoothing: pour check 0.31 s on the kicad_refill fill
+Octolinear smoothing: collapsed 3 staircase span(s) on 2 net(s), -1.28 mm of copper (#536)
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  2/2 routed
+  Multi-point:   9/9 pads connected (2 nets)
+  Total vias:    3
+  Search time:   0.16s (net search only, not the whole run)
+  Iterations:    169,521
+  Fragility refresh (#466): 3 windows, 0.03s total
+JSON_SUMMARY: {"routed_single": ["/ESP32-S3 module and microSD/SD_CLK_CARD", "/ESP_EN"], "failed_single": [], "open_single": [], "failed_multipoint": [], "multipoint_nets": 2, "multipoint_pads_connected": 9, "multipoint_pads_total": 9, "multipoint_edges_routed": 2, "multipoint_edges_failed": 0, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 2, "failed": 0, "total_time": 0.16, "total_iterations": 169521, "total_vias": 3, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "R5_USB_U2_ESCAPE geometry", "R5_USB_U1_ESCAPE geometry", "R5_USB_ESP_ESCAPE geometry", "R5_USB_RP_ESCAPE geometry", "R5_USB_CONNECTOR_ESCAPE geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 96, "refill_status": "ok", "why": "the KiCad refill succeeded (memo hit)", "machine_dependent": false}, "pour_guard": {"source": "kicad_refill", "why": "", "pours": [{"net": "/3V3", "layer": "B.Cu", "blocked_islands": 3, "blocked_mm2": 11.6, "crossable_islands": 18, "minor_islands": 2}, {"net": "/3V3", "layer": "F.Cu", "blocked_islands": 55, "blocked_mm2": 1179.9, "crossable_islands": 13, "minor_islands": 3}, {"net": "/GND", "layer": "In1.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}, {"net": "/GND", "layer": "In2.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}]}, "quick": {"level": 1, "skipped": ["net_rescue", "terminal_escalation", "plane_finalize", "reconciliation"], "why": "a placement review first round: what is open and what cost most names what to move; route again to ship"}, "oracle_check": "disabled", "pad_pairs_connected": 7, "pad_pairs_total": 7, "net_keepouts": [], "rule_area_keepouts": [], "scope": "run", "env_knobs": {}}
+
+Writing output to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/esp-repair.kicad_pcb...
+Successfully wrote repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/esp-repair.kicad_pcb
+  Strict collapse (#1063, end of run): removed 1 redundant segment(s) on 1 net(s)
+VIA_IN_PAD_JSON: {"count": 0, "sites": [], "stamped": 0, "restored": 0, "protected": 0, "unstampable": 0, "site_created": 0, "unprotected": [], "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"}
+JSON_REGRADE: {"board": "file", "graded_nets": 2, "seconds": 2.17, "routed_single": ["/ESP32-S3 module and microSD/SD_CLK_CARD", "/ESP_EN"], "failed_single": [], "open_single": [], "failed_multipoint": [], "multipoint_pads_total": 7, "multipoint_pads_connected": 7, "successful": 2, "failed": 0, "unowned_broken": [], "recovered": [], "pad_pairs": {}, "broken_by_run": [], "pour_fill": {"graded_on": "kicad_refill", "islands": {"/3V3 on B.Cu": 23, "/3V3 on F.Cu": 71, "/GND on In1.Cu": 1, "/GND on In2.Cu": 1}, "poured_nothing": []}}
+
+============================================================
+Run complete -- whole run, re-graded on the written board (2 net(s), 2.2s)
+============================================================
+  Single-ended:  2/2 routed
+  Multi-point:   7/7 pads connected
+  Net-filtered keep-outs: no bound-net copper inside a region on the shipped board
+  Keep-out rule areas: no forbidden copper inside an area on the shipped board
+JSON_SHIPPED_AUDIT: {"net_keepouts": [], "rule_area_keepouts": []}
+JSON_IMPROVEMENT_GATE: {"lost": [], "gained": ["/ESP32-S3 module and microSD/SD_CLK_CARD", "/ESP_EN"], "lost_zone": [], "gained_zone": [], "worsened": [], "fragmented": [], "disconnected_pads_before": 101, "disconnected_pads_after": 99, "joins_needed_before": 96, "joins_needed_after": 94, "joins_compared": 223, "nets_compared": 223, "verdict": "accept"}
+JSON_SUMMARY_MIN: {"escalations": 0, "failed": 0, "failed_single": [], "main_loop_time_s": 0.16, "min_clearance_used": 0.125, "multipoint_deficit": 0, "open_single": [], "pad_pairs_open": {"count": 0, "nets": []}, "regraded_nets": 2, "routed": 2, "scope": "merged", "terminal_restores_broken": [], "vias": 3}
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+  Same-net pad via clearance 0.1mm recorded in esp-repair.kicad_pro (later steps keep vias off same-net pads)
+  Route-step trade recorded for the next step's gate: lost 0, gained 2 (accept)
+Wall time: 11.8s (whole run)
+EXIT=0

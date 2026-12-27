@@ -1,0 +1,156 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route.py repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb --output repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/qspi-escape.kicad_pcb --nets "/RP2350B and support/QSPI_SD0" --force-reroute --layers F.Cu B.Cu --layer-costs 10 1 --track-width .15 --clearance .125 --via-size .45 --via-drill .2 --same-net-pad-clearance .1 --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard --max-ripup 0 --keep-input-copper --quick 1
+ENV KNOBS: none
+--clearance 0.125: the Default net class routes at it this run; other classes are honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb to expand net patterns...
+Routing 1 nets: ['/RP2350B and support/QSPI_SD0']
+Netclass clearances for 12 net(s), honored in full (no --clearance-ceiling) (mm: [0.125]); cross-class max(A,B) respected.
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb...
+Using 2 routing layers: ['F.Cu', 'B.Cu']
+  Full-stack: appended 2 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu, In2.Cu
+  Layer costs: F.Cu=10.0x, B.Cu=1.0x, In1.Cu=-1x, In2.Cu=-1x
+No BGA components detected - no exclusion zones needed
+Same-net pad via clearance 0.1mm (from flag, #581): vias stay off same-net pads
+--force-reroute: stripped 8 segment(s) / 0 via(s) from 1 net(s) for a from-scratch re-route
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 10 rule(s) KiCad grades that the router does not model (10 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+  .kicad_dru: rule 'USB isolated microstrip environment': clearance 0.6mm scoped by net class / item type / net name -- handled by the scoped channel (#1491)
+  .kicad_dru: rule 'R5_LOCAL_MUX_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_LOCAL_R_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U2_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U1_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_ESP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_RP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_CONNECTOR_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+Class/type-scoped clearance rule from the board's .kicad_dru (#1491): 'USB isolated microstrip environment' 0.6mm when "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()" -- replaces the class value; a relaxing one only as far as every routed net allows
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 1 nets with 0 crossing conflicts detected
+MPS Round 1: 1 units: /RP2350B and support/QSPI_SD0
+
+Routing 1 single-ended net(s)...
+============================================================
+Building base obstacle map...
+2 pre-existing net(s) left out of rip candidacy: a clearance rule in the .kicad_dru prices them apart from the nets routed here, and re-routing them would widen this call's stamps (/RP_DN, /RP_DP)
+163 unprotected pre-existing net(s) registered as main-pass rip candidates (<=30 seg/<=6 via, custody-backed; KICAD_RIP_PREEXISTING=0 disables)
+Pour guard (#1260): /3V3 pour on B.Cu is outside this run's nets, and no routed net has a pad inside 1 of its island(s) (3.2 mm^2) -- blocked, so no track cuts them (KICAD_POUR_GUARD=0 reverts)
+Pour guard (#1260): /3V3 pour on B.Cu: islands left crossable -- 10 hold a routed net's terminal
+Pour guard (#1260): /3V3 pour on F.Cu is outside this run's nets, and no routed net has a pad inside 44 of its island(s) (1135.9 mm^2) -- blocked, so no track cuts them (KICAD_POUR_GUARD=0 reverts)
+Pour guard (#1260): /3V3 pour on F.Cu: islands left crossable -- 11 hold a routed net's terminal; 16 are below the minimum island area on one anchor
+Pour guard (#1260): /GND pour on In1.Cu: islands left crossable -- 1 hold a routed net's terminal
+Pour guard (#1260): /GND pour on In2.Cu: islands left crossable -- 1 hold a routed net's terminal
+  [setup] pour guard (KiCad zone refill + island scan): 3.2s (run clock 4s)
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Base obstacle map built in 3.42s
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.24s (223 nets)
+Plane fragility: exact-fill geometry (84 filled island(s) from KiCad refill)
+Plane fragility field: 2008332 cells near the edges of 4 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 4.8s (run clock 5s); routing starts
+
+[1/1] Routing /RP2350B and support/QSPI_SD0 (id=24)
+backward stuck (4471 < 5000), forward=5000
+  backward cell (414, 551, layer=0): ok, 6/8 neighbors blocked  [x3]
+    Blocking obstacles: /RP2350B and support/QSPI_SCLK(1 pad), /RP2350B and support/QSPI_SD2(1 pad)  [x3]
+backward stuck (4468 < 5000), forward=5000
+backward stuck (4550 < 5000), forward=5000
+No route found after 9471 iterations (both directions)
+  FAILED: Could not find route (1.56s)
+  Backward direction failed fastest (4471 iterations, 866 blocked cells)
+  Frontier blocked by 8 nets (410 cells, 410 unique; near: 0 src, 130 tgt)
+  Coverage: 410/866 frontier cells attributed to routed nets; 456 static/unrippable
+  Top blockers:
+    1. /RP_RUN_C: 109 (26.6%), 109 uniq (100%), near: 0 src, 18 tgt
+    2. /Z_A9: 77 (18.8%), 77 uniq (100%), near: 0 src, 27 tgt
+    3. /Z_A10: 65 (15.9%), 65 uniq (100%), near: 0 src, 24 tgt
+    4. /Z_A13: 59 (14.4%), 59 uniq (100%)
+    5. /Z_A4: 43 (10.5%), 43 uniq (100%), near: 0 src, 13 tgt
+    6. /RP2350B and support/QSPI_SD2: 42 (10.2%), 42 uniq (100%), near: 0 src, 33 tgt
+    7. /RP2350B and support/QSPI_SCLK: 10 (2.4%), 10 uniq (100%), near: 0 src, 10 tgt
+    8. /RP2350B and support/QSPI_SD1: 5 (1.2%), 5 uniq (100%), near: 0 src, 5 tgt
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 9471 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion. For fine-pitch parts try a finer grid and/or smaller clearance/track, e.g. --grid-step 0.05 scoped to just the failing nets via --nets (board-global it is ~5M cells/layer and may exhaust memory) (current: grid 0.1, clearance 0.125, track 0.15 mm)
+  Hint: the blocking copper belongs to 2 pre-existing net(s) committed by an earlier run/step; 2 of them this run may not rip. Retry with --rip-existing-nets '/Z_A6' '/RP2350B and support/RP_DVDD' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper.
+
+Sync pcb_data: 4615 -> 4615 (kept stubs) -> 4615 (after adding 0)
+--force-reroute: replan produced no copper for 1 net(s); ORIGINAL copper restored: /RP2350B and support/QSPI_SD0
+Dropped 8 orphan routed segment(s) from the board (rip/reroute copper no result references)
+Stripped 8 stale input segment(s) of ripped/re-routed nets not on the final board (#220)
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  0/1 routed (1 FAILED)
+  Total vias:    0
+  Search time:   1.56s (net search only, not the whole run)
+  Iterations:    9,471
+  History congestion (#590): 1 contest + 0 rip + 1 blocked-frontier event(s) over 866 cell(s), peak 0.12mm-equiv (inc 0.1mm, cap 0.5, escalate 0.0, rip weight 1.0, frontier weight 0.25), 0.00s of field upkeep
+
+Failed single-ended nets:
+  /RP2350B and support/QSPI_SD0
+
+============================================================
+FAILED NET HISTORIES
+============================================================
+
+/RP2350B and support/QSPI_SD0:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 9471 iteration(s) (grid 0.1, clearance 0.125, track 0.15 mm)
+  [0] Blocked by pre-existing copper: /Z_A6, /RP2350B and support/RP_DVDD
+         Hint: the blocking copper belongs to 2 pre-existing net(s) committed by an earlier run/step; 2 of them this run may not rip. Retry with --rip-existing-nets '/Z_A6' '/RP2350B and support/RP_DVDD' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper.
+JSON_SUMMARY: {"routed_single": [], "failed_single": ["/RP2350B and support/QSPI_SD0"], "open_single": [], "failed_multipoint": [], "multipoint_nets": 0, "multipoint_pads_connected": 0, "multipoint_pads_total": 0, "multipoint_edges_routed": 0, "multipoint_edges_failed": 0, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 0, "failed": 1, "total_time": 1.56, "total_iterations": 9471, "total_vias": 0, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "R5_USB_U2_ESCAPE geometry", "R5_USB_U1_ESCAPE geometry", "R5_USB_ESP_ESCAPE geometry", "R5_USB_RP_ESCAPE geometry", "R5_USB_CONNECTOR_ESCAPE geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 84, "refill_status": "ok", "why": "the KiCad refill succeeded (memo hit)", "machine_dependent": false}, "pour_guard": {"source": "kicad_refill", "why": "", "pours": [{"net": "/3V3", "layer": "B.Cu", "blocked_islands": 1, "blocked_mm2": 3.2, "crossable_islands": 10, "minor_islands": 0}, {"net": "/3V3", "layer": "F.Cu", "blocked_islands": 44, "blocked_mm2": 1135.9, "crossable_islands": 11, "minor_islands": 16}, {"net": "/GND", "layer": "In1.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}, {"net": "/GND", "layer": "In2.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}]}, "quick": {"level": 1, "skipped": ["net_rescue", "terminal_escalation", "plane_finalize", "reconciliation"], "why": "a placement review first round: what is open and what cost most names what to move; route again to ship"}, "oracle_check": "disabled", "blockers": [{"net": "/RP2350B and support/QSPI_SD0", "stage": "single_ended", "blocked_by": [{"net": "/RP_RUN_C", "blocked_count": 109, "unique_cells": 109, "track_cells": 109, "via_cells": 0, "near_target_cells": 18, "near_source_cells": 0}, {"net": "/Z_A9", "blocked_count": 77, "unique_cells": 77, "track_cells": 76, "via_cells": 1, "near_target_cells": 27, "near_source_cells": 0}, {"net": "/Z_A10", "blocked_count": 65, "unique_cells": 65, "track_cells": 65, "via_cells": 0, "near_target_cells": 24, "near_source_cells": 0}, {"net": "/Z_A13", "blocked_count": 59, "unique_cells": 59, "track_cells": 59, "via_cells": 0, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/Z_A4", "blocked_count": 43, "unique_cells": 43, "track_cells": 43, "via_cells": 1, "near_target_cells": 13, "near_source_cells": 0}, {"net": "/RP2350B and support/QSPI_SD2", "blocked_count": 42, "unique_cells": 42, "track_cells": 42, "via_cells": 0, "near_target_cells": 33, "near_source_cells": 0}, {"net": "/RP2350B and support/QSPI_SCLK", "blocked_count": 10, "unique_cells": 10, "track_cells": 9, "via_cells": 1, "near_target_cells": 10, "near_source_cells": 0}, {"net": "/RP2350B and support/QSPI_SD1", "blocked_count": 5, "unique_cells": 5, "track_cells": 5, "via_cells": 0, "near_target_cells": 5, "near_source_cells": 0}]}, {"net": "/RP2350B and support/QSPI_SD0", "stage": "preexisting", "blocked_by": [{"net": "/Z_A6", "preexisting": true}, {"net": "/RP2350B and support/RP_DVDD", "preexisting": true}]}], "boxed_in": [{"verdict": "boxed_in_static", "iterations": 9471, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.15, "via_diameter": null}, "net": "/RP2350B and support/QSPI_SD0"}], "pad_pairs_connected": 0, "pad_pairs_total": 1, "pad_pairs_open": [{"net": "/RP2350B and support/QSPI_SD0", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}], "net_keepouts": [], "rule_area_keepouts": [], "scope": "run", "env_knobs": {}}
+Wrote unchanged copy to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/qspi-escape.kicad_pcb (nothing to route)
+
+  FAB NOTE (route): 3 via(s) in a pad or paste opening [R13.1 F.Paste (pad), U64.14 F.Paste (pad), U66.14 F.Paste (pad)] -- 0 stamped (capping yes) (filling yes), 2 already filled+capped, 1 shipped WITHOUT Type VII. via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel.
+VIA_IN_PAD_JSON: {"count": 3, "sites": ["R13.1 F.Paste (pad)", "U64.14 F.Paste (pad)", "U66.14 F.Paste (pad)"], "stamped": 0, "restored": 0, "protected": 2, "unstampable": 0, "site_created": 0, "unprotected": [{"site": "R13.1 F.Paste (pad)", "x": 28.0, "y": 50.7, "why": "own spec kept"}], "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"}
+JSON_REGRADE: {"board": "file", "graded_nets": 1, "seconds": 2.08, "routed_single": ["/RP2350B and support/QSPI_SD0"], "failed_single": [], "open_single": [], "failed_multipoint": [], "multipoint_pads_total": 0, "multipoint_pads_connected": 0, "successful": 1, "failed": 0, "unowned_broken": [], "recovered": ["/RP2350B and support/QSPI_SD0"], "pad_pairs": {}, "broken_by_run": [], "pour_fill": {"graded_on": "kicad_refill", "islands": {"/3V3 on B.Cu": 11, "/3V3 on F.Cu": 71, "/GND on In1.Cu": 1, "/GND on In2.Cu": 1}, "poured_nothing": []}}
+
+============================================================
+Run complete -- whole run, re-graded on the written board (1 net(s), 2.1s)
+============================================================
+  Single-ended:  1/1 routed
+  Recovered after a summary reported them failing: 1
+  Net-filtered keep-outs: no bound-net copper inside a region on the shipped board
+  Keep-out rule areas: no forbidden copper inside an area on the shipped board
+JSON_SHIPPED_AUDIT: {"net_keepouts": [], "rule_area_keepouts": []}
+JSON_IMPROVEMENT_GATE: {"lost": [], "gained": [], "lost_zone": [], "gained_zone": [], "worsened": [], "fragmented": [], "disconnected_pads_before": 113, "disconnected_pads_after": 113, "joins_needed_before": 107, "joins_needed_after": 107, "joins_compared": 223, "nets_compared": 223, "verdict": "accept"}
+JSON_SUMMARY_MIN: {"escalations": 0, "failed": 0, "failed_single": [], "main_loop_time_s": 1.56, "min_clearance_used": 0.125, "multipoint_deficit": 0, "open_single": [], "pad_pairs_open": {"count": 0, "nets": []}, "regraded_nets": 1, "routed": 1, "scope": "merged", "terminal_restores_broken": [], "vias": 0}
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+  Same-net pad via clearance 0.1mm recorded in qspi-escape.kicad_pro (later steps keep vias off same-net pads)
+Wall time: 11.8s (whole run)
+EXIT=0

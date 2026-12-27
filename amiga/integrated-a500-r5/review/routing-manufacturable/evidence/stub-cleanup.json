@@ -1,0 +1,62 @@
+[
+  {
+    "lap": 0,
+    "dangling_items": 57,
+    "unconnected": 94
+  },
+  {
+    "lap": 1,
+    "dangling_items": 51,
+    "unconnected": 97
+  },
+  {
+    "lap": 2,
+    "dangling_items": 50,
+    "unconnected": 99
+  },
+  {
+    "lap": 3,
+    "dangling_items": 46,
+    "unconnected": 101
+  },
+  {
+    "lap": 4,
+    "dangling_items": 40,
+    "unconnected": 102
+  },
+  {
+    "lap": 5,
+    "dangling_items": 35,
+    "unconnected": 101
+  },
+  {
+    "lap": 6,
+    "dangling_items": 34,
+    "unconnected": 104
+  },
+  {
+    "lap": 7,
+    "dangling_items": 30,
+    "unconnected": 104
+  },
+  {
+    "lap": 8,
+    "dangling_items": 25,
+    "unconnected": 104
+  },
+  {
+    "lap": 9,
+    "dangling_items": 22,
+    "unconnected": 104
+  },
+  {
+    "lap": 10,
+    "dangling_items": 21,
+    "unconnected": 104
+  },
+  {
+    "lap": 11,
+    "dangling_items": 20,
+    "unconnected": 104
+  }
+]

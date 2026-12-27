@@ -1,0 +1,1006 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route.py repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/cell-qspi.kicad_pcb --output repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/cell-signals.kicad_pcb --nets /BUS_DISABLE /BUS_READY /BUS_READY_C /IRQ_REQ "/RP2350B and support/RP_SWCLK" "/RP2350B and support/RP_SWDIO" /RP_RUN_C "/USB routing and physical recovery/RP_BOOT_PULL" /Z_A10 /Z_A11 /Z_A13 /Z_A14 /Z_A15 /Z_A16 /Z_A19 /Z_A2 /Z_A22 /Z_A23 /Z_A3 /Z_A4 /Z_A5 /Z_A6 /Z_A7 /Z_A8 /Z_A9 /Z_AS_N /Z_CFGIN_N /Z_D0 /Z_D10 /Z_D11 /Z_D12 /Z_D13 /Z_D14 /Z_D2 /Z_D4 /Z_D5 /Z_D8 /Z_D9 /Z_LDS_N /Z_READ /Z_UDS_N --layers F.Cu B.Cu --track-width .2 --clearance .125 --via-size .45 --via-drill .2 --same-net-pad-clearance .1 --no-bga-zone --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard --max-ripup 0 --keep-input-copper --quick 1
+ENV KNOBS: none
+--clearance 0.125: the Default net class routes at it this run; other classes are honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/cell-qspi.kicad_pcb to expand net patterns...
+Routing 41 nets: ['/BUS_DISABLE', '/BUS_READY', '/BUS_READY_C', '/IRQ_REQ', '/RP2350B and support/RP_SWCLK']...
+Netclass clearances for 12 net(s), honored in full (no --clearance-ceiling) (mm: [0.125]); cross-class max(A,B) respected.
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/cell-qspi.kicad_pcb...
+Using 2 routing layers: ['F.Cu', 'B.Cu']
+  Full-stack: appended 2 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu, In2.Cu
+  Layer costs: F.Cu=1.0x, B.Cu=3.0x, In1.Cu=-1x, In2.Cu=-1x
+BGA exclusion zones disabled (all)
+Same-net pad via clearance 0.1mm (from flag, #581): vias stay off same-net pads
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 10 rule(s) KiCad grades that the router does not model (10 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+  .kicad_dru: rule 'USB isolated microstrip environment': clearance 0.6mm scoped by net class / item type / net name -- handled by the scoped channel (#1491)
+  .kicad_dru: rule 'R5_LOCAL_MUX_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_LOCAL_R_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U2_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U1_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_ESP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_RP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_CONNECTOR_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+Class/type-scoped clearance rule from the board's .kicad_dru (#1491): 'USB isolated microstrip environment' 0.6mm when "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()" -- replaces the class value; a relaxing one only as far as every routed net allows
+
+Analyzing layer swaps for 25 multi-point net(s) spanning layers...
+  No common layer found for 1 multi-point net(s) (left as-is)
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 41 nets with 149 crossing conflicts detected
+WARNING: Could not find pads for both stub groups in /BUS_READY (found 1 pads)
+WARNING: Could not find pads for both stub groups in /BUS_READY_C (found 0 pads)
+WARNING: Could not find pads for both stub groups in /RP2350B and support/RP_SWDIO (found 0 pads)
+WARNING: Could not find pads for both stub groups in /Z_A11 (found 1 pads)
+WARNING: Could not find pads for both stub groups in /Z_A13 (found 1 pads)
+WARNING: Could not find pads for both stub groups in /Z_A15 (found 1 pads)
+WARNING: Could not find pads for both stub groups in /Z_A16 (found 1 pads)
+WARNING: Could not find pads for both stub groups in /Z_A22 (found 0 pads)
+WARNING: Could not find pads for both stub groups in /Z_A23 (found 0 pads)
+WARNING: Could not find pads for both stub groups in /Z_A7 (found 1 pads)
+WARNING: Could not find pads for both stub groups in /Z_A8 (found 1 pads)
+WARNING: Could not find pads for both stub groups in /Z_AS_N (found 1 pads)
+WARNING: Could not find pads for both stub groups in /Z_D0 (found 1 pads)
+WARNING: Could not find pads for both stub groups in /Z_D11 (found 1 pads)
+WARNING: Could not find pads for both stub groups in /Z_D12 (found 1 pads)
+WARNING: Could not find pads for both stub groups in /Z_D4 (found 1 pads)
+WARNING: Could not find pads for both stub groups in /Z_D8 (found 1 pads)
+MPS Round 1: 17 units: /BUS_READY, /Z_D10, /Z_D13, /Z_D12, /Z_D2, /Z_LDS_N, /Z_D0, /Z_UDS_N, /Z_A8, /Z_CFGIN_N, /Z_A15, /Z_A2, /Z_A19, /Z_A9, /RP2350B and support/RP_SWDIO, /USB routing and physical recovery/RP_BOOT_PULL, /Z_A7
+MPS Round 2: 8 units: /Z_D11, /Z_D5, /Z_D4, /Z_A13, /Z_A16, /Z_A23, /Z_READ, /Z_A14
+MPS Round 3: 5 units: /Z_D9, /Z_AS_N, /Z_D8, /RP_RUN_C, /Z_A11
+MPS Round 4: 3 units: /Z_D14, /Z_A5, /Z_A10
+MPS Round 5: 3 units: /BUS_READY_C, /RP2350B and support/RP_SWCLK, /IRQ_REQ
+MPS Round 6: 2 units: /Z_A6, /Z_A22
+MPS Round 7: 1 units: /Z_A3
+MPS Round 8: 1 units: /BUS_DISABLE
+MPS Round 9: 1 units: /Z_A4
+
+Routing 41 single-ended net(s)...
+============================================================
+Building base obstacle map...
+2 pre-existing net(s) left out of rip candidacy: a clearance rule in the .kicad_dru prices them apart from the nets routed here, and re-routing them would widen this call's stamps (/RP_DN, /RP_DP)
+141 unprotected pre-existing net(s) registered as main-pass rip candidates (<=30 seg/<=6 via, custody-backed; KICAD_RIP_PREEXISTING=0 disables)
+Pour guard (#1260): /3V3 pour on B.Cu is outside this run's nets, and no routed net has a pad inside 1 of its island(s) (3.2 mm^2) -- blocked, so no track cuts them (KICAD_POUR_GUARD=0 reverts)
+Pour guard (#1260): /3V3 pour on B.Cu: islands left crossable -- 9 hold a routed net's terminal
+Pour guard (#1260): /3V3 pour on F.Cu is outside this run's nets, and no routed net has a pad inside 40 of its island(s) (1104.0 mm^2) -- blocked, so no track cuts them (KICAD_POUR_GUARD=0 reverts)
+Pour guard (#1260): /3V3 pour on F.Cu: islands left crossable -- 15 hold a routed net's terminal; 9 are below the minimum island area on one anchor
+Pour guard (#1260): /GND pour on In1.Cu: islands left crossable -- 1 hold a routed net's terminal
+Pour guard (#1260): /GND pour on In2.Cu: islands left crossable -- 1 hold a routed net's terminal
+  [setup] pour guard (KiCad zone refill + island scan): 3.2s (run clock 4s)
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Base obstacle map built in 3.46s
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.22s (223 nets)
+Plane fragility: exact-fill geometry (76 filled island(s) from KiCad refill)
+Plane fragility field: 2045972 cells near the edges of 4 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 4.9s (run clock 5s); routing starts
+
+[1/41] Routing /BUS_READY (id=216)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Existing copper joins 3 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=22.90mm)
+  Phase 1 routed in 57326 iterations, 30 segments
+  SUCCESS: 30 segments, 1 vias, 57326 iterations, length=49.54mm (stubs=24.41mm) (0.10s)
+
+[2/41] Routing /Z_D10 (id=4)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Existing copper joins 3 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=21.20mm)
+  Phase 1 routed in 62078 iterations, 30 segments
+  SUCCESS: 30 segments, 4 vias, 62078 iterations, length=63.73mm (stubs=31.49mm) (0.05s)
+
+[3/41] Routing /Z_D13 (id=7)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Existing copper joins 3 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=13.40mm)
+  Phase 1 routed in 25710 iterations, 21 segments
+  SUCCESS: 21 segments, 0 vias, 25710 iterations, length=55.68mm (stubs=43.22mm) (0.04s)
+
+[4/41] Routing /Z_D12 (id=6)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Existing copper joins 4 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 2, length=41.90mm)
+  Phase 1 routed in 35834 iterations, 20 segments
+  SUCCESS: 20 segments, 2 vias, 35834 iterations, length=74.07mm (stubs=51.97mm) (0.05s)
+
+[5/41] Routing /Z_D2 (id=267)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Multi-point net Phase 1: routing longest MST edge (pads 1 and 2, length=34.20mm)
+  Phase 1 edge (pads 1,2) failed after 5085 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/2) (pads 0 and 1, length=31.00mm)
+  Phase 1 edge (pads 0,1) failed after 5007 iterations
+  Phase 1 exhausted from the pads; deferring 2 edge(s) to Phase 3's island-copper sources (base component: 1 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 10092 iterations, length=58.83mm (stubs=58.83mm) (1.06s)
+
+[6/41] Routing /Z_LDS_N (id=144)
+  SUCCESS: 14 segments, 1 vias, 32233 iterations, length=50.39mm (stubs=37.42mm) (0.05s)
+
+[7/41] Routing /Z_D0 (id=265)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Existing copper joins 4 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=31.30mm)
+  Phase 1 edge (pads 0,1) failed after 5007 iterations
+  Phase 1 exhausted from the pads; deferring 1 edge(s) to Phase 3's island-copper sources (base component: 3 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 5007 iterations, length=70.06mm (stubs=70.06mm) (0.52s)
+
+[8/41] Routing /Z_UDS_N (id=146)
+  SUCCESS: 38 segments, 4 vias, 189336 iterations, length=49.74mm (stubs=16.93mm) (0.07s)
+
+[9/41] Routing /Z_A8 (id=86)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Existing copper joins 3 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=3.00mm)
+  Phase 1 routed in 298 iterations, 7 segments
+  SUCCESS: 7 segments, 0 vias, 298 iterations, length=89.11mm (stubs=85.93mm) (0.04s)
+
+[10/41] Routing /Z_CFGIN_N (id=277)
+  SUCCESS: 26 segments, 0 vias, 4479 iterations, length=39.10mm (stubs=32.31mm) (0.04s)
+
+[11/41] Routing /Z_A15 (id=185)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Existing copper joins 3 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=38.50mm)
+  Phase 1 edge (pads 0,1) failed after 5007 iterations
+  Phase 1 exhausted from the pads; deferring 1 edge(s) to Phase 3's island-copper sources (base component: 2 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 5007 iterations, length=41.92mm (stubs=41.92mm) (0.56s)
+
+[12/41] Routing /Z_A2 (id=92)
+backward stuck (7 < 5000), forward=5000
+  backward cell (386, 551, layer=0): ok, 6/8 neighbors blocked
+    Blocking obstacles: /Z_A3(1 pad), /Z_A1(1 pad)
+No route found after 5007 iterations (both directions)
+  FAILED: Could not find route (0.28s)
+  Backward direction failed fastest (7 iterations, 20 blocked cells)
+  Frontier blocked by 1 nets (3 cells, 3 unique; near: 0 src, 3 tgt)
+  Coverage: 3/20 frontier cells attributed to routed nets; 17 static/unrippable
+  Top blockers:
+    1. /RP_BOOT_N: 3 (100.0%), 3 uniq (100%), near: 0 src, 3 tgt
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 5007 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion. For fine-pitch parts try a finer grid and/or smaller clearance/track, e.g. --grid-step 0.025 scoped to just the failing nets via --nets (board-global it is ~21M cells/layer and may exhaust memory) --track-width 0.15 (current: grid 0.1, clearance 0.125, track 0.2 mm); 1 of its 2 pad(s) sit off the 0.1 mm grid, and --grid-step 0.025 puts them on grid in y
+  Hint: the blocking copper belongs to 1 pre-existing net(s) committed by an earlier run/step; 1 of them this run may not rip. Retry with --rip-existing-nets '/BUS_DISABLE' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 1 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+
+[13/41 (1 failed)] Routing /Z_A19 (id=119)
+backward stuck (7 < 5000), forward=5000
+  backward cell (371, 634, layer=0): ok, 6/8 neighbors blocked
+    Blocking obstacles: /Z_A18(1 pad), /Z_A20(1 pad)
+No route found after 5007 iterations (both directions)
+  FAILED: Could not find route (0.78s)
+  Backward direction failed fastest (7 iterations, 20 blocked cells)
+  No previously-routed nets blocking
+  Static blockers: pads: /Z_A20 (U20), /Z_A18 (U20)
+  ROUTE FAILED - no rippable blockers found
+  --grid-step 0.025 scoped to just the failing nets via --nets (board-global it is ~21M cells/layer and may exhaust memory) --track-width 0.15 (current: grid 0.1, clearance 0.125, track 0.2 mm); 2 of its 3 pad(s) sit off the 0.1 mm grid, and --grid-step 0.025 puts them on grid in y  [rationale as above]
+  Retry with --rip-existing-nets '/Z_A23' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. 2 of this net's 3 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.  [rationale as above]
+
+[14/41 (2 failed)] Routing /Z_A9 (id=191)
+  SUCCESS: 27 segments, 1 vias, 400930 iterations, length=56.41mm (stubs=24.80mm) (0.11s)
+
+[15/41 (2 failed)] Routing /RP2350B and support/RP_SWDIO (id=162)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Existing copper joins 3 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 2, length=42.70mm)
+  Phase 1 routed in 463561 iterations, 26 segments
+  SUCCESS: 26 segments, 2 vias, 463561 iterations, length=101.41mm (stubs=77.87mm) (0.14s)
+
+[16/41 (2 failed)] Routing /USB routing and physical recovery/RP_BOOT_PULL (id=215)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Existing copper joins 4 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 2 and 3, length=36.20mm)
+  Phase 1 routed in 158596 iterations, 14 segments
+  SUCCESS: 14 segments, 2 vias, 158596 iterations, length=106.51mm (stubs=76.03mm) (0.07s)
+
+[17/41 (2 failed)] Routing /Z_A7 (id=87)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Existing copper joins 3 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 1 and 2, length=32.80mm)
+  Phase 1 routed in 500 iterations, 10 segments
+  SUCCESS: 10 segments, 0 vias, 500 iterations, length=114.65mm (stubs=108.24mm) (0.04s)
+
+[18/41 (2 failed)] Routing /Z_D11 (id=5)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Existing copper joins 4 terminals into 3 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 2, length=35.90mm)
+  Phase 1 routed in 167990 iterations, 69 segments
+  SUCCESS: 69 segments, 7 vias, 167990 iterations, length=87.67mm (stubs=23.56mm) (0.08s)
+
+[19/41 (2 failed)] Routing /Z_D5 (id=270)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Multi-point net Phase 1: routing longest MST edge (pads 1 and 2, length=61.90mm)
+  Phase 1 edge (pads 1,2) failed after 5106 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/2) (pads 0 and 1, length=7.70mm)
+  Phase 1 routed in 6016 iterations, 13 segments
+  SUCCESS: 13 segments, 0 vias, 6016 iterations, length=60.14mm (stubs=52.93mm) (0.55s)
+
+[20/41 (2 failed)] Routing /Z_D4 (id=269)
+  Detected multi-point net with 5 pads (Phase 1: main route only)
+  Existing copper joins 5 terminals into 3 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 4 and 3, length=11.99mm)
+  Phase 1 edge (pads 4,3) failed after 5091 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/2) (pads 0 and 1, length=11.70mm)
+  Phase 1 routed in 20567 iterations, 11 segments
+  SUCCESS: 11 segments, 0 vias, 20567 iterations, length=72.86mm (stubs=63.72mm) (0.55s)
+
+[21/41 (2 failed)] Routing /Z_A13 (id=187)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Existing copper joins 4 terminals into 3 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 2 and 3, length=14.20mm)
+  Phase 1 routed in 61767 iterations, 17 segments
+  SUCCESS: 17 segments, 0 vias, 61767 iterations, length=51.05mm (stubs=40.42mm) (0.05s)
+
+[22/41 (2 failed)] Routing /Z_A16 (id=184)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Existing copper joins 4 terminals into 3 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 2, length=12.30mm)
+  Phase 1 edge (pads 0,2) failed after 5007 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/2) (pads 0 and 1, length=7.80mm)
+  Phase 1 routed in 13590 iterations, 11 segments
+  SUCCESS: 11 segments, 2 vias, 13590 iterations, length=81.27mm (stubs=73.67mm) (0.54s)
+
+[23/41 (2 failed)] Routing /Z_A23 (id=115)
+  Detected multi-point net with 5 pads (Phase 1: main route only)
+  Multi-point net Phase 1: routing longest MST edge (pads 1 and 2, length=26.70mm)
+  Phase 1 edge (pads 1,2) failed after 5007 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/4) (pads 3 and 4, length=16.89mm)
+  Phase 1 edge (pads 3,4) failed after 303 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (3/4) (pads 2 and 3, length=14.11mm)
+  Phase 1 edge (pads 2,3) failed after 5146 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (4/4) (pads 0 and 1, length=3.90mm)
+  Phase 1 edge (pads 0,1) failed after 5007 iterations
+  Phase 1 exhausted from the pads; deferring 4 edge(s) to Phase 3's island-copper sources (base component: 1 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 15463 iterations, length=50.78mm (stubs=50.78mm) (1.58s)
+
+[24/41 (2 failed)] Routing /Z_READ (id=148)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 2, length=15.80mm)
+  Phase 1 edge (pads 0,2) failed after 5014 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/2) (pads 0 and 1, length=10.10mm)
+  Phase 1 edge (pads 0,1) failed after 5014 iterations
+  Phase 1 exhausted from the pads; deferring 2 edge(s) to Phase 3's island-copper sources (base component: 1 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 10028 iterations, length=38.35mm (stubs=38.35mm) (0.22s)
+
+[25/41 (2 failed)] Routing /Z_A14 (id=186)
+backward stuck (9 < 5000), forward=5000
+  backward cell (371, 610, layer=0): ok, 6/8 neighbors blocked
+    Blocking obstacles: /Z_A15(1 pad), /Z_A13(1 pad)
+No route found after 5009 iterations (both directions)
+  FAILED: Could not find route (0.47s)
+  Backward direction failed fastest (9 iterations, 24 blocked cells)
+  No previously-routed nets blocking
+  Static blockers: pads: /Z_A15 (U20), /Z_A13 (U20)
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 5009 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion.  [rationale as above]
+  Retry with --rip-existing-nets '/Z_A5' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip.  [rationale as above]
+
+[26/41 (3 failed)] Routing /Z_D9 (id=3)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Multi-point net Phase 1: routing longest MST edge (pads 1 and 2, length=25.00mm)
+  Phase 1 edge (pads 1,2) failed after 5137 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/2) (pads 0 and 1, length=12.70mm)
+  Phase 1 routed in 28434 iterations, 14 segments
+  SUCCESS: 14 segments, 2 vias, 28434 iterations, length=55.49mm (stubs=42.15mm) (0.56s)
+
+[27/41 (3 failed)] Routing /Z_AS_N (id=134)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Existing copper joins 4 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=12.30mm)
+  Phase 1 edge (pads 0,1) failed after 5007 iterations
+  Stub layer switch: /Z_AS_N stub at (44.60,48.00) B.Cu -> F.Cu
+  Existing copper joins 4 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=12.30mm)
+  Phase 1 edge (pads 0,1) failed after 5007 iterations
+  Phase 1 exhausted from the pads; deferring 1 edge(s) to Phase 3's island-copper sources (base component: 3 terminal(s))
+  Phase 1 exhausted from the pads; deferring 1 edge(s) to Phase 3's island-copper sources (base component: 3 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 5007 iterations, length=80.32mm (stubs=80.32mm) (0.24s)
+
+[28/41 (3 failed)] Routing /Z_D8 (id=2)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Existing copper joins 4 terminals into 3 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 2 and 3, length=9.71mm)
+  Phase 1 edge (pads 2,3) failed after 5151 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/2) (pads 0 and 1, length=6.40mm)
+  Phase 1 routed in 12293 iterations, 10 segments
+  SUCCESS: 10 segments, 2 vias, 12293 iterations, length=77.20mm (stubs=68.66mm) (0.56s)
+
+[29/41 (3 failed)] Routing /RP_RUN_C (id=262)
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No route found after 200000 iterations (forward), trying backward...
+dynamic iterations (#529): search extended to 400000 (base 200000)
+No route found after 610000 iterations (both directions)
+  FAILED: Could not find route (0.17s)
+  Forward direction failed fastest (205000 iterations, 10000 blocked cells)
+  Frontier blocked by 53 nets (4514 cells, 4514 unique; near: 17 src, 0 tgt)
+  Coverage: 4514/10000 frontier cells attributed to routed nets; 5486 static/unrippable
+  Top blockers:
+    1. /A500 socket and input buffers/AMIGA_A21: 303 (6.7%), 303 uniq (100%)
+    2. /A500 socket and input buffers/AMIGA_READ: 255 (5.6%), 255 uniq (100%)
+    3. /Z_D12: 202 (4.5%), 202 uniq (100%)
+    4. /Z_D8: 185 (4.1%), 185 uniq (100%)
+    5. /A500 socket and input buffers/AMIGA_A17: 181 (4.0%), 181 uniq (100%)
+    6. /A500 socket and input buffers/AMIGA_A23: 179 (4.0%), 179 uniq (100%)
+    7. /A500 socket and input buffers/AMIGA_A20: 176 (3.9%), 176 uniq (100%)
+    8. /Z_D10: 167 (3.7%), 167 uniq (100%)
+    9. /BUS_ARM: 166 (3.7%), 166 uniq (100%)
+    10. /Z_D11: 142 (3.1%), 142 uniq (100%)
+    ... and 43 more nets (2558 cells)
+  ROUTE FAILED - no rippable blockers found
+  Hint: the blocking copper belongs to 7 pre-existing net(s) committed by an earlier run/step; 7 of them this run may not rip. Retry with --rip-existing-nets '/IRQ_REQ' '/Hardware bus interlocks/WRITE_CYCLE' '/USB routing and physical recovery/FLASH_ESP' '/BUS_DISABLE' '/Z_D14' '/A500 socket and input buffers/AMIGA_LDS_N' '/Z_A22' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. 2 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.05, which puts them on grid in y -- a rip at this grid does not move them.  [rationale as above]
+      PRE-EXISTING rip: '/Hardware bus interlocks/ANY_LANE' (earlier-step copper) removed -- queued for reroute this run; original restored if the reroute fails
+      PRE-EXISTING rip: '/Hardware bus interlocks/ANY_LANE' (earlier-step copper) removed -- queued for reroute this run; original restored if the reroute fails
+
+[30/41 (4 failed)] Routing /Z_A11 (id=189)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Existing copper joins 3 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=31.90mm)
+  Phase 1 routed in 9393 iterations, 7 segments
+  SUCCESS: 7 segments, 2 vias, 9393 iterations, length=135.12mm (stubs=127.47mm) (0.05s)
+
+[31/41 (4 failed)] Routing /Z_D14 (id=8)
+  SUCCESS: 33 segments, 1 vias, 46229 iterations, length=57.48mm (stubs=41.58mm) (0.05s)
+
+[32/41 (4 failed)] Routing /Z_A5 (id=89)
+  SUCCESS: 21 segments, 2 vias, 32631 iterations, length=116.17mm (stubs=94.49mm) (0.05s)
+
+[33/41 (4 failed)] Routing /Z_A10 (id=190)
+  SUCCESS: 47 segments, 2 vias, 339035 iterations, length=60.51mm (stubs=31.71mm) (0.10s)
+
+[34/41 (4 failed)] Routing /BUS_READY_C (id=220)
+  Detected multi-point net with 4 pads (Phase 1: main route only)
+  Existing copper joins 4 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 3, length=9.20mm)
+  Phase 1 edge (pads 0,3) failed after 410000 iterations
+  Phase 1 exhausted from the pads; deferring 1 edge(s) to Phase 3's island-copper sources (base component: 3 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 410000 iterations, length=44.54mm (stubs=44.54mm) (0.12s)
+
+[35/41 (4 failed)] Routing /RP2350B and support/RP_SWCLK (id=163)
+backward stuck (33 < 5000), forward=5000
+  backward cell (430, 649, layer=0): ok, 6/8 neighbors blocked
+    Blocking obstacles: /RP2350B and support/RP_DVDD(2 track, 1 pad), /RP2350B and support/RP_SWDIO(1 track, 1 pad)
+No route found after 5033 iterations (both directions)
+  FAILED: Could not find route (0.23s)
+  Backward direction failed fastest (33 iterations, 48 blocked cells)
+  Frontier blocked by 3 nets (23 cells, 21 unique; near: 0 src, 23 tgt)
+  Coverage: 22/48 frontier cells attributed to routed nets; 26 static/unrippable
+  Top blockers:
+    1. /RP2350B and support/RP_SWDIO: 7 (30.4%), 7 uniq (100%), near: 0 src, 7 tgt
+    2. /RP2350B and support/RP_XOUT: 13 (56.5%), 12 uniq (92%), near: 0 src, 13 tgt
+    3. /Z_D5: 3 (13.0%), 2 uniq (67%), near: 0 src, 3 tgt
+  Via-in-pad decline blamed PRE-EXISTING net(s) '/RP2350B and support/RP_DVDD' - not rippable this run; retry with --rip-existing-nets to authorize
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 5033 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion. --grid-step 0.05 scoped to just the failing nets via --nets (board-global it is ~5M cells/layer and may exhaust memory) --track-width 0.15 (current: grid 0.1, clearance 0.125, track 0.2 mm)  [rationale as above]
+  Hint: the blocking copper belongs to 2 pre-existing net(s) committed by an earlier run/step; 2 of them this run may not rip. Retry with --rip-existing-nets '/RP2350B and support/RP_DVDD' '/ESP_EN' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip.  [rationale as above]
+
+[36/41 (5 failed)] Routing /IRQ_REQ (id=281)
+  Detected multi-point net with 5 pads (Phase 1: main route only)
+  Existing copper joins 5 terminals into 3 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 3 and 4, length=21.80mm)
+  Phase 1 routed in 221186 iterations, 51 segments
+  SUCCESS: 51 segments, 1 vias, 221186 iterations, length=106.23mm (stubs=61.58mm) (0.08s)
+
+[37/41 (5 failed)] Routing /Z_A6 (id=88)
+  SUCCESS: 21 segments, 1 vias, 239710 iterations, length=124.52mm (stubs=87.62mm) (0.10s)
+
+[38/41 (5 failed)] Routing /Z_A22 (id=116)
+  Detected multi-point net with 5 pads (Phase 1: main route only)
+  Existing copper joins 5 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=9.90mm)
+  Phase 1 edge (pads 0,1) failed after 5007 iterations
+  Stub layer switch: /Z_A22 stub at (38.00,74.20) B.Cu -> F.Cu
+  Existing copper joins 5 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 0 and 1, length=9.90mm)
+  Phase 1 edge (pads 0,1) failed after 5007 iterations
+  Phase 1 exhausted from the pads; deferring 1 edge(s) to Phase 3's island-copper sources (base component: 4 terminal(s))
+  Phase 1 exhausted from the pads; deferring 1 edge(s) to Phase 3's island-copper sources (base component: 4 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 5007 iterations, length=63.36mm (stubs=63.36mm) (0.72s)
+
+[39/41 (5 failed)] Routing /Z_A3 (id=91)
+backward stuck (7 < 5000), forward=5000
+  backward cell (382, 551, layer=0): ok, 6/8 neighbors blocked
+    Blocking obstacles: /Z_A2(1 pad)
+No route found after 5007 iterations (both directions)
+  FAILED: Could not find route (0.50s)
+  Backward direction failed fastest (7 iterations, 20 blocked cells)
+  Frontier blocked by 1 nets (3 cells, 3 unique; near: 0 src, 3 tgt)
+  Coverage: 3/20 frontier cells attributed to routed nets; 17 static/unrippable
+  Top blockers:
+    1. /RP_BOOT_N: 3 (100.0%), 3 uniq (100%), near: 0 src, 3 tgt
+  ROUTE FAILED - no rippable blockers found
+  Retry with --rip-existing-nets '/RP_DN' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip.  [rationale as above]
+
+[40/41 (6 failed)] Routing /BUS_DISABLE (id=19)
+  Detected multi-point net with 5 pads (Phase 1: main route only)
+  Existing copper joins 5 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 1 and 2, length=19.50mm)
+  Phase 1 edge (pads 1,2) failed after 1010000 iterations
+  Stub layer switch: /BUS_DISABLE stub at (48.40,45.50) B.Cu -> F.Cu
+  Existing copper joins 5 terminals into 2 group(s)
+  Multi-point net Phase 1: routing longest MST edge (pads 1 and 2, length=19.50mm)
+  Phase 1 edge (pads 1,2) failed after 1010000 iterations
+  Phase 1 exhausted from the pads; deferring 1 edge(s) to Phase 3's island-copper sources (base component: 3 terminal(s))
+  Phase 1 exhausted from the pads; deferring 1 edge(s) to Phase 3's island-copper sources (base component: 3 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 1010000 iterations, length=113.33mm (stubs=113.33mm) (0.41s)
+
+[41/41 (6 failed)] Routing /Z_A4 (id=90)
+backward stuck (32 < 5000), forward=5000
+  backward cell (371, 562, layer=0): ok, 3/8 neighbors blocked
+    Blocking obstacles: /Z_A5(1 track, 1 pad)
+No route found after 5032 iterations (both directions)
+  FAILED: Could not find route (0.24s)
+  Backward direction failed fastest (32 iterations, 28 blocked cells)
+  Frontier blocked by 3 nets (24 cells, 24 unique; near: 0 src, 24 tgt)
+  Coverage: 24/28 frontier cells attributed to routed nets; 4 static/unrippable
+  Top blockers:
+    1. /RP_BOOT_N: 11 (45.8%), 11 uniq (100%), near: 0 src, 11 tgt
+    2. /Z_A5: 9 (37.5%), 9 uniq (100%), near: 0 src, 9 tgt
+    3. /Z_A7: 4 (16.7%), 4 uniq (100%), near: 0 src, 4 tgt
+  ROUTE FAILED - no rippable blockers found
+  Hint: search exhausted after only 5032 iterations with no rippable blockers - the start/target pads are boxed in by static obstacles (neighboring pads + clearance), not by congestion.  [rationale as above]
+  Retry with --rip-existing-nets '/Z_A2' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip.  [rationale as above]
+
+Sync pcb_data: 4980 -> 4392 (kept stubs) -> 4980 (after adding 588)
+
+============================================================
+Multi-point Phase 3: Routing 22 tap connections
+============================================================
+Phase 3 order (boxed-in risk first): /Z_A15, /Z_A13, /Z_A16, /Z_D2, /Z_D0, /Z_A23, /Z_READ, /Z_AS_N, /BUS_READY, /Z_D4, /Z_D9, /IRQ_REQ, /Z_A22, /Z_D10, /Z_A8, /Z_D11, /Z_D5, /Z_D8, /Z_A11, /Z_D12, /USB routing and physical recovery/RP_BOOT_PULL, /BUS_READY_C, /BUS_DISABLE, /Z_D13, /RP2350B and support/RP_SWDIO, /Z_A7
+
+/Z_A15 (net 185):
+  Seeding tap sources from the base island's existing copper (391 cell(s) across 1 island(s))
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [1/22] Routing MST edge: pad 1 -> pad 0 (length=38.50mm) target=(37.10, 61.40)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (371, 614, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_A14(1 pad), /3V3(1 pad)
+      Failed to route MST edge after 5007 iterations (0.01s)
+    Fallback: attempting orphaned pad 0 directly from connected copper
+    [2/22] (1 failed) Routing MST edge: pad 1 -> pad 0 (length=38.50mm) target=(37.10, 61.40)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (371, 614, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_A14(1 pad), /3V3(1 pad)
+      Failed to route MST edge after 5007 iterations (0.00s)
+  Warning: 1 pad(s) not connected (1 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  NOT CONNECTED (so far): /Z_A15 - U20 pad 14 at (37.10, 61.40) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.05s, 15021 iterations
+
+/Z_A13 (net 187):
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [1/22] (1 failed) Routing MST edge: pad 1 -> pad 0 (length=12.50mm) target=(37.10, 60.60)
+      backward stuck (747 < 5000), forward=5000
+        backward cell (371, 606, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_A14(1 pad), /Z_A12(1 pad)
+      Failed to route MST edge after 5747 iterations (0.20s)
+    Fallback: attempting orphaned pad 0 directly from connected copper
+    [2/22] (2 failed) Routing MST edge: pad 2 -> pad 0 (length=22.40mm) target=(37.10, 60.60)
+      backward stuck (744 < 5000), forward=5000
+        backward cell (371, 606, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_A14(1 pad), /Z_A12(1 pad)
+      Failed to route MST edge after 5744 iterations (0.00s)
+  Warning: 1 pad(s) not connected (2 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 17 total segments, 0 total vias
+  NOT CONNECTED (so far): /Z_A13 - U20 pad 12 at (37.10, 60.60) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.24s, 73258 iterations
+
+/Z_A16 (net 184):
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [3/22] (3 failed) Routing MST edge: pad 0 -> pad 2 (length=12.30mm) target=(37.10, 62.20)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (371, 622, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_A17(1 pad), /3V3(1 pad)
+      Failed to route MST edge after 5007 iterations (0.00s)
+    Fallback: attempting orphaned pad 2 directly from connected copper
+    [4/22] (4 failed) Routing MST edge: pad 0 -> pad 2 (length=12.30mm) target=(37.10, 62.20)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (371, 622, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_A17(1 pad), /3V3(1 pad)
+      Failed to route MST edge after 5007 iterations (0.00s)
+  Warning: 1 pad(s) not connected (1 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 11 total segments, 2 total vias
+  NOT CONNECTED (so far): /Z_A16 - U20 pad 16 at (37.10, 62.20) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.04s, 23604 iterations
+
+/Z_D2 (net 267):
+  Seeding tap sources from the base island's existing copper (500 cell(s) across 2 island(s))
+  Multi-point net Phase 3: routing 2 remaining MST edges (longest first)
+    [4/22] (4 failed) Routing MST edge: pad 1 -> pad 2 (length=34.20mm) target=(76.70, 94.00)
+      backward stuck (74 < 5000), forward=5000
+        backward cell (767, 940, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5074 iterations (0.00s)
+    [5/22] (5 failed) Routing MST edge: pad 1 -> pad 0 (length=31.00mm) target=(40.60, 64.90)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (406, 649, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_D1(1 pad), /Z_D3(1 pad)
+      Failed to route MST edge after 5007 iterations (0.00s)
+    Fallback: attempting orphaned pad 0 directly from connected copper
+    [6/22] (6 failed) Routing MST edge: pad 1 -> pad 0 (length=31.00mm) target=(40.60, 64.90)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (406, 649, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_D1(1 pad), /Z_D3(1 pad)
+      Failed to route MST edge after 5007 iterations (0.00s)
+    Fallback: attempting orphaned pad 2 directly from connected copper
+    [6/22] (6 failed) Routing MST edge: pad 1 -> pad 2 (length=34.20mm) target=(76.70, 94.00)
+      backward stuck (74 < 5000), forward=5000
+        backward cell (767, 940, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5074 iterations (0.00s)
+  Warning: 2 pad(s) not connected (2 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  NOT CONNECTED (so far): /Z_D2 - U20 pad 27 at (40.60, 64.90) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /Z_D2 - ? pad  at (76.70, 94.00) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.04s, 30254 iterations
+
+/Z_D0 (net 265):
+  Seeding tap sources from the base island's existing copper (610 cell(s) across 1 island(s))
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [5/22] (6 failed) Routing MST edge: pad 1 -> pad 0 (length=31.30mm) target=(39.80, 64.90)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (398, 649, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_D1(1 pad), /3V3(1 pad)
+      Failed to route MST edge after 5007 iterations (0.00s)
+    Fallback: attempting orphaned pad 0 directly from connected copper
+    [6/22] (7 failed) Routing MST edge: pad 1 -> pad 0 (length=31.30mm) target=(39.80, 64.90)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (398, 649, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_D1(1 pad), /3V3(1 pad)
+      Failed to route MST edge after 5007 iterations (0.00s)
+  Warning: 1 pad(s) not connected (1 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  NOT CONNECTED (so far): /Z_D0 - U20 pad 25 at (39.80, 64.90) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.04s, 15021 iterations
+
+/Z_A23 (net 115):
+  Seeding tap sources from the base island's existing copper (487 cell(s) across 3 island(s))
+  Multi-point net Phase 3: routing 4 remaining MST edges (longest first)
+    [5/22] (7 failed) Routing MST edge: pad 2 -> pad 1 (length=26.70mm) target=(39.00, 64.90)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (390, 649, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /3V3(1 pad), /Z_A22(1 pad)
+      Failed to route MST edge after 5007 iterations (0.00s)
+    [6/22] (8 failed) Routing MST edge: pad 2 -> pad 3 (length=14.11mm) target=(63.86, 48.95)
+      backward stuck (111 < 5000), forward=5000
+        backward cell (639, 490, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5111 iterations (0.00s)
+    Fallback: attempting orphaned pad 3 directly from connected copper
+    [7/22] (9 failed) Routing MST edge: pad 2 -> pad 3 (length=14.11mm) target=(63.86, 48.95)
+      backward stuck (111 < 5000), forward=5000
+        backward cell (639, 490, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5111 iterations (0.00s)
+    Fallback: attempting orphaned pad 1 directly from connected copper
+    [7/22] (9 failed) Routing MST edge: pad 2 -> pad 1 (length=26.70mm) target=(39.00, 64.90)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (390, 649, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /3V3(1 pad), /Z_A22(1 pad)
+      Failed to route MST edge after 5007 iterations (0.00s)
+    Fallback: attempting orphaned pad 0 directly from connected copper
+    [7/22] (9 failed) Routing MST edge: pad 2 -> pad 0 (length=30.60mm) target=(38.50, 68.30)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 200000 iterations (forward), trying backward...
+      Failed to route MST edge after 238992 iterations (0.04s)
+    Fallback: attempting orphaned pad 4 directly from connected copper
+    [8/22] (10 failed) Routing MST edge: pad 2 -> pad 4 (length=31.00mm) target=(76.50, 44.70)
+      backward stuck (127 < 5000), forward=5000
+        backward cell (765, 447, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5127 iterations (0.00s)
+  Warning: 4 pad(s) not connected (4 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  NOT CONNECTED (so far): /Z_A23 - ? pad  at (38.50, 68.30) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /Z_A23 - U20 pad 23 at (39.00, 64.90) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /Z_A23 - U66 pad 1 at (63.86, 48.95) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /Z_A23 - ? pad  at (76.50, 44.70) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.09s, 279818 iterations
+
+/Z_READ (net 148):
+  Seeding tap sources from the base island's existing copper (355 cell(s) across 2 island(s))
+  Multi-point net Phase 3: routing 2 remaining MST edges (longest first)
+    [8/22] (11 failed) Routing MST edge: pad 1 -> pad 0 (length=10.10mm) target=(46.90, 59.00)
+      backward stuck (14 < 5000), forward=5000
+        backward cell (469, 590, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_LDS_N(1 track, 1 pad), /Z_CFGIN_N(1 track, 1 pad)
+      Failed to route MST edge after 5014 iterations (0.00s)
+    Fallback: attempting orphaned pad 0 directly from connected copper
+    [9/22] (12 failed) Routing MST edge: pad 1 -> pad 0 (length=10.10mm) target=(46.90, 59.00)
+      backward stuck (14 < 5000), forward=5000
+        backward cell (469, 590, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_LDS_N(1 track, 1 pad), /Z_CFGIN_N(1 track, 1 pad)
+      Failed to route MST edge after 5014 iterations (0.00s)
+    Fallback: attempting orphaned pad 2 directly from connected copper
+    [9/22] (12 failed) Routing MST edge: pad 1 -> pad 2 (length=24.70mm) target=(62.00, 58.30)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 19313 iterations (forward), trying backward...
+      Failed to route MST edge after 229313 iterations (0.04s)
+  Warning: 2 pad(s) not connected (2 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  NOT CONNECTED (so far): /Z_READ - U20 pad 53 at (46.90, 59.00) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /Z_READ - ? pad  at (62.00, 58.30) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.08s, 249369 iterations
+
+/Z_AS_N (net 134):
+  Seeding tap sources from the base island's existing copper (730 cell(s) across 1 island(s))
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [9/22] (13 failed) Routing MST edge: pad 1 -> pad 0 (length=12.30mm) target=(39.40, 55.10)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (394, 551, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /3V3(1 pad), /Z_A1(1 pad)
+      Failed to route MST edge after 5007 iterations (0.00s)
+    Fallback: attempting orphaned pad 0 directly from connected copper
+    [10/22] (14 failed) Routing MST edge: pad 1 -> pad 0 (length=12.30mm) target=(39.40, 55.10)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (394, 551, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /3V3(1 pad), /Z_A1(1 pad)
+      Failed to route MST edge after 5007 iterations (0.00s)
+  Warning: 1 pad(s) not connected (1 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  NOT CONNECTED (so far): /Z_AS_N - U20 pad 77 at (39.40, 55.10) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.04s, 15021 iterations
+
+/BUS_READY (net 216):
+  No remaining MST edges to route in Phase 3
+  Net total time: 0.03s, 57326 iterations
+
+/Z_D4 (net 269):
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [9/22] (14 failed) Routing MST edge: pad 4 -> pad 3 (length=11.99mm) target=(77.14, 102.03)
+      backward stuck (69 < 5000), forward=5000
+        backward cell (771, 1020, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5069 iterations (0.00s)
+    Fallback: attempting orphaned pad 3 directly from connected copper
+    [10/22] (15 failed) Routing MST edge: pad 1 -> pad 3 (length=58.36mm) target=(77.14, 102.03)
+      backward stuck (69 < 5000), forward=5000
+        backward cell (771, 1020, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5069 iterations (0.00s)
+  Warning: 1 pad(s) not connected (2 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 11 total segments, 0 total vias
+  NOT CONNECTED (so far): /Z_D4 - U46 pad 14 at (77.14, 102.03) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.04s, 30705 iterations
+
+/Z_D9 (net 3):
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [11/22] (16 failed) Routing MST edge: pad 1 -> pad 2 (length=25.00mm) target=(76.60, 71.40)
+      backward stuck (123 < 5000), forward=5000
+        backward cell (766, 714, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5123 iterations (0.00s)
+    Fallback: attempting orphaned pad 2 directly from connected copper
+    [12/22] (17 failed) Routing MST edge: pad 1 -> pad 2 (length=25.00mm) target=(76.60, 71.40)
+      backward stuck (123 < 5000), forward=5000
+        backward cell (766, 714, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5123 iterations (0.00s)
+  Warning: 1 pad(s) not connected (1 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 14 total segments, 2 total vias
+  NOT CONNECTED (so far): /Z_D9 - ? pad  at (76.60, 71.40) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.04s, 38680 iterations
+
+/IRQ_REQ (net 281):
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [12/22] (17 failed) Routing MST edge: pad 3 -> pad 1 (length=16.82mm) target=(42.25, 45.62)
+      Routed in 128334 iterations (0.02s)
+  Phase 3 routing complete: 1 edges, 72 total segments, 2 total vias
+  Added 21 tap segments, 1 tap vias
+  Net total time: 0.08s, 349520 iterations
+
+/Z_A22 (net 116):
+  Seeding tap sources from the base island's existing copper (587 cell(s) across 1 island(s))
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [13/22] (17 failed) Routing MST edge: pad 0 -> pad 1 (length=9.90mm) target=(38.60, 64.90)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (386, 649, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_A23(1 pad), /Z_A21(1 pad)
+      Failed to route MST edge after 5007 iterations (0.01s)
+    Fallback: attempting orphaned pad 1 directly from connected copper
+    [14/22] (18 failed) Routing MST edge: pad 0 -> pad 1 (length=9.90mm) target=(38.60, 64.90)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (386, 649, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /Z_A23(1 pad), /Z_A21(1 pad)
+      Failed to route MST edge after 5007 iterations (0.00s)
+  Warning: 1 pad(s) not connected (1 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  NOT CONNECTED (so far): /Z_A22 - U20 pad 22 at (38.60, 64.90) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.05s, 15021 iterations
+
+/Z_D10 (net 4):
+  No remaining MST edges to route in Phase 3
+  Net total time: 0.03s, 62078 iterations
+
+/Z_A8 (net 86):
+  No remaining MST edges to route in Phase 3
+  Net total time: 0.03s, 298 iterations
+
+/Z_D11 (net 5):
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [13/22] (18 failed) Routing MST edge: pad 1 -> pad 3 (length=8.81mm) target=(77.14, 80.67)
+      backward stuck (162 < 5000), forward=5000
+        backward cell (771, 807, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5162 iterations (0.51s)
+    Fallback: attempting orphaned pad 3 directly from connected copper
+    [14/22] (19 failed) Routing MST edge: pad 2 -> pad 3 (length=12.41mm) target=(77.14, 80.67)
+      backward stuck (162 < 5000), forward=5000
+        backward cell (771, 807, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5162 iterations (0.00s)
+  Warning: 1 pad(s) not connected (2 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 69 total segments, 7 total vias
+  NOT CONNECTED (so far): /Z_D11 - U47 pad 15 at (77.14, 80.67) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.55s, 178314 iterations
+
+/Z_D5 (net 270):
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [15/22] (20 failed) Routing MST edge: pad 1 -> pad 2 (length=61.90mm) target=(77.70, 101.40)
+      backward stuck (100 < 5000), forward=5000
+        backward cell (777, 1014, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5100 iterations (0.00s)
+    Fallback: attempting orphaned pad 2 directly from connected copper
+    [16/22] (21 failed) Routing MST edge: pad 1 -> pad 2 (length=61.90mm) target=(77.70, 101.40)
+      backward stuck (100 < 5000), forward=5000
+        backward cell (777, 1014, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5100 iterations (0.00s)
+  Warning: 1 pad(s) not connected (1 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 13 total segments, 0 total vias
+  NOT CONNECTED (so far): /Z_D5 - ? pad  at (77.70, 101.40) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.04s, 16216 iterations
+
+/Z_D8 (net 2):
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [16/22] (21 failed) Routing MST edge: pad 2 -> pad 3 (length=9.71mm) target=(77.14, 70.72)
+      backward stuck (123 < 5000), forward=5000
+        backward cell (771, 707, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5123 iterations (0.00s)
+    Fallback: attempting orphaned pad 3 directly from connected copper
+    [17/22] (22 failed) Routing MST edge: pad 0 -> pad 3 (length=36.76mm) target=(77.14, 70.72)
+      backward stuck (123 < 5000), forward=5000
+        backward cell (771, 707, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5123 iterations (0.00s)
+  Warning: 1 pad(s) not connected (2 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 10 total segments, 2 total vias
+  NOT CONNECTED (so far): /Z_D8 - U45 pad 2 at (77.14, 70.72) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.04s, 22539 iterations
+
+/Z_A11 (net 189):
+  No remaining MST edges to route in Phase 3
+  Net total time: 0.03s, 9393 iterations
+
+/Z_D12 (net 6):
+  No remaining MST edges to route in Phase 3
+  Net total time: 0.03s, 35834 iterations
+
+/USB routing and physical recovery/RP_BOOT_PULL (net 215):
+  No remaining MST edges to route in Phase 3
+  Net total time: 0.03s, 158596 iterations
+
+/BUS_READY_C (net 220):
+  Seeding tap sources from the base island's existing copper (406 cell(s) across 2 island(s))
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [18/22] (23 failed) Routing MST edge: pad 3 -> pad 0 (length=9.20mm) target=(51.10, 52.25)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 200000 iterations (forward), trying backward...
+      Failed to route MST edge after 410000 iterations (0.07s)
+    Fallback: attempting orphaned pad 0 directly from connected copper
+    [19/22] (24 failed) Routing MST edge: pad 3 -> pad 0 (length=9.20mm) target=(51.10, 52.25)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 200000 iterations (forward), trying backward...
+      Failed to route MST edge after 410000 iterations (0.07s)
+  Warning: 1 pad(s) not connected (1 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  NOT CONNECTED (so far): /BUS_READY_C - ? pad  at (51.10, 52.25) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.17s, 1230000 iterations
+
+/BUS_DISABLE (net 19):
+  Seeding tap sources from the base island's existing copper (980 cell(s) across 2 island(s))
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [18/22] (24 failed) Routing MST edge: pad 2 -> pad 1 (length=19.50mm) target=(48.40, 45.50)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 200000 iterations (forward), trying backward...
+      dynamic iterations (#529): search extended to 800000 (base 200000)
+      Failed to route MST edge after 1010000 iterations (0.17s)
+    Fallback: attempting orphaned pad 1 directly from connected copper
+    [19/22] (25 failed) Routing MST edge: pad 2 -> pad 1 (length=19.50mm) target=(48.40, 45.50)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 200000 iterations (forward), trying backward...
+      dynamic iterations (#529): search extended to 800000 (base 200000)
+      Failed to route MST edge after 1010000 iterations (0.17s)
+    Fallback: attempting orphaned pad 0 directly from connected copper
+    [19/22] (25 failed) Routing MST edge: pad 2 -> pad 0 (length=26.00mm) target=(47.40, 40.00)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 200000 iterations (forward), trying backward...
+      dynamic iterations (#529): search extended to 800000 (base 200000)
+      Failed to route MST edge after 1010000 iterations (0.17s)
+  Warning: 2 pad(s) not connected (2 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  Stub layer switch: /BUS_DISABLE stub at (48.40,45.50) B.Cu -> F.Cu
+  Seeding tap sources from the base island's existing copper (980 cell(s) across 2 island(s))
+  Multi-point net Phase 3: routing 1 remaining MST edges (longest first)
+    [19/22] (26 failed) Routing MST edge: pad 2 -> pad 1 (length=19.50mm) target=(48.40, 45.50)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 200000 iterations (forward), trying backward...
+      dynamic iterations (#529): search extended to 800000 (base 200000)
+      Failed to route MST edge after 1010000 iterations (0.17s)
+    Fallback: attempting orphaned pad 1 directly from connected copper
+    [20/22] (27 failed) Routing MST edge: pad 2 -> pad 1 (length=19.50mm) target=(48.40, 45.50)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 200000 iterations (forward), trying backward...
+      dynamic iterations (#529): search extended to 800000 (base 200000)
+      Failed to route MST edge after 1010000 iterations (0.17s)
+    Fallback: attempting orphaned pad 0 directly from connected copper
+    [20/22] (27 failed) Routing MST edge: pad 2 -> pad 0 (length=26.00mm) target=(47.40, 40.00)
+      Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+      No route found after 200000 iterations (forward), trying backward...
+      dynamic iterations (#529): search extended to 800000 (base 200000)
+      Failed to route MST edge after 1010000 iterations (0.17s)
+  Warning: 2 pad(s) not connected (2 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  NOT CONNECTED (so far): /BUS_DISABLE - ? pad  at (47.40, 40.00) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /BUS_DISABLE - ? pad  at (48.40, 45.50) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 1.09s, 4040000 iterations
+
+/Z_D13 (net 7):
+  No remaining MST edges to route in Phase 3
+  Net total time: 0.03s, 25710 iterations
+
+/RP2350B and support/RP_SWDIO (net 162):
+  No remaining MST edges to route in Phase 3
+  Net total time: 0.03s, 463561 iterations
+
+/Z_A7 (net 87):
+  No remaining MST edges to route in Phase 3
+  Net total time: 0.03s, 500 iterations
+
+Pre-existing rip outcome(s) (1 net(s)):
+  '/Hardware bus interlocks/ANY_LANE': original copper restored
+Cycle prune: removed 6 redundant loop segment(s) across 5 net(s)
+Octolinear smoothing: pour check 0.68 s on the kicad_refill fill
+Octolinear smoothing: collapsed 67 staircase span(s) on 25 net(s), -32.49 mm of copper (#536)
+Bridged 1 same-net soft joint(s) with a tiny connector
+Merged 1 collinear joint(s) on 1 net(s): -1 redundant segment(s) (#811)
+Stripped 1 stale input segment(s) of ripped/re-routed nets not on the final board (#220)
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  18/41 routed (7 FAILED)
+  Multi-point:   56/77 pads connected (21 FAILED)
+  Total vias:    40
+  Search time:   12.22s (net search only, not the whole run)
+  Iterations:    4,745,428
+  Fragility refresh (#466): 31 windows, 0.38s total
+  History congestion (#590): 5 contest + 2 rip + 7 blocked-frontier event(s) over 12613 cell(s), peak 0.33mm-equiv (inc 0.1mm, cap 0.5, escalate 0.0, rip weight 1.0, frontier weight 0.25), 0.00s of field upkeep
+
+Failed single-ended nets:
+  /Z_A2
+  /Z_A19
+  /Z_A14
+  /RP_RUN_C
+  /RP2350B and support/RP_SWCLK
+  /Z_A3
+  /Z_A4
+
+Failed multi-point connections:
+  /Z_D2: U20 pad 27 at (40.60, 64.90) not connected
+  /Z_D2: U46 pad 16 at (77.14, 103.33) not connected
+  /Z_D0: U20 pad 25 at (39.80, 64.90) not connected
+  /Z_A15: U20 pad 14 at (37.10, 61.40) not connected
+  /Z_D11: U47 pad 15 at (77.14, 80.67) not connected
+  /Z_D5: U46 pad 13 at (77.14, 101.38) not connected
+  /Z_D4: U46 pad 14 at (77.14, 102.03) not connected
+  /Z_A13: U20 pad 12 at (37.10, 60.60) not connected
+  /Z_A16: U20 pad 16 at (37.10, 62.20) not connected
+  /Z_A23: U42 pad 12 at (77.14, 44.73) not connected
+  /Z_A23: U20 pad 23 at (39.00, 64.90) not connected
+  /Z_READ: U71 pad 2 at (37.14, 81.70) not connected
+  /Z_READ: U20 pad 53 at (46.90, 59.00) not connected
+  /Z_D9: U45 pad 3 at (77.14, 71.38) not connected
+  /Z_AS_N: U20 pad 77 at (39.40, 55.10) not connected
+  /Z_D8: U45 pad 2 at (77.14, 70.72) not connected
+  /BUS_READY_C: U61 pad 11 at (55.66, 48.50) not connected
+  /Z_A22: U20 pad 22 at (38.60, 64.90) not connected
+  /BUS_DISABLE: U92 pad 3 at (46.86, 38.95) not connected
+  /BUS_DISABLE: U92 pad 6 at (49.14, 37.05) not connected
+  /BUS_DISABLE: R117 pad 2 at (48.00, 41.17) not connected
+
+============================================================
+FAILED NET HISTORIES
+============================================================
+
+/Z_A2:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 5007 iteration(s) (grid 0.1, clearance 0.125, track 0.2 mm); 1 pad(s) off the run grid -- re-route this net scoped (--nets) at --grid-step 0.025, which puts them on grid in y
+  [0] Blocked by pre-existing copper: /BUS_DISABLE
+         Hint: the blocking copper belongs to 1 pre-existing net(s) committed by an earlier run/step; 1 of them this run may not rip. Retry with --rip-existing-nets '/BUS_DISABLE' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 1 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+
+/Z_A19:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 5007 iteration(s) (grid 0.1, clearance 0.125, track 0.2 mm); 2 pad(s) off the run grid -- re-route this net scoped (--nets) at --grid-step 0.025, which puts them on grid in y
+  [0] Blocked by pre-existing copper: /Z_A23
+         Hint: the blocking copper belongs to 1 pre-existing net(s) committed by an earlier run/step; 1 of them this run may not rip. Retry with --rip-existing-nets '/Z_A23' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 2 of this net's 3 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+
+/Z_A14:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 5009 iteration(s) (grid 0.1, clearance 0.125, track 0.2 mm); 1 pad(s) off the run grid -- re-route this net scoped (--nets) at --grid-step 0.025, which puts them on grid in y
+  [0] Blocked by pre-existing copper: /Z_A5
+         Hint: the blocking copper belongs to 1 pre-existing net(s) committed by an earlier run/step; 1 of them this run may not rip. Retry with --rip-existing-nets '/Z_A5' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 1 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+
+/RP_RUN_C:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Blocked by pre-existing copper: /IRQ_REQ, /Hardware bus interlocks/WRITE_CYCLE, /USB routing and physical recovery/FLASH_ESP (+4 more)
+         Hint: the blocking copper belongs to 7 pre-existing net(s) committed by an earlier run/step; 7 of them this run may not rip. Retry with --rip-existing-nets '/IRQ_REQ' '/Hardware bus interlocks/WRITE_CYCLE' '/USB routing and physical recovery/FLASH_ESP' '/BUS_DISABLE' '/Z_D14' '/A500 socket and input buffers/AMIGA_LDS_N' '/Z_A22' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 2 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.05, which puts them on grid in y -- a rip at this grid does not move them.
+
+/RP2350B and support/RP_SWCLK:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 5033 iteration(s) (grid 0.1, clearance 0.125, track 0.2 mm)
+  [0] Blocked by pre-existing copper: /RP2350B and support/RP_DVDD, /ESP_EN
+         Hint: the blocking copper belongs to 2 pre-existing net(s) committed by an earlier run/step; 2 of them this run may not rip. Retry with --rip-existing-nets '/RP2350B and support/RP_DVDD' '/ESP_EN' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper.
+
+/Z_A3:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 5007 iteration(s) (grid 0.1, clearance 0.125, track 0.2 mm); 1 pad(s) off the run grid -- re-route this net scoped (--nets) at --grid-step 0.025, which puts them on grid in y
+  [0] Blocked by pre-existing copper: /RP_DN
+         Hint: the blocking copper belongs to 1 pre-existing net(s) committed by an earlier run/step; 1 of them this run may not rip. Retry with --rip-existing-nets '/RP_DN' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 1 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+
+/Z_A4:
+  [0] blocked_by
+  [0] Re-route FAILED: no rippable blockers found
+  [0] Boxed in at this geometry after 5032 iteration(s) (grid 0.1, clearance 0.125, track 0.2 mm); 1 pad(s) off the run grid -- re-route this net scoped (--nets) at --grid-step 0.025, which puts them on grid in y
+  [0] Blocked by pre-existing copper: /Z_A2
+         Hint: the blocking copper belongs to 1 pre-existing net(s) committed by an earlier run/step; 1 of them this run may not rip. Retry with --rip-existing-nets '/Z_A2' to rip and re-route them in this run (issue #103) -- the decisive blocker may be any of them, so start with the full set (each ripped net is re-routed and the run reports honestly if one cannot be), then bisect if you want a minimal rip. A rip lifts their tracks and vias only; their pads stay. If pads wall the failed pad, no rip frees it: check the pad first with py_tools/check_reachability.py <board> --pad <REF.PAD>, which sets the routing aside -- CAGED there is placement, not copper. 1 of this net's 2 pad(s) sit off the 0.1 mm grid: re-route the failing nets scoped (--nets) at --grid-step 0.025, which puts them on grid in y -- a rip at this grid does not move them.
+JSON_SUMMARY: {"routed_single": ["/BUS_READY", "/Z_D10", "/Z_D13", "/Z_D12", "/Z_LDS_N", "/Z_UDS_N", "/Z_A8", "/Z_CFGIN_N", "/Z_A9", "/RP2350B and support/RP_SWDIO", "/USB routing and physical recovery/RP_BOOT_PULL", "/Z_A7", "/Z_A11", "/Z_D14", "/Z_A5", "/Z_A10", "/IRQ_REQ", "/Z_A6"], "failed_single": ["/Z_A2", "/Z_A19", "/Z_A14", "/RP_RUN_C", "/RP2350B and support/RP_SWCLK", "/Z_A3", "/Z_A4"], "open_single": [], "failed_multipoint": [{"net_name": "/Z_D2", "failed_pads": [{"component_ref": "U20", "pad_number": "27", "x": 40.6, "y": 64.9}, {"component_ref": "U46", "pad_number": "16", "x": 77.1375, "y": 103.325}]}, {"net_name": "/Z_D0", "failed_pads": [{"component_ref": "U20", "pad_number": "25", "x": 39.8, "y": 64.9}]}, {"net_name": "/Z_A15", "failed_pads": [{"component_ref": "U20", "pad_number": "14", "x": 37.1, "y": 61.4}]}, {"net_name": "/Z_D11", "failed_pads": [{"component_ref": "U47", "pad_number": "15", "x": 77.1375, "y": 80.675}]}, {"net_name": "/Z_D5", "failed_pads": [{"component_ref": "U46", "pad_number": "13", "x": 77.1375, "y": 101.375}]}, {"net_name": "/Z_D4", "failed_pads": [{"component_ref": "U46", "pad_number": "14", "x": 77.1375, "y": 102.025}]}, {"net_name": "/Z_A13", "failed_pads": [{"component_ref": "U20", "pad_number": "12", "x": 37.1, "y": 60.6}]}, {"net_name": "/Z_A16", "failed_pads": [{"component_ref": "U20", "pad_number": "16", "x": 37.1, "y": 62.2}]}, {"net_name": "/Z_A23", "failed_pads": [{"component_ref": "U42", "pad_number": "12", "x": 77.1375, "y": 44.725}, {"component_ref": "U20", "pad_number": "23", "x": 39.0, "y": 64.9}]}, {"net_name": "/Z_READ", "failed_pads": [{"component_ref": "U71", "pad_number": "2", "x": 37.1375, "y": 81.7}, {"component_ref": "U20", "pad_number": "53", "x": 46.9, "y": 59.0}]}, {"net_name": "/Z_D9", "failed_pads": [{"component_ref": "U45", "pad_number": "3", "x": 77.1375, "y": 71.375}]}, {"net_name": "/Z_AS_N", "failed_pads": [{"component_ref": "U20", "pad_number": "77", "x": 39.4, "y": 55.1}]}, {"net_name": "/Z_D8", "failed_pads": [{"component_ref": "U45", "pad_number": "2", "x": 77.1375, "y": 70.725}]}, {"net_name": "/BUS_READY_C", "failed_pads": [{"component_ref": "U61", "pad_number": "11", "x": 55.6625, "y": 48.5}]}, {"net_name": "/Z_A22", "failed_pads": [{"component_ref": "U20", "pad_number": "22", "x": 38.6, "y": 64.9}]}, {"net_name": "/BUS_DISABLE", "failed_pads": [{"component_ref": "U92", "pad_number": "3", "x": 46.8625, "y": 38.95}, {"component_ref": "U92", "pad_number": "6", "x": 49.1375, "y": 37.05}, {"component_ref": "R117", "pad_number": "2", "x": 48.0, "y": 41.175}]}], "multipoint_nets": 26, "multipoint_pads_connected": 56, "multipoint_pads_total": 77, "multipoint_edges_routed": 18, "multipoint_edges_failed": 26, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 18, "failed": 23, "total_time": 12.22, "total_iterations": 4745428, "total_vias": 40, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "R5_USB_U2_ESCAPE geometry", "R5_USB_U1_ESCAPE geometry", "R5_USB_ESP_ESCAPE geometry", "R5_USB_RP_ESCAPE geometry", "R5_USB_CONNECTOR_ESCAPE geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 76, "refill_status": "ok", "why": "the KiCad refill succeeded (memo hit)", "machine_dependent": false}, "pour_guard": {"source": "kicad_refill", "why": "", "pours": [{"net": "/3V3", "layer": "B.Cu", "blocked_islands": 1, "blocked_mm2": 3.2, "crossable_islands": 9, "minor_islands": 0}, {"net": "/3V3", "layer": "F.Cu", "blocked_islands": 40, "blocked_mm2": 1104.0, "crossable_islands": 15, "minor_islands": 9}, {"net": "/GND", "layer": "In1.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}, {"net": "/GND", "layer": "In2.Cu", "blocked_islands": 0, "blocked_mm2": 0, "crossable_islands": 1, "minor_islands": 0}]}, "quick": {"level": 1, "skipped": ["net_rescue", "terminal_escalation", "plane_finalize", "reconciliation"], "why": "a placement review first round: what is open and what cost most names what to move; route again to ship"}, "preexisting_rips": {"/Hardware bus interlocks/ANY_LANE": "original copper restored"}, "oracle_check": "disabled", "blockers": [{"net": "/Z_A2", "stage": "single_ended", "blocked_by": [{"net": "/RP_BOOT_N", "blocked_count": 3, "unique_cells": 3, "track_cells": 3, "via_cells": 0, "near_target_cells": 3, "near_source_cells": 0}]}, {"net": "/Z_A2", "stage": "preexisting", "blocked_by": [{"net": "/BUS_DISABLE", "preexisting": true}]}, {"net": "/Z_A19", "stage": "preexisting", "blocked_by": [{"net": "/Z_A23", "preexisting": true}]}, {"net": "/Z_A14", "stage": "preexisting", "blocked_by": [{"net": "/Z_A5", "preexisting": true}]}, {"net": "/RP_RUN_C", "stage": "single_ended", "blocked_by": [{"net": "/A500 socket and input buffers/AMIGA_A21", "blocked_count": 303, "unique_cells": 303, "track_cells": 272, "via_cells": 37, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/A500 socket and input buffers/AMIGA_READ", "blocked_count": 255, "unique_cells": 255, "track_cells": 222, "via_cells": 35, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/Z_D12", "blocked_count": 202, "unique_cells": 202, "track_cells": 188, "via_cells": 16, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/Z_D8", "blocked_count": 185, "unique_cells": 185, "track_cells": 170, "via_cells": 15, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/A500 socket and input buffers/AMIGA_A17", "blocked_count": 181, "unique_cells": 181, "track_cells": 168, "via_cells": 18, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/A500 socket and input buffers/AMIGA_A23", "blocked_count": 179, "unique_cells": 179, "track_cells": 167, "via_cells": 16, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/A500 socket and input buffers/AMIGA_A20", "blocked_count": 176, "unique_cells": 176, "track_cells": 169, "via_cells": 9, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/Z_D10", "blocked_count": 167, "unique_cells": 167, "track_cells": 155, "via_cells": 14, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/BUS_ARM", "blocked_count": 166, "unique_cells": 166, "track_cells": 148, "via_cells": 20, "near_target_cells": 0, "near_source_cells": 0}, {"net": "/Z_D11", "blocked_count": 142, "unique_cells": 142, "track_cells": 122, "via_cells": 20, "near_target_cells": 0, "near_source_cells": 0}], "more": 43}, {"net": "/RP_RUN_C", "stage": "preexisting", "blocked_by": [{"net": "/IRQ_REQ", "preexisting": true}, {"net": "/Hardware bus interlocks/WRITE_CYCLE", "preexisting": true}, {"net": "/USB routing and physical recovery/FLASH_ESP", "preexisting": true}, {"net": "/BUS_DISABLE", "preexisting": true}, {"net": "/Z_D14", "preexisting": true}, {"net": "/A500 socket and input buffers/AMIGA_LDS_N", "preexisting": true}, {"net": "/Z_A22", "preexisting": true}]}, {"net": "/RP2350B and support/RP_SWCLK", "stage": "single_ended", "blocked_by": [{"net": "/RP2350B and support/RP_SWDIO", "blocked_count": 7, "unique_cells": 7, "track_cells": 7, "via_cells": 0, "near_target_cells": 7, "near_source_cells": 0}, {"net": "/RP2350B and support/RP_XOUT", "blocked_count": 13, "unique_cells": 12, "track_cells": 13, "via_cells": 0, "near_target_cells": 13, "near_source_cells": 0}, {"net": "/Z_D5", "blocked_count": 3, "unique_cells": 2, "track_cells": 3, "via_cells": 0, "near_target_cells": 3, "near_source_cells": 0}]}, {"net": "/RP2350B and support/RP_SWCLK", "stage": "preexisting", "blocked_by": [{"net": "/RP2350B and support/RP_DVDD", "preexisting": true}, {"net": "/ESP_EN", "preexisting": true}]}, {"net": "/Z_A3", "stage": "single_ended", "blocked_by": [{"net": "/RP_BOOT_N", "blocked_count": 3, "unique_cells": 3, "track_cells": 3, "via_cells": 0, "near_target_cells": 3, "near_source_cells": 0}]}, {"net": "/Z_A3", "stage": "preexisting", "blocked_by": [{"net": "/RP_DN", "preexisting": true}]}, {"net": "/Z_A4", "stage": "single_ended", "blocked_by": [{"net": "/RP_BOOT_N", "blocked_count": 11, "unique_cells": 11, "track_cells": 11, "via_cells": 0, "near_target_cells": 11, "near_source_cells": 0}, {"net": "/Z_A5", "blocked_count": 9, "unique_cells": 9, "track_cells": 7, "via_cells": 3, "near_target_cells": 9, "near_source_cells": 0}, {"net": "/Z_A7", "blocked_count": 4, "unique_cells": 4, "track_cells": 4, "via_cells": 0, "near_target_cells": 4, "near_source_cells": 0}]}, {"net": "/Z_A4", "stage": "preexisting", "blocked_by": [{"net": "/Z_A2", "preexisting": true}]}], "boxed_in": [{"verdict": "boxed_in_static", "iterations": 5007, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.2, "via_diameter": null}, "pads_off_grid": 1, "pads": 2, "on_grid_step": 0.025, "on_grid_axes": "y", "net": "/Z_A2"}, {"verdict": "boxed_in_static", "iterations": 5007, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.2, "via_diameter": null}, "pads_off_grid": 2, "pads": 3, "on_grid_step": 0.025, "on_grid_axes": "y", "net": "/Z_A19"}, {"verdict": "boxed_in_static", "iterations": 5009, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.2, "via_diameter": null}, "pads_off_grid": 1, "pads": 2, "on_grid_step": 0.025, "on_grid_axes": "y", "net": "/Z_A14"}, {"verdict": "boxed_in_static", "iterations": 5033, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.2, "via_diameter": null}, "net": "/RP2350B and support/RP_SWCLK"}, {"verdict": "boxed_in_static", "iterations": 5007, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.2, "via_diameter": null}, "pads_off_grid": 1, "pads": 2, "on_grid_step": 0.025, "on_grid_axes": "y", "net": "/Z_A3"}, {"verdict": "boxed_in_static", "iterations": 5032, "geometry": {"grid_step": 0.1, "clearance": 0.125, "track_width": 0.2, "via_diameter": null}, "pads_off_grid": 1, "pads": 2, "on_grid_step": 0.025, "on_grid_axes": "y", "net": "/Z_A4"}], "pad_pairs_connected": 45, "pad_pairs_total": 71, "pad_pairs_open": [{"net": "/BUS_DISABLE", "pairs_connected": 6, "pairs_total": 7, "outcome": "open", "open_subtype": "partial"}, {"net": "/BUS_READY_C", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "partial"}, {"net": "/RP2350B and support/RP_SWCLK", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/RP_RUN_C", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/Z_A13", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "partial"}, {"net": "/Z_A14", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/Z_A15", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "partial"}, {"net": "/Z_A16", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "partial"}, {"net": "/Z_A19", "pairs_connected": 1, "pairs_total": 2, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/Z_A2", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/Z_A22", "pairs_connected": 1, "pairs_total": 2, "outcome": "open", "open_subtype": "partial"}, {"net": "/Z_A23", "pairs_connected": 0, "pairs_total": 2, "outcome": "open", "open_subtype": "partial"}, {"net": "/Z_A3", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/Z_A4", "pairs_connected": 0, "pairs_total": 1, "outcome": "open", "open_subtype": "unrouted"}, {"net": "/Z_AS_N", "pairs_connected": 1, "pairs_total": 2, "outcome": "open", "open_subtype": "partial"}, {"net": "/Z_D0", "pairs_connected": 1, "pairs_total": 2, "outcome": "open", "open_subtype": "partial"}, {"net": "/Z_D11", "pairs_connected": 1, "pairs_total": 2, "outcome": "open", "open_subtype": "partial"}, {"net": "/Z_D2", "pairs_connected": 0, "pairs_total": 2, "outcome": "open", "open_subtype": "partial"}, {"net": "/Z_D4", "pairs_connected": 1, "pairs_total": 2, "outcome": "open", "open_subtype": "partial"}, {"net": "/Z_D5", "pairs_connected": 1, "pairs_total": 2, "outcome": "open", "open_subtype": "partial"}, {"net": "/Z_D8", "pairs_connected": 1, "pairs_total": 2, "outcome": "open", "open_subtype": "partial"}, {"net": "/Z_D9", "pairs_connected": 1, "pairs_total": 2, "outcome": "open", "open_subtype": "partial"}, {"net": "/Z_READ", "pairs_connected": 1, "pairs_total": 3, "outcome": "open", "open_subtype": "partial"}], "net_keepouts": [], "rule_area_keepouts": [], "scope": "run", "env_knobs": {}}
+
+Writing output to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/cell-signals.kicad_pcb...
+Removed 1 dead-end input segment(s) from the output
+Successfully wrote repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/cell-signals.kicad_pcb
+  Strict collapse (#1063, end of run): removed 9 redundant segment(s) on 7 net(s)
+
+  FAB NOTE (route): 2 via(s) in a pad or paste opening [U64.14 F.Paste (pad), U66.14 F.Paste (pad)] -- 0 stamped (capping yes) (filling yes), 2 already filled+capped. via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel.
+VIA_IN_PAD_JSON: {"count": 2, "sites": ["U64.14 F.Paste (pad)", "U66.14 F.Paste (pad)"], "stamped": 0, "restored": 0, "protected": 2, "unstampable": 0, "site_created": 0, "unprotected": [], "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"}
+JSON_REGRADE: {"board": "file", "graded_nets": 42, "seconds": 2.04, "routed_single": ["/BUS_READY", "/Z_D10", "/Z_D13", "/Z_D12", "/Z_LDS_N", "/Z_UDS_N", "/Z_A8", "/Z_CFGIN_N", "/Z_A9", "/RP2350B and support/RP_SWDIO", "/USB routing and physical recovery/RP_BOOT_PULL", "/Z_A7", "/Z_A11", "/Z_D14", "/Z_A5", "/Z_A10", "/IRQ_REQ", "/Z_A6"], "failed_single": ["/RP2350B and support/RP_SWCLK", "/RP_RUN_C", "/Z_A14", "/Z_A19", "/Z_A2", "/Z_A3", "/Z_A4"], "open_single": [], "failed_multipoint": [{"net_name": "/BUS_DISABLE", "failed_pads": [{"x": 46.8625, "y": 38.95, "component_ref": "U92", "pad_number": "3"}, {"x": 49.1375, "y": 37.05, "component_ref": "U92", "pad_number": "6"}, {"x": 48.0, "y": 41.175, "component_ref": "R117", "pad_number": "2"}]}, {"net_name": "/BUS_READY_C", "failed_pads": [{"x": 55.6625, "y": 48.5, "component_ref": "U61", "pad_number": "11"}]}, {"net_name": "/Z_A13", "failed_pads": [{"x": 37.1, "y": 60.6, "component_ref": "U20", "pad_number": "12"}]}, {"net_name": "/Z_A15", "failed_pads": [{"x": 37.1, "y": 61.4, "component_ref": "U20", "pad_number": "14"}]}, {"net_name": "/Z_A16", "failed_pads": [{"x": 37.1, "y": 62.2, "component_ref": "U20", "pad_number": "16"}]}, {"net_name": "/Z_A22", "failed_pads": [{"x": 38.6, "y": 64.9, "component_ref": "U20", "pad_number": "22"}]}, {"net_name": "/Z_A23", "failed_pads": [{"x": 77.1375, "y": 44.725, "component_ref": "U42", "pad_number": "12"}, {"x": 39.0, "y": 64.9, "component_ref": "U20", "pad_number": "23"}]}, {"net_name": "/Z_AS_N", "failed_pads": [{"x": 39.4, "y": 55.1, "component_ref": "U20", "pad_number": "77"}]}, {"net_name": "/Z_D0", "failed_pads": [{"x": 39.8, "y": 64.9, "component_ref": "U20", "pad_number": "25"}]}, {"net_name": "/Z_D11", "failed_pads": [{"x": 77.1375, "y": 80.675, "component_ref": "U47", "pad_number": "15"}]}, {"net_name": "/Z_D2", "failed_pads": [{"x": 40.6, "y": 64.9, "component_ref": "U20", "pad_number": "27"}, {"x": 77.1375, "y": 103.325, "component_ref": "U46", "pad_number": "16"}]}, {"net_name": "/Z_D4", "failed_pads": [{"x": 77.1375, "y": 102.025, "component_ref": "U46", "pad_number": "14"}]}, {"net_name": "/Z_D5", "failed_pads": [{"x": 77.1375, "y": 101.375, "component_ref": "U46", "pad_number": "13"}]}, {"net_name": "/Z_D8", "failed_pads": [{"x": 77.1375, "y": 70.725, "component_ref": "U45", "pad_number": "2"}]}, {"net_name": "/Z_D9", "failed_pads": [{"x": 77.1375, "y": 71.375, "component_ref": "U45", "pad_number": "3"}]}, {"net_name": "/Z_READ", "failed_pads": [{"x": 37.1375, "y": 81.7, "component_ref": "U71", "pad_number": "2"}, {"x": 46.9, "y": 59.0, "component_ref": "U20", "pad_number": "53"}]}], "multipoint_pads_total": 78, "multipoint_pads_connected": 57, "successful": 18, "failed": 23, "unowned_broken": [], "recovered": [], "pad_pairs": {"/Z_A2": {"total": 1, "connected": 0, "copper": true}, "/Z_A19": {"total": 2, "connected": 1, "copper": true}, "/Z_A14": {"total": 1, "connected": 0, "copper": true}, "/RP_RUN_C": {"total": 1, "connected": 0, "copper": true}, "/RP2350B and support/RP_SWCLK": {"total": 1, "connected": 0, "copper": true}, "/Z_A3": {"total": 1, "connected": 0, "copper": true}, "/Z_A4": {"total": 1, "connected": 0, "copper": true}, "/Z_D2": {"total": 2, "connected": 0, "copper": true}, "/Z_D0": {"total": 2, "connected": 1, "copper": true}, "/Z_A15": {"total": 1, "connected": 0, "copper": true}, "/Z_D11": {"total": 2, "connected": 1, "copper": true}, "/Z_D5": {"total": 2, "connected": 1, "copper": true}, "/Z_D4": {"total": 2, "connected": 1, "copper": true}, "/Z_A13": {"total": 1, "connected": 0, "copper": true}, "/Z_A16": {"total": 1, "connected": 0, "copper": true}, "/Z_A23": {"total": 2, "connected": 0, "copper": true}, "/Z_READ": {"total": 3, "connected": 1, "copper": true}, "/Z_D9": {"total": 2, "connected": 1, "copper": true}, "/Z_AS_N": {"total": 2, "connected": 1, "copper": true}, "/Z_D8": {"total": 2, "connected": 1, "copper": true}, "/BUS_READY_C": {"total": 1, "connected": 0, "copper": true}, "/Z_A22": {"total": 2, "connected": 1, "copper": true}, "/BUS_DISABLE": {"total": 7, "connected": 6, "copper": true}}, "broken_by_run": [], "pour_fill": {"graded_on": "kicad_refill", "islands": {"/3V3 on B.Cu": 12, "/3V3 on F.Cu": 68, "/GND on In1.Cu": 1, "/GND on In2.Cu": 1}, "poured_nothing": []}}
+
+============================================================
+Run complete -- whole run, re-graded on the written board (42 net(s), 2.0s)
+============================================================
+  Single-ended:  18/41 routed (7 FAILED)
+  Multi-point:   57/78 pads connected (21 FAILED)
+  Ships broken: 23 net(s) -- the `failed` count, over every net the run owns
+
+  Pour cut (#1260): /3V3 (34 -> 37 open pads) -- this run's copper cut the pour of a zone net outside its nets, where a routed net's pad inside the pour kept it crossable; nothing in this run repairs it, so route that net in a later step or reroute the crossing
+  Net-filtered keep-outs: no bound-net copper inside a region on the shipped board
+  Keep-out rule areas: no forbidden copper inside an area on the shipped board
+JSON_SHIPPED_AUDIT: {"net_keepouts": [], "rule_area_keepouts": []}
+JSON_IMPROVEMENT_GATE: {"lost": [], "gained": ["/BUS_READY", "/IRQ_REQ", "/RP2350B and support/RP_SWDIO", "/USB routing and physical recovery/RP_BOOT_PULL", "/Z_A10", "/Z_A11", "/Z_A5", "/Z_A6", "/Z_A7", "/Z_A8", "/Z_A9", "/Z_CFGIN_N", "/Z_D10", "/Z_D12", "/Z_D13", "/Z_D14", "/Z_LDS_N", "/Z_UDS_N"], "lost_zone": [], "gained_zone": [], "worsened": [["/3V3", 34, 37]], "fragmented": [["/3V3", 24, 30]], "disconnected_pads_before": 149, "disconnected_pads_after": 127, "joins_needed_before": 135, "joins_needed_after": 117, "joins_compared": 223, "nets_compared": 223, "verdict": "accept"}
+JSON_SUMMARY_MIN: {"escalations": 0, "failed": 23, "failed_single": ["/RP2350B and support/RP_SWCLK", "/RP_RUN_C", "/Z_A14", "/Z_A19", "/Z_A2", "/Z_A3", "/Z_A4"], "main_loop_time_s": 12.22, "min_clearance_used": 0.125, "multipoint_deficit": 21, "open_single": [], "pad_pairs_open": {"count": 23, "nets": ["/BUS_DISABLE", "/BUS_READY_C", "/RP2350B and support/RP_SWCLK", "/RP_RUN_C", "/Z_A13", "/Z_A14", "/Z_A15", "/Z_A16", "/Z_A19", "/Z_A2", "/Z_A22", "/Z_A23", "/Z_A3", "/Z_A4", "/Z_AS_N", "/Z_D0", "/Z_D11", "/Z_D2", "/Z_D4", "/Z_D5", "+3 more"]}, "pour_cuts": ["/3V3"], "regraded_nets": 42, "routed": 18, "scope": "merged", "terminal_restores_broken": [], "vias": 40}
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+  Route-step trade recorded for the next step's gate: lost 0, gained 18 (accept)
+Wall time: 30.1s (whole run)
+EXIT=0

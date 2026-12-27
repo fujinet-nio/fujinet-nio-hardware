@@ -1,0 +1,600 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route.py repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb --output repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/core-ground.kicad_pcb --nets /GND "/RP2350B and support/RP_DVDD" --layers F.Cu B.Cu --track-width .25 --clearance .125 --via-size .45 --via-drill .2 --same-net-pad-clearance .1 --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard --max-ripup 0 --keep-input-copper
+ENV KNOBS: none
+--clearance 0.125: the Default net class routes at it this run; other classes are honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb to expand net patterns...
+Routing 2 nets: ['/GND', '/RP2350B and support/RP_DVDD']
+Netclass clearances for 12 net(s), honored in full (no --clearance-ceiling) (mm: [0.125]); cross-class max(A,B) respected.
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb...
+Using 2 routing layers: ['F.Cu', 'B.Cu']
+  Full-stack: appended 2 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu, In2.Cu
+  Layer costs: F.Cu=1.0x, B.Cu=3.0x, In1.Cu=-1x, In2.Cu=-1x
+No BGA components detected - no exclusion zones needed
+Same-net pad via clearance 0.1mm (from flag, #581): vias stay off same-net pads
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 5 rule(s) KiCad grades that the router does not model (5 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+  .kicad_dru: rule 'USB isolated microstrip environment': clearance 0.6mm scoped by net class / item type / net name -- handled by the scoped channel (#1491)
+  .kicad_dru: rule 'R5_LOCAL_MUX_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_LOCAL_R_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+Class/type-scoped clearance rule from the board's .kicad_dru (#1491): 'USB isolated microstrip environment' 0.6mm when "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()" -- replaces the class value; a relaxing one only as far as every routed net allows
+
+Analyzing layer swaps for 1 multi-point net(s) spanning layers...
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 2 nets with 0 crossing conflicts detected
+MPS Round 1: 2 units: /GND, /RP2350B and support/RP_DVDD
+
+Routing 2 single-ended net(s)...
+============================================================
+Building base obstacle map...
+2 pre-existing net(s) left out of rip candidacy: a clearance rule in the .kicad_dru prices them apart from the nets routed here, and re-routing them would widen this call's stamps (/RP_DN, /RP_DP)
+158 unprotected pre-existing net(s) registered as main-pass rip candidates (<=30 seg/<=6 via, custody-backed; KICAD_RIP_PREEXISTING=0 disables)
+  [setup] rules, nets and layer setup: 2.4s (run clock 3s)
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Plan: 0 of 0 net(s) routed by a plan made of them together (1 round(s), 0 via(s), 1.3 s)
+Plan: 180 of 191 supply pad(s) with no via given one by the same plan; left to the plane step: GND at U40.1, GND at U64.7, GND at J30.6, GND at U73.2, GND at C22.2, GND at U41.1, GND at U94.2, GND at U94.5, ...
+Plan: pass 1 over the pads not joined with the plan's routes laid: 11 island(s), 0 with no via and no way of its own to one
+Plan: 180 supply pad(s) tapped by the plan laid (516 track(s), 168 via(s))
+Base obstacle map built in 1.35s
+  [setup] base obstacle map: 1.3s (run clock 4s)
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.20s (223 nets)
+Plane fragility: exact-fill geometry (2 filled island(s) from KiCad refill)
+Plane fragility field: 917672 cells near the edges of 2 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+  [setup] plane fragility field: 1.4s (run clock 6s)
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 5.4s (run clock 6s); routing starts
+
+[1/2] Routing /GND (id=10)
+  Detected multi-point net with 236 pads (Phase 1: main route only)
+  Existing copper joins 236 terminals into 12 group(s)
+  POUR-LAUNCH v3: +215 region-laddered target(s) across 1 component(s) (phase 1)
+  Multi-point net Phase 1: routing longest MST edge (pads 175 and 166, length=7.34mm)
+  Phase 1 edge (pads 175,166) failed after 5111 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/8) (pads 158 and 172, length=5.45mm)
+  Phase 1 edge (pads 158,172) failed after 5353 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (3/8) (pads 216 and 214, length=4.61mm)
+  Phase 1 edge (pads 216,214) failed after 5044 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (4/8) (pads 220 and 215, length=4.51mm)
+  Phase 1 edge (pads 220,215) failed after 5042 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (5/8) (pads 141 and 135, length=4.03mm)
+  Phase 1 edge (pads 141,135) failed after 5185 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (6/8) (pads 148 and 159, length=3.89mm)
+  Phase 1 edge (pads 148,159) failed after 5081 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (7/8) (pads 184 and 190, length=3.35mm)
+  Phase 1 edge (pads 184,190) failed after 5038 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (8/8) (pads 137 and 133, length=2.93mm)
+  Phase 1 edge (pads 137,133) failed after 189 iterations
+  Phase 1 exhausted from the pads; deferring 11 edge(s) to Phase 3's island-copper sources (base component: 225 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 36043 iterations, length=226.97mm (stubs=226.97mm) (0.82s)
+
+[2/2] Routing /RP2350B and support/RP_DVDD (id=104)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Multi-point net Phase 1: routing longest MST edge (pads 1 and 2, length=16.37mm)
+  Phase 1 edge (pads 1,2) failed after 8059 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/2) (pads 0 and 1, length=15.95mm)
+  Phase 1 edge (pads 0,1) failed after 8038 iterations
+  Phase 1 exhausted from the pads; deferring 2 edge(s) to Phase 3's island-copper sources (base component: 1 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 16097 iterations, length=23.14mm (stubs=23.14mm) (0.11s)
+
+Sync pcb_data: 3542 -> 3542 (kept stubs) -> 3542 (after adding 0)
+
+============================================================
+Multi-point Phase 3: Routing 13 tap connections
+============================================================
+
+/GND (net 10):
+  POUR-LAUNCH v3: +215 region-laddered target(s) across 1 component(s) (phase 3)
+  Seeding tap sources from the base island's existing copper (4134 cell(s) across 1 island(s))
+  Multi-point net Phase 3: routing 11 remaining MST edges (longest first)
+    [1/13] Routing MST edge: pad 175 -> pad 166 (length=7.34mm) target=(56.86, 96.00)
+      backward stuck (111 < 5000), forward=5000
+        backward cell (569, 960, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5111 iterations (0.01s)
+    [2/13] (1 failed) Routing MST edge: pad 158 -> pad 172 (length=5.45mm) target=(59.60, 70.75)
+      backward stuck (274 < 5000), forward=5000
+        backward cell (596, 708, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5274 iterations (0.01s)
+    [3/13] (2 failed) Routing MST edge: pad 216 -> pad 214 (length=4.61mm) target=(82.86, 27.93)
+      backward stuck (44 < 5000), forward=5000
+        backward cell (829, 279, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5044 iterations (0.00s)
+    [4/13] (3 failed) Routing MST edge: pad 220 -> pad 215 (length=4.51mm) target=(82.86, 38.92)
+      backward stuck (42 < 5000), forward=5000
+        backward cell (829, 389, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5042 iterations (0.00s)
+    [5/13] (4 failed) Routing MST edge: pad 141 -> pad 135 (length=4.03mm) target=(46.77, 73.30)
+      backward stuck (185 < 5000), forward=5000
+        backward cell (468, 733, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5185 iterations (0.00s)
+    [6/13] (5 failed) Routing MST edge: pad 148 -> pad 159 (length=3.89mm) target=(55.14, 59.95)
+      backward stuck (66 < 5000), forward=5000
+        backward cell (551, 600, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5066 iterations (0.00s)
+    [7/13] (6 failed) Routing MST edge: pad 184 -> pad 190 (length=3.35mm) target=(66.40, 39.75)
+      backward stuck (38 < 5000), forward=5000
+        backward cell (664, 398, layer=0): ok, 1/8 neighbors blocked
+      Failed to route MST edge after 5038 iterations (0.01s)
+    [8/13] (7 failed) Routing MST edge: pad 50 -> pad 48 (length=2.65mm) target=(10.93, 57.77)
+      backward stuck (162 < 5000), forward=5000
+        backward cell (109, 578, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5162 iterations (0.02s)
+    [9/13] (8 failed) Routing MST edge: pad 134 -> pad 137 (length=2.38mm) target=(47.20, 53.98)
+      backward stuck (123 < 5000), forward=5000
+        backward cell (472, 540, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5123 iterations (0.00s)
+    [10/13] (9 failed) Routing MST edge: pad 184 -> pad 183 (length=1.55mm) target=(63.60, 38.75)
+      Via-in-pad unblock: dropped 1 fab-floor via(s) to reach a boxed endpoint (1 off-pad escape stub(s), #535)
+      Routed in 7 iterations (0.02s)
+    Fallback: attempting orphaned pad 137 directly from connected copper
+    [11/13] (9 failed) Routing MST edge: pad 134 -> pad 137 (length=2.38mm) target=(47.20, 53.98)
+      backward stuck (123 < 5000), forward=5000
+        backward cell (472, 540, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5123 iterations (0.00s)
+    Fallback: attempting orphaned pad 48 directly from connected copper
+    [11/13] (9 failed) Routing MST edge: pad 50 -> pad 48 (length=2.65mm) target=(10.93, 57.77)
+      backward stuck (162 < 5000), forward=5000
+        backward cell (109, 578, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5162 iterations (0.00s)
+    Fallback: attempting orphaned pad 133 directly from connected copper
+    [11/13] (9 failed) Routing MST edge: pad 134 -> pad 133 (length=3.30mm) target=(45.40, 55.10)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (454, 551, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /RP2350B and support/RP_VREG_AVDD(1 track, 1 pad), /RP2350B and support/RP_LX(1 track, 1 pad)
+      Failed to route MST edge after 5007 iterations (0.01s)
+    Fallback: attempting orphaned pad 190 directly from connected copper
+    [12/13] (10 failed) Routing MST edge: pad 184 -> pad 190 (length=3.35mm) target=(66.40, 39.75)
+      backward stuck (38 < 5000), forward=5000
+        backward cell (664, 398, layer=0): ok, 1/8 neighbors blocked
+      Failed to route MST edge after 5038 iterations (0.00s)
+    Fallback: attempting orphaned pad 159 directly from connected copper
+    [12/13] (10 failed) Routing MST edge: pad 148 -> pad 159 (length=3.89mm) target=(55.14, 59.95)
+      backward stuck (66 < 5000), forward=5000
+        backward cell (551, 600, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5066 iterations (0.00s)
+    Fallback: attempting orphaned pad 135 directly from connected copper
+    [12/13] (10 failed) Routing MST edge: pad 141 -> pad 135 (length=4.03mm) target=(46.77, 73.30)
+      backward stuck (185 < 5000), forward=5000
+        backward cell (468, 733, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5185 iterations (0.00s)
+    Fallback: attempting orphaned pad 215 directly from connected copper
+    [12/13] (10 failed) Routing MST edge: pad 220 -> pad 215 (length=4.51mm) target=(82.86, 38.92)
+      backward stuck (42 < 5000), forward=5000
+        backward cell (829, 389, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5042 iterations (0.00s)
+    Fallback: attempting orphaned pad 214 directly from connected copper
+    [12/13] (10 failed) Routing MST edge: pad 216 -> pad 214 (length=4.61mm) target=(82.86, 27.93)
+      backward stuck (44 < 5000), forward=5000
+        backward cell (829, 279, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5044 iterations (0.00s)
+    Fallback: attempting orphaned pad 172 directly from connected copper
+    [12/13] (10 failed) Routing MST edge: pad 158 -> pad 172 (length=5.45mm) target=(59.60, 70.75)
+      backward stuck (274 < 5000), forward=5000
+        backward cell (596, 708, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5274 iterations (0.00s)
+    Fallback: attempting orphaned pad 166 directly from connected copper
+    [12/13] (10 failed) Routing MST edge: pad 175 -> pad 166 (length=7.34mm) target=(56.86, 96.00)
+      backward stuck (111 < 5000), forward=5000
+        backward cell (569, 960, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5111 iterations (0.00s)
+  Warning: 10 pad(s) not connected (10 MST edge(s) failed)
+  Phase 3 routing complete: 1 edges, 33 total segments, 1 total vias
+  Stub layer switch: /GND stub at (46.20,52.90) In1.Cu -> F.Cu
+  POUR-LAUNCH v3: +192 region-laddered target(s) across 1 component(s) (phase 3)
+  Seeding tap sources from the base island's existing copper (4130 cell(s) across 1 island(s))
+  Multi-point net Phase 3: routing 11 remaining MST edges (longest first)
+    [11/13] (10 failed) Routing MST edge: pad 175 -> pad 166 (length=7.34mm) target=(56.86, 96.00)
+      backward stuck (111 < 5000), forward=5000
+        backward cell (569, 960, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5111 iterations (0.01s)
+    [12/13] (11 failed) Routing MST edge: pad 158 -> pad 172 (length=5.45mm) target=(59.60, 70.75)
+      backward stuck (274 < 5000), forward=5000
+        backward cell (596, 708, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5274 iterations (0.00s)
+    [13/13] (12 failed) Routing MST edge: pad 216 -> pad 214 (length=4.61mm) target=(82.86, 27.93)
+      backward stuck (44 < 5000), forward=5000
+        backward cell (829, 279, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5044 iterations (0.00s)
+    [14/13] (13 failed) Routing MST edge: pad 220 -> pad 215 (length=4.51mm) target=(82.86, 38.92)
+      backward stuck (42 < 5000), forward=5000
+        backward cell (829, 389, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5042 iterations (0.00s)
+    [15/13] (14 failed) Routing MST edge: pad 141 -> pad 135 (length=4.03mm) target=(46.77, 73.30)
+      backward stuck (185 < 5000), forward=5000
+        backward cell (468, 733, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5185 iterations (0.00s)
+    [16/13] (15 failed) Routing MST edge: pad 148 -> pad 159 (length=3.89mm) target=(55.14, 59.95)
+      backward stuck (66 < 5000), forward=5000
+        backward cell (551, 600, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5066 iterations (0.00s)
+    [17/13] (16 failed) Routing MST edge: pad 184 -> pad 190 (length=3.35mm) target=(66.40, 39.75)
+      backward stuck (38 < 5000), forward=5000
+        backward cell (664, 398, layer=0): ok, 1/8 neighbors blocked
+      Failed to route MST edge after 5038 iterations (0.01s)
+    [18/13] (17 failed) Routing MST edge: pad 50 -> pad 48 (length=2.65mm) target=(10.93, 57.77)
+      backward stuck (162 < 5000), forward=5000
+        backward cell (109, 578, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5162 iterations (0.00s)
+    [19/13] (18 failed) Routing MST edge: pad 134 -> pad 137 (length=2.38mm) target=(47.20, 53.98)
+      backward stuck (123 < 5000), forward=5000
+        backward cell (472, 540, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5123 iterations (0.00s)
+    Fallback: attempting orphaned pad 137 directly from connected copper
+    [20/13] (19 failed) Routing MST edge: pad 134 -> pad 137 (length=2.38mm) target=(47.20, 53.98)
+      backward stuck (123 < 5000), forward=5000
+        backward cell (472, 540, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5123 iterations (0.00s)
+    Fallback: attempting orphaned pad 48 directly from connected copper
+    [20/13] (19 failed) Routing MST edge: pad 50 -> pad 48 (length=2.65mm) target=(10.93, 57.77)
+      backward stuck (162 < 5000), forward=5000
+        backward cell (109, 578, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5162 iterations (0.00s)
+    Fallback: attempting orphaned pad 133 directly from connected copper
+    [20/13] (19 failed) Routing MST edge: pad 134 -> pad 133 (length=3.30mm) target=(45.40, 55.10)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (454, 551, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /RP2350B and support/RP_VREG_AVDD(1 track, 1 pad), /RP2350B and support/RP_LX(1 track, 1 pad)
+      Failed to route MST edge after 5007 iterations (0.00s)
+    Fallback: attempting orphaned pad 190 directly from connected copper
+    [21/13] (20 failed) Routing MST edge: pad 184 -> pad 190 (length=3.35mm) target=(66.40, 39.75)
+      backward stuck (38 < 5000), forward=5000
+        backward cell (664, 398, layer=0): ok, 1/8 neighbors blocked
+      Failed to route MST edge after 5038 iterations (0.00s)
+    Fallback: attempting orphaned pad 159 directly from connected copper
+    [21/13] (20 failed) Routing MST edge: pad 148 -> pad 159 (length=3.89mm) target=(55.14, 59.95)
+      backward stuck (66 < 5000), forward=5000
+        backward cell (551, 600, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5066 iterations (0.00s)
+    Fallback: attempting orphaned pad 135 directly from connected copper
+    [21/13] (20 failed) Routing MST edge: pad 141 -> pad 135 (length=4.03mm) target=(46.77, 73.30)
+      backward stuck (185 < 5000), forward=5000
+        backward cell (468, 733, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5185 iterations (0.00s)
+    Fallback: attempting orphaned pad 215 directly from connected copper
+    [21/13] (20 failed) Routing MST edge: pad 220 -> pad 215 (length=4.51mm) target=(82.86, 38.92)
+      backward stuck (42 < 5000), forward=5000
+        backward cell (829, 389, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5042 iterations (0.00s)
+    Fallback: attempting orphaned pad 214 directly from connected copper
+    [21/13] (20 failed) Routing MST edge: pad 216 -> pad 214 (length=4.61mm) target=(82.86, 27.93)
+      backward stuck (44 < 5000), forward=5000
+        backward cell (829, 279, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5044 iterations (0.00s)
+    Fallback: attempting orphaned pad 172 directly from connected copper
+    [21/13] (20 failed) Routing MST edge: pad 158 -> pad 172 (length=5.45mm) target=(59.60, 70.75)
+      backward stuck (274 < 5000), forward=5000
+        backward cell (596, 708, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5274 iterations (0.00s)
+    Fallback: attempting orphaned pad 166 directly from connected copper
+    [21/13] (20 failed) Routing MST edge: pad 175 -> pad 166 (length=7.34mm) target=(56.86, 96.00)
+      backward stuck (111 < 5000), forward=5000
+        backward cell (569, 960, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5111 iterations (0.00s)
+  Warning: 10 pad(s) not connected (10 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 33 total segments, 1 total vias
+  NOT CONNECTED (so far): /GND - J30 pad 6 at (10.93, 57.77) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - U20 pad 62 at (45.40, 55.10) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - C22 pad 2 at (46.77, 73.30) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - C23 pad 2 at (47.20, 53.98) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - U64 pad 7 at (55.14, 59.95) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - U73 pad 2 at (56.86, 96.00) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - U97 pad 4 at (59.60, 70.75) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - U94 pad 5 at (66.40, 39.75) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - U40 pad 1 at (82.86, 27.93) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - U41 pad 1 at (82.86, 38.92) - may still be recovered; final verdict in the end-of-run summary
+  Added 33 tap segments, 1 tap vias
+  Net total time: 0.62s, 133147 iterations
+
+/RP2350B and support/RP_DVDD (net 104):
+  Seeding tap sources from the base island's existing copper (187 cell(s) across 2 island(s))
+  Multi-point net Phase 3: routing 2 remaining MST edges (longest first)
+    [11/13] (10 failed) Routing MST edge: pad 0 -> pad 1 (length=15.95mm) target=(43.80, 67.22)
+      backward stuck (3152 < 5000), forward=5000
+        backward cell (438, 672, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 8152 iterations (0.00s)
+    Fallback: attempting orphaned pad 1 directly from connected copper
+    [12/13] (11 failed) Routing MST edge: pad 0 -> pad 1 (length=15.95mm) target=(43.80, 67.22)
+      backward stuck (3152 < 5000), forward=5000
+        backward cell (438, 672, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 8152 iterations (0.00s)
+    Fallback: attempting orphaned pad 2 directly from connected copper
+    [12/13] (11 failed) Routing MST edge: pad 0 -> pad 2 (length=17.47mm) target=(44.30, 51.35)
+      backward stuck (4766 < 5000), forward=5000
+        backward cell (443, 514, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 9766 iterations (0.03s)
+  Warning: 2 pad(s) not connected (2 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  NOT CONNECTED (so far): /RP2350B and support/RP_DVDD - C39 pad 1 at (43.80, 67.22) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /RP2350B and support/RP_DVDD - L20 pad 2 at (44.30, 51.35) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.05s, 42167 iterations
+
+Per-net fine-parameter rescue (#331/#371): 2 candidate net(s)
+  Rescuing /GND (partial, 11 disconnected parts)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U30 (1.25mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+Warning: U30 doesn't appear to be a BGA
+  For a perimeter/2-row connector or staggered package, try: qfn_fanout.py --component U30 --escape-method underpad --allow-via-in-pad
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U30 (1.25mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+Warning: U30 doesn't appear to be a BGA
+  For a perimeter/2-row connector or staggered package, try: qfn_fanout.py --component U30 --escape-method underpad --allow-via-in-pad
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U40 (0.65mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U40:
+  Pitch: 5.72 x 0.65 mm
+  Grid: 10 rows x 2 columns
+  Center: (80.00, 25.00)
+  Boundary: X[74.28, 85.72], Y[21.75, 28.25]
+  Under-pad: WARNING via 0.45mm is large for 0.65mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 0 plane balls skipped, 16 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U40 (0.65mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U40:
+  Pitch: 5.72 x 0.65 mm
+  Grid: 10 rows x 2 columns
+  Center: (80.00, 25.00)
+  Boundary: X[74.28, 85.72], Y[21.75, 28.25]
+  Under-pad: WARNING via 0.45mm is large for 0.65mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 0 plane balls skipped, 16 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U64 (0.65mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U64:
+  Pitch: 5.72 x 0.65 mm
+  Grid: 7 rows x 2 columns
+  Center: (58.00, 58.00)
+  Boundary: X[52.28, 63.72], Y[55.72, 60.28]
+  Under-pad: WARNING via 0.45mm is large for 0.65mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/1 inner balls got a gap via site (1 via-in-pad fallback)
+  Dog-bone escape: 1/1 signals escaped, 1 vias, 0 plane balls skipped, 12 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  Under-pad: WARNING 1 pad(s) smaller than the fab via floor (0.45mm dia); via held at the floor and still bulges past the pad edge
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+
+  FAB NOTE (BGA fanout): 1 via(s) in a pad or paste opening [U64.7 F.Paste (pad)] -- 1 stamped (capping yes) (filling yes), 0 already filled+capped. via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel.
+    bare-ball escape: U64.7 fanout-rescue escape (1 seg(s), 1 via(s)) (#666)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under J30 (1.1mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+Warning: J30 doesn't appear to be a BGA
+  For a perimeter/2-row connector or staggered package, try: qfn_fanout.py --component J30 --escape-method underpad --allow-via-in-pad
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under J30 (1.1mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+Warning: J30 doesn't appear to be a BGA
+  For a perimeter/2-row connector or staggered package, try: qfn_fanout.py --component J30 --escape-method underpad --allow-via-in-pad
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U41 (0.65mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U41:
+  Pitch: 5.72 x 0.65 mm
+  Grid: 10 rows x 2 columns
+  Center: (80.00, 36.00)
+  Boundary: X[74.28, 85.72], Y[32.75, 39.25]
+  Under-pad: WARNING via 0.45mm is large for 0.65mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 0 plane balls skipped, 17 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U41 (0.65mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U41:
+  Pitch: 5.72 x 0.65 mm
+  Grid: 10 rows x 2 columns
+  Center: (80.00, 36.00)
+  Boundary: X[74.28, 85.72], Y[32.75, 39.25]
+  Under-pad: WARNING via 0.45mm is large for 0.65mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 0/0 inner balls got a gap via site (0 via-in-pad fallback)
+  Dog-bone escape: 0/0 signals escaped, 0 vias, 0 plane balls skipped, 17 already-fanned skipped, 0 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+    bare-ball escape: U5.17 dogbone (16 seg(s), 1 via(s)) (#666)
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 7/11 inner balls got a gap via site (4 via-in-pad fallback)
+  Dog-bone escape: 0/11 signals escaped, 0 vias, 12 plane balls skipped, 45 already-fanned skipped, 11 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (7 gap sites assigned)
+  Under-pad: 10 via-in-pad centre site(s) and 0 coupled pair(s) declined by the 0.25mm hole-to-hole floor (cli); the levers are a smaller --via-drill, a fab tier whose floor this pitch can meet, or the board's own min_hole_to_hole
+  Escape priority (issue #129): single pass dropped 11 ball(s) and 1 multi-ball net(s) have 10 extra ball(s) -- retrying with one escape per net first, extra escapes second
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Dog-bone: 0/1 inner balls got a gap via site (1 via-in-pad fallback)
+  Dog-bone escape: 0/1 signals escaped, 0 vias, 12 plane balls skipped, 45 already-fanned skipped, 1 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Dog-bone: 7/10 inner balls got a gap via site (3 via-in-pad fallback)
+  Dog-bone escape: 0/10 signals escaped, 0 vias, 12 plane balls skipped, 45 already-fanned skipped, 10 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (7 gap sites assigned)
+  Under-pad: 10 via-in-pad centre site(s) and 0 coupled pair(s) declined by the 0.25mm hole-to-hole floor (cli); the levers are a smaller --via-drill, a fab tier whose floor this pitch can meet, or the board's own min_hole_to_hole
+  Escape priority did not improve (1 vs 1 net(s) with no escape, 11 vs 11 bare ball(s)) - keeping the single-pass result
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Dropped ball(s) on U20, and what crowds each (#1217):
+    U20.62 /GND: no room for a 0.45mm via at the ball (/RP2350B and support/RP_LX track on F.Cu 0.05mm from it, /RP2350B and support/RP_VREG_AVDD track on F.Cu 0.07mm from it); nearest foreign copper (edge to ball centre): F.Cu: /RP2350B and support/RP_LX track 0.27mm, /RP2350B and support/RP_VREG_AVDD track 0.30mm; B.Cu: clear within 0.40mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+    U20.81 /GND: room for a 0.45mm via at the ball; nearest foreign copper (edge to ball centre): F.Cu: clear within 0.40mm; B.Cu: clear within 0.40mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 7/11 inner balls got a gap via site (4 via-in-pad fallback)
+  Dog-bone escape: 0/11 signals escaped, 0 vias, 12 plane balls skipped, 45 already-fanned skipped, 11 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (7 gap sites assigned)
+  Under-pad: 10 via-in-pad centre site(s) and 0 coupled pair(s) declined by the 0.25mm hole-to-hole floor (cli); the levers are a smaller --via-drill, a fab tier whose floor this pitch can meet, or the board's own min_hole_to_hole
+  Escape priority (issue #129): single pass dropped 11 ball(s) and 1 multi-ball net(s) have 10 extra ball(s) -- retrying with one escape per net first, extra escapes second
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Dog-bone: 0/1 inner balls got a gap via site (1 via-in-pad fallback)
+  Dog-bone escape: 0/1 signals escaped, 0 vias, 12 plane balls skipped, 45 already-fanned skipped, 1 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Dog-bone: 7/10 inner balls got a gap via site (3 via-in-pad fallback)
+  Dog-bone escape: 0/10 signals escaped, 0 vias, 12 plane balls skipped, 45 already-fanned skipped, 10 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (7 gap sites assigned)
+  Under-pad: 10 via-in-pad centre site(s) and 0 coupled pair(s) declined by the 0.25mm hole-to-hole floor (cli); the levers are a smaller --via-drill, a fab tier whose floor this pitch can meet, or the board's own min_hole_to_hole
+  Escape priority did not improve (1 vs 1 net(s) with no escape, 11 vs 11 bare ball(s)) - keeping the single-pass result
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Dropped ball(s) on U20, and what crowds each (#1217):
+    U20.62 /GND: no room for a 0.45mm via at the ball (/RP2350B and support/RP_LX track on F.Cu 0.05mm from it, /RP2350B and support/RP_VREG_AVDD track on F.Cu 0.07mm from it); nearest foreign copper (edge to ball centre): F.Cu: /RP2350B and support/RP_LX track 0.27mm, /RP2350B and support/RP_VREG_AVDD track 0.30mm; B.Cu: clear within 0.40mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+    U20.81 /GND: room for a 0.45mm via at the ball; nearest foreign copper (edge to ball centre): F.Cu: clear within 0.40mm; B.Cu: clear within 0.40mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 7/11 inner balls got a gap via site (4 via-in-pad fallback)
+  Dog-bone escape: 0/11 signals escaped, 0 vias, 12 plane balls skipped, 45 already-fanned skipped, 11 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (7 gap sites assigned)
+  Under-pad: 10 via-in-pad centre site(s) and 0 coupled pair(s) declined by the 0.25mm hole-to-hole floor (cli); the levers are a smaller --via-drill, a fab tier whose floor this pitch can meet, or the board's own min_hole_to_hole
+  Escape priority (issue #129): single pass dropped 11 ball(s) and 1 multi-ball net(s) have 10 extra ball(s) -- retrying with one escape per net first, extra escapes second
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Dog-bone: 0/1 inner balls got a gap via site (1 via-in-pad fallback)
+  Dog-bone escape: 0/1 signals escaped, 0 vias, 12 plane balls skipped, 45 already-fanned skipped, 1 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Dog-bone: 7/10 inner balls got a gap via site (3 via-in-pad fallback)
+  Dog-bone escape: 0/10 signals escaped, 0 vias, 12 plane balls skipped, 45 already-fanned skipped, 10 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (7 gap sites assigned)
+  Under-pad: 10 via-in-pad centre site(s) and 0 coupled pair(s) declined by the 0.25mm hole-to-hole floor (cli); the levers are a smaller --via-drill, a fab tier whose floor this pitch can meet, or the board's own min_hole_to_hole
+  Escape priority did not improve (1 vs 1 net(s) with no escape, 11 vs 11 bare ball(s)) - keeping the single-pass result
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Dropped ball(s) on U20, and what crowds each (#1217):
+    U20.62 /GND: no room for a 0.45mm via at the ball (/RP2350B and support/RP_LX track on F.Cu 0.05mm from it, /RP2350B and support/RP_VREG_AVDD track on F.Cu 0.07mm from it); nearest foreign copper (edge to ball centre): F.Cu: /RP2350B and support/RP_LX track 0.27mm, /RP2350B and support/RP_VREG_AVDD track 0.30mm; B.Cu: clear within 0.40mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+    U20.81 /GND: room for a 0.45mm via at the ball; nearest foreign copper (edge to ball centre): F.Cu: clear within 0.40mm; B.Cu: clear within 0.40mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+  Netclass clearances for 12 net(s), honoured in full (no --clearance-ceiling) (mm: [0.125]); escape copper spaced at KiCad's pairwise max(A, B).
+  WARNING: plane web under U20 (0.4mm pitch; /GND poured at clearance 0.3, min width 0.2): no via on the fab ladder lets the plane pass between its vias -- its drops there may be islands; lower the pour's clearance
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Hole-to-hole 0.25mm (as given) [cli]
+  Dog-bone: 7/11 inner balls got a gap via site (4 via-in-pad fallback)
+  Dog-bone escape: 0/11 signals escaped, 0 vias, 12 plane balls skipped, 45 already-fanned skipped, 11 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (7 gap sites assigned)
+  Under-pad: 10 via-in-pad centre site(s) and 0 coupled pair(s) declined by the 0.25mm hole-to-hole floor (cli); the levers are a smaller --via-drill, a fab tier whose floor this pitch can meet, or the board's own min_hole_to_hole
+  Escape priority (issue #129): single pass dropped 11 ball(s) and 1 multi-ball net(s) have 10 extra ball(s) -- retrying with one escape per net first, extra escapes second
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Dog-bone: 0/1 inner balls got a gap via site (1 via-in-pad fallback)
+  Dog-bone escape: 0/1 signals escaped, 0 vias, 12 plane balls skipped, 45 already-fanned skipped, 1 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (0 gap sites assigned)
+  Layer costs: excluding forbidden layer(s) In1.Cu, In2.Cu from the fanout
+BGA Grid Analysis for U20:
+  Pitch: 0.40 x 0.40 mm
+  Grid: 26 rows x 25 columns
+  Center: (42.00, 60.00)
+  Boundary: X[36.90, 47.10], Y[54.90, 65.10]
+  Under-pad: WARNING via 0.45mm is large for 0.40mm pitch (track 0.25, clearance 0.12); expect drops. No via fits: the smallest the fab ladder reaches is 0.45mm. A narrower track or clearance, or a via-less escape, is the lever.
+  Dog-bone: 7/10 inner balls got a gap via site (3 via-in-pad fallback)
+  Dog-bone escape: 0/10 signals escaped, 0 vias, 12 plane balls skipped, 45 already-fanned skipped, 10 failed
+  Dog-bone: 0 single-ended run(s) started at a gap via (7 gap sites assigned)
+  Under-pad: 10 via-in-pad centre site(s) and 0 coupled pair(s) declined by the 0.25mm hole-to-hole floor (cli); the levers are a smaller --via-drill, a fab tier whose floor this pitch can meet, or the board's own min_hole_to_hole
+  Escape priority did not improve (1 vs 1 net(s) with no escape, 11 vs 11 bare ball(s)) - keeping the single-pass result
+  .kicad_dru: 1 class/type-scoped (#1491) clearance rule(s) held by this escape (#1565)
+  Dropped ball(s) on U20, and what crowds each (#1217):
+    U20.62 /GND: no room for a 0.45mm via at the ball (/RP2350B and support/RP_LX track on F.Cu 0.05mm from it, /RP2350B and support/RP_VREG_AVDD track on F.Cu 0.07mm from it); nearest foreign copper (edge to ball centre): F.Cu: /RP2350B and support/RP_LX track 0.27mm, /RP2350B and support/RP_VREG_AVDD track 0.30mm; B.Cu: clear within 0.40mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+    U20.81 /GND: room for a 0.45mm via at the ball; nearest foreign copper (edge to ball centre): F.Cu: clear within 0.40mm; B.Cu: clear within 0.40mm; In1.Cu: clear within 0.40mm; In2.Cu: clear within 0.40mm
+    bare-ball escape: U8.9 dogbone (13 seg(s), 1 via(s)) (#666)
+    bare-ball escape: U8.9 dogbone (13 seg(s), 1 via(s)) (#666)

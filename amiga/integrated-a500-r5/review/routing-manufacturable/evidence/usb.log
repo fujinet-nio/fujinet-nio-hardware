@@ -1,0 +1,560 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route_diff.py repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/usb.kicad_pcb --nets "/USB routing and physical recovery/PC_DP" "/USB routing and physical recovery/PC_DN" "/USB routing and physical recovery/LINK_DP" "/USB routing and physical recovery/LINK_DN" /ESP_DP /ESP_DN "/ESP32-S3 module and microSD/ESP_USB_DP" "/ESP32-S3 module and microSD/ESP_USB_DN" "/RP2350B and support/RP_USB_DP" "/RP2350B and support/RP_USB_DN" --layers F.Cu --track-width .2 --diff-pair-gap .15 --clearance .125 --via-size .45 --via-drill .2 --same-net-pad-clearance .1 --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard --max-ripup 0 --keep-input-copper --no-gnd-vias
+ENV KNOBS: none
+--clearance 0.125: the Default net class routes at it this run; other classes are honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb to expand net patterns...
+Routing 10 nets as differential pairs: ['/USB routing and physical recovery/PC_DP', '/USB routing and physical recovery/PC_DN', '/USB routing and physical recovery/LINK_DP', '/USB routing and physical recovery/LINK_DN', '/ESP_DP']...
+Netclass clearances for 12 net(s), honored in full (no --clearance-ceiling) (mm: [0.125]); diff-pair routing respects cross-class max(A,B). Override with --net-clearances.
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb...
+Using 1 routing layers: ['F.Cu']
+  Full-stack: appended 3 unrequested copper layer(s) as FORBIDDEN obstacles: In1.Cu, In2.Cu, B.Cu
+  Layer costs: F.Cu=1.0x, In1.Cu=-1x, In2.Cu=-1x, B.Cu=-1x
+No BGA components detected - no exclusion zones needed
+Same-net pad via clearance 0.1mm (from flag, #581): vias stay off same-net pads
+Found 5 differential pair(s)
+  Polarity swaps disabled (no --polarity-swap-nets; pass '*' to allow all pairs)
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 10 rule(s) KiCad grades that the router does not model (10 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U2_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_U1_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_ESP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_RP_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_USB_CONNECTOR_ESCAPE geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+  .kicad_dru: rule 'USB isolated microstrip environment': clearance 0.6mm scoped by net class / item type / net name -- handled by the scoped channel (#1491)
+  .kicad_dru: rule 'R5_LOCAL_MUX_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_LOCAL_R_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U2_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_U1_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_ESP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_RP_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_USB_CONNECTOR_ESCAPE geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+Class/type-scoped clearance rule from the board's .kicad_dru (#1491): 'USB isolated microstrip environment' 0.6mm when "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()" -- replaces the class value; a relaxing one only as far as every routed net allows
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+
+Analyzing layer swaps for 5 diff pair(s)...
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 5 diff pairs + 0 single nets = 5 units with 3 crossing conflicts
+MPS Round 1: 3 units: /ESP32-S3 module and microSD/ESP_USB_D, /RP2350B and support/RP_USB_D, /USB routing and physical recovery/LINK_D
+MPS Round 2: 1 units: /USB routing and physical recovery/PC_D
+MPS Round 3: 1 units: /ESP_D
+
+Routing 5 differential pair(s)...
+============================================================
+Building base obstacle map...
+Base obstacle map built in 0.15s
+Building diff pair obstacle map (extra clearance: 0.175mm)...
+Diff pair obstacle map built in 0.12s
+Blocking connector regions for 5 diff pair(s)...
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.25s (223 nets)
+Plane fragility: exact-fill geometry (77 filled island(s) from KiCad refill)
+Plane fragility field: 1810050 cells near the edges of 4 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, static)
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+
+[1/5] Routing diff pair /ESP32-S3 module and microSD/ESP_USB_D
+  P: /ESP32-S3 module and microSD/ESP_USB_DP (id=47)
+  N: /ESP32-S3 module and microSD/ESP_USB_DN (id=35)
+  Electrically short (3.5mm coupled floor) - routing single-ended instead of coupled
+
+[2/5] Routing diff pair /RP2350B and support/RP_USB_D
+  P: /RP2350B and support/RP_USB_DP (id=263)
+  N: /RP2350B and support/RP_USB_DN (id=211)
+  Error: source - no valid position at any setback/direction (ladder 0.40, 0.82, 1.10mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.40, 0.82, 1.10mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.40, 0.35, 0.60, 0.80, 0.75, 1.10mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.40, 0.35, 0.60, 0.80, 0.75, 1.10mm x full sweep)
+  Both directions stuck (forward=0, backward=0 < 5000)
+  FAILED: Could not find route (0.12s)
+  source: coupled launch needs a FANOUT, not more setback (#764)
+    a single track launches at this terminal; the coupled pair does not.
+    pair corridor = 2x0.200 track + 0.150 gap + 2x0.125 clearance = 0.800mm
+    terminal sits on R22: 2 pads, min pad spacing 1.650mm
+    escape budget (via + track + 2x clearance <= pitch): 0.450 + 0.200 + 2x0.125 = 0.900mm vs 1.650mm pitch -- fits
+    this terminal is not a 2-D array -- give the pair room, or route these nets single-ended.
+  Skipping rip-up: no amount of freed copper makes this pair fit a corridor its own geometry forbids (#764)
+  HYBRID failed (/RP2350B and support/RP_USB_DP): 1 layer-combo(s) rejected -- no clear diff-pair-wide launch swath at a terminal
+  ROUTE FAILED - no rippable blockers found
+  Deferring /RP2350B and support/RP_USB_D to the single-ended follow-up pass
+
+[3/5] Routing diff pair /USB routing and physical recovery/LINK_D
+  P: /USB routing and physical recovery/LINK_DP (id=278)
+  N: /USB routing and physical recovery/LINK_DN (id=279)
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+      source: escape direction blocked at every setback - launching rotated -90deg at 0.57mm
+  Error: target - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Error: target - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Both directions stuck (forward=0, backward=0 < 5000)
+  FAILED: Could not find route (0.04s)
+  HYBRID failed (/USB routing and physical recovery/LINK_DP): 1 layer-combo(s) rejected -- no clear diff-pair-wide launch swath at a terminal
+  ROUTE FAILED - no rippable blockers found
+  Deferring /USB routing and physical recovery/LINK_D to the single-ended follow-up pass
+
+[4/5] Routing diff pair /USB routing and physical recovery/PC_D
+  P: /USB routing and physical recovery/PC_DP (id=30)
+  N: /USB routing and physical recovery/PC_DN (id=31)
+  Multi-point pair: 6 terminals, 5 legs
+  Chain: J1:A6/B7 -> J1:B6/A7 -> D2:1/3 -> D2:6/4 -> U2:3/7 -> U1:3/7
+  Leg 1/5: J1:A6/B7 -> J1:B6/A7
+    electrically short (< 3.5mm coupled) - deferring leg to single-ended
+  Leg 2/5: J1:B6/A7 -> D2:1/3
+    electrically short (< 3.5mm coupled) - deferring leg to single-ended
+  Leg 3/5: D2:1/3 -> D2:6/4
+    electrically short (< 3.5mm coupled) - deferring leg to single-ended
+  Leg 4/5: D2:6/4 -> U2:3/7
+  Error: source - no valid position at any setback/direction (ladder 0.23, 0.88, 0.93mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.23, 0.88, 0.93mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Both directions stuck (forward=0, backward=0 < 5000)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /CC1(1 track)
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /VBUS_PROTECTED(4 track)
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /CC1(1 track)
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /VBUS_PROTECTED(4 track)
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /CC1(1 track)
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /VBUS_PROTECTED(4 track)
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /CC1(1 track)
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /VBUS_PROTECTED(4 track)
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked
+  HYBRID failed (/USB routing and physical recovery/PC_DP): 1 layer-combo(s) rejected -- terminal legs could not attach to the coupled middle
+  Leg 4 FAILED (could not route) - ripping 0 committed leg(s)
+  Trying alternative chain order (2/4)...
+  Chain: J1:B6/A7 -> J1:A6/B7 -> D2:1/3 -> D2:6/4 -> U2:3/7 -> U1:3/7
+  Leg 1/5: J1:B6/A7 -> J1:A6/B7
+    electrically short (< 3.5mm coupled) - deferring leg to single-ended
+  Leg 2/5: J1:A6/B7 -> D2:1/3
+    electrically short (< 3.5mm coupled) - deferring leg to single-ended
+  Leg 3/5: D2:1/3 -> D2:6/4
+    electrically short (< 3.5mm coupled) - deferring leg to single-ended
+  Leg 4/5: D2:6/4 -> U2:3/7
+  Error: source - no valid position at any setback/direction (ladder 0.23, 0.88, 0.93mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.23, 0.88, 0.93mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Both directions stuck (forward=0, backward=0 < 5000)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /CC1(1 track)
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /VBUS_PROTECTED(4 track)
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /CC1(1 track)
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /VBUS_PROTECTED(4 track)
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /CC1(1 track)
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /VBUS_PROTECTED(4 track)
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /CC1(1 track)
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 788, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked (margin=3)
+          Blocking obstacles: /VBUS_PROTECTED(4 track)
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (51, 830, layer=0): ok, 8/8 neighbors blocked
+        backward cell (133, 792, layer=0): ok, 8/8 neighbors blocked
+  HYBRID failed (/USB routing and physical recovery/PC_DP): 1 layer-combo(s) rejected -- terminal legs could not attach to the coupled middle
+  Leg 4 FAILED (could not route) - ripping 0 committed leg(s)
+  Trying alternative chain order (3/4)...
+  Chain: U1:3/7 -> U2:3/7 -> D2:6/4 -> D2:1/3 -> J1:A6/B7 -> J1:B6/A7
+  Leg 1/5: U1:3/7 -> U2:3/7
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Both directions stuck (forward=0, backward=0 < 5000)
+  HYBRID failed (/USB routing and physical recovery/PC_DP): 1 layer-combo(s) rejected -- no clear diff-pair-wide launch swath at a terminal
+  Leg 1 FAILED (could not route) - ripping 0 committed leg(s)
+  Trying alternative chain order (4/4)...
+  Chain: U1:3/7 -> U2:3/7 -> D2:6/4 -> D2:1/3 -> J1:B6/A7 -> J1:A6/B7
+  Leg 1/5: U1:3/7 -> U2:3/7
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Both directions stuck (forward=0, backward=0 < 5000)
+  HYBRID failed (/USB routing and physical recovery/PC_DP): 1 layer-combo(s) rejected -- no clear diff-pair-wide launch swath at a terminal
+  Leg 1 FAILED (could not route) - ripping 0 committed leg(s)
+  Coupled chain failed; peeling 2 far-apart terminal(s) (P/N >= 4.2mm apart) to route single-ended, retrying coupled 4-terminal chain...
+  Chain: J1:A6/B7 -> J1:B6/A7 -> D2:1/3 -> D2:6/4
+  Leg 1/3: J1:A6/B7 -> J1:B6/A7
+    electrically short (< 3.5mm coupled) - deferring leg to single-ended
+  Leg 2/3: J1:B6/A7 -> D2:1/3
+    electrically short (< 3.5mm coupled) - deferring leg to single-ended
+  Leg 3/3: D2:1/3 -> D2:6/4
+    electrically short (< 3.5mm coupled) - deferring leg to single-ended
+  All 5 legs electrically short - whole pair left for single-ended
+
+[5/5] Routing diff pair /ESP_D
+  P: /ESP_DP (id=170)
+  N: /ESP_DN (id=36)
+  Error: source - no valid position at any setback/direction (ladder 0.40, 0.92, 1.10mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.40, 0.92, 1.10mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Error: source - no valid position at any setback/direction (ladder 0.57, 2.04mm x full sweep)
+  Both directions stuck (forward=0, backward=0 < 5000)
+  FAILED: Could not find route (0.04s)
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (125, 428, layer=0): ok, 5/8 neighbors blocked (margin=3)
+        backward cell (206, 723, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1896, backward=1 < 5000)
+        forward cell (125, 428, layer=0): ok, 0/8 neighbors blocked
+        backward cell (206, 723, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (105, 428, layer=0): ok, 8/8 neighbors blocked (margin=3)
+        backward cell (210, 723, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      backward stuck (1 < 5000), forward=5000
+        backward cell (210, 723, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (125, 428, layer=0): ok, 5/8 neighbors blocked (margin=3)
+        backward cell (206, 723, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1896, backward=1 < 5000)
+        forward cell (125, 428, layer=0): ok, 0/8 neighbors blocked
+        backward cell (206, 723, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (105, 428, layer=0): ok, 8/8 neighbors blocked (margin=3)
+        backward cell (210, 723, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      backward stuck (1 < 5000), forward=5000
+        backward cell (210, 723, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (125, 428, layer=0): ok, 5/8 neighbors blocked (margin=3)
+        backward cell (210, 723, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1896, backward=1 < 5000)
+        forward cell (125, 428, layer=0): ok, 0/8 neighbors blocked
+        backward cell (210, 723, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (105, 428, layer=0): ok, 8/8 neighbors blocked (margin=3)
+        backward cell (206, 723, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      backward stuck (1 < 5000), forward=5000
+        backward cell (206, 723, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (125, 428, layer=0): ok, 5/8 neighbors blocked (margin=3)
+        backward cell (210, 723, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      Both directions stuck (forward=1896, backward=1 < 5000)
+        forward cell (125, 428, layer=0): ok, 0/8 neighbors blocked
+        backward cell (210, 723, layer=0): ok, 8/8 neighbors blocked
+      Both directions stuck (forward=1, backward=1 < 5000)
+        forward cell (105, 428, layer=0): ok, 8/8 neighbors blocked (margin=3)
+        backward cell (206, 723, layer=0): ok, 8/8 neighbors blocked (margin=3)
+      backward stuck (1 < 5000), forward=5000
+        backward cell (206, 723, layer=0): ok, 8/8 neighbors blocked
+  HYBRID failed (/ESP_DP): 1 layer-combo(s) rejected -- terminal legs could not attach to the coupled middle
+  ROUTE FAILED - no rippable blockers found
+  Deferring /ESP_D to the single-ended follow-up pass
+
+============================================================
+Single-ended member fallback: 5 non-coupled pair(s) - attempting BOTH members P->P / N->N (no rip-up)
+============================================================
+    endpoint cell blocked for R30.1 -- seeded 9 free on-pad cell(s)
+backward stuck (106 < 5000), forward=5000
+  backward cell (125, 412, layer=0): ok, 5/8 neighbors blocked
+No route found after 5106 iterations (both directions)
+  SE FALLBACK FAILED /ESP32-S3 module and microSD/ESP_USB_DP (/ESP32-S3 module and microSD/ESP_USB_D P member) - left for the downstream single-ended pass
+Probe: forward=5000, backward=5000 iters, trying forward with full iterations...
+No route found after 5968 iterations (forward), trying backward...
+No route found after 24082 iterations (both directions)
+  SE FALLBACK FAILED /ESP32-S3 module and microSD/ESP_USB_DN (/ESP32-S3 module and microSD/ESP_USB_D N member) - left for the downstream single-ended pass
+    endpoint cell blocked for R22.1 -- seeded 21 free on-pad cell(s)
+Both directions stuck (forward=252, backward=1 < 5000)
+  forward cell (410, 492, layer=0): ok, 5/8 neighbors blocked
+  backward cell (434, 551, layer=0): ok, 8/8 neighbors blocked
+    Blocking obstacles: /3V3(1 pad), /RP2350B and support/RP_USB_DN(1 pad)
+No route found after 253 iterations (both directions)
+  SE FALLBACK FAILED /RP2350B and support/RP_USB_DP (/RP2350B and support/RP_USB_D P member) - left for the downstream single-ended pass
+    endpoint cell blocked for R23.1 -- seeded 21 free on-pad cell(s)
+Both directions stuck (forward=280, backward=1 < 5000)
+  forward cell (428, 492, layer=0): ok, 5/8 neighbors blocked
+  backward cell (438, 551, layer=0): ok, 8/8 neighbors blocked
+    Blocking obstacles: /RP2350B and support/RP_DVDD(1 track, 1 pad), /RP2350B and support/RP_USB_DP(1 pad)
+No route found after 281 iterations (both directions)
+  SE FALLBACK FAILED /RP2350B and support/RP_USB_DN (/RP2350B and support/RP_USB_D N member) - left for the downstream single-ended pass
+Both directions stuck (forward=1, backward=1 < 5000)
+  forward cell (199, 750, layer=0): ok, 8/8 neighbors blocked
+    Blocking obstacles: /USB routing and physical recovery/FLASH_ESP(1 pad), /USB routing and physical recovery/PC_DP(1 pad)
+  backward cell (321, 760, layer=0): ok, 8/8 neighbors blocked
+    Blocking obstacles: /USB routing and physical recovery/PC_DP(1 pad), /USB routing and physical recovery/FLASH_RP(1 pad)
+No route found after 2 iterations (both directions)
+  SE FALLBACK FAILED /USB routing and physical recovery/LINK_DP (/USB routing and physical recovery/LINK_D P member) - left for the downstream single-ended pass
+Both directions stuck (forward=1, backward=1 < 5000)
+  forward cell (241, 755, layer=0): ok, 8/8 neighbors blocked
+    Blocking obstacles: /USB routing and physical recovery/FLASH_RP(1 pad), /USB routing and physical recovery/PC_DN(1 pad)
+  backward cell (279, 755, layer=0): ok, 8/8 neighbors blocked
+    Blocking obstacles: /USB routing and physical recovery/FLASH_ESP(1 pad), /USB routing and physical recovery/PC_DN(1 pad)
+No route found after 2 iterations (both directions)
+  SE FALLBACK FAILED /USB routing and physical recovery/LINK_DN (/USB routing and physical recovery/LINK_D N member) - left for the downstream single-ended pass
+  Multi-point net Phase 1: routing longest MST edge (pads 3 and 4, length=20.31mm)
+    endpoint cell blocked for D2.6 -- seeded 12 free on-pad cell(s)
+  forward stuck (238 < 5000), backward=5000
+    forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked
+  Phase 1 edge (pads 3,4) failed after 5238 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/5) (pads 4 and 5, length=12.20mm)
+  backward stuck (1 < 5000), forward=5000
+    backward cell (321, 755, layer=0): ok, 8/8 neighbors blocked
+      Blocking obstacles: /RP_DP(1 pad), /USB routing and physical recovery/LINK_DP(1 pad)
+  Phase 1 edge (pads 4,5) failed after 5001 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (3/5) (pads 0 and 2, length=2.88mm)
+    endpoint cell blocked for D2.1 -- seeded 1 free on-pad cell(s)
+  Both directions stuck (forward=177, backward=2 < 5000)
+    forward cell (7, 818, layer=0): ok, 3/8 neighbors blocked
+      Blocking obstacles: /USB routing and physical recovery/PC_DN(1 pad)
+    backward cell (26, 812, layer=0): ok, 8/8 neighbors blocked
+  Both directions stuck (forward=175, backward=2 < 5000)
+    forward cell (7, 818, layer=0): ok, 3/8 neighbors blocked
+      Blocking obstacles: /USB routing and physical recovery/PC_DN(1 pad)
+    backward cell (26, 812, layer=0): ok, 8/8 neighbors blocked
+  Phase 1 edge (pads 0,2) failed after 179 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (4/5) (pads 2 and 3, length=2.28mm)
+    endpoint cell blocked for D2.6 -- seeded 12 free on-pad cell(s)
+  Both directions stuck (forward=1, backward=121 < 5000)
+    forward cell (29, 810, layer=0): ok, 8/8 neighbors blocked
+    backward cell (51, 810, layer=0): ok, 8/8 neighbors blocked
+  Phase 1 edge (pads 2,3) failed after 122 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (5/5) (pads 0 and 1, length=1.00mm)
+  Phase 1 terminal copper on F.Cu is 400.0um inside a foreign object's or the board edge's clearance and --escalation off forbids necking it -- failing the edge rather than shipping a clearance violation
+  Deferring MST edge (pads 0,1) to Phase 3; Phase 1 tries the next edge
+  Multi-point net Phase 1: routing the next MST edge (1 deferred by the terminal gate) (pads 3 and 4, length=20.31mm)
+    endpoint cell blocked for D2.6 -- seeded 12 free on-pad cell(s)
+  forward stuck (238 < 5000), backward=5000
+    forward cell (51, 810, layer=0): ok, 8/8 neighbors blocked
+  Phase 1 edge (pads 3,4) failed after 5238 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/5) (pads 4 and 5, length=12.20mm)
+  backward stuck (1 < 5000), forward=5000
+    backward cell (321, 755, layer=0): ok, 8/8 neighbors blocked
+      Blocking obstacles: /RP_DP(1 pad), /USB routing and physical recovery/LINK_DP(1 pad)
+  Phase 1 edge (pads 4,5) failed after 5001 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (3/5) (pads 0 and 2, length=2.88mm)
+    endpoint cell blocked for D2.1 -- seeded 1 free on-pad cell(s)
+  Both directions stuck (forward=177, backward=2 < 5000)
+    forward cell (7, 818, layer=0): ok, 3/8 neighbors blocked
+      Blocking obstacles: /USB routing and physical recovery/PC_DN(1 pad)
+    backward cell (26, 812, layer=0): ok, 8/8 neighbors blocked
+  Phase 1 edge (pads 0,2) failed after 179 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (4/5) (pads 2 and 3, length=2.28mm)
+    endpoint cell blocked for D2.6 -- seeded 12 free on-pad cell(s)
+  Both directions stuck (forward=1, backward=121 < 5000)
+    forward cell (29, 810, layer=0): ok, 8/8 neighbors blocked
+    backward cell (51, 810, layer=0): ok, 8/8 neighbors blocked
+  Phase 1 edge (pads 2,3) failed after 122 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (5/5) (pads 0 and 1, length=1.00mm)
+  Phase 1 terminal copper on F.Cu is 400.0um inside a foreign object's or the board edge's clearance and --escalation off forbids necking it -- failing the edge rather than shipping a clearance violation
+  SE FALLBACK FAILED /USB routing and physical recovery/PC_DP (/USB routing and physical recovery/PC_D P member) - left for the downstream single-ended pass
+  Multi-point net Phase 1: routing longest MST edge (pads 3 and 4, length=25.91mm)
+    endpoint cell blocked for D2.4 -- seeded 9 free on-pad cell(s)
+  Both directions stuck (forward=20, backward=31 < 5000)
+    forward cell (48, 829, layer=0): ok, 3/8 neighbors blocked
+    backward cell (241, 760, layer=0): ok, 0/8 neighbors blocked
+  Phase 1 edge (pads 3,4) failed after 51 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/5) (pads 4 and 5, length=4.80mm)
+  Both directions stuck (forward=35, backward=1 < 5000)
+    forward cell (241, 760, layer=0): ok, 0/8 neighbors blocked
+    backward cell (279, 750, layer=0): ok, 8/8 neighbors blocked
+      Blocking obstacles: /RP_DN(1 pad), /USB routing and physical recovery/LINK_DN(1 pad)
+  Phase 1 edge (pads 4,5) failed after 36 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (3/5) (pads 1 and 2, length=2.88mm)
+  Phase 1 terminal copper on F.Cu is 400.0um inside a foreign object's or the board edge's clearance and --escalation off forbids necking it -- failing the edge rather than shipping a clearance violation
+  Deferring MST edge (pads 1,2) to Phase 3; Phase 1 tries the next edge
+  Multi-point net Phase 1: routing the next MST edge (1 deferred by the terminal gate) (pads 3 and 4, length=25.91mm)
+    endpoint cell blocked for D2.4 -- seeded 9 free on-pad cell(s)
+  Both directions stuck (forward=20, backward=31 < 5000)
+    forward cell (48, 829, layer=0): ok, 3/8 neighbors blocked
+    backward cell (241, 760, layer=0): ok, 0/8 neighbors blocked
+  Phase 1 edge (pads 3,4) failed after 51 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/5) (pads 4 and 5, length=4.80mm)
+  Both directions stuck (forward=35, backward=1 < 5000)
+    forward cell (241, 760, layer=0): ok, 0/8 neighbors blocked
+    backward cell (279, 750, layer=0): ok, 8/8 neighbors blocked
+      Blocking obstacles: /RP_DN(1 pad), /USB routing and physical recovery/LINK_DN(1 pad)
+  Phase 1 edge (pads 4,5) failed after 36 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (3/5) (pads 2 and 3, length=2.28mm)
+    endpoint cell blocked for D2.4 -- seeded 9 free on-pad cell(s)
+  Both directions stuck (forward=161, backward=16 < 5000)
+    forward cell (29, 830, layer=0): ok, 3/8 neighbors blocked
+    backward cell (48, 829, layer=0): ok, 3/8 neighbors blocked
+  Both directions stuck (forward=185, backward=16 < 5000)
+    forward cell (29, 830, layer=0): ok, 3/8 neighbors blocked
+    backward cell (48, 829, layer=0): ok, 3/8 neighbors blocked
+  Phase 1 edge (pads 2,3) failed after 177 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (4/5) (pads 0 and 1, length=1.00mm)
+  Both directions stuck (forward=1, backward=202 < 5000)
+    forward cell (7, 812, layer=0): ok, 8/8 neighbors blocked
+      Blocking obstacles: /CC1(2 track, 1 pad)
+    backward cell (7, 822, layer=0): ok, 3/8 neighbors blocked
+      Blocking obstacles: /USB routing and physical recovery/PC_DP(1 pad)
+  Both directions stuck (forward=1, backward=233 < 5000)
+    forward cell (7, 812, layer=0): ok, 8/8 neighbors blocked
+      Blocking obstacles: /CC1(2 track, 1 pad)
+    backward cell (7, 822, layer=0): ok, 3/8 neighbors blocked
+      Blocking obstacles: /USB routing and physical recovery/PC_DP(1 pad)
+  Phase 1 edge (pads 0,1) failed after 203 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (5/5) (pads 1 and 2, length=2.88mm)
+  Phase 1 terminal copper on F.Cu is 400.0um inside a foreign object's or the board edge's clearance and --escalation off forbids necking it -- failing the edge rather than shipping a clearance violation
+  SE FALLBACK FAILED /USB routing and physical recovery/PC_DN (/USB routing and physical recovery/PC_D N member) - left for the downstream single-ended pass
+Both directions stuck (forward=1881, backward=1 < 5000)
+  forward cell (125, 428, layer=0): ok, 0/8 neighbors blocked
+  backward cell (199, 760, layer=0): ok, 8/8 neighbors blocked
+    Blocking obstacles: /GND(1 pad), /USB routing and physical recovery/PC_DP(1 pad)
+Both directions stuck (forward=1898, backward=1 < 5000)
+  forward cell (125, 428, layer=0): ok, 0/8 neighbors blocked
+  backward cell (199, 760, layer=0): ok, 8/8 neighbors blocked
+    Blocking obstacles: /GND(1 pad), /USB routing and physical recovery/PC_DP(1 pad)
+No route found after 1882 iterations (both directions)
+  SE FALLBACK FAILED /ESP_DP (/ESP_D P member) - left for the downstream single-ended pass
+backward stuck (1 < 5000), forward=5000
+  backward cell (241, 765, layer=0): ok, 8/8 neighbors blocked
+    Blocking obstacles: /USB routing and physical recovery/PC_DN(1 pad)
+No route found after 5001 iterations (both directions)
+  SE FALLBACK FAILED /ESP_DN (/ESP_D N member) - left for the downstream single-ended pass
+
+============================================================
+10 net(s) left single-ended by this pair step:
+  4 by design (peeled far terminals, or an electrically short pair):
+    /ESP32-S3 module and microSD/ESP_USB_DN  (electrically-short; this step's single-ended fallback: failed; still open)
+    /ESP32-S3 module and microSD/ESP_USB_DP  (electrically-short; this step's single-ended fallback: failed; still open)
+    /USB routing and physical recovery/PC_DN  (electrically-short; this step's single-ended fallback: failed; still open)
+    /USB routing and physical recovery/PC_DP  (electrically-short; this step's single-ended fallback: failed; still open)
+    the all-nets route.py step connects these P->P / N->N:
+    e.g.  route.py <this_output> <out2> --nets '/ESP32-S3 module and microSD/ESP_USB_DN' '/ESP32-S3 module and microSD/ESP_USB_DP' '/USB routing and physical recovery/PC_DN' '/USB routing and physical recovery/PC_DP'
+  6 whose COUPLED ROUTE FAILED - they should be coupled; retry them as a pair with route_diff (route.py would de-pair them, #1399):
+    /ESP_DN  (no-escape-path; this step's single-ended fallback: failed; still open)
+    /ESP_DP  (no-escape-path; this step's single-ended fallback: failed; still open)
+    /RP2350B and support/RP_USB_DN  (needs-fanout; this step's single-ended fallback: failed; still open)
+    /RP2350B and support/RP_USB_DP  (needs-fanout; this step's single-ended fallback: failed; still open)
+    /USB routing and physical recovery/LINK_DN  (no-escape-path; this step's single-ended fallback: failed; still open)
+    /USB routing and physical recovery/LINK_DP  (no-escape-path; this step's single-ended fallback: failed; still open)
+    e.g.  route_diff.py <this_output> <out2> --nets '/ESP_DN' '/ESP_DP' '/RP2350B and support/RP_USB_DN' '/RP2350B and support/RP_USB_DP' ... --force-reroute
+============================================================
+
+============================================================
+Routing complete
+============================================================
+  Diff pairs:    0/5 routed
+  Member-incomplete: 5 pair(s) with disconnected member pads at this step (/ESP32-S3 module and microSD/ESP_USB_D, /ESP_D, /RP2350B and support/RP_USB_D, /USB routing and physical recovery/LINK_D, /USB routing and physical recovery/PC_D) — JSON_SUMMARY.member_incomplete_pairs
+  Single-ended:  5 (deferred to single-ended routing: 2 electrically short, 1 needs fanout, 2 no escape path)
+  SE fallback:   0/10 member net(s) routed, 10 FAILED
+  Total vias:    0
+  Search time:   0.58s (net search only, not the whole run)
+  Iterations:    0
+Net-filtered keep-outs: no bound-net copper inside a region on the routed board
+Keep-out rule areas: no forbidden copper inside an area on the routed board
+  .kicad_dru rule 'USB controlled F.Cu width' (track_width min 0.195 mm) held: 10 open net(s) not taken below it: /ESP32-S3 module and microSD/ESP_USB_DN, /ESP32-S3 module and microSD/ESP_USB_DP, /ESP_DN, /ESP_DP, /RP2350B and support/RP_USB_DN, /RP2350B and support/RP_USB_DP, /USB routing and physical recovery/LINK_DN, /USB routing and physical recovery/LINK_DP ...
+JSON_SUMMARY: {"routed_diff_pairs": [], "unprotected_pairs": [], "failed_diff_pairs": [], "partial_diff_pairs": [], "member_incomplete_pairs": ["/ESP32-S3 module and microSD/ESP_USB_D", "/ESP_D", "/RP2350B and support/RP_USB_D", "/USB routing and physical recovery/LINK_D", "/USB routing and physical recovery/PC_D"], "nets_cut_apart": {}, "uncoupled_diff_pairs": [], "single_ended_diff_pairs": ["/ESP32-S3 module and microSD/ESP_USB_D", "/RP2350B and support/RP_USB_D", "/USB routing and physical recovery/LINK_D", "/USB routing and physical recovery/PC_D", "/ESP_D"], "ripup_success_pairs": [], "rerouted_pairs": [], "polarity_swapped_pairs": [], "polarity_swap_denied_pairs": [], "single_ended_followup_nets": ["/ESP32-S3 module and microSD/ESP_USB_DN", "/ESP32-S3 module and microSD/ESP_USB_DP", "/ESP_DN", "/ESP_DP", "/RP2350B and support/RP_USB_DN", "/RP2350B and support/RP_USB_DP", "/USB routing and physical recovery/LINK_DN", "/USB routing and physical recovery/LINK_DP", "/USB routing and physical recovery/PC_DN", "/USB routing and physical recovery/PC_DP"], "single_ended_followup_reasons": {"/ESP32-S3 module and microSD/ESP_USB_DP": "electrically-short", "/ESP32-S3 module and microSD/ESP_USB_DN": "electrically-short", "/RP2350B and support/RP_USB_DP": "needs-fanout", "/RP2350B and support/RP_USB_DN": "needs-fanout", "/USB routing and physical recovery/LINK_DP": "no-escape-path", "/USB routing and physical recovery/LINK_DN": "no-escape-path", "/USB routing and physical recovery/PC_DP": "electrically-short", "/USB routing and physical recovery/PC_DN": "electrically-short", "/ESP_DP": "no-escape-path", "/ESP_DN": "no-escape-path"}, "skipped_bad_fanout": [], "target_swaps": [], "layer_swaps": 0, "intra_pair_matching": [], "successful": 0, "failed": 0, "total_time": 0.58, "total_iterations": 0, "total_vias": 0, "min_clearance_used": 0.125, "pair_reports": [{"pair": "/ESP32-S3 module and microSD/ESP_USB_D", "p_net": "/ESP32-S3 module and microSD/ESP_USB_DP", "n_net": "/ESP32-S3 module and microSD/ESP_USB_DN", "outcome": "deferred", "failure_reason": "electrically-short", "failure_stage": "pre-route", "incomplete_members": ["/ESP32-S3 module and microSD/ESP_USB_DP", "/ESP32-S3 module and microSD/ESP_USB_DN"], "member_audit_mismatch": false, "no_coupled_trunk": false, "se_fallback": {"p": "failed", "n": "failed"}}, {"pair": "/ESP_D", "p_net": "/ESP_DP", "n_net": "/ESP_DN", "outcome": "deferred", "failure_reason": "no-escape-path", "failure_stage": "initial-route", "incomplete_members": ["/ESP_DP", "/ESP_DN"], "member_audit_mismatch": false, "no_coupled_trunk": false, "se_fallback": {"p": "failed", "n": "failed"}}, {"pair": "/RP2350B and support/RP_USB_D", "p_net": "/RP2350B and support/RP_USB_DP", "n_net": "/RP2350B and support/RP_USB_DN", "outcome": "deferred", "failure_reason": "needs-fanout", "failure_stage": "initial-route", "incomplete_members": ["/RP2350B and support/RP_USB_DP", "/RP2350B and support/RP_USB_DN"], "member_audit_mismatch": false, "no_coupled_trunk": false, "se_fallback": {"p": "failed", "n": "failed"}}, {"pair": "/USB routing and physical recovery/LINK_D", "p_net": "/USB routing and physical recovery/LINK_DP", "n_net": "/USB routing and physical recovery/LINK_DN", "outcome": "deferred", "failure_reason": "no-escape-path", "failure_stage": "initial-route", "incomplete_members": ["/USB routing and physical recovery/LINK_DP", "/USB routing and physical recovery/LINK_DN"], "member_audit_mismatch": false, "no_coupled_trunk": false, "se_fallback": {"p": "failed", "n": "failed"}}, {"pair": "/USB routing and physical recovery/PC_D", "p_net": "/USB routing and physical recovery/PC_DP", "n_net": "/USB routing and physical recovery/PC_DN", "outcome": "deferred", "failure_reason": "electrically-short", "failure_stage": "multipoint", "incomplete_members": ["/USB routing and physical recovery/PC_DP", "/USB routing and physical recovery/PC_DN"], "member_audit_mismatch": false, "no_coupled_trunk": false, "se_fallback": {"p": "failed", "n": "failed"}}], "casualty_reconcile": {"attempted": 0, "restored": [], "rerouted": [], "partial": [], "unrecovered": []}, "single_ended_fallback": {"attempted": ["/ESP32-S3 module and microSD/ESP_USB_DP", "/ESP32-S3 module and microSD/ESP_USB_DN", "/RP2350B and support/RP_USB_DP", "/RP2350B and support/RP_USB_DN", "/USB routing and physical recovery/LINK_DP", "/USB routing and physical recovery/LINK_DN", "/USB routing and physical recovery/PC_DP", "/USB routing and physical recovery/PC_DN", "/ESP_DP", "/ESP_DN"], "routed": [], "partial": [], "failed": ["/ESP32-S3 module and microSD/ESP_USB_DP", "/ESP32-S3 module and microSD/ESP_USB_DN", "/RP2350B and support/RP_USB_DP", "/RP2350B and support/RP_USB_DN", "/USB routing and physical recovery/LINK_DP", "/USB routing and physical recovery/LINK_DN", "/USB routing and physical recovery/PC_DP", "/USB routing and physical recovery/PC_DN", "/ESP_DP", "/ESP_DN"]}, "gnd_vias_not_placed": [], "plane_fragility": {"source": "kicad_refill", "islands": 77, "refill_status": "ok", "why": "the KiCad refill succeeded", "machine_dependent": false}, "net_keepouts": [], "rule_area_keepouts": [], "env_knobs": {}, "design_rules": {"held_open": [{"rule": "USB controlled F.Cu width", "kind": "track_width", "min": 0.195, "nets": ["/ESP32-S3 module and microSD/ESP_USB_DN", "/ESP32-S3 module and microSD/ESP_USB_DP", "/ESP_DN", "/ESP_DP", "/RP2350B and support/RP_USB_DN", "/RP2350B and support/RP_USB_DP", "/USB routing and physical recovery/LINK_DN", "/USB routing and physical recovery/LINK_DP", "/USB routing and physical recovery/PC_DN", "/USB routing and physical recovery/PC_DP"]}], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}}
+
+All diff pairs deferred to single-ended (no coupled copper added); wrote board through to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/usb.kicad_pcb for the single-ended pass
+
+  FAB NOTE (route_diff): 1 via(s) in a pad or paste opening [R20.2 F.Paste (pad)] -- 0 stamped (capping yes) (filling yes), 1 already filled+capped. via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel.
+VIA_IN_PAD_JSON: {"count": 1, "sites": ["R20.2 F.Paste (pad)"], "stamped": 0, "restored": 0, "protected": 1, "unstampable": 0, "site_created": 0, "unprotected": [], "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"}
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+  Same-net pad via clearance 0.1mm recorded in usb.kicad_pro (later steps keep vias off same-net pads)
+Wall time: 7.1s (whole run)
+EXIT=0

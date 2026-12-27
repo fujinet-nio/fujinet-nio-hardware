@@ -1,0 +1,388 @@
+CMD: python repos/fujinet-nio-hardware/.local-tools/krt/source/py_router/route.py repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb --output repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/core-ground.kicad_pcb --nets /GND "/RP2350B and support/RP_DVDD" --layers F.Cu B.Cu --track-width .25 --clearance .125 --via-size .45 --via-drill .2 --same-net-pad-clearance .1 --no-fix-drc-settings --escalation off --strict-sizes --fab-tier standard --max-ripup 0 --keep-input-copper --quick 1
+ENV KNOBS: none
+--clearance 0.125: the Default net class routes at it this run; other classes are honoured (pass --clearance-ceiling to cap every class).
+--hole-to-hole-clearance not given; using 0.25mm [board constraint].
+--board-edge-clearance not given; using 0.5mm [board constraint].
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb to expand net patterns...
+Routing 2 nets: ['/GND', '/RP2350B and support/RP_DVDD']
+Netclass clearances for 12 net(s), honored in full (no --clearance-ceiling) (mm: [0.125]); cross-class max(A,B) respected.
+Loading repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/integrated-a500-r5.kicad_pcb...
+Using 2 routing layers: ['F.Cu', 'B.Cu']
+  Full-stack: appended 2 unrequested copper layer(s) as FORBIDDEN obstacles (no routing, vias respect their copper): In1.Cu, In2.Cu
+  Layer costs: F.Cu=1.0x, B.Cu=3.0x, In1.Cu=-1x, In2.Cu=-1x
+No BGA components detected - no exclusion zones needed
+Same-net pad via clearance 0.1mm (from flag, #581): vias stay off same-net pads
+  .kicad_dru rule 'USB stay on front over In1': honoured as forbidden layers: 12 of 288 net(s) route no track on In1.Cu, In2.Cu, B.Cu
+  .kicad_dru rule 'In1 continuous ground reference': honoured as forbidden layers: 287 of 288 net(s) route no track on In1.Cu
+  .kicad_dru rule 'R5_RP_REGULATOR': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_RP_REGULATOR' (tracks, vias)
+  .kicad_dru rule 'R5_RP_CRYSTAL': honoured as a net-filtered keep-out: 284 of 288 net(s) kept out of 'R5_RP_CRYSTAL' (tracks, vias)
+  .kicad_dru rule 'R5_MAIN_BUCK': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_MAIN_BUCK' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_hold_up': honoured as a net-filtered keep-out: 286 of 288 net(s) kept out of 'R5_Bus_hold_up' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supply': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supply' (tracks, vias)
+  .kicad_dru rule 'R5_Host_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Host_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Bus_supervisor': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Bus_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Main_supervisor': honoured as a net-filtered keep-out: 282 of 288 net(s) kept out of 'R5_Main_supervisor' (tracks, vias)
+  .kicad_dru rule 'R5_Hardware_disable': honoured as a net-filtered keep-out: 283 of 288 net(s) kept out of 'R5_Hardware_disable' (tracks, vias)
+  .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': NOT honoured (condition: predicate enclosedByArea() not modelled); KiCad will still enforce it
+  .kicad_dru rule 'USB no layer transitions in this pass': NOT honoured (disallow via: this step does not keep the bound nets' via off; check_drc grades via); KiCad will still enforce it
+  .kicad_dru rule 'In1 continuous ground reference': NOT honoured (disallow zone: this step does not keep the bound nets' zone off); KiCad will still enforce it
+  .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew is not routed to (a --length-match-group aims its target into a length window); check_drc grades it
+  RULE GUARD: 5 rule(s) KiCad grades that the router does not model (5 can add DRC errors):
+    .kicad_dru rule 'R5_LOCAL_MUX_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'R5_LOCAL_R_FANOUT geometry': condition: predicate enclosedByArea() not modelled
+    .kicad_dru rule 'USB no layer transitions in this pass': disallow via: this step does not keep the bound nets' via off; check_drc grades via
+    .kicad_dru rule 'In1 continuous ground reference': disallow zone: this step does not keep the bound nets' zone off
+    .kicad_dru rule 'RP USB routing targets': diff_pair_uncoupled, skew not routed to (graded only)
+  .kicad_dru: rule 'USB isolated microstrip environment': clearance 0.6mm scoped by net class / item type / net name -- handled by the scoped channel (#1491)
+  .kicad_dru: rule 'R5_LOCAL_MUX_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+  .kicad_dru: rule 'R5_LOCAL_R_FANOUT geometry': clearance 0.125mm scoped by a rule area -- handled by position (#1843)
+Class/type-scoped clearance rule from the board's .kicad_dru (#1491): 'USB isolated microstrip environment' 0.6mm when "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()" -- replaces the class value; a relaxing one only as far as every routed net allows
+
+Analyzing layer swaps for 1 multi-point net(s) spanning layers...
+
+Using MPS ordering strategy...
+MPS: Using segment intersection method (no nets on BGA chips)
+MPS: 2 nets with 0 crossing conflicts detected
+MPS Round 1: 2 units: /GND, /RP2350B and support/RP_DVDD
+
+Routing 2 single-ended net(s)...
+============================================================
+Building base obstacle map...
+2 pre-existing net(s) left out of rip candidacy: a clearance rule in the .kicad_dru prices them apart from the nets routed here, and re-routing them would widen this call's stamps (/RP_DN, /RP_DP)
+158 unprotected pre-existing net(s) registered as main-pass rip candidates (<=30 seg/<=6 via, custody-backed; KICAD_RIP_PREEXISTING=0 disables)
+Copper-to-hole 0.25mm for NPTH holes (from the board's own min_hole_clearance, above the 0.2mm fab floor); plated holes and vias: copper clearance
+Plan: 0 of 0 net(s) routed by a plan made of them together (1 round(s), 0 via(s), 1.4 s)
+Plan: 180 of 191 supply pad(s) with no via given one by the same plan; left to the plane step: GND at U40.1, GND at U64.7, GND at J30.6, GND at U73.2, GND at C22.2, GND at U41.1, GND at U94.2, GND at U94.5, ...
+Plan: pass 1 over the pads not joined with the plan's routes laid: 11 island(s), 0 with no via and no way of its own to one
+Plan: 180 supply pad(s) tapped by the plan laid (516 track(s), 168 via(s))
+Base obstacle map built in 1.42s
+  [setup] base obstacle map: 1.4s (run clock 3s)
+Found 223 unrouted nets in PCB for stub proximity
+Pre-computing net obstacle cache...
+Net obstacle cache built in 0.22s (223 nets)
+Plane fragility: exact-fill geometry (2 filled island(s) from KiCad refill)
+Plane fragility field: 917672 cells near the edges of 2 pour(s) (KICAD_PLANE_FRAGILITY_COST=2.0mm-equiv, DYNAMIC #466 (=0 via KICAD_PLANE_FRAGILITY_DYNAMIC reverts))
+  [setup] plane fragility field: 1.4s (run clock 4s)
+History congestion (#590) armed: +0.1mm-equiv per contest, cap 0.5, escalate 0.0, rip weight 1.0 (radius +0.25mm), frontier weight 0.25
+Setup done in 3.9s (run clock 4s); routing starts
+
+[1/2] Routing /GND (id=10)
+  Detected multi-point net with 236 pads (Phase 1: main route only)
+  Existing copper joins 236 terminals into 12 group(s)
+  POUR-LAUNCH v3: +215 region-laddered target(s) across 1 component(s) (phase 1)
+  Multi-point net Phase 1: routing longest MST edge (pads 175 and 166, length=7.34mm)
+  Phase 1 edge (pads 175,166) failed after 5111 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/8) (pads 158 and 172, length=5.45mm)
+  Phase 1 edge (pads 158,172) failed after 5353 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (3/8) (pads 216 and 214, length=4.61mm)
+  Phase 1 edge (pads 216,214) failed after 5044 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (4/8) (pads 220 and 215, length=4.51mm)
+  Phase 1 edge (pads 220,215) failed after 5042 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (5/8) (pads 141 and 135, length=4.03mm)
+  Phase 1 edge (pads 141,135) failed after 5185 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (6/8) (pads 148 and 159, length=3.89mm)
+  Phase 1 edge (pads 148,159) failed after 5081 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (7/8) (pads 184 and 190, length=3.35mm)
+  Phase 1 edge (pads 184,190) failed after 5038 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (8/8) (pads 137 and 133, length=2.93mm)
+  Phase 1 edge (pads 137,133) failed after 189 iterations
+  Phase 1 exhausted from the pads; deferring 11 edge(s) to Phase 3's island-copper sources (base component: 225 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 36043 iterations, length=226.97mm (stubs=226.97mm) (0.82s)
+
+[2/2] Routing /RP2350B and support/RP_DVDD (id=104)
+  Detected multi-point net with 3 pads (Phase 1: main route only)
+  Multi-point net Phase 1: routing longest MST edge (pads 1 and 2, length=16.37mm)
+  Phase 1 edge (pads 1,2) failed after 8059 iterations - trying next MST edge
+  Multi-point net Phase 1: retrying with next MST edge (2/2) (pads 0 and 1, length=15.95mm)
+  Phase 1 edge (pads 0,1) failed after 8038 iterations
+  Phase 1 exhausted from the pads; deferring 2 edge(s) to Phase 3's island-copper sources (base component: 1 terminal(s))
+  SUCCESS: 0 segments, 0 vias, 16097 iterations, length=23.14mm (stubs=23.14mm) (0.10s)
+
+Sync pcb_data: 3542 -> 3542 (kept stubs) -> 3542 (after adding 0)
+
+============================================================
+Multi-point Phase 3: Routing 13 tap connections
+============================================================
+
+/GND (net 10):
+  POUR-LAUNCH v3: +215 region-laddered target(s) across 1 component(s) (phase 3)
+  Seeding tap sources from the base island's existing copper (4134 cell(s) across 1 island(s))
+  Multi-point net Phase 3: routing 11 remaining MST edges (longest first)
+    [1/13] Routing MST edge: pad 175 -> pad 166 (length=7.34mm) target=(56.86, 96.00)
+      backward stuck (111 < 5000), forward=5000
+        backward cell (569, 960, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5111 iterations (0.01s)
+    [2/13] (1 failed) Routing MST edge: pad 158 -> pad 172 (length=5.45mm) target=(59.60, 70.75)
+      backward stuck (274 < 5000), forward=5000
+        backward cell (596, 708, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5274 iterations (0.00s)
+    [3/13] (2 failed) Routing MST edge: pad 216 -> pad 214 (length=4.61mm) target=(82.86, 27.93)
+      backward stuck (44 < 5000), forward=5000
+        backward cell (829, 279, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5044 iterations (0.00s)
+    [4/13] (3 failed) Routing MST edge: pad 220 -> pad 215 (length=4.51mm) target=(82.86, 38.92)
+      backward stuck (42 < 5000), forward=5000
+        backward cell (829, 389, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5042 iterations (0.00s)
+    [5/13] (4 failed) Routing MST edge: pad 141 -> pad 135 (length=4.03mm) target=(46.77, 73.30)
+      backward stuck (185 < 5000), forward=5000
+        backward cell (468, 733, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5185 iterations (0.00s)
+    [6/13] (5 failed) Routing MST edge: pad 148 -> pad 159 (length=3.89mm) target=(55.14, 59.95)
+      backward stuck (66 < 5000), forward=5000
+        backward cell (551, 600, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5066 iterations (0.00s)
+    [7/13] (6 failed) Routing MST edge: pad 184 -> pad 190 (length=3.35mm) target=(66.40, 39.75)
+      backward stuck (38 < 5000), forward=5000
+        backward cell (664, 398, layer=0): ok, 1/8 neighbors blocked
+      Failed to route MST edge after 5038 iterations (0.01s)
+    [8/13] (7 failed) Routing MST edge: pad 50 -> pad 48 (length=2.65mm) target=(10.93, 57.77)
+      backward stuck (162 < 5000), forward=5000
+        backward cell (109, 578, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5162 iterations (0.02s)
+    [9/13] (8 failed) Routing MST edge: pad 134 -> pad 137 (length=2.38mm) target=(47.20, 53.98)
+      backward stuck (123 < 5000), forward=5000
+        backward cell (472, 540, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5123 iterations (0.00s)
+    [10/13] (9 failed) Routing MST edge: pad 184 -> pad 183 (length=1.55mm) target=(63.60, 38.75)
+      Via-in-pad unblock: dropped 1 fab-floor via(s) to reach a boxed endpoint (1 off-pad escape stub(s), #535)
+      Routed in 7 iterations (0.02s)
+    Fallback: attempting orphaned pad 137 directly from connected copper
+    [11/13] (9 failed) Routing MST edge: pad 134 -> pad 137 (length=2.38mm) target=(47.20, 53.98)
+      backward stuck (123 < 5000), forward=5000
+        backward cell (472, 540, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5123 iterations (0.00s)
+    Fallback: attempting orphaned pad 48 directly from connected copper
+    [11/13] (9 failed) Routing MST edge: pad 50 -> pad 48 (length=2.65mm) target=(10.93, 57.77)
+      backward stuck (162 < 5000), forward=5000
+        backward cell (109, 578, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5162 iterations (0.00s)
+    Fallback: attempting orphaned pad 133 directly from connected copper
+    [11/13] (9 failed) Routing MST edge: pad 134 -> pad 133 (length=3.30mm) target=(45.40, 55.10)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (454, 551, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /RP2350B and support/RP_VREG_AVDD(1 track, 1 pad), /RP2350B and support/RP_LX(1 track, 1 pad)
+      Failed to route MST edge after 5007 iterations (0.01s)
+    Fallback: attempting orphaned pad 190 directly from connected copper
+    [12/13] (10 failed) Routing MST edge: pad 184 -> pad 190 (length=3.35mm) target=(66.40, 39.75)
+      backward stuck (38 < 5000), forward=5000
+        backward cell (664, 398, layer=0): ok, 1/8 neighbors blocked
+      Failed to route MST edge after 5038 iterations (0.00s)
+    Fallback: attempting orphaned pad 159 directly from connected copper
+    [12/13] (10 failed) Routing MST edge: pad 148 -> pad 159 (length=3.89mm) target=(55.14, 59.95)
+      backward stuck (66 < 5000), forward=5000
+        backward cell (551, 600, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5066 iterations (0.00s)
+    Fallback: attempting orphaned pad 135 directly from connected copper
+    [12/13] (10 failed) Routing MST edge: pad 141 -> pad 135 (length=4.03mm) target=(46.77, 73.30)
+      backward stuck (185 < 5000), forward=5000
+        backward cell (468, 733, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5185 iterations (0.00s)
+    Fallback: attempting orphaned pad 215 directly from connected copper
+    [12/13] (10 failed) Routing MST edge: pad 220 -> pad 215 (length=4.51mm) target=(82.86, 38.92)
+      backward stuck (42 < 5000), forward=5000
+        backward cell (829, 389, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5042 iterations (0.00s)
+    Fallback: attempting orphaned pad 214 directly from connected copper
+    [12/13] (10 failed) Routing MST edge: pad 216 -> pad 214 (length=4.61mm) target=(82.86, 27.93)
+      backward stuck (44 < 5000), forward=5000
+        backward cell (829, 279, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5044 iterations (0.00s)
+    Fallback: attempting orphaned pad 172 directly from connected copper
+    [12/13] (10 failed) Routing MST edge: pad 158 -> pad 172 (length=5.45mm) target=(59.60, 70.75)
+      backward stuck (274 < 5000), forward=5000
+        backward cell (596, 708, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5274 iterations (0.00s)
+    Fallback: attempting orphaned pad 166 directly from connected copper
+    [12/13] (10 failed) Routing MST edge: pad 175 -> pad 166 (length=7.34mm) target=(56.86, 96.00)
+      backward stuck (111 < 5000), forward=5000
+        backward cell (569, 960, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5111 iterations (0.00s)
+  Warning: 10 pad(s) not connected (10 MST edge(s) failed)
+  Phase 3 routing complete: 1 edges, 33 total segments, 1 total vias
+  Stub layer switch: /GND stub at (46.20,52.90) In1.Cu -> F.Cu
+  POUR-LAUNCH v3: +192 region-laddered target(s) across 1 component(s) (phase 3)
+  Seeding tap sources from the base island's existing copper (4130 cell(s) across 1 island(s))
+  Multi-point net Phase 3: routing 11 remaining MST edges (longest first)
+    [11/13] (10 failed) Routing MST edge: pad 175 -> pad 166 (length=7.34mm) target=(56.86, 96.00)
+      backward stuck (111 < 5000), forward=5000
+        backward cell (569, 960, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5111 iterations (0.01s)
+    [12/13] (11 failed) Routing MST edge: pad 158 -> pad 172 (length=5.45mm) target=(59.60, 70.75)
+      backward stuck (274 < 5000), forward=5000
+        backward cell (596, 708, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5274 iterations (0.00s)
+    [13/13] (12 failed) Routing MST edge: pad 216 -> pad 214 (length=4.61mm) target=(82.86, 27.93)
+      backward stuck (44 < 5000), forward=5000
+        backward cell (829, 279, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5044 iterations (0.00s)
+    [14/13] (13 failed) Routing MST edge: pad 220 -> pad 215 (length=4.51mm) target=(82.86, 38.92)
+      backward stuck (42 < 5000), forward=5000
+        backward cell (829, 389, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5042 iterations (0.00s)
+    [15/13] (14 failed) Routing MST edge: pad 141 -> pad 135 (length=4.03mm) target=(46.77, 73.30)
+      backward stuck (185 < 5000), forward=5000
+        backward cell (468, 733, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5185 iterations (0.00s)
+    [16/13] (15 failed) Routing MST edge: pad 148 -> pad 159 (length=3.89mm) target=(55.14, 59.95)
+      backward stuck (66 < 5000), forward=5000
+        backward cell (551, 600, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5066 iterations (0.00s)
+    [17/13] (16 failed) Routing MST edge: pad 184 -> pad 190 (length=3.35mm) target=(66.40, 39.75)
+      backward stuck (38 < 5000), forward=5000
+        backward cell (664, 398, layer=0): ok, 1/8 neighbors blocked
+      Failed to route MST edge after 5038 iterations (0.01s)
+    [18/13] (17 failed) Routing MST edge: pad 50 -> pad 48 (length=2.65mm) target=(10.93, 57.77)
+      backward stuck (162 < 5000), forward=5000
+        backward cell (109, 578, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5162 iterations (0.00s)
+    [19/13] (18 failed) Routing MST edge: pad 134 -> pad 137 (length=2.38mm) target=(47.20, 53.98)
+      backward stuck (123 < 5000), forward=5000
+        backward cell (472, 540, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5123 iterations (0.00s)
+    Fallback: attempting orphaned pad 137 directly from connected copper
+    [20/13] (19 failed) Routing MST edge: pad 134 -> pad 137 (length=2.38mm) target=(47.20, 53.98)
+      backward stuck (123 < 5000), forward=5000
+        backward cell (472, 540, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5123 iterations (0.00s)
+    Fallback: attempting orphaned pad 48 directly from connected copper
+    [20/13] (19 failed) Routing MST edge: pad 50 -> pad 48 (length=2.65mm) target=(10.93, 57.77)
+      backward stuck (162 < 5000), forward=5000
+        backward cell (109, 578, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5162 iterations (0.00s)
+    Fallback: attempting orphaned pad 133 directly from connected copper
+    [20/13] (19 failed) Routing MST edge: pad 134 -> pad 133 (length=3.30mm) target=(45.40, 55.10)
+      backward stuck (7 < 5000), forward=5000
+        backward cell (454, 551, layer=0): ok, 6/8 neighbors blocked
+          Blocking obstacles: /RP2350B and support/RP_VREG_AVDD(1 track, 1 pad), /RP2350B and support/RP_LX(1 track, 1 pad)
+      Failed to route MST edge after 5007 iterations (0.00s)
+    Fallback: attempting orphaned pad 190 directly from connected copper
+    [21/13] (20 failed) Routing MST edge: pad 184 -> pad 190 (length=3.35mm) target=(66.40, 39.75)
+      backward stuck (38 < 5000), forward=5000
+        backward cell (664, 398, layer=0): ok, 1/8 neighbors blocked
+      Failed to route MST edge after 5038 iterations (0.00s)
+    Fallback: attempting orphaned pad 159 directly from connected copper
+    [21/13] (20 failed) Routing MST edge: pad 148 -> pad 159 (length=3.89mm) target=(55.14, 59.95)
+      backward stuck (66 < 5000), forward=5000
+        backward cell (551, 600, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5066 iterations (0.00s)
+    Fallback: attempting orphaned pad 135 directly from connected copper
+    [21/13] (20 failed) Routing MST edge: pad 141 -> pad 135 (length=4.03mm) target=(46.77, 73.30)
+      backward stuck (185 < 5000), forward=5000
+        backward cell (468, 733, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5185 iterations (0.00s)
+    Fallback: attempting orphaned pad 215 directly from connected copper
+    [21/13] (20 failed) Routing MST edge: pad 220 -> pad 215 (length=4.51mm) target=(82.86, 38.92)
+      backward stuck (42 < 5000), forward=5000
+        backward cell (829, 389, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5042 iterations (0.00s)
+    Fallback: attempting orphaned pad 214 directly from connected copper
+    [21/13] (20 failed) Routing MST edge: pad 216 -> pad 214 (length=4.61mm) target=(82.86, 27.93)
+      backward stuck (44 < 5000), forward=5000
+        backward cell (829, 279, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5044 iterations (0.00s)
+    Fallback: attempting orphaned pad 172 directly from connected copper
+    [21/13] (20 failed) Routing MST edge: pad 158 -> pad 172 (length=5.45mm) target=(59.60, 70.75)
+      backward stuck (274 < 5000), forward=5000
+        backward cell (596, 708, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5274 iterations (0.00s)
+    Fallback: attempting orphaned pad 166 directly from connected copper
+    [21/13] (20 failed) Routing MST edge: pad 175 -> pad 166 (length=7.34mm) target=(56.86, 96.00)
+      backward stuck (111 < 5000), forward=5000
+        backward cell (569, 960, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 5111 iterations (0.00s)
+  Warning: 10 pad(s) not connected (10 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 33 total segments, 1 total vias
+  NOT CONNECTED (so far): /GND - J30 pad 6 at (10.93, 57.77) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - U20 pad 62 at (45.40, 55.10) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - C22 pad 2 at (46.77, 73.30) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - C23 pad 2 at (47.20, 53.98) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - U64 pad 7 at (55.14, 59.95) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - U73 pad 2 at (56.86, 96.00) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - U97 pad 4 at (59.60, 70.75) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - U94 pad 5 at (66.40, 39.75) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - U40 pad 1 at (82.86, 27.93) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /GND - U41 pad 1 at (82.86, 38.92) - may still be recovered; final verdict in the end-of-run summary
+  Added 33 tap segments, 1 tap vias
+  Net total time: 0.63s, 133147 iterations
+
+/RP2350B and support/RP_DVDD (net 104):
+  Seeding tap sources from the base island's existing copper (187 cell(s) across 2 island(s))
+  Multi-point net Phase 3: routing 2 remaining MST edges (longest first)
+    [11/13] (10 failed) Routing MST edge: pad 0 -> pad 1 (length=15.95mm) target=(43.80, 67.22)
+      backward stuck (3152 < 5000), forward=5000
+        backward cell (438, 672, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 8152 iterations (0.00s)
+    Fallback: attempting orphaned pad 1 directly from connected copper
+    [12/13] (11 failed) Routing MST edge: pad 0 -> pad 1 (length=15.95mm) target=(43.80, 67.22)
+      backward stuck (3152 < 5000), forward=5000
+        backward cell (438, 672, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 8152 iterations (0.00s)
+    Fallback: attempting orphaned pad 2 directly from connected copper
+    [12/13] (11 failed) Routing MST edge: pad 0 -> pad 2 (length=17.47mm) target=(44.30, 51.35)
+      backward stuck (4766 < 5000), forward=5000
+        backward cell (443, 514, layer=0): ok, 0/8 neighbors blocked
+      Failed to route MST edge after 9766 iterations (0.03s)
+  Warning: 2 pad(s) not connected (2 MST edge(s) failed)
+  Phase 3 routing complete: 0 edges, 0 total segments, 0 total vias
+  NOT CONNECTED (so far): /RP2350B and support/RP_DVDD - C39 pad 1 at (43.80, 67.22) - may still be recovered; final verdict in the end-of-run summary
+  NOT CONNECTED (so far): /RP2350B and support/RP_DVDD - L20 pad 2 at (44.30, 51.35) - may still be recovered; final verdict in the end-of-run summary
+  Net total time: 0.05s, 42167 iterations
+Closed 3 stub gap(s) to same-net copper
+Octolinear smoothing: collapsed 2 staircase span(s) on 1 net(s), -0.03 mm of copper (#536)
+Bridged 6 same-net soft joint(s) with a tiny connector
+Merged 15 collinear joint(s) on 1 net(s): -15 redundant segment(s) (#811)
+
+============================================================
+Routing complete
+============================================================
+  Single-ended:  0/2 routed
+  Multi-point:   244/258 pads connected (14 FAILED)
+  Total vias:    1
+  Search time:   0.92s (net search only, not the whole run)
+  Iterations:    52,140
+  Fragility refresh (#466): 1 windows, 0.01s total
+
+Failed multi-point connections:
+  /GND: U40 pad 1 at (82.86, 27.93) not connected
+  /GND: U64 pad 7 at (55.14, 59.95) not connected
+  /GND: J30 pad 6 at (10.93, 57.77) not connected
+  /GND: U73 pad 2 at (56.86, 96.00) not connected
+  /GND: C22 pad 2 at (46.77, 73.30) not connected
+  /GND: U41 pad 1 at (82.86, 38.92) not connected
+  /GND: U94 pad 5 at (66.40, 39.75) not connected
+  /GND: U97 pad 4 at (59.60, 70.75) not connected
+  /GND: C23 pad 2 at (47.20, 53.98) not connected
+  /GND: U20 pad 62 at (45.40, 55.10) not connected
+  /RP2350B and support/RP_DVDD: L20 pad 2 at (44.30, 51.35) not connected
+  /RP2350B and support/RP_DVDD: C25 pad 1 at (44.48, 53.00) not connected
+  /RP2350B and support/RP_DVDD: C39 pad 1 at (43.80, 67.22) not connected
+  /RP2350B and support/RP_DVDD: U20 pad 65 at (44.20, 55.10) not connected
+JSON_SUMMARY: {"routed_single": [], "failed_single": [], "open_single": [], "failed_multipoint": [{"net_name": "/GND", "failed_pads": [{"component_ref": "U40", "pad_number": "1", "x": 82.8625, "y": 27.925}, {"component_ref": "U64", "pad_number": "7", "x": 55.1375, "y": 59.95}, {"component_ref": "J30", "pad_number": "6", "x": 10.925, "y": 57.775}, {"component_ref": "U73", "pad_number": "2", "x": 56.8625, "y": 96.0}, {"component_ref": "C22", "pad_number": "2", "x": 46.775, "y": 73.3}, {"component_ref": "U41", "pad_number": "1", "x": 82.8625, "y": 38.925}, {"component_ref": "U94", "pad_number": "5", "x": 66.4, "y": 39.75}, {"component_ref": "U97", "pad_number": "4", "x": 59.6, "y": 70.75}, {"component_ref": "C23", "pad_number": "2", "x": 47.2, "y": 53.975}, {"component_ref": "U20", "pad_number": "62", "x": 45.4, "y": 55.1}]}, {"net_name": "/RP2350B and support/RP_DVDD", "failed_pads": [{"component_ref": "L20", "pad_number": "2", "x": 44.3, "y": 51.35}, {"component_ref": "C25", "pad_number": "1", "x": 44.485, "y": 53.0}, {"component_ref": "C39", "pad_number": "1", "x": 43.8, "y": 67.225}, {"component_ref": "U20", "pad_number": "65", "x": 44.2, "y": 55.1}]}], "multipoint_nets": 2, "multipoint_pads_connected": 244, "multipoint_pads_total": 258, "multipoint_edges_routed": 1, "multipoint_edges_failed": 12, "ripup_success_pairs": [], "rerouted_pairs": [], "single_ended_target_swaps": [], "layer_swaps": 0, "successful": 0, "failed": 2, "total_time": 0.92, "total_iterations": 52140, "total_vias": 1, "cleanup_disconnected": [], "min_clearance_used": 0.125, "design_rules": {"escalation_policy": "off", "fab_tier": "standard", "board_floors": {"clearance": 0.125, "track_width": 0.125, "via_diameter": 0.45, "via_drill": 0.2, "hole_to_hole": 0.25, "annular": 0.1, "board_edge": 0.5}, "count": 0, "nets": [], "narrowed": [], "min_delivered": {}, "fab_tier_escalations": 0, "fab_tier_contexts": [], "fab_tier_target": "advanced", "unsupported_rules": ["R5_LOCAL_MUX_FANOUT geometry", "R5_LOCAL_R_FANOUT geometry", "USB no layer transitions in this pass", "In1 continuous ground reference"], "scoped_clearance": {"rules": ["USB isolated microstrip environment"], "held_up": []}}, "plane_fragility": {"source": "kicad_refill", "islands": 2, "refill_status": "ok", "why": "the KiCad refill succeeded", "machine_dependent": false}, "quick": {"level": 1, "skipped": ["net_rescue", "terminal_escalation", "plane_finalize", "reconciliation"], "why": "a placement review first round: what is open and what cost most names what to move; route again to ship"}, "oracle_check": "disabled", "pad_pairs_connected": 244, "pad_pairs_total": 256, "pad_pairs_open": [{"net": "/GND", "pairs_connected": 238, "pairs_total": 248, "outcome": "open", "open_subtype": "partial"}, {"net": "/RP2350B and support/RP_DVDD", "pairs_connected": 6, "pairs_total": 8, "outcome": "open", "open_subtype": "partial"}], "net_keepouts": [], "rule_area_keepouts": [], "scope": "run", "env_knobs": {}}
+
+Writing output to repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/core-ground.kicad_pcb...
+Adding 168 via(s) from stub layer swapping
+Adding 516 stub segment(s) from bare-pad target swaps
+Successfully wrote repos/fujinet-nio-hardware/amiga/integrated-a500-r5/review/routing-manufacturable/candidate/core-ground.kicad_pcb
+  Pour-redundant tracks (end of run): none removed -- the run leaves 1 of its net(s) open (/RP2350B and support/RP_DVDD), which a later step routes across the pour
+
+  FAB NOTE (route): 86 via(s) in a pad or paste opening [Q2.1 F.Paste (pad), R101.1 F.Paste (pad), R117.2 F.Paste (pad), R12.2 F.Paste (pad), R13.2 F.Paste (pad), R131.1 F.Paste (pad), R131.2 F.Paste (pad), R132.1 F.Paste (pad), +78 more] -- 0 stamped (capping yes) (filling yes), 2 already filled+capped, 84 shipped WITHOUT Type VII. via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel.
+VIA_IN_PAD_JSON: {"count": 86, "sites": ["Q2.1 F.Paste (pad)", "R101.1 F.Paste (pad)", "R117.2 F.Paste (pad)", "R12.2 F.Paste (pad)", "R13.2 F.Paste (pad)", "R131.1 F.Paste (pad)", "R131.2 F.Paste (pad)", "R132.1 F.Paste (pad)", "R20.2 F.Paste (pad)", "R3.1 F.Paste (pad)", "R37.6 F.Paste (pad)", "R50.2 F.Paste (pad)", "R53.2 F.Paste (pad)", "R60.2 F.Paste (pad)", "R63.1 F.Paste (pad)", "R64.1 F.Paste (pad)", "R64.4 F.Paste (pad)", "U20.1 F.Paste (pad)", "U21.1 F.Paste (pad)", "U30.27 F.Paste (pad)", "U42.12 F.Paste (pad)", "U42.13 F.Paste (pad)", "U43.2 F.Paste (pad)", "U43.3 F.Paste (pad)", "U44.1 F.Paste (pad)", "U44.12 F.Paste (pad)", "U44.13 F.Paste (pad)", "U44.14 F.Paste (pad)", "U44.15 F.Paste (pad)", "U44.2 F.Paste (pad)", "U44.4 F.Paste (pad)", "U44.5 F.Paste (pad)", "U44.6 F.Paste (pad)", "U44.8 F.Paste (pad)", "U44.9 F.Paste (pad)", "U45.12 F.Paste (pad)", "U45.13 F.Paste (pad)", "U45.14 F.Paste (pad)", "U45.15 F.Paste (pad)", "U45.16 F.Paste (pad)", "U45.17 F.Paste (pad)", "U45.18 F.Paste (pad)", "U45.19 F.Paste (pad)", "U45.2 F.Paste (pad)", "U45.3 F.Paste (pad)", "U45.4 F.Paste (pad)", "U45.5 F.Paste (pad)", "U45.6 F.Paste (pad)", "U45.9 F.Paste (pad)", "U46.12 F.Paste (pad)", "U46.13 F.Paste (pad)", "U46.14 F.Paste (pad)", "U46.16 F.Paste (pad)", "U46.4 F.Paste (pad)", "U46.5 F.Paste (pad)", "U46.8 F.Paste (pad)", "U47.1 F.Paste (pad)", "U47.13 F.Paste (pad)", "U47.14 F.Paste (pad)", "U47.15 F.Paste (pad)", "U47.17 F.Paste (pad)", "U47.18 F.Paste (pad)", "U47.2 F.Paste (pad)", "U47.3 F.Paste (pad)", "U47.4 F.Paste (pad)", "U47.5 F.Paste (pad)", "U47.6 F.Paste (pad)", "U47.7 F.Paste (pad)", "U47.8 F.Paste (pad)", "U61.2 F.Paste (pad)", "U61.8 F.Paste (pad)", "U64.11 F.Paste (pad)", "U64.3 F.Paste (pad)", "U64.8 F.Paste (pad)", "U66.1 F.Paste (pad)", "U66.13 F.Paste (pad)", "U66.9 F.Paste (pad)", "U71.1 F.Paste (pad)", "U71.13 F.Paste (pad)", "U71.9 F.Paste (pad)", "U72.3 F.Paste (pad)", "U73.1 F.Paste (pad)", "U77.1 F.Paste (pad)", "U78.1 F.Paste (pad)", "U93.3 F.Paste (pad)", "U97.1 F.Paste (pad)"], "stamped": 0, "restored": 0, "protected": 2, "unstampable": 0, "site_created": 0, "unprotected": [{"site": "U45.2 F.Paste (pad)", "x": 77.1, "y": 70.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.18 F.Paste (pad)", "x": 77.3, "y": 82.6, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.17 F.Paste (pad)", "x": 77.1, "y": 82.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.3 F.Paste (pad)", "x": 76.6, "y": 71.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.4 F.Paste (pad)", "x": 77.5, "y": 72.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.15 F.Paste (pad)", "x": 77.1, "y": 80.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.5 F.Paste (pad)", "x": 76.8, "y": 72.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.14 F.Paste (pad)", "x": 77.7, "y": 80.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.6 F.Paste (pad)", "x": 77.7, "y": 73.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.13 F.Paste (pad)", "x": 77.1375, "y": 79.375, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.9 F.Paste (pad)", "x": 77.1, "y": 75.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.12 F.Paste (pad)", "x": 82.9, "y": 75.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.8 F.Paste (pad)", "x": 82.9, "y": 79.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.13 F.Paste (pad)", "x": 82.8, "y": 74.6, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.7 F.Paste (pad)", "x": 82.3, "y": 80.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.6 F.Paste (pad)", "x": 83.5, "y": 80.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.14 F.Paste (pad)", "x": 83.0, "y": 74.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.5 F.Paste (pad)", "x": 82.3, "y": 81.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.15 F.Paste (pad)", "x": 82.9, "y": 73.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.16 F.Paste (pad)", "x": 82.7, "y": 72.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.4 F.Paste (pad)", "x": 82.3, "y": 82.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.17 F.Paste (pad)", "x": 82.6, "y": 72.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.3 F.Paste (pad)", "x": 82.3, "y": 82.6, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.18 F.Paste (pad)", "x": 82.4, "y": 71.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.2 F.Paste (pad)", "x": 82.3, "y": 83.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R117.2 F.Paste (pad)", "x": 47.9, "y": 40.9, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U45.19 F.Paste (pad)", "x": 82.3, "y": 70.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R131.1 F.Paste (pad)", "x": 4.3, "y": 16.8, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R132.1 F.Paste (pad)", "x": 9.8, "y": 16.8, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R37.6 F.Paste (pad)", "x": 15.4, "y": 60.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U30.27 F.Paste (pad)", "x": 12.2, "y": 20.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R12.2 F.Paste (pad)", "x": 12.2, "y": 19.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U47.1 F.Paste (pad)", "x": 83.1, "y": 84.1, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R53.2 F.Paste (pad)", "x": 82.6, "y": 85.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R131.2 F.Paste (pad)", "x": 2.7, "y": 16.2, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U97.1 F.Paste (pad)", "x": 60.4, "y": 69.1, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U20.1 F.Paste (pad)", "x": 37.1, "y": 56.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R101.1 F.Paste (pad)", "x": 2.7, "y": 98.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U61.2 F.Paste (pad)", "x": 49.4, "y": 47.1, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U78.1 F.Paste (pad)", "x": 57.3, "y": 102.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U77.1 F.Paste (pad)", "x": 64.4, "y": 102.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U72.3 F.Paste (pad)", "x": 64.6, "y": 96.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U71.9 F.Paste (pad)", "x": 42.3, "y": 84.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U71.1 F.Paste (pad)", "x": 37.8, "y": 81.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U42.12 F.Paste (pad)", "x": 76.5, "y": 44.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U66.1 F.Paste (pad)", "x": 63.9, "y": 49.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U42.13 F.Paste (pad)", "x": 76.7, "y": 45.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U66.9 F.Paste (pad)", "x": 58.3, "y": 45.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U66.13 F.Paste (pad)", "x": 57.6, "y": 48.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U64.3 F.Paste (pad)", "x": 55.7, "y": 57.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U64.8 F.Paste (pad)", "x": 60.9, "y": 60.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U64.11 F.Paste (pad)", "x": 60.8625, "y": 58.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U71.13 F.Paste (pad)", "x": 42.9, "y": 81.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U73.1 F.Paste (pad)", "x": 57.7, "y": 95.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U93.3 F.Paste (pad)", "x": 53.8, "y": 39.25, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R63.1 F.Paste (pad)", "x": 66.6, "y": 76.2, "why": "at the spot of an input via, kept as the input had it"}, {"site": "Q2.1 F.Paste (pad)", "x": 52.0625, "y": 73.55, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.1 F.Paste (pad)", "x": 77.1, "y": 92.1, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R50.2 F.Paste (pad)", "x": 77.3, "y": 91.1, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R13.2 F.Paste (pad)", "x": 27.9, "y": 48.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R64.1 F.Paste (pad)", "x": 47.6, "y": 81.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U43.3 F.Paste (pad)", "x": 82.3, "y": 59.6, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U43.2 F.Paste (pad)", "x": 82.9, "y": 60.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U46.4 F.Paste (pad)", "x": 82.9, "y": 104.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U46.5 F.Paste (pad)", "x": 82.3, "y": 103.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.15 F.Paste (pad)", "x": 82.9, "y": 95.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.14 F.Paste (pad)", "x": 82.9, "y": 96.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U46.8 F.Paste (pad)", "x": 83.5, "y": 101.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.12 F.Paste (pad)", "x": 82.9, "y": 97.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.13 F.Paste (pad)", "x": 82.8, "y": 96.6, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R60.2 F.Paste (pad)", "x": 35.3, "y": 29.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R3.1 F.Paste (pad)", "x": 67.2, "y": 74.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.2 F.Paste (pad)", "x": 77.7, "y": 92.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U46.16 F.Paste (pad)", "x": 77.1, "y": 103.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.4 F.Paste (pad)", "x": 76.7, "y": 94.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.5 F.Paste (pad)", "x": 77.1, "y": 94.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U46.14 F.Paste (pad)", "x": 77.1, "y": 102.0, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.6 F.Paste (pad)", "x": 76.6, "y": 95.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U46.13 F.Paste (pad)", "x": 77.7, "y": 101.4, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U46.12 F.Paste (pad)", "x": 77.7, "y": 100.7, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.8 F.Paste (pad)", "x": 77.6, "y": 96.6, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U44.9 F.Paste (pad)", "x": 76.5, "y": 97.3, "why": "at the spot of an input via, kept as the input had it"}, {"site": "R64.4 F.Paste (pad)", "x": 47.85, "y": 78.8, "why": "at the spot of an input via, kept as the input had it"}, {"site": "U61.8 F.Paste (pad)", "x": 56.2, "y": 50.4, "why": "at the spot of an input via, kept as the input had it"}], "note": "via-in-pad requires IPC-4761 Type VII (filled + capped + plated); state it on the fab drawing or solder wicks into the barrel"}
+JSON_REGRADE: {"board": "file", "graded_nets": 2, "seconds": 1.4, "routed_single": [], "failed_single": [], "open_single": [], "failed_multipoint": [{"net_name": "/GND", "failed_pads": [{"x": 82.8625, "y": 27.925, "component_ref": "U40", "pad_number": "1"}, {"x": 55.1375, "y": 59.95, "component_ref": "U64", "pad_number": "7"}, {"x": 10.925, "y": 57.775, "component_ref": "J30", "pad_number": "6"}, {"x": 56.8625, "y": 96.0, "component_ref": "U73", "pad_number": "2"}, {"x": 46.775, "y": 73.3, "component_ref": "C22", "pad_number": "2"}, {"x": 82.8625, "y": 38.925, "component_ref": "U41", "pad_number": "1"}, {"x": 66.4, "y": 39.75, "component_ref": "U94", "pad_number": "5"}, {"x": 59.6, "y": 70.75, "component_ref": "U97", "pad_number": "4"}, {"x": 47.2, "y": 53.975, "component_ref": "C23", "pad_number": "2"}, {"x": 45.4, "y": 55.1, "component_ref": "U20", "pad_number": "62"}]}, {"net_name": "/RP2350B and support/RP_DVDD", "failed_pads": [{"x": 44.3, "y": 51.35, "component_ref": "L20", "pad_number": "2"}, {"x": 44.485, "y": 53.0, "component_ref": "C25", "pad_number": "1"}, {"x": 43.8, "y": 67.225, "component_ref": "C39", "pad_number": "1"}, {"x": 44.2, "y": 55.1, "component_ref": "U20", "pad_number": "65"}]}], "multipoint_pads_total": 258, "multipoint_pads_connected": 244, "successful": 0, "failed": 2, "unowned_broken": [], "recovered": [], "pad_pairs": {"/GND": {"total": 248, "connected": 238, "copper": true}, "/RP2350B and support/RP_DVDD": {"total": 8, "connected": 6, "copper": true}}, "broken_by_run": [], "pour_fill": {"graded_on": "kicad_refill", "islands": {"/GND on In1.Cu": 1, "/GND on In2.Cu": 1}, "poured_nothing": []}}
+
+============================================================
+Run complete -- whole run, re-graded on the written board (2 net(s), 1.4s)
+============================================================
+  Single-ended:  0/2 routed
+  Multi-point:   244/258 pads connected (14 FAILED)
+  Ships broken: 2 net(s) -- the `failed` count, over every net the run owns
+  Net-filtered keep-outs: no bound-net copper inside a region on the shipped board
+  Keep-out rule areas: no forbidden copper inside an area on the shipped board
+JSON_SHIPPED_AUDIT: {"net_keepouts": [], "rule_area_keepouts": []}
+JSON_IMPROVEMENT_GATE: {"lost": [], "gained": [], "lost_zone": [], "gained_zone": [], "worsened": [], "fragmented": [], "disconnected_pads_before": 426, "disconnected_pads_after": 242, "joins_needed_before": 420, "joins_needed_after": 239, "joins_compared": 223, "nets_compared": 223, "verdict": "accept"}
+JSON_SUMMARY_MIN: {"escalations": 0, "failed": 2, "failed_single": [], "main_loop_time_s": 0.92, "min_clearance_used": 0.125, "multipoint_deficit": 14, "open_single": [], "pad_pairs_open": {"count": 2, "nets": ["/GND", "/RP2350B and support/RP_DVDD"]}, "regraded_nets": 2, "routed": 0, "scope": "merged", "terminal_restores_broken": [], "vias": 1}
+  --escalation off: no declared rule is lowered to the input's own objects; nothing on the board is below their size floors
+  Same-net pad via clearance 0.1mm recorded in core-ground.kicad_pro (later steps keep vias off same-net pads)
+Wall time: 10.1s (whole run)
+EXIT=0
