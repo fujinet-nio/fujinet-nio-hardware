@@ -17,3 +17,10 @@ Milestone scripts: evidence/verify-board.py is a read-only saved-board identity/
 Full join count: board.BuildConnectivity(); board.GetConnectivity().RecalculateRatsnest(); GetUnconnectedCount(False). DRC output at 499 is truncated, not proof that only 499 joins exist. Trial scope contains 211 non-USB nets and excludes all 12 USB nets.
 
 Trial 01 finished: runtime.json reports timeout at 600.080 s. No process remains and no route result was saved. Post-checks are drc.json and verification.json in trials/01. KiCad 10.0.8 and Kelvin 0.2.0 were confirmed. Both internal and external limits were 600 s; the external watchdog can terminate before the tool emits its final diagnostics. No new infrastructure or tool research was performed.
+
+## Standalone extended Trial 01 runner
+`./run-trial-01-long.sh` extracts pinned 22e9d0ea Trial 01 into a unique trials/01-long-* directory. Kelvin's internal budget is 43200 seconds; no external timeout. It preserves --shove/--check full/--force and all selected nets, with no retries. It captures versions, exact argv, source hashes, stdout/stderr, monotonic runtime, exit status and received signals. SIGINT/TERM/HUP are forwarded to Kelvin; normal/signal return is followed by validation. Forced process/machine termination can prevent final metadata.
+
+Raw project/ is retained untouched after Kelvin. Native KiCad CLI refills and saves only checked-project/, runs DRC/parity and ERC, then invokes the existing evidence/verify-board.py for full connectivity and manufacturing checks. A read-only native comparison checks placement/fields/locks/groups and unexpected USB copper. summary.json is a review aid, not electrical sign-off; count deltas do not prove identical individual findings. Script exit 0 indicates normal execution, not a clean fabrication DRC.
+
+`--prepare-only` skips routing and exercises extraction and checks. `bash -n run-trial-01-long.sh` plus that mode passed; evidence/long-runner-preflight.json records the result. The actual extended routing has not been executed by the agent.

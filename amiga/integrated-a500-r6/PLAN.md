@@ -12,3 +12,5 @@ Production routing and fabrication require later review. Connectivity alone is i
 
 - [ ] Routability demonstrated: **NOT MET — trial timed out without a saved result.**
 Optional revised-placement trial remains unused; there is no measured obstruction supporting a revision. Paused for review, not a production-routing acceptance.
+
+Owner-approved continuation: repeat identical Trial 01 placement/scope with a 12-hour internal budget, no external watchdog. Standalone runner committed; owner will launch. This is a duration-only repeat, not the optional revised-placement trial. Await result review before further work.

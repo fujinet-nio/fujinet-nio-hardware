@@ -23,3 +23,5 @@ Actual pad comparison: each data TX/RX pair changes from 28 ordering inversions 
 Retained mechanical limits: ESP antenna all-layer exclusion x=-26.75..-5.75, y=6..54 mm; J30 ejected-card envelope x=-10.525..-5.125, y=54.575..65.575 mm. U30/J30 and their artwork are unchanged. The 0.575 mm antenna/card separation is not a validated finger-access allowance. Enclosure walls, push-push travel and grip access remain to be physically checked. Source: ../integrated-a500-r5/review/esp-sd/acceptance.md.
 
 Milestone 1 outcome: retain provisional placement; do not freeze. Trial 01 hit the external 600 s cap with no saved result, so no physical failure area or justified second placement trial can be inferred. A partial-result test plan must be reviewed next.
+
+Superseding the paused trial recommendation: owner approved a duration-only repeat of Trial 01. Pin 22e9d0ea input/scope, preserve shove and checks, set 43200 seconds internally and remove external timeout. Retain raw and separately refilled results; no automatic transfer. Owner executes the standalone script. Unlimited mode was not assumed.

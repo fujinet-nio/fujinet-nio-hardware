@@ -27,3 +27,6 @@ Local power cells have placement room, both ground planes fill, and critical cel
 ## Review decision / next action
 
 Retain this as the provisional R6 floorplan and recoverable electrical baseline. At review, agree a test that can return partial routing evidence using the existing tools (for example existing KRT on a disposable staged scope), before choosing another placement change. This would amend the trial plan; it was not run here. Do not repeat initialisation, assume Kelvin timed out because of physical congestion, or blindly rerun the same whole-board pass. No production routing or fabrication performed.
+
+## Approved owner-run continuation
+The owner has now approved a duration-only repeat, superseding the recommendation to change tooling first. Run `./run-trial-01-long.sh` from this directory; instructions and resumption procedure are in STATUS.md. It uses the exact pinned Trial 01 placement/scope, retains shove/check settings, allows 12 hours internally and has no external timeout. The agent has not launched routing.

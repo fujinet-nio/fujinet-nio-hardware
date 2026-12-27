@@ -9,4 +9,4 @@ Use existing MCP/native KiCad/Kelvin tools; no new router infrastructure. PCB AP
 
 Before long runs record input, command, output and completion check in STATUS.md. Commit meaningful checkpoints and all six handover files. Never push or update workspace submodule pins. Stop at Milestone 1 review; no production routing/fabrication. Prototype £100 ceiling is unverified until a later quote.
 
-Current review boundary: trial 01 is complete but inconclusive. Read README.md. No further trial or production routing until review; do not interpret an unchanged saved board as evidence of zero intermediate progress.
+Current review boundary: trial 01 is complete but inconclusive. Read README.md. The owner has approved one extended repeat using run-trial-01-long.sh and will launch it locally. See STATUS.md. Do not launch it as an agent, start extra trials, or perform production routing. Do not interpret an unchanged saved board as evidence of zero intermediate progress.
