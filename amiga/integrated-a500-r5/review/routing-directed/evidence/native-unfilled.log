@@ -1,0 +1,42 @@
+> load integrated-a500-r5.kicad_pcb
+ok loaded: 6173 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.2 0
+ok
+> start 57.4 39.75 F.Cu
+ok start on /BUS_PERMIT, width 0.2000 gap 0.2500 via 0.450/0.200
+> follow 56 40.5
+FAIL follow: stuck at 57.400 39.750 heading for 56.000 40.500
+> finish 54.6 38.25
+ok fixed, continuing (+0 items)
+> abort
+ok
+> start 2.8625 81.05 F.Cu
+ok start on /USB routing and physical recovery/PC_DP, width 0.2000 gap 0.1500 via 0.600/0.300
+> follow 4 81.05
+FAIL follow: stuck at 2.862 81.050 heading for 4.000 81.050
+> finish 5.1375 81.05
+ok fixed, continuing (+0 items)
+> abort
+ok
+> start 2.8625 82.95 F.Cu
+ok start on /USB routing and physical recovery/PC_DN, width 0.2000 gap 0.1500 via 0.600/0.300
+> follow 4 82.95
+FAIL follow: stuck at 2.862 82.950 heading for 4.000 82.950
+> finish 5.1375 82.95
+ok fixed, continuing (+0 items)
+> abort
+ok
+> start 76.5 98.9 F.Cu
+ok start on /Z_D7, width 0.2000 gap 0.2500 via 0.450/0.200
+> follow 75.5 98
+FAIL follow: stuck at 76.500 98.900 heading for 75.500 98.000
+> finish 77.1 97.3
+ok fixed, continuing (+0 items)
+> abort
+ok
+> save native-local.kicad_pcb
+ok saved native-local.kicad_pcb (+0 -0 items)

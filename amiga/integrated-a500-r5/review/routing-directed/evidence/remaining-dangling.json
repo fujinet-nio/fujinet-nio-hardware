@@ -1,0 +1,533 @@
+[
+  {
+    "net": "/Z_D8",
+    "uuid": "12c15953-0eac-4c73-9e27-b952c0ae41ee",
+    "position": {
+      "x": 77.3,
+      "y": 81.4
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_D11",
+    "uuid": "7a238077-78ea-448c-ab5a-a745704cd89a",
+    "position": {
+      "x": 68.2,
+      "y": 62.6
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_D11",
+    "uuid": "af4ce769-7c6b-4376-80c6-2ccda688ab91",
+    "position": {
+      "x": 75.9,
+      "y": 75.1
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_D12",
+    "uuid": "49ad09d0-26c4-408b-b535-9ae85d56b95c",
+    "position": {
+      "x": 77.7,
+      "y": 73.3
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/Z_D13",
+    "uuid": "ae1286c8-f1b1-4dcd-a793-abb49a7e42ee",
+    "position": {
+      "x": 77.475,
+      "y": 83.075
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/Z_D14",
+    "uuid": "6c03744c-374c-4bf4-9fa0-7a8d8cbaec1c",
+    "position": {
+      "x": 51.0,
+      "y": 67.5
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/AMIGA_D11",
+    "uuid": "5823b1b3-1c85-4f66-a851-7199de34cd9c",
+    "position": {
+      "x": 82.3,
+      "y": 81.3
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/AMIGA_D10",
+    "uuid": "257b9b4b-daec-44e5-9ac0-439796810db6",
+    "position": {
+      "x": 82.7,
+      "y": 72.7
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/AMIGA_D9",
+    "uuid": "51c6464f-bcd4-4e47-a4ab-770d11599e12",
+    "position": {
+      "x": 82.1,
+      "y": 82.6
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/AMIGA_D8",
+    "uuid": "31ee8cee-4143-49f4-812c-d29b4e911842",
+    "position": {
+      "x": 82.4,
+      "y": 71.4
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/BUS_DISABLE",
+    "uuid": "2de0cb19-8384-4969-973e-6b74c80e27e3",
+    "position": {
+      "x": 49.7,
+      "y": 42.8
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/BUS_DISABLE",
+    "uuid": "dd0815e4-6d51-465c-aa55-b752c1d5c213",
+    "position": {
+      "x": 48.4,
+      "y": 46.5
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/BUS_DISABLE",
+    "uuid": "67201e14-0baf-46cd-ad04-4c43aba0c678",
+    "position": {
+      "x": 54.0,
+      "y": 59.4
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/3V3_BUS",
+    "uuid": "7e8d61c9-53c7-48b9-9197-0a82ba4f1019",
+    "position": {
+      "x": 67.35,
+      "y": 38.0
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/3V3_BUS",
+    "uuid": "ce8f5a6a-07c8-4ee3-9a16-2e8652232187",
+    "position": {
+      "x": 68.8,
+      "y": 40.0
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/3V3",
+    "uuid": "dc0d54e0-033b-4668-8954-693e4e8cb0c7",
+    "position": {
+      "x": 41.31,
+      "y": 65.53
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/ESP_BOOT_N",
+    "uuid": "79a6f4a6-095d-4b02-95b7-55f4f10db88d",
+    "position": {
+      "x": 13.1,
+      "y": 19.0
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/RX_HI_N",
+    "uuid": "114ff597-0f63-47eb-9bef-dcb2780421af",
+    "position": {
+      "x": 82.6,
+      "y": 85.7
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_A6",
+    "uuid": "85e4bdbc-b689-4b81-8a38-c7007ab92c06",
+    "position": {
+      "x": 47.25,
+      "y": 47.5
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/Z_A5",
+    "uuid": "39e692b7-7fd2-4364-8230-598f8c75cb71",
+    "position": {
+      "x": 29.2,
+      "y": 48.7
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/Z_A4",
+    "uuid": "0c955deb-6d83-42ad-8c7a-c977d54448a7",
+    "position": {
+      "x": 60.4,
+      "y": 38.7
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_A3",
+    "uuid": "9d5d7bc3-f1e8-48fa-a824-15d7919aae22",
+    "position": {
+      "x": 43.5,
+      "y": 46.6
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_A2",
+    "uuid": "712fb010-a4f5-41c4-a957-fcda2a8e7212",
+    "position": {
+      "x": 51.1,
+      "y": 46.6
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/RP2350B and support/RP_DVDD",
+    "uuid": "4b4e74af-06dc-4964-adc4-ab2df08d29c0",
+    "position": {
+      "x": 44.2,
+      "y": 54.55
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/Hardware bus interlocks/WRITE_RECEIVE",
+    "uuid": "b35c3faa-ba58-4e52-8b9c-d40359ced896",
+    "position": {
+      "x": 56.9,
+      "y": 101.3
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/Hardware bus interlocks/A20_LOW",
+    "uuid": "a5546e75-2665-405e-9969-7881b1c7bb28",
+    "position": {
+      "x": 59.6,
+      "y": 53.5
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/Z_A19",
+    "uuid": "7b158fcd-21ca-4e3e-ab20-524d53a98985",
+    "position": {
+      "x": 53.6,
+      "y": 56.2
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_AS_N",
+    "uuid": "c7f7664e-bfa8-43d2-96da-c32ce792aa59",
+    "position": {
+      "x": 44.6,
+      "y": 48.0
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Hardware bus interlocks/HI_ACTIVE",
+    "uuid": "e31012e4-f910-4b2e-ba24-26e8c0096c2f",
+    "position": {
+      "x": 60.9,
+      "y": 76.6
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_READ",
+    "uuid": "f54b495c-e0c9-49c2-b117-411512c0f360",
+    "position": {
+      "x": 47.5,
+      "y": 73.9
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Hardware bus interlocks/DATA_VALID",
+    "uuid": "bc9aadcd-8329-42d3-8d68-e690dc551ab7",
+    "position": {
+      "x": 45.3,
+      "y": 84.8
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/ESP32-S3 module and microSD/SD_CLK_CARD",
+    "uuid": "3b35dc6a-ab89-4416-a2c2-8e1f1ff76b3c",
+    "position": {
+      "x": 13.0,
+      "y": 39.4
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/ESP32-S3 module and microSD/SD_CLK_CARD",
+    "uuid": "47d295e3-7ba0-45b1-a6e6-5abf725fcd39",
+    "position": {
+      "x": 11.3,
+      "y": 41.2
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/Host interface power guard/IRQ_OE_N",
+    "uuid": "28d86b24-f7b7-42b4-a01d-47cb2b39bd50",
+    "position": {
+      "x": 55.6,
+      "y": 37.45
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/RP2350B and support/RP_SWDIO",
+    "uuid": "f6fe59d8-0f7c-4ae0-adda-89f74361143c",
+    "position": {
+      "x": 34.5,
+      "y": 64.2
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/RP2350B and support/RP_SWCLK",
+    "uuid": "98c3fb5f-0832-4fde-82a2-ebe6fe666701",
+    "position": {
+      "x": 32.8,
+      "y": 65.7
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_A15",
+    "uuid": "358a8abf-1161-4e90-99e3-3cf1bf9990ca",
+    "position": {
+      "x": 41.0,
+      "y": 26.8
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_A14",
+    "uuid": "82c5c66a-adb9-45b7-94b7-931e0a1df786",
+    "position": {
+      "x": 38.1,
+      "y": 46.4
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_A13",
+    "uuid": "1aeb8707-88ff-4b4e-9d7d-08ef6785c9a4",
+    "position": {
+      "x": 47.5,
+      "y": 49.0
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_A13",
+    "uuid": "0575ec4b-22f6-485a-8bf3-49501f27812f",
+    "position": {
+      "x": 43.5,
+      "y": 45.1
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_A10",
+    "uuid": "e3794885-fd27-4ea3-81ba-96213d73066d",
+    "position": {
+      "x": 78.2,
+      "y": 37.4
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_A10",
+    "uuid": "2607f4ce-b9e6-452c-a875-4be0561cf4c1",
+    "position": {
+      "x": 39.9,
+      "y": 58.5
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_A10",
+    "uuid": "8aed968e-bc6f-441b-9cd3-544e3001e7ef",
+    "position": {
+      "x": 63.0,
+      "y": 37.2
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_A9",
+    "uuid": "c7878dd4-d0a0-406b-85c4-a61ce5139368",
+    "position": {
+      "x": 62.2,
+      "y": 37.8
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/USB routing and physical recovery/RP_BOOT_PULL",
+    "uuid": "2b1b8b2b-72fd-4f3d-ab1d-1afd574ee024",
+    "position": {
+      "x": 28.9,
+      "y": 58.0
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/USB routing and physical recovery/RP_BOOT_PULL",
+    "uuid": "3a856569-7f5a-4d1b-8bde-84fd18363740",
+    "position": {
+      "x": 38.0,
+      "y": 74.9
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/BUS_READY_C",
+    "uuid": "34aa704f-2515-4309-84ac-4bb421fb37f4",
+    "position": {
+      "x": 56.775,
+      "y": 68.925
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/BUS_READY_C",
+    "uuid": "7bebabfb-0fb1-4fce-9e4c-b9b4da9414db",
+    "position": {
+      "x": 56.775,
+      "y": 68.925
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/AMIGA_D4",
+    "uuid": "6b7a489c-f1b3-4c1a-b368-51850fce69d8",
+    "position": {
+      "x": 84.6,
+      "y": 102.4
+    },
+    "disposition": "Connected net: retain pending connected-component review"
+  },
+  {
+    "net": "/RP_RUN_C",
+    "uuid": "76b81cec-6028-46fe-afcc-c4c91e1f39ad",
+    "position": {
+      "x": 51.8,
+      "y": 48.7
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/RP_RUN_C",
+    "uuid": "112f3c11-fd00-4459-b42a-50ebfdc36fc7",
+    "position": {
+      "x": 39.8,
+      "y": 74.0
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/RP_RUN_C",
+    "uuid": "446d5e31-bb99-476a-a943-31046eb7aadd",
+    "position": {
+      "x": 39.8,
+      "y": 74.0
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_D0",
+    "uuid": "21f40157-3918-49f0-be6d-699e8ac11b40",
+    "position": {
+      "x": 49.0,
+      "y": 68.5
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_D0",
+    "uuid": "cf585450-09b6-4526-a736-3a93a5a7d431",
+    "position": {
+      "x": 78.5,
+      "y": 96.0
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_D3",
+    "uuid": "5edf22c7-0d13-4a1b-8399-9c15fa930a1c",
+    "position": {
+      "x": 77.1,
+      "y": 98.9
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_D4",
+    "uuid": "43e18d4d-61cb-4127-b318-463c37e2b1a7",
+    "position": {
+      "x": 75.9,
+      "y": 97.1
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_D5",
+    "uuid": "2f6b272a-76e1-48ff-a086-383868ab2444",
+    "position": {
+      "x": 78.3,
+      "y": 97.3
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_D5",
+    "uuid": "bedd3691-ab6b-4b8d-95c0-83124983a2a4",
+    "position": {
+      "x": 48.5,
+      "y": 68.7
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  },
+  {
+    "net": "/Z_D7",
+    "uuid": "83ab8932-f141-4f5f-9875-95394b2a83ea",
+    "position": {
+      "x": 76.5,
+      "y": 98.9
+    },
+    "disposition": "Retain useful partial route on incomplete net"
+  }
+]

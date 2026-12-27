@@ -1,0 +1,110 @@
+[
+  {
+    "uuid": "8d3c2966-1b6d-43b6-9888-adcaa166b39a",
+    "net": "/Z_D12",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "9a6f8821-ed90-44be-8545-1b17021f948c",
+    "net": "/Z_D13",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "11001750-2cf0-4ce9-be9d-f370355f6e5c",
+    "net": "/Z_D14",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "4c365f25-250b-413a-8764-6068924d36d3",
+    "net": "/AMIGA_D11",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "489f8092-03ad-495f-a6e8-869dd8e8c2e5",
+    "net": "/AMIGA_D10",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "fbe8c628-d9d5-465e-b730-200cf25de101",
+    "net": "/AMIGA_D8",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "38a88e5c-f8f1-4335-94f3-2882ef2d60bd",
+    "net": "/ESP_EN",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "19786449-cd48-481d-b042-d1eb88892f10",
+    "net": "/ESP_EN",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "c2ea6f54-5e21-461f-8fac-a24d253de0f7",
+    "net": "/ESP_BOOT_N",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "ed9e1a1f-1c4b-4d3b-a2a2-e5bababd4892",
+    "net": "/Z_A6",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "c04af1c4-6b0e-457c-84ed-b82fbe06fe2f",
+    "net": "/Z_A5",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "e3726bea-b491-463a-8ba1-cffc3e1c281b",
+    "net": "/Hardware bus interlocks/WRITE_RECEIVE",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "7475e054-a2c3-48ac-8137-1202e96da9b9",
+    "net": "/Hardware bus interlocks/DATA_VALID",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "00fe62f2-caf9-48bd-abe9-b238746b0f3b",
+    "net": "/ESP32-S3 module and microSD/SD_CLK_CARD",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "1b6bf699-4f4c-41b3-8674-ed94e3154183",
+    "net": "/ESP32-S3 module and microSD/SD_CLK_CARD",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "c33a94a5-3850-4c26-8575-37541c724834",
+    "net": "/Z_A11",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "f3704f0e-e8ba-4aac-b2f9-e474c1b1e79f",
+    "net": "/AMIGA_XRDY",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "f1a78e88-bb67-4356-9a93-2123789f002f",
+    "net": "/AMIGA_D4",
+    "classification": "redundant end on connected net",
+    "removed": true
+  }
+]

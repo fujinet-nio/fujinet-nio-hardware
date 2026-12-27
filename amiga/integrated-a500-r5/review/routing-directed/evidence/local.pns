@@ -1,0 +1,21 @@
+load integrated-a500-r5.kicad_pcb
+policy shove
+mode single
+size 0.2 0
+start 57.4 39.75 F.Cu
+follow 56 40.5
+finish 54.6 38.25
+abort
+start 2.8625 81.05 F.Cu
+follow 4 81.05
+finish 5.1375 81.05
+abort
+start 2.8625 82.95 F.Cu
+follow 4 82.95
+finish 5.1375 82.95
+abort
+start 76.5 98.9 F.Cu
+follow 75.5 98
+finish 77.1 97.3
+abort
+save native-local.kicad_pcb

@@ -1,0 +1,380 @@
+[
+  {
+    "uuid": "12c15953-0eac-4c73-9e27-b952c0ae41ee",
+    "net": "/Z_D8",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "7a238077-78ea-448c-ab5a-a745704cd89a",
+    "net": "/Z_D11",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "af4ce769-7c6b-4376-80c6-2ccda688ab91",
+    "net": "/Z_D11",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "8d3c2966-1b6d-43b6-9888-adcaa166b39a",
+    "net": "/Z_D12",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "9a6f8821-ed90-44be-8545-1b17021f948c",
+    "net": "/Z_D13",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "11001750-2cf0-4ce9-be9d-f370355f6e5c",
+    "net": "/Z_D14",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "4c365f25-250b-413a-8764-6068924d36d3",
+    "net": "/AMIGA_D11",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "489f8092-03ad-495f-a6e8-869dd8e8c2e5",
+    "net": "/AMIGA_D10",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "51c6464f-bcd4-4e47-a4ab-770d11599e12",
+    "net": "/AMIGA_D9",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "fbe8c628-d9d5-465e-b730-200cf25de101",
+    "net": "/AMIGA_D8",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "2de0cb19-8384-4969-973e-6b74c80e27e3",
+    "net": "/BUS_DISABLE",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "dd0815e4-6d51-465c-aa55-b752c1d5c213",
+    "net": "/BUS_DISABLE",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "67201e14-0baf-46cd-ad04-4c43aba0c678",
+    "net": "/BUS_DISABLE",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "7e8d61c9-53c7-48b9-9197-0a82ba4f1019",
+    "net": "/3V3_BUS",
+    "classification": "critical net; retained",
+    "removed": false
+  },
+  {
+    "uuid": "ce8f5a6a-07c8-4ee3-9a16-2e8652232187",
+    "net": "/3V3_BUS",
+    "classification": "critical net; retained",
+    "removed": false
+  },
+  {
+    "uuid": "dc0d54e0-033b-4668-8954-693e4e8cb0c7",
+    "net": "/3V3",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "38a88e5c-f8f1-4335-94f3-2882ef2d60bd",
+    "net": "/ESP_EN",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "19786449-cd48-481d-b042-d1eb88892f10",
+    "net": "/ESP_EN",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "c2ea6f54-5e21-461f-8fac-a24d253de0f7",
+    "net": "/ESP_BOOT_N",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "114ff597-0f63-47eb-9bef-dcb2780421af",
+    "net": "/RX_HI_N",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "ed9e1a1f-1c4b-4d3b-a2a2-e5bababd4892",
+    "net": "/Z_A6",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "c04af1c4-6b0e-457c-84ed-b82fbe06fe2f",
+    "net": "/Z_A5",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "0c955deb-6d83-42ad-8c7a-c977d54448a7",
+    "net": "/Z_A4",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "9d5d7bc3-f1e8-48fa-a824-15d7919aae22",
+    "net": "/Z_A3",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "712fb010-a4f5-41c4-a957-fcda2a8e7212",
+    "net": "/Z_A2",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "4b4e74af-06dc-4964-adc4-ab2df08d29c0",
+    "net": "/RP2350B and support/RP_DVDD",
+    "classification": "critical net; retained",
+    "removed": false
+  },
+  {
+    "uuid": "e3726bea-b491-463a-8ba1-cffc3e1c281b",
+    "net": "/Hardware bus interlocks/WRITE_RECEIVE",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "a5546e75-2665-405e-9969-7881b1c7bb28",
+    "net": "/Hardware bus interlocks/A20_LOW",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "7b158fcd-21ca-4e3e-ab20-524d53a98985",
+    "net": "/Z_A19",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "c7f7664e-bfa8-43d2-96da-c32ce792aa59",
+    "net": "/Z_AS_N",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "e31012e4-f910-4b2e-ba24-26e8c0096c2f",
+    "net": "/Hardware bus interlocks/HI_ACTIVE",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "f54b495c-e0c9-49c2-b117-411512c0f360",
+    "net": "/Z_READ",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "7475e054-a2c3-48ac-8137-1202e96da9b9",
+    "net": "/Hardware bus interlocks/DATA_VALID",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "00fe62f2-caf9-48bd-abe9-b238746b0f3b",
+    "net": "/ESP32-S3 module and microSD/SD_CLK_CARD",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "1b6bf699-4f4c-41b3-8674-ed94e3154183",
+    "net": "/ESP32-S3 module and microSD/SD_CLK_CARD",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "28d86b24-f7b7-42b4-a01d-47cb2b39bd50",
+    "net": "/Host interface power guard/IRQ_OE_N",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "f6fe59d8-0f7c-4ae0-adda-89f74361143c",
+    "net": "/RP2350B and support/RP_SWDIO",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "98c3fb5f-0832-4fde-82a2-ebe6fe666701",
+    "net": "/RP2350B and support/RP_SWCLK",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "358a8abf-1161-4e90-99e3-3cf1bf9990ca",
+    "net": "/Z_A15",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "82c5c66a-adb9-45b7-94b7-931e0a1df786",
+    "net": "/Z_A14",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "1aeb8707-88ff-4b4e-9d7d-08ef6785c9a4",
+    "net": "/Z_A13",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "0575ec4b-22f6-485a-8bf3-49501f27812f",
+    "net": "/Z_A13",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "c33a94a5-3850-4c26-8575-37541c724834",
+    "net": "/Z_A11",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "e3794885-fd27-4ea3-81ba-96213d73066d",
+    "net": "/Z_A10",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "2607f4ce-b9e6-452c-a875-4be0561cf4c1",
+    "net": "/Z_A10",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "8aed968e-bc6f-441b-9cd3-544e3001e7ef",
+    "net": "/Z_A10",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "c7878dd4-d0a0-406b-85c4-a61ce5139368",
+    "net": "/Z_A9",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "f3704f0e-e8ba-4aac-b2f9-e474c1b1e79f",
+    "net": "/AMIGA_XRDY",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "2b1b8b2b-72fd-4f3d-ab1d-1afd574ee024",
+    "net": "/USB routing and physical recovery/RP_BOOT_PULL",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "3a856569-7f5a-4d1b-8bde-84fd18363740",
+    "net": "/USB routing and physical recovery/RP_BOOT_PULL",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "34aa704f-2515-4309-84ac-4bb421fb37f4",
+    "net": "/BUS_READY_C",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "7bebabfb-0fb1-4fce-9e4c-b9b4da9414db",
+    "net": "/BUS_READY_C",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "f1a78e88-bb67-4356-9a93-2123789f002f",
+    "net": "/AMIGA_D4",
+    "classification": "redundant end on connected net",
+    "removed": true
+  },
+  {
+    "uuid": "76b81cec-6028-46fe-afcc-c4c91e1f39ad",
+    "net": "/RP_RUN_C",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "112f3c11-fd00-4459-b42a-50ebfdc36fc7",
+    "net": "/RP_RUN_C",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "446d5e31-bb99-476a-a943-31046eb7aadd",
+    "net": "/RP_RUN_C",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "21f40157-3918-49f0-be6d-699e8ac11b40",
+    "net": "/Z_D0",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "cf585450-09b6-4526-a736-3a93a5a7d431",
+    "net": "/Z_D0",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "5edf22c7-0d13-4a1b-8399-9c15fa930a1c",
+    "net": "/Z_D3",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "43e18d4d-61cb-4127-b318-463c37e2b1a7",
+    "net": "/Z_D4",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "2f6b272a-76e1-48ff-a086-383868ab2444",
+    "net": "/Z_D5",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "bedd3691-ab6b-4b8d-95c0-83124983a2a4",
+    "net": "/Z_D5",
+    "classification": "useful partial route; retained",
+    "removed": false
+  },
+  {
+    "uuid": "83ab8932-f141-4f5f-9875-95394b2a83ea",
+    "net": "/Z_D7",
+    "classification": "useful partial route; retained",
+    "removed": false
+  }
+]
