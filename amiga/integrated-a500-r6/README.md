@@ -1,3 +1,5 @@
+> Current: revised-placement Trial 02 is ready for owner execution. See [STATUS.md](STATUS.md) and [placement comparison](trials/02/README.md). Root placement and Trial 01 remain unchanged.
+
 > Current status: the owner-run extended Trial 01 completed with **736 → 75 joins**. See [the latest review](trials/01-long-20261227T170611Z-saboxuhu/REVIEW.md) and STATUS.md. The original ten-minute outcome below is historical.
 
 # FujiNet A500 R6 — Milestone 1 review

@@ -18,3 +18,5 @@ Connectivity is useful but power/clock quality remains separate: RP_LX and two D
 
 ## Revised placement preparation
 Matching TX/RX channel order alone missed the physical separation from J40: its data pins are at y=87.4–115.34 mm. Evaluate host branches and MCU branches together. Trial 02 reduces combined data HPWL 45.6% but increases RP-side data and non-data bus estimates; only the owner-run comparison can establish whether that trade improves routability. Native checks preserve the x=87 mm connector exclusion and the RP cell rigid geometry; no electrical pin swaps or routing performed.
+
+Preparation-only runner check passes without starting Kelvin: this verifies disposable copying and all validation plumbing before an expensive owner run. The long-run result, not HPWL alone, will decide whether revised placement is better.

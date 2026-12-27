@@ -30,3 +30,5 @@ Extended-trial review decision: retain the 75-join experimental result as a wort
 
 ## Trial 02 supersedes the next-action recommendation
 Owner approved revised placement, not critical routing. Place data banks near J40 lower contacts and rotate/translate the intact RP cell toward them; keep address buffers in place. 64 footprints move; connector exclusion unchanged. Accept increased RP-data/non-data wire estimates in exchange for 45.6% lower combined data HPWL. See trials/02/README.md and placement-comparison.json. Trial 01 remains the immutable comparison; no routed copper transferred.
+
+Trial 02 runner is pinned to b8edca63; exact command equality against the completed Trial 01 run verified after normalising the PCB path. Validation compares against Trial 02 placement DRC, rather than charging intentional placement changes to the router. Review cross-trial outcomes separately.

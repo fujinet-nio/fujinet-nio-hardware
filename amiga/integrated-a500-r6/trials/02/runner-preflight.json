@@ -1,0 +1,93 @@
+{
+  "mode": "prepare",
+  "source_commit": "b8edca63d2f6e498fd9ccc62eda6152fa0a7abcd",
+  "router_exit_code": null,
+  "initial_full_joins": 736,
+  "validation_command_failures": [],
+  "changed_protected_files": [],
+  "changed_project_or_rules": [],
+  "stackup_text_changed": false,
+  "raw_project": "project/",
+  "refilled_check_project": "checked-project/",
+  "acceptance": "REVIEW REQUIRED; no automatic transfer",
+  "final_full_joins": 736,
+  "parity": 0,
+  "increased_DRC_counts": {},
+  "drill_in_paste_count": 0,
+  "filled_or_capped_count": 0,
+  "inner_non_ground_track_count": 0,
+  "command_identical_to_successful_trial01_except_path": true,
+  "placement_preservation": {
+    "changed_footprints_or_fields": [],
+    "groups_equal": true,
+    "unexpected_USB_copper": []
+  },
+  "runtime": {
+    "executed": false,
+    "exit_code": null,
+    "runtime_seconds": 0.0,
+    "internal_budget_seconds": 43200,
+    "external_timeout": null,
+    "received_signals": []
+  },
+  "versions": {
+    "kelvin": "0.2.0",
+    "kicad-cli": "10.0.8"
+  },
+  "validation_commands": {
+    "drc": {
+      "command": [
+        "kicad-cli",
+        "pcb",
+        "drc",
+        "--refill-zones",
+        "--save-board",
+        "--schematic-parity",
+        "--format",
+        "json",
+        "-o",
+        "/home/markf/dev/nio/fujinet-nio-workspace/repos/fujinet-nio-hardware/amiga/integrated-a500-r6/trials/02-long-20261227T180402Z-whmdwd15/drc.json",
+        "/home/markf/dev/nio/fujinet-nio-workspace/repos/fujinet-nio-hardware/amiga/integrated-a500-r6/trials/02-long-20261227T180402Z-whmdwd15/checked-project/integrated-a500-r5.kicad_pcb"
+      ],
+      "exit_code": 0
+    },
+    "erc": {
+      "command": [
+        "kicad-cli",
+        "sch",
+        "erc",
+        "--format",
+        "json",
+        "-o",
+        "/home/markf/dev/nio/fujinet-nio-workspace/repos/fujinet-nio-hardware/amiga/integrated-a500-r6/trials/02-long-20261227T180402Z-whmdwd15/erc.json",
+        "/home/markf/dev/nio/fujinet-nio-workspace/repos/fujinet-nio-hardware/amiga/integrated-a500-r6/trials/02-long-20261227T180402Z-whmdwd15/checked-project/integrated-a500-r5.kicad_sch"
+      ],
+      "exit_code": 0
+    },
+    "manufacturing-connectivity": {
+      "command": [
+        "/usr/bin/python3",
+        "-c",
+        "import sys; from pathlib import Path; exec(compile(Path(sys.argv[4]).read_text(), sys.argv[5], 'exec'), {'__file__':sys.argv[5], '__name__':'__main__'})",
+        "/home/markf/dev/nio/fujinet-nio-workspace/repos/fujinet-nio-hardware/amiga/integrated-a500-r6/trials/02-long-20261227T180402Z-whmdwd15/checked-project/integrated-a500-r5.kicad_pcb",
+        "/home/markf/dev/nio/fujinet-nio-workspace/repos/fujinet-nio-hardware/amiga/integrated-a500-r6/trials/02-long-20261227T180402Z-whmdwd15/drc.json",
+        "/home/markf/dev/nio/fujinet-nio-workspace/repos/fujinet-nio-hardware/amiga/integrated-a500-r6/trials/02-long-20261227T180402Z-whmdwd15/verification.json",
+        "/home/markf/dev/nio/fujinet-nio-workspace/repos/fujinet-nio-hardware/amiga/integrated-a500-r6/trials/02-long-20261227T180402Z-whmdwd15/verification-script-used.py.txt",
+        "/home/markf/dev/nio/fujinet-nio-workspace/repos/fujinet-nio-hardware/amiga/integrated-a500-r6/evidence/verify-board.py"
+      ],
+      "exit_code": 0
+    },
+    "placement-preservation": {
+      "command": [
+        "/usr/bin/python3",
+        "-c",
+        "\nimport pcbnew as p,sys,json,os\nfrom pathlib import Path\nold=p.LoadBoard(sys.argv[1]);new=p.LoadBoard(sys.argv[2])\ndef fp(b):\n return {f.GetReference():(f.m_Uuid.AsString(),f.GetPosition().x,f.GetPosition().y,f.GetOrientationDegrees(),f.GetLayer(),f.IsLocked(),[(t.GetText(),t.GetPosition().x,t.GetPosition().y,t.GetTextSize().x,t.GetTextSize().y,t.GetTextAngle().AsDegrees(),t.IsVisible()) for t in (f.Reference(),f.Value())]) for f in b.GetFootprints()}\ndef groups(b):return sorted((g.m_Uuid.AsString(),g.GetName(),g.IsLocked(),sorted(x.m_Uuid.AsString() for x in g.GetItems())) for g in b.Groups())\na,z=fp(old),fp(new);excluded=set(json.load(open(sys.argv[3]))['excluded_usb_nets'])\nv={'changed_footprints_or_fields':[k for k in a.keys()|z.keys() if a.get(k)!=z.get(k)],'groups_equal':groups(old)==groups(new),'unexpected_USB_copper':[t.m_Uuid.AsString() for t in new.GetTracks() if str(t.GetNetname()) in excluded]}\nPath(sys.argv[4]).write_text(json.dumps(v,indent=2));os._exit(0)\n",
+        "/home/markf/dev/nio/fujinet-nio-workspace/repos/fujinet-nio-hardware/amiga/integrated-a500-r6/trials/02-long-20261227T180402Z-whmdwd15/input.kicad_pcb",
+        "/home/markf/dev/nio/fujinet-nio-workspace/repos/fujinet-nio-hardware/amiga/integrated-a500-r6/trials/02-long-20261227T180402Z-whmdwd15/checked-project/integrated-a500-r5.kicad_pcb",
+        "/home/markf/dev/nio/fujinet-nio-workspace/repos/fujinet-nio-hardware/amiga/integrated-a500-r6/trials/02-long-20261227T180402Z-whmdwd15/scope.json",
+        "/home/markf/dev/nio/fujinet-nio-workspace/repos/fujinet-nio-hardware/amiga/integrated-a500-r6/trials/02-long-20261227T180402Z-whmdwd15/placement-preservation.json"
+      ],
+      "exit_code": 0
+    }
+  }
+}

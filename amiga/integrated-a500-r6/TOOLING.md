@@ -29,3 +29,5 @@ Owner-run result: trials/01-long-20261227T170611Z-saboxuhu, Kelvin 0.2.0 complet
 
 ## Trial 02 preparation
 MCP move_footprint/update_silkscreen/edit_text used for candidate edits; native pcbnew read-back and KiCad CLI refill/DRC/parity/ERC used independently. Full project in trials/02/project; change manifest and comparison evidence alongside. Root placement and Trial 01 remain unchanged. Standalone runner will pin this candidate and reuse Trial 01 settings/validation; agent must not execute routing.
+
+Runner: `./run-trial-02.sh` from R6 (or workspace-relative command in STATUS.md). Uses pinned b8edca63 complete project on a fresh disposable copy, same command as successful Trial 01 except path. No external timeout; --max-seconds 43200. --prepare-only exercises copy and all post-checks without routing. bash -n and preparation-only checks passed; evidence trials/02/runner-preflight.json. Results go to trials/02-long-<UTC>-<random>; state.json/summary.json identify completion. No routing executed by agent.
