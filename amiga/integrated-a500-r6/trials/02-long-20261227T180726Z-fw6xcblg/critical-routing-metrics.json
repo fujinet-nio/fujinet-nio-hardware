@@ -1,0 +1,618 @@
+{
+  "nets": {
+    "/3V3_BUS": {
+      "track_length_mm": 206.343,
+      "vias": 10,
+      "width_lengths_mm": {
+        "0.3004": 206.343
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/RP_BOOT_N": {
+      "track_length_mm": 17.414,
+      "vias": 4,
+      "width_lengths_mm": {
+        "0.2": 17.414
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/RP2350B and support/QSPI_SD1": {
+      "track_length_mm": 10.76,
+      "vias": 2,
+      "width_lengths_mm": {
+        "0.2": 10.76
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/RP2350B and support/QSPI_SD2": {
+      "track_length_mm": 9.557,
+      "vias": 2,
+      "width_lengths_mm": {
+        "0.2": 9.557
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/RP2350B and support/QSPI_SD0": {
+      "track_length_mm": 14.089,
+      "vias": 2,
+      "width_lengths_mm": {
+        "0.2": 14.089
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/RP2350B and support/QSPI_SCLK": {
+      "track_length_mm": 14.196,
+      "vias": 2,
+      "width_lengths_mm": {
+        "0.2": 14.196
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/RP2350B and support/QSPI_SD3": {
+      "track_length_mm": 17.445,
+      "vias": 2,
+      "width_lengths_mm": {
+        "0.2": 17.445
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/3V3": {
+      "track_length_mm": 771.393,
+      "vias": 28,
+      "width_lengths_mm": {
+        "0.3004": 763.193,
+        "0.23": 7.2,
+        "0.25": 1.0
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/VBUS_C": {
+      "track_length_mm": 41.893,
+      "vias": 2,
+      "width_lengths_mm": {
+        "0.2": 41.893
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/ESP32-S3 module and microSD/ESP_VBUS_VALID": {
+      "track_length_mm": 23.713,
+      "vias": 0,
+      "width_lengths_mm": {
+        "0.2": 23.713
+      },
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    "/USB-C power and qualification/CC_VBUS_DET": {
+      "track_length_mm": 2.247,
+      "vias": 0,
+      "width_lengths_mm": {
+        "0.2": 2.247
+      },
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    "/RP2350B and support/RP_LX": {
+      "track_length_mm": 4.04,
+      "vias": 0,
+      "width_lengths_mm": {
+        "0.2": 4.04
+      },
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    "/RP2350B and support/RP_DVDD": {
+      "track_length_mm": 38.464,
+      "vias": 2,
+      "width_lengths_mm": {
+        "0.2": 38.464
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/RP2350B and support/RP_XIN": {
+      "track_length_mm": 8.344,
+      "vias": 2,
+      "width_lengths_mm": {
+        "0.2": 8.344
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/VBUS_PROTECTED": {
+      "track_length_mm": 36.031,
+      "vias": 10,
+      "width_lengths_mm": {
+        "0.2": 36.031
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/Protected USB input/VBUS_LIMITED": {
+      "track_length_mm": 41.898,
+      "vias": 2,
+      "width_lengths_mm": {
+        "0.2": 41.898
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/USB-C power and qualification/BUCK_SS": {
+      "track_length_mm": 3.649,
+      "vias": 2,
+      "width_lengths_mm": {
+        "0.2": 3.649
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/USB-C power and qualification/BUCK_SW": {
+      "track_length_mm": 4.668,
+      "vias": 0,
+      "width_lengths_mm": {
+        "0.2": 4.668
+      },
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    "/USB-C power and qualification/BUCK_FB": {
+      "track_length_mm": 5.91,
+      "vias": 4,
+      "width_lengths_mm": {
+        "0.2": 5.91
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    },
+    "/RP2350B and support/RP_XOUT": {
+      "track_length_mm": 6.602,
+      "vias": 2,
+      "width_lengths_mm": {
+        "0.2": 6.602
+      },
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ]
+    }
+  },
+  "reference_centerline_screen": {
+    "/RP_BOOT_N": {
+      "samples": 73,
+      "missing": 9,
+      "examples_mm": [
+        [
+          51.868,
+          63.443,
+          "F.Cu"
+        ],
+        [
+          53.75,
+          63.076,
+          "F.Cu"
+        ],
+        [
+          60.545,
+          67.9,
+          "B.Cu"
+        ],
+        [
+          60.35,
+          67.9,
+          "B.Cu"
+        ],
+        [
+          58.4,
+          67.9,
+          "B.Cu"
+        ],
+        [
+          58.4,
+          67.9,
+          "B.Cu"
+        ],
+        [
+          57.706,
+          67.206,
+          "B.Cu"
+        ],
+        [
+          57.567,
+          67.067,
+          "B.Cu"
+        ],
+        [
+          57.428,
+          66.928,
+          "B.Cu"
+        ]
+      ]
+    },
+    "/RP2350B and support/QSPI_SD1": {
+      "samples": 49,
+      "missing": 3,
+      "examples_mm": [
+        [
+          57.832,
+          66.287,
+          "F.Cu"
+        ],
+        [
+          58.029,
+          66.287,
+          "F.Cu"
+        ],
+        [
+          62.492,
+          67.415,
+          "B.Cu"
+        ]
+      ]
+    },
+    "/RP2350B and support/QSPI_SD2": {
+      "samples": 41,
+      "missing": 2,
+      "examples_mm": [
+        [
+          63.0,
+          66.57,
+          "F.Cu"
+        ],
+        [
+          63.0,
+          66.57,
+          "F.Cu"
+        ]
+      ]
+    },
+    "/RP2350B and support/QSPI_SD0": {
+      "samples": 67,
+      "missing": 3,
+      "examples_mm": [
+        [
+          63.405,
+          66.504,
+          "F.Cu"
+        ],
+        [
+          58.08,
+          56.413,
+          "F.Cu"
+        ],
+        [
+          61.576,
+          58.169,
+          "B.Cu"
+        ]
+      ]
+    },
+    "/RP2350B and support/QSPI_SCLK": {
+      "samples": 67,
+      "missing": 8,
+      "examples_mm": [
+        [
+          62.935,
+          65.731,
+          "B.Cu"
+        ],
+        [
+          62.935,
+          65.917,
+          "B.Cu"
+        ],
+        [
+          62.935,
+          66.102,
+          "B.Cu"
+        ],
+        [
+          62.935,
+          66.102,
+          "B.Cu"
+        ],
+        [
+          63.038,
+          66.206,
+          "B.Cu"
+        ],
+        [
+          63.142,
+          66.309,
+          "B.Cu"
+        ],
+        [
+          63.245,
+          66.412,
+          "B.Cu"
+        ],
+        [
+          63.245,
+          66.412,
+          "B.Cu"
+        ]
+      ]
+    },
+    "/RP2350B and support/QSPI_SD3": {
+      "samples": 94,
+      "missing": 22,
+      "examples_mm": [
+        [
+          61.739,
+          66.019,
+          "B.Cu"
+        ],
+        [
+          61.848,
+          66.127,
+          "B.Cu"
+        ],
+        [
+          61.956,
+          66.236,
+          "B.Cu"
+        ],
+        [
+          62.065,
+          66.344,
+          "B.Cu"
+        ],
+        [
+          56.295,
+          62.743,
+          "B.Cu"
+        ],
+        [
+          56.428,
+          62.876,
+          "B.Cu"
+        ],
+        [
+          56.561,
+          63.009,
+          "B.Cu"
+        ],
+        [
+          62.962,
+          67.412,
+          "B.Cu"
+        ],
+        [
+          63.132,
+          67.412,
+          "B.Cu"
+        ],
+        [
+          62.065,
+          66.344,
+          "B.Cu"
+        ]
+      ]
+    },
+    "/RP2350B and support/RP_XIN": {
+      "samples": 37,
+      "missing": 4,
+      "examples_mm": [
+        [
+          63.54,
+          77.61,
+          "F.Cu"
+        ],
+        [
+          63.67,
+          77.48,
+          "F.Cu"
+        ],
+        [
+          63.8,
+          77.35,
+          "F.Cu"
+        ],
+        [
+          63.8,
+          77.35,
+          "F.Cu"
+        ]
+      ]
+    },
+    "/RP2350B and support/RP_XOUT": {
+      "samples": 27,
+      "missing": 0,
+      "examples_mm": []
+    }
+  },
+  "critical_signal_via_returns": [
+    {
+      "net": "/RP_BOOT_N",
+      "xy_mm": [
+        54.65,
+        64.15
+      ],
+      "nearest_ground_via_mm": 3.825
+    },
+    {
+      "net": "/RP_BOOT_N",
+      "xy_mm": [
+        51.8,
+        62.925
+      ],
+      "nearest_ground_via_mm": 6.786
+    },
+    {
+      "net": "/RP_BOOT_N",
+      "xy_mm": [
+        53.75,
+        62.575
+      ],
+      "nearest_ground_via_mm": 4.981
+    },
+    {
+      "net": "/RP_BOOT_N",
+      "xy_mm": [
+        62.3,
+        67.9
+      ],
+      "nearest_ground_via_mm": 3.918
+    },
+    {
+      "net": "/RP2350B and support/QSPI_SD1",
+      "xy_mm": [
+        61.365,
+        66.2875
+      ],
+      "nearest_ground_via_mm": 2.989
+    },
+    {
+      "net": "/RP2350B and support/QSPI_SD1",
+      "xy_mm": [
+        62.915,
+        67.8875
+      ],
+      "nearest_ground_via_mm": 4.518
+    },
+    {
+      "net": "/RP2350B and support/QSPI_SD2",
+      "xy_mm": [
+        56.735,
+        62.5375
+      ],
+      "nearest_ground_via_mm": 2.372
+    },
+    {
+      "net": "/RP2350B and support/QSPI_SD2",
+      "xy_mm": [
+        62.535,
+        66.3375
+      ],
+      "nearest_ground_via_mm": 4.122
+    },
+    {
+      "net": "/RP2350B and support/QSPI_SD0",
+      "xy_mm": [
+        63.405,
+        65.9125
+      ],
+      "nearest_ground_via_mm": 5.06
+    },
+    {
+      "net": "/RP2350B and support/QSPI_SD0",
+      "xy_mm": [
+        58.605,
+        56.4125
+      ],
+      "nearest_ground_via_mm": 4.071
+    },
+    {
+      "net": "/RP2350B and support/QSPI_SCLK",
+      "xy_mm": [
+        56.635,
+        57.7625
+      ],
+      "nearest_ground_via_mm": 6.447
+    },
+    {
+      "net": "/RP2350B and support/QSPI_SCLK",
+      "xy_mm": [
+        63.885,
+        66.3625
+      ],
+      "nearest_ground_via_mm": 4.575
+    },
+    {
+      "net": "/RP2350B and support/QSPI_SD3",
+      "xy_mm": [
+        64.165,
+        67.7625
+      ],
+      "nearest_ground_via_mm": 3.956
+    },
+    {
+      "net": "/RP2350B and support/QSPI_SD3",
+      "xy_mm": [
+        55.365,
+        61.8125
+      ],
+      "nearest_ground_via_mm": 3.891
+    },
+    {
+      "net": "/RP2350B and support/RP_XIN",
+      "xy_mm": [
+        63.15,
+        78.0
+      ],
+      "nearest_ground_via_mm": 8.028
+    },
+    {
+      "net": "/RP2350B and support/RP_XIN",
+      "xy_mm": [
+        63.15,
+        81.6
+      ],
+      "nearest_ground_via_mm": 11.368
+    },
+    {
+      "net": "/RP2350B and support/RP_XOUT",
+      "xy_mm": [
+        64.1,
+        77.7
+      ],
+      "nearest_ground_via_mm": 7.374
+    },
+    {
+      "net": "/RP2350B and support/RP_XOUT",
+      "xy_mm": [
+        66.35,
+        79.95
+      ],
+      "nearest_ground_via_mm": 9.157
+    }
+  ],
+  "U20_region_vias": 113,
+  "notes": [
+    "Lengths sum saved copper, not endpoint delay or skew sign-off.",
+    "Reference screen samples centerline every <=0.2 mm; excludes own-net via neighborhoods of 0.5 mm. It is not a complete return-path test.",
+    "Nearest GND PCB via excludes footprint-internal ground holes; distance alone is not a compliance limit."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "raw_project_hash_changes": [],
+  "protected_CAD_hash_changes": [],
+  "reviewed_board_sha256": "57a76791ec655fed4409e98212e060a8c0f977a73d9e9612b4e5b1c8e81d9bb9",
+  "independent_refill": "kicad-cli pcb drc --refill-zones --schematic-parity --format json (no --save-board)",
+  "moved_or_routed_in_review": false
+}

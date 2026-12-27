@@ -1,0 +1,2402 @@
+{
+  "trials": [
+    {
+      "joins": {
+        "/AMIGA_D14": 1,
+        "/AMIGA_D13": 1,
+        "/AMIGA_D11": 1,
+        "/AMIGA_D10": 1,
+        "/AMIGA_D9": 1,
+        "/AMIGA_D8": 1,
+        "/BUS_DISABLE": 1,
+        "/USB routing and physical recovery/PC_DP": 5,
+        "/USB routing and physical recovery/PC_DM": 5,
+        "/CC2": 1,
+        "/ESP32-S3 module and microSD/ESP_USB_DM": 1,
+        "/ESP_DM": 1,
+        "/ESP32-S3 module and microSD/ESP_USB_DP": 1,
+        "/A500 socket and input buffers/AMIGA_A5": 1,
+        "/Z_A8": 1,
+        "/Z_A7": 1,
+        "/RP2350B and support/RP_LX": 1,
+        "/RP2350B and support/RP_DVDD": 2,
+        "/Hardware bus interlocks/LO_ACTIVE": 1,
+        "/ACK_REQ_C": 1,
+        "/Hardware bus interlocks/ANY_LANE": 1,
+        "/Hardware bus interlocks/CYCLE_OK": 1,
+        "/Z_A23": 2,
+        "/Z_A22": 2,
+        "/Z_A19": 1,
+        "/Z_A21": 1,
+        "/A500 socket and input buffers/AMIGA_A21": 1,
+        "/A500 socket and input buffers/AMIGA_A22": 1,
+        "/A500 socket and input buffers/AMIGA_A23": 1,
+        "/A500 socket and input buffers/AMIGA_AS_N": 1,
+        "/Z_AS_N": 1,
+        "/Z_A20": 1,
+        "/Z_LDS_N": 1,
+        "/Z_UDS_N": 1,
+        "/Z_READ": 1,
+        "/Hardware bus interlocks/DATA_VALID": 1,
+        "/WAIT_SINK": 1,
+        "/IRQ_SINK": 1,
+        "/USB routing and physical recovery/FLASH_ESP": 1,
+        "/ESP_DP": 1,
+        "/TX_LO_N": 1,
+        "/Z_A15": 1,
+        "/Z_A14": 1,
+        "/Z_A11": 1,
+        "/Z_A10": 1,
+        "/RP2350B and support/RP_USB_DM": 1,
+        "/RP_DM": 1,
+        "/ACK_REQ": 1,
+        "/A500 socket and input buffers/AMIGA_UDS_N": 1,
+        "/AMIGA_D0": 1,
+        "/AMIGA_D1": 1,
+        "/AMIGA_D2": 1,
+        "/AMIGA_D3": 1,
+        "/AMIGA_D7": 1,
+        "/AMIGA_D4": 1,
+        "/AMIGA_D6": 1,
+        "/AMIGA_D5": 1,
+        "/RUN_MODE": 1,
+        "/RP2350B and support/RP_USB_DP": 1,
+        "/RP_DP": 1,
+        "/Z_D1": 1,
+        "/Z_D6": 1,
+        "/USB routing and physical recovery/LINK_DP": 1,
+        "/USB routing and physical recovery/LINK_DM": 1
+      },
+      "nets": {
+        "/TX_HI_N": {
+          "length_mm": 120.58,
+          "vias": 4,
+          "segments": 25
+        },
+        "/Z_D8": {
+          "length_mm": 24.171,
+          "vias": 4,
+          "segments": 11
+        },
+        "/Z_D9": {
+          "length_mm": 22.573,
+          "vias": 4,
+          "segments": 11
+        },
+        "/Z_D10": {
+          "length_mm": 22.567,
+          "vias": 4,
+          "segments": 13
+        },
+        "/Z_D11": {
+          "length_mm": 26.387,
+          "vias": 4,
+          "segments": 13
+        },
+        "/Z_D12": {
+          "length_mm": 28.575,
+          "vias": 6,
+          "segments": 15
+        },
+        "/Z_D13": {
+          "length_mm": 22.835,
+          "vias": 4,
+          "segments": 11
+        },
+        "/Z_D14": {
+          "length_mm": 22.945,
+          "vias": 4,
+          "segments": 11
+        },
+        "/Z_D15": {
+          "length_mm": 26.486,
+          "vias": 4,
+          "segments": 13
+        },
+        "/GND": {
+          "length_mm": 1282.114,
+          "vias": 39,
+          "segments": 908
+        },
+        "/AMIGA_D15": {
+          "length_mm": 88.276,
+          "vias": 10,
+          "segments": 27
+        },
+        "/AMIGA_D14": {
+          "length_mm": 2.544,
+          "vias": 0,
+          "segments": 3
+        },
+        "/AMIGA_D13": {
+          "length_mm": 2.544,
+          "vias": 0,
+          "segments": 3
+        },
+        "/AMIGA_D12": {
+          "length_mm": 126.481,
+          "vias": 16,
+          "segments": 45
+        },
+        "/AMIGA_D11": {
+          "length_mm": 2.544,
+          "vias": 0,
+          "segments": 3
+        },
+        "/AMIGA_D10": {
+          "length_mm": 2.544,
+          "vias": 0,
+          "segments": 3
+        },
+        "/AMIGA_D9": {
+          "length_mm": 2.544,
+          "vias": 0,
+          "segments": 3
+        },
+        "/AMIGA_D8": {
+          "length_mm": 2.544,
+          "vias": 0,
+          "segments": 3
+        },
+        "/BUS_DISABLE": {
+          "length_mm": 75.084,
+          "vias": 6,
+          "segments": 46
+        },
+        "/3V3_BUS": {
+          "length_mm": 192.116,
+          "vias": 16,
+          "segments": 120
+        },
+        "/RP_BOOT_N": {
+          "length_mm": 14.817,
+          "vias": 2,
+          "segments": 10
+        },
+        "/RP2350B and support/QSPI_SD1": {
+          "length_mm": 11.06,
+          "vias": 2,
+          "segments": 6
+        },
+        "/RP2350B and support/QSPI_SD2": {
+          "length_mm": 10.347,
+          "vias": 2,
+          "segments": 6
+        },
+        "/RP2350B and support/QSPI_SD0": {
+          "length_mm": 13.046,
+          "vias": 2,
+          "segments": 9
+        },
+        "/RP2350B and support/QSPI_SCLK": {
+          "length_mm": 17.431,
+          "vias": 2,
+          "segments": 10
+        },
+        "/RP2350B and support/QSPI_SD3": {
+          "length_mm": 22.298,
+          "vias": 2,
+          "segments": 9
+        },
+        "/3V3": {
+          "length_mm": 775.988,
+          "vias": 27,
+          "segments": 454
+        },
+        "/VBUS_C": {
+          "length_mm": 41.81,
+          "vias": 2,
+          "segments": 26
+        },
+        "/CC1": {
+          "length_mm": 13.215,
+          "vias": 4,
+          "segments": 13
+        },
+        "/CC2": {
+          "length_mm": 6.507,
+          "vias": 2,
+          "segments": 6
+        },
+        "/ESP_EN": {
+          "length_mm": 122.956,
+          "vias": 4,
+          "segments": 22
+        },
+        "/ESP32-S3 module and microSD/LED_NET_GPIO": {
+          "length_mm": 52.679,
+          "vias": 2,
+          "segments": 13
+        },
+        "/ESP32-S3 module and microSD/LED_DISK_GPIO": {
+          "length_mm": 38.729,
+          "vias": 4,
+          "segments": 12
+        },
+        "/ESP32-S3 module and microSD/ESP_STRAP46": {
+          "length_mm": 2.181,
+          "vias": 0,
+          "segments": 2
+        },
+        "/ESP32-S3 module and microSD/SD_MISO": {
+          "length_mm": 29.296,
+          "vias": 4,
+          "segments": 12
+        },
+        "/ESP32-S3 module and microSD/SD_CS": {
+          "length_mm": 35.671,
+          "vias": 2,
+          "segments": 12
+        },
+        "/ESP32-S3 module and microSD/SD_MOSI": {
+          "length_mm": 35.544,
+          "vias": 2,
+          "segments": 14
+        },
+        "/ESP32-S3 module and microSD/SD_CLK": {
+          "length_mm": 2.189,
+          "vias": 0,
+          "segments": 2
+        },
+        "/ESP32-S3 module and microSD/ESP_VBUS_VALID": {
+          "length_mm": 23.713,
+          "vias": 0,
+          "segments": 6
+        },
+        "/ESP32-S3 module and microSD/ESP_STRAP45": {
+          "length_mm": 8.561,
+          "vias": 0,
+          "segments": 9
+        },
+        "/ESP_BOOT_N": {
+          "length_mm": 169.378,
+          "vias": 4,
+          "segments": 36
+        },
+        "/ESP32-S3 module and microSD/ESP_RXD0": {
+          "length_mm": 108.66,
+          "vias": 1,
+          "segments": 10
+        },
+        "/ESP32-S3 module and microSD/ESP_TXD0": {
+          "length_mm": 90.503,
+          "vias": 1,
+          "segments": 10
+        },
+        "/RX_HI_N": {
+          "length_mm": 53.768,
+          "vias": 6,
+          "segments": 18
+        },
+        "/ESP32-S3 module and microSD/LED_NET_A": {
+          "length_mm": 9.474,
+          "vias": 0,
+          "segments": 6
+        },
+        "/RP_RUN": {
+          "length_mm": 196.935,
+          "vias": 5,
+          "segments": 47
+        },
+        "/3V3_AON": {
+          "length_mm": 51.726,
+          "vias": 0,
+          "segments": 33
+        },
+        "/ESP32-S3 module and microSD/LED_DISK_A": {
+          "length_mm": 9.474,
+          "vias": 0,
+          "segments": 6
+        },
+        "/A500 socket and input buffers/AMIGA_A1": {
+          "length_mm": 38.702,
+          "vias": 4,
+          "segments": 10
+        },
+        "/A500 socket and input buffers/AMIGA_A2": {
+          "length_mm": 31.341,
+          "vias": 2,
+          "segments": 7
+        },
+        "/A500 socket and input buffers/AMIGA_A3": {
+          "length_mm": 47.362,
+          "vias": 1,
+          "segments": 13
+        },
+        "/A500 socket and input buffers/AMIGA_A4": {
+          "length_mm": 41.889,
+          "vias": 3,
+          "segments": 11
+        },
+        "/A500 socket and input buffers/AMIGA_A6": {
+          "length_mm": 50.726,
+          "vias": 2,
+          "segments": 12
+        },
+        "/A500 socket and input buffers/AMIGA_A7": {
+          "length_mm": 35.187,
+          "vias": 1,
+          "segments": 8
+        },
+        "/A500 socket and input buffers/AMIGA_A8": {
+          "length_mm": 32.114,
+          "vias": 1,
+          "segments": 8
+        },
+        "/Z_A6": {
+          "length_mm": 16.646,
+          "vias": 2,
+          "segments": 5
+        },
+        "/Z_A5": {
+          "length_mm": 15.242,
+          "vias": 2,
+          "segments": 6
+        },
+        "/Z_A4": {
+          "length_mm": 15.118,
+          "vias": 2,
+          "segments": 6
+        },
+        "/Z_A3": {
+          "length_mm": 29.625,
+          "vias": 2,
+          "segments": 14
+        },
+        "/Z_A2": {
+          "length_mm": 19.672,
+          "vias": 2,
+          "segments": 10
+        },
+        "/Z_A1": {
+          "length_mm": 16.95,
+          "vias": 2,
+          "segments": 5
+        },
+        "/USB-C power and qualification/CC_PORT": {
+          "length_mm": 2.152,
+          "vias": 2,
+          "segments": 6
+        },
+        "/USB-C power and qualification/CC_VBUS_DET": {
+          "length_mm": 2.247,
+          "vias": 0,
+          "segments": 2
+        },
+        "/USB-C power and qualification/CC_LOW_CURRENT": {
+          "length_mm": 16.274,
+          "vias": 2,
+          "segments": 12
+        },
+        "/Host interface power guard/MAIN_SENSE": {
+          "length_mm": 17.336,
+          "vias": 0,
+          "segments": 10
+        },
+        "/Protected USB input/EFUSE_UVLO": {
+          "length_mm": 5.165,
+          "vias": 0,
+          "segments": 4
+        },
+        "/RP2350B and support/RP_DVDD": {
+          "length_mm": 23.67,
+          "vias": 4,
+          "segments": 23
+        },
+        "/BUS_PERMIT": {
+          "length_mm": 118.099,
+          "vias": 16,
+          "segments": 49
+        },
+        "/RX_LO_N": {
+          "length_mm": 73.023,
+          "vias": 4,
+          "segments": 27
+        },
+        "/Hardware bus interlocks/WRITE_RECEIVE": {
+          "length_mm": 25.85,
+          "vias": 2,
+          "segments": 10
+        },
+        "/Hardware bus interlocks/LO_ACTIVE": {
+          "length_mm": 46.961,
+          "vias": 6,
+          "segments": 22
+        },
+        "/Hardware bus interlocks/WAIT_PENDING": {
+          "length_mm": 23.543,
+          "vias": 6,
+          "segments": 20
+        },
+        "/Hardware bus interlocks/CYCLE_OK": {
+          "length_mm": 30.523,
+          "vias": 6,
+          "segments": 23
+        },
+        "/Host interface power guard/GUARD_RESET_BASE": {
+          "length_mm": 10.986,
+          "vias": 4,
+          "segments": 10
+        },
+        "/Hardware bus interlocks/IO_TOP": {
+          "length_mm": 5.725,
+          "vias": 2,
+          "segments": 3
+        },
+        "/Hardware bus interlocks/A20_LOW": {
+          "length_mm": 19.38,
+          "vias": 2,
+          "segments": 11
+        },
+        "/Z_A19": {
+          "length_mm": 27.69,
+          "vias": 2,
+          "segments": 9
+        },
+        "/Hardware bus interlocks/IO_WINDOW": {
+          "length_mm": 6.263,
+          "vias": 2,
+          "segments": 5
+        },
+        "/Hardware bus interlocks/SAFE": {
+          "length_mm": 163.083,
+          "vias": 12,
+          "segments": 38
+        },
+        "/Hardware bus interlocks/AS_ACTIVE": {
+          "length_mm": 34.888,
+          "vias": 4,
+          "segments": 9
+        },
+        "/Z_A21": {
+          "length_mm": 35.757,
+          "vias": 4,
+          "segments": 15
+        },
+        "/Host interface power guard/HOST_LDO_IN": {
+          "length_mm": 10.273,
+          "vias": 6,
+          "segments": 18
+        },
+        "/Host interface power guard/HOST_5V_LIMITED": {
+          "length_mm": 3.362,
+          "vias": 0,
+          "segments": 1
+        },
+        "/A500 socket and input buffers/AMIGA_A17": {
+          "length_mm": 48.463,
+          "vias": 4,
+          "segments": 12
+        },
+        "/A500 socket and input buffers/AMIGA_A18": {
+          "length_mm": 52.555,
+          "vias": 7,
+          "segments": 11
+        },
+        "/A500 socket and input buffers/AMIGA_A19": {
+          "length_mm": 66.711,
+          "vias": 7,
+          "segments": 16
+        },
+        "/A500 socket and input buffers/AMIGA_A20": {
+          "length_mm": 56.754,
+          "vias": 9,
+          "segments": 16
+        },
+        "/Z_AS_N": {
+          "length_mm": 52.876,
+          "vias": 2,
+          "segments": 10
+        },
+        "/Z_A20": {
+          "length_mm": 27.659,
+          "vias": 2,
+          "segments": 8
+        },
+        "/Z_A18": {
+          "length_mm": 35.383,
+          "vias": 2,
+          "segments": 9
+        },
+        "/Z_A17": {
+          "length_mm": 26.813,
+          "vias": 2,
+          "segments": 7
+        },
+        "/Host interface power guard/HOST_ILIM": {
+          "length_mm": 4.14,
+          "vias": 0,
+          "segments": 3
+        },
+        "/USB-C power and qualification/DISCHARGE": {
+          "length_mm": 2.994,
+          "vias": 0,
+          "segments": 2
+        },
+        "/USB-C power and qualification/5V_MAIN": {
+          "length_mm": 13.038,
+          "vias": 0,
+          "segments": 15
+        },
+        "/AMIGA_5V": {
+          "length_mm": 75.465,
+          "vias": 5,
+          "segments": 26
+        },
+        "/RP2350B and support/RP_XIN": {
+          "length_mm": 16.623,
+          "vias": 0,
+          "segments": 12
+        },
+        "/Protected USB input/EFUSE_OVLO": {
+          "length_mm": 4.951,
+          "vias": 0,
+          "segments": 3
+        },
+        "/Z_LDS_N": {
+          "length_mm": 23.201,
+          "vias": 2,
+          "segments": 13
+        },
+        "/Hardware bus interlocks/HI_ACTIVE": {
+          "length_mm": 89.79,
+          "vias": 8,
+          "segments": 22
+        },
+        "/Z_UDS_N": {
+          "length_mm": 14.63,
+          "vias": 2,
+          "segments": 7
+        },
+        "/Hardware bus interlocks/WRITE_CYCLE": {
+          "length_mm": 18.879,
+          "vias": 2,
+          "segments": 12
+        },
+        "/Z_READ": {
+          "length_mm": 31.696,
+          "vias": 4,
+          "segments": 18
+        },
+        "/Hardware bus interlocks/DATA_RECEIVE": {
+          "length_mm": 28.338,
+          "vias": 2,
+          "segments": 15
+        },
+        "/Hardware bus interlocks/DATA_VALID": {
+          "length_mm": 10.0,
+          "vias": 2,
+          "segments": 3
+        },
+        "/Host interface power guard/BUS_CT": {
+          "length_mm": 2.275,
+          "vias": 0,
+          "segments": 1
+        },
+        "/ESP32-S3 module and microSD/SD_CLK_CARD": {
+          "length_mm": 32.643,
+          "vias": 2,
+          "segments": 7
+        },
+        "/Hardware bus interlocks/READ_DRIVE": {
+          "length_mm": 23.741,
+          "vias": 4,
+          "segments": 19
+        },
+        "/ESP32-S3 module and microSD/SD_DAT2": {
+          "length_mm": 9.893,
+          "vias": 0,
+          "segments": 8
+        },
+        "/ESP32-S3 module and microSD/SD_DAT1": {
+          "length_mm": 5.302,
+          "vias": 0,
+          "segments": 12
+        },
+        "/Host interface power guard/IRQ_OE_N": {
+          "length_mm": 12.413,
+          "vias": 4,
+          "segments": 14
+        },
+        "/Host interface power guard/WAIT_OE_N": {
+          "length_mm": 10.362,
+          "vias": 4,
+          "segments": 13
+        },
+        "/RP2350B and support/RP_SWDIO": {
+          "length_mm": 94.036,
+          "vias": 8,
+          "segments": 28
+        },
+        "/RP2350B and support/RP_SWCLK": {
+          "length_mm": 113.988,
+          "vias": 8,
+          "segments": 31
+        },
+        "/VBUS_PROTECTED": {
+          "length_mm": 69.653,
+          "vias": 10,
+          "segments": 50
+        },
+        "/USB-C power and qualification/POWER_ALLOW": {
+          "length_mm": 7.042,
+          "vias": 2,
+          "segments": 5
+        },
+        "/USB-C power and qualification/SOFT_START": {
+          "length_mm": 2.7,
+          "vias": 0,
+          "segments": 2
+        },
+        "/USB routing and physical recovery/FLASH_RP": {
+          "length_mm": 112.603,
+          "vias": 7,
+          "segments": 37
+        },
+        "/BUS_ARM": {
+          "length_mm": 59.554,
+          "vias": 4,
+          "segments": 15
+        },
+        "/USB routing and physical recovery/FLASH_ESP": {
+          "length_mm": 104.458,
+          "vias": 6,
+          "segments": 35
+        },
+        "/ESP32-S3 module and microSD/LED_PWR_A": {
+          "length_mm": 9.474,
+          "vias": 0,
+          "segments": 6
+        },
+        "/Host interface power guard/BUS_SENSE": {
+          "length_mm": 7.123,
+          "vias": 0,
+          "segments": 5
+        },
+        "/RP2350B and support/XTAL_OUT": {
+          "length_mm": 8.477,
+          "vias": 0,
+          "segments": 8
+        },
+        "/Host interface power guard/MAIN_CT": {
+          "length_mm": 2.275,
+          "vias": 0,
+          "segments": 1
+        },
+        "/TX_LO_N": {
+          "length_mm": 1.55,
+          "vias": 0,
+          "segments": 1
+        },
+        "/A500 socket and input buffers/AMIGA_A9": {
+          "length_mm": 18.674,
+          "vias": 1,
+          "segments": 4
+        },
+        "/A500 socket and input buffers/AMIGA_A10": {
+          "length_mm": 17.352,
+          "vias": 1,
+          "segments": 3
+        },
+        "/A500 socket and input buffers/AMIGA_A11": {
+          "length_mm": 18.159,
+          "vias": 1,
+          "segments": 7
+        },
+        "/A500 socket and input buffers/AMIGA_A12": {
+          "length_mm": 20.372,
+          "vias": 1,
+          "segments": 7
+        },
+        "/A500 socket and input buffers/AMIGA_A13": {
+          "length_mm": 22.553,
+          "vias": 2,
+          "segments": 8
+        },
+        "/A500 socket and input buffers/AMIGA_A14": {
+          "length_mm": 24.835,
+          "vias": 2,
+          "segments": 8
+        },
+        "/A500 socket and input buffers/AMIGA_A15": {
+          "length_mm": 27.119,
+          "vias": 2,
+          "segments": 8
+        },
+        "/A500 socket and input buffers/AMIGA_A16": {
+          "length_mm": 34.51,
+          "vias": 2,
+          "segments": 11
+        },
+        "/Z_A16": {
+          "length_mm": 19.115,
+          "vias": 0,
+          "segments": 4
+        },
+        "/Z_A13": {
+          "length_mm": 19.268,
+          "vias": 2,
+          "segments": 12
+        },
+        "/Z_A12": {
+          "length_mm": 26.514,
+          "vias": 4,
+          "segments": 8
+        },
+        "/Z_A9": {
+          "length_mm": 18.831,
+          "vias": 2,
+          "segments": 7
+        },
+        "/Protected USB input/VBUS_LIMITED": {
+          "length_mm": 41.951,
+          "vias": 2,
+          "segments": 23
+        },
+        "/USB-C power and qualification/BUCK_SS": {
+          "length_mm": 3.649,
+          "vias": 2,
+          "segments": 4
+        },
+        "/RP2350B and support/RP_VREG_AVDD": {
+          "length_mm": 3.628,
+          "vias": 2,
+          "segments": 6
+        },
+        "/Host interface power guard/HOST_CT": {
+          "length_mm": 2.275,
+          "vias": 0,
+          "segments": 1
+        },
+        "/AMIGA_INT2_N": {
+          "length_mm": 21.464,
+          "vias": 2,
+          "segments": 7
+        },
+        "/AMIGA_XRDY": {
+          "length_mm": 19.459,
+          "vias": 1,
+          "segments": 6
+        },
+        "/AMIGA_RESET_N": {
+          "length_mm": 46.53,
+          "vias": 4,
+          "segments": 12
+        },
+        "/AMIGA_DTACK_N_C": {
+          "length_mm": 15.409,
+          "vias": 2,
+          "segments": 7
+        },
+        "/AMIGA_BERR_N": {
+          "length_mm": 35.968,
+          "vias": 1,
+          "segments": 8
+        },
+        "/AMIGA_BERR_N_C": {
+          "length_mm": 17.0,
+          "vias": 0,
+          "segments": 7
+        },
+        "/AMIGA_DTACK_N": {
+          "length_mm": 18.966,
+          "vias": 1,
+          "segments": 4
+        },
+        "/AMIGA_RESET_N_C": {
+          "length_mm": 14.555,
+          "vias": 0,
+          "segments": 5
+        },
+        "/Host interface power guard/GUARD_OK_RAW": {
+          "length_mm": 66.712,
+          "vias": 6,
+          "segments": 20
+        },
+        "/USB-C power and qualification/BUCK_SW": {
+          "length_mm": 4.668,
+          "vias": 0,
+          "segments": 6
+        },
+        "/USB-C power and qualification/BUCK_FB": {
+          "length_mm": 5.157,
+          "vias": 0,
+          "segments": 11
+        },
+        "/Protected USB input/EFUSE_ILM": {
+          "length_mm": 5.575,
+          "vias": 2,
+          "segments": 6
+        },
+        "/IRQ_REQ_C": {
+          "length_mm": 8.119,
+          "vias": 0,
+          "segments": 3
+        },
+        "/RP2350B and support/RP_XOUT": {
+          "length_mm": 7.365,
+          "vias": 2,
+          "segments": 4
+        },
+        "/USB routing and physical recovery/RP_BOOT_PULL": {
+          "length_mm": 135.208,
+          "vias": 8,
+          "segments": 27
+        },
+        "/BUS_READY": {
+          "length_mm": 25.711,
+          "vias": 2,
+          "segments": 18
+        },
+        "/DATA_DRIVE": {
+          "length_mm": 23.768,
+          "vias": 2,
+          "segments": 12
+        },
+        "/DATA_DRIVE_C": {
+          "length_mm": 28.824,
+          "vias": 4,
+          "segments": 9
+        },
+        "/ACK_REQ": {
+          "length_mm": 5.819,
+          "vias": 2,
+          "segments": 4
+        },
+        "/BUS_READY_C": {
+          "length_mm": 16.27,
+          "vias": 2,
+          "segments": 9
+        },
+        "/A500 socket and input buffers/AMIGA_READ": {
+          "length_mm": 28.924,
+          "vias": 3,
+          "segments": 13
+        },
+        "/A500 socket and input buffers/AMIGA_LDS_N": {
+          "length_mm": 31.264,
+          "vias": 1,
+          "segments": 8
+        },
+        "/AMIGA_D0": {
+          "length_mm": 2.544,
+          "vias": 0,
+          "segments": 3
+        },
+        "/AMIGA_D1": {
+          "length_mm": 2.544,
+          "vias": 0,
+          "segments": 3
+        },
+        "/AMIGA_D2": {
+          "length_mm": 2.544,
+          "vias": 0,
+          "segments": 3
+        },
+        "/AMIGA_D3": {
+          "length_mm": 2.544,
+          "vias": 0,
+          "segments": 3
+        },
+        "/AMIGA_D7": {
+          "length_mm": 2.544,
+          "vias": 0,
+          "segments": 3
+        },
+        "/AMIGA_D4": {
+          "length_mm": 2.544,
+          "vias": 0,
+          "segments": 3
+        },
+        "/AMIGA_D6": {
+          "length_mm": 2.544,
+          "vias": 0,
+          "segments": 3
+        },
+        "/AMIGA_D5": {
+          "length_mm": 2.544,
+          "vias": 0,
+          "segments": 3
+        },
+        "/Host interface power guard/HOST_SENSE": {
+          "length_mm": 7.123,
+          "vias": 0,
+          "segments": 5
+        },
+        "/Protected USB input/EFUSE_DVDT": {
+          "length_mm": 2.584,
+          "vias": 0,
+          "segments": 2
+        },
+        "/BUS_ARM_C": {
+          "length_mm": 11.768,
+          "vias": 2,
+          "segments": 5
+        },
+        "/RUN_MODE": {
+          "length_mm": 19.473,
+          "vias": 2,
+          "segments": 9
+        },
+        "/RUN_MODE_C": {
+          "length_mm": 10.864,
+          "vias": 2,
+          "segments": 7
+        },
+        "/RP_RUN_C": {
+          "length_mm": 11.982,
+          "vias": 2,
+          "segments": 13
+        },
+        "/Z_D0": {
+          "length_mm": 33.699,
+          "vias": 4,
+          "segments": 11
+        },
+        "/Z_D1": {
+          "length_mm": 15.641,
+          "vias": 2,
+          "segments": 6
+        },
+        "/Z_D2": {
+          "length_mm": 36.753,
+          "vias": 4,
+          "segments": 13
+        },
+        "/Z_D3": {
+          "length_mm": 40.404,
+          "vias": 4,
+          "segments": 20
+        },
+        "/Z_D4": {
+          "length_mm": 72.75,
+          "vias": 4,
+          "segments": 27
+        },
+        "/Z_D5": {
+          "length_mm": 39.86,
+          "vias": 2,
+          "segments": 16
+        },
+        "/Z_D6": {
+          "length_mm": 14.947,
+          "vias": 2,
+          "segments": 6
+        },
+        "/Z_D7": {
+          "length_mm": 53.708,
+          "vias": 4,
+          "segments": 30
+        },
+        "/HOST_BERR_N": {
+          "length_mm": 42.75,
+          "vias": 2,
+          "segments": 15
+        },
+        "/HOST_RESET_N": {
+          "length_mm": 46.94,
+          "vias": 12,
+          "segments": 22
+        },
+        "/Z_CFGIN_N": {
+          "length_mm": 41.841,
+          "vias": 4,
+          "segments": 18
+        },
+        "/IRQ_REQ": {
+          "length_mm": 98.246,
+          "vias": 10,
+          "segments": 33
+        },
+        "/Protected USB input/EFUSE_FAULT_N": {
+          "length_mm": 5.721,
+          "vias": 2,
+          "segments": 6
+        },
+        "/Hardware bus interlocks/SAFE_MODE": {
+          "length_mm": 9.571,
+          "vias": 0,
+          "segments": 7
+        },
+        "/Hardware bus interlocks/SAFE_BASE": {
+          "length_mm": 21.763,
+          "vias": 2,
+          "segments": 9
+        },
+        "/Hardware bus interlocks/SAFE_POWER": {
+          "length_mm": 3.467,
+          "vias": 0,
+          "segments": 6
+        }
+      },
+      "bus": {
+        "host_data": {
+          "joins": 14,
+          "open_nets": 14,
+          "length_mm": 250.373,
+          "vias": 26
+        },
+        "host_address": {
+          "joins": 4,
+          "open_nets": 4,
+          "length_mm": 685.378,
+          "vias": 53
+        },
+        "RP_data": {
+          "joins": 2,
+          "open_nets": 2,
+          "length_mm": 504.301,
+          "vias": 60
+        },
+        "RP_address": {
+          "joins": 13,
+          "open_nets": 11,
+          "length_mm": 350.283,
+          "vias": 32
+        }
+      },
+      "total_length_mm": 8111.502,
+      "via_count": 577
+    },
+    {
+      "joins": {
+        "/Z_D10": 1,
+        "/Z_D13": 1,
+        "/Z_D15": 1,
+        "/BUS_DISABLE": 2,
+        "/USB routing and physical recovery/PC_DP": 5,
+        "/USB routing and physical recovery/PC_DM": 5,
+        "/ESP32-S3 module and microSD/ESP_USB_DM": 1,
+        "/ESP_DM": 1,
+        "/ESP32-S3 module and microSD/ESP_USB_DP": 1,
+        "/RX_HI_N": 1,
+        "/A500 socket and input buffers/AMIGA_A4": 1,
+        "/Z_A7": 1,
+        "/Z_A6": 1,
+        "/Z_A5": 1,
+        "/RP2350B and support/RP_DVDD": 1,
+        "/BUS_PERMIT": 1,
+        "/RX_LO_N": 1,
+        "/Hardware bus interlocks/LO_ACTIVE": 1,
+        "/ACK_REQ_C": 1,
+        "/Z_A23": 1,
+        "/Z_A22": 1,
+        "/Hardware bus interlocks/A20_LOW": 1,
+        "/Z_A19": 1,
+        "/Hardware bus interlocks/SAFE": 1,
+        "/Z_A21": 1,
+        "/A500 socket and input buffers/AMIGA_A20": 1,
+        "/A500 socket and input buffers/AMIGA_A21": 1,
+        "/A500 socket and input buffers/AMIGA_A22": 1,
+        "/A500 socket and input buffers/AMIGA_A23": 1,
+        "/A500 socket and input buffers/AMIGA_AS_N": 1,
+        "/Z_AS_N": 2,
+        "/Z_A20": 1,
+        "/Z_A18": 1,
+        "/Z_A17": 1,
+        "/Z_LDS_N": 1,
+        "/Z_UDS_N": 1,
+        "/Hardware bus interlocks/DATA_VALID": 1,
+        "/RP2350B and support/RP_SWDIO": 1,
+        "/RP2350B and support/RP_SWCLK": 1,
+        "/BUS_ARM": 1,
+        "/ESP_DP": 1,
+        "/Z_A15": 1,
+        "/Z_A13": 1,
+        "/Z_A11": 1,
+        "/Z_A9": 1,
+        "/RP2350B and support/RP_VREG_AVDD": 1,
+        "/AMIGA_RESET_N": 1,
+        "/AMIGA_DTACK_N_C": 1,
+        "/AMIGA_BERR_N": 1,
+        "/AMIGA_BERR_N_C": 1,
+        "/AMIGA_DTACK_N": 1,
+        "/AMIGA_RESET_N_C": 1,
+        "/Host interface power guard/GUARD_OK_RAW": 1,
+        "/RP2350B and support/RP_USB_DM": 1,
+        "/RP_DM": 1,
+        "/BUS_READY": 1,
+        "/DATA_DRIVE": 1,
+        "/DATA_DRIVE_C": 1,
+        "/BUS_READY_C": 1,
+        "/AMIGA_D1": 1,
+        "/AMIGA_D2": 1,
+        "/AMIGA_D3": 2,
+        "/AMIGA_D7": 2,
+        "/AMIGA_D4": 2,
+        "/AMIGA_D6": 2,
+        "/AMIGA_D5": 2,
+        "/RUN_MODE": 2,
+        "/RP2350B and support/RP_USB_DP": 1,
+        "/RP_DP": 1,
+        "/Z_D1": 1,
+        "/Z_D2": 1,
+        "/Z_D3": 1,
+        "/HOST_RESET_N": 1,
+        "/USB routing and physical recovery/LINK_DP": 1,
+        "/USB routing and physical recovery/LINK_DM": 1,
+        "/IRQ_REQ": 1
+      },
+      "nets": {
+        "/TX_HI_N": {
+          "length_mm": 58.471,
+          "vias": 6,
+          "segments": 17
+        },
+        "/Z_D8": {
+          "length_mm": 44.463,
+          "vias": 4,
+          "segments": 16
+        },
+        "/Z_D9": {
+          "length_mm": 49.464,
+          "vias": 4,
+          "segments": 20
+        },
+        "/Z_D10": {
+          "length_mm": 27.527,
+          "vias": 2,
+          "segments": 10
+        },
+        "/Z_D11": {
+          "length_mm": 49.996,
+          "vias": 6,
+          "segments": 22
+        },
+        "/Z_D12": {
+          "length_mm": 101.769,
+          "vias": 8,
+          "segments": 37
+        },
+        "/Z_D13": {
+          "length_mm": 26.497,
+          "vias": 2,
+          "segments": 9
+        },
+        "/Z_D14": {
+          "length_mm": 77.43,
+          "vias": 6,
+          "segments": 33
+        },
+        "/Z_D15": {
+          "length_mm": 28.035,
+          "vias": 2,
+          "segments": 10
+        },
+        "/GND": {
+          "length_mm": 1271.984,
+          "vias": 27,
+          "segments": 846
+        },
+        "/AMIGA_D15": {
+          "length_mm": 30.364,
+          "vias": 2,
+          "segments": 12
+        },
+        "/AMIGA_D14": {
+          "length_mm": 30.177,
+          "vias": 2,
+          "segments": 13
+        },
+        "/AMIGA_D13": {
+          "length_mm": 27.692,
+          "vias": 2,
+          "segments": 8
+        },
+        "/AMIGA_D12": {
+          "length_mm": 28.076,
+          "vias": 2,
+          "segments": 10
+        },
+        "/AMIGA_D11": {
+          "length_mm": 29.147,
+          "vias": 2,
+          "segments": 9
+        },
+        "/AMIGA_D10": {
+          "length_mm": 40.239,
+          "vias": 1,
+          "segments": 19
+        },
+        "/AMIGA_D9": {
+          "length_mm": 38.173,
+          "vias": 3,
+          "segments": 12
+        },
+        "/AMIGA_D8": {
+          "length_mm": 40.951,
+          "vias": 3,
+          "segments": 13
+        },
+        "/BUS_DISABLE": {
+          "length_mm": 47.891,
+          "vias": 6,
+          "segments": 26
+        },
+        "/3V3_BUS": {
+          "length_mm": 206.343,
+          "vias": 10,
+          "segments": 114
+        },
+        "/RP_BOOT_N": {
+          "length_mm": 17.414,
+          "vias": 4,
+          "segments": 16
+        },
+        "/RP2350B and support/QSPI_SD1": {
+          "length_mm": 10.76,
+          "vias": 2,
+          "segments": 10
+        },
+        "/RP2350B and support/QSPI_SD2": {
+          "length_mm": 9.557,
+          "vias": 2,
+          "segments": 7
+        },
+        "/RP2350B and support/QSPI_SD0": {
+          "length_mm": 14.089,
+          "vias": 2,
+          "segments": 7
+        },
+        "/RP2350B and support/QSPI_SCLK": {
+          "length_mm": 14.196,
+          "vias": 2,
+          "segments": 9
+        },
+        "/RP2350B and support/QSPI_SD3": {
+          "length_mm": 17.445,
+          "vias": 2,
+          "segments": 14
+        },
+        "/3V3": {
+          "length_mm": 771.393,
+          "vias": 28,
+          "segments": 433
+        },
+        "/VBUS_C": {
+          "length_mm": 41.893,
+          "vias": 2,
+          "segments": 25
+        },
+        "/CC1": {
+          "length_mm": 12.948,
+          "vias": 4,
+          "segments": 11
+        },
+        "/CC2": {
+          "length_mm": 14.925,
+          "vias": 0,
+          "segments": 8
+        },
+        "/ESP_EN": {
+          "length_mm": 123.406,
+          "vias": 4,
+          "segments": 23
+        },
+        "/ESP32-S3 module and microSD/LED_NET_GPIO": {
+          "length_mm": 59.3,
+          "vias": 2,
+          "segments": 20
+        },
+        "/ESP32-S3 module and microSD/LED_DISK_GPIO": {
+          "length_mm": 38.729,
+          "vias": 4,
+          "segments": 12
+        },
+        "/ESP32-S3 module and microSD/ESP_STRAP46": {
+          "length_mm": 2.181,
+          "vias": 0,
+          "segments": 2
+        },
+        "/ESP32-S3 module and microSD/SD_MISO": {
+          "length_mm": 29.817,
+          "vias": 4,
+          "segments": 16
+        },
+        "/ESP32-S3 module and microSD/SD_CS": {
+          "length_mm": 35.671,
+          "vias": 2,
+          "segments": 12
+        },
+        "/ESP32-S3 module and microSD/SD_MOSI": {
+          "length_mm": 35.544,
+          "vias": 2,
+          "segments": 14
+        },
+        "/ESP32-S3 module and microSD/SD_CLK": {
+          "length_mm": 2.189,
+          "vias": 0,
+          "segments": 2
+        },
+        "/ESP32-S3 module and microSD/ESP_VBUS_VALID": {
+          "length_mm": 23.713,
+          "vias": 0,
+          "segments": 6
+        },
+        "/ESP32-S3 module and microSD/ESP_STRAP45": {
+          "length_mm": 2.181,
+          "vias": 0,
+          "segments": 2
+        },
+        "/ESP_BOOT_N": {
+          "length_mm": 165.802,
+          "vias": 4,
+          "segments": 29
+        },
+        "/ESP32-S3 module and microSD/ESP_RXD0": {
+          "length_mm": 113.662,
+          "vias": 1,
+          "segments": 10
+        },
+        "/ESP32-S3 module and microSD/ESP_TXD0": {
+          "length_mm": 90.131,
+          "vias": 1,
+          "segments": 6
+        },
+        "/RX_HI_N": {
+          "length_mm": 1.55,
+          "vias": 0,
+          "segments": 1
+        },
+        "/ESP32-S3 module and microSD/LED_NET_A": {
+          "length_mm": 9.474,
+          "vias": 0,
+          "segments": 6
+        },
+        "/RP_RUN": {
+          "length_mm": 210.808,
+          "vias": 10,
+          "segments": 65
+        },
+        "/3V3_AON": {
+          "length_mm": 40.884,
+          "vias": 4,
+          "segments": 25
+        },
+        "/ESP32-S3 module and microSD/LED_DISK_A": {
+          "length_mm": 9.474,
+          "vias": 0,
+          "segments": 6
+        },
+        "/A500 socket and input buffers/AMIGA_A1": {
+          "length_mm": 38.703,
+          "vias": 4,
+          "segments": 10
+        },
+        "/A500 socket and input buffers/AMIGA_A2": {
+          "length_mm": 31.341,
+          "vias": 2,
+          "segments": 7
+        },
+        "/A500 socket and input buffers/AMIGA_A3": {
+          "length_mm": 47.36,
+          "vias": 1,
+          "segments": 13
+        },
+        "/A500 socket and input buffers/AMIGA_A5": {
+          "length_mm": 42.746,
+          "vias": 6,
+          "segments": 15
+        },
+        "/A500 socket and input buffers/AMIGA_A6": {
+          "length_mm": 50.731,
+          "vias": 2,
+          "segments": 16
+        },
+        "/A500 socket and input buffers/AMIGA_A7": {
+          "length_mm": 35.187,
+          "vias": 1,
+          "segments": 8
+        },
+        "/A500 socket and input buffers/AMIGA_A8": {
+          "length_mm": 32.114,
+          "vias": 1,
+          "segments": 8
+        },
+        "/Z_A8": {
+          "length_mm": 44.873,
+          "vias": 2,
+          "segments": 20
+        },
+        "/Z_A4": {
+          "length_mm": 25.137,
+          "vias": 2,
+          "segments": 11
+        },
+        "/Z_A3": {
+          "length_mm": 29.016,
+          "vias": 2,
+          "segments": 16
+        },
+        "/Z_A2": {
+          "length_mm": 23.519,
+          "vias": 4,
+          "segments": 12
+        },
+        "/Z_A1": {
+          "length_mm": 39.124,
+          "vias": 2,
+          "segments": 12
+        },
+        "/USB-C power and qualification/CC_PORT": {
+          "length_mm": 2.886,
+          "vias": 2,
+          "segments": 5
+        },
+        "/USB-C power and qualification/CC_VBUS_DET": {
+          "length_mm": 2.247,
+          "vias": 0,
+          "segments": 2
+        },
+        "/USB-C power and qualification/CC_LOW_CURRENT": {
+          "length_mm": 16.274,
+          "vias": 2,
+          "segments": 12
+        },
+        "/Host interface power guard/MAIN_SENSE": {
+          "length_mm": 7.123,
+          "vias": 0,
+          "segments": 5
+        },
+        "/Protected USB input/EFUSE_UVLO": {
+          "length_mm": 5.165,
+          "vias": 0,
+          "segments": 4
+        },
+        "/RP2350B and support/RP_LX": {
+          "length_mm": 4.04,
+          "vias": 0,
+          "segments": 2
+        },
+        "/RP2350B and support/RP_DVDD": {
+          "length_mm": 38.464,
+          "vias": 2,
+          "segments": 31
+        },
+        "/BUS_PERMIT": {
+          "length_mm": 47.069,
+          "vias": 6,
+          "segments": 26
+        },
+        "/RX_LO_N": {
+          "length_mm": 1.55,
+          "vias": 0,
+          "segments": 1
+        },
+        "/Hardware bus interlocks/WRITE_RECEIVE": {
+          "length_mm": 41.911,
+          "vias": 4,
+          "segments": 12
+        },
+        "/Hardware bus interlocks/LO_ACTIVE": {
+          "length_mm": 49.275,
+          "vias": 4,
+          "segments": 15
+        },
+        "/Hardware bus interlocks/ANY_LANE": {
+          "length_mm": 27.113,
+          "vias": 2,
+          "segments": 11
+        },
+        "/Hardware bus interlocks/WAIT_PENDING": {
+          "length_mm": 59.965,
+          "vias": 8,
+          "segments": 23
+        },
+        "/Hardware bus interlocks/CYCLE_OK": {
+          "length_mm": 83.433,
+          "vias": 14,
+          "segments": 47
+        },
+        "/Host interface power guard/GUARD_RESET_BASE": {
+          "length_mm": 12.934,
+          "vias": 6,
+          "segments": 22
+        },
+        "/Z_A23": {
+          "length_mm": 14.368,
+          "vias": 2,
+          "segments": 8
+        },
+        "/Z_A22": {
+          "length_mm": 13.691,
+          "vias": 2,
+          "segments": 10
+        },
+        "/Hardware bus interlocks/IO_TOP": {
+          "length_mm": 5.725,
+          "vias": 0,
+          "segments": 1
+        },
+        "/Z_A19": {
+          "length_mm": 12.773,
+          "vias": 2,
+          "segments": 8
+        },
+        "/Hardware bus interlocks/IO_WINDOW": {
+          "length_mm": 6.263,
+          "vias": 0,
+          "segments": 3
+        },
+        "/Hardware bus interlocks/SAFE": {
+          "length_mm": 42.612,
+          "vias": 2,
+          "segments": 12
+        },
+        "/Hardware bus interlocks/AS_ACTIVE": {
+          "length_mm": 39.477,
+          "vias": 4,
+          "segments": 12
+        },
+        "/Z_A21": {
+          "length_mm": 18.401,
+          "vias": 2,
+          "segments": 8
+        },
+        "/Host interface power guard/HOST_LDO_IN": {
+          "length_mm": 10.805,
+          "vias": 6,
+          "segments": 19
+        },
+        "/Host interface power guard/HOST_5V_LIMITED": {
+          "length_mm": 3.362,
+          "vias": 0,
+          "segments": 1
+        },
+        "/A500 socket and input buffers/AMIGA_A17": {
+          "length_mm": 48.463,
+          "vias": 2,
+          "segments": 11
+        },
+        "/A500 socket and input buffers/AMIGA_A18": {
+          "length_mm": 52.34,
+          "vias": 1,
+          "segments": 10
+        },
+        "/A500 socket and input buffers/AMIGA_A19": {
+          "length_mm": 59.374,
+          "vias": 5,
+          "segments": 23
+        },
+        "/Z_A20": {
+          "length_mm": 34.016,
+          "vias": 6,
+          "segments": 17
+        },
+        "/Host interface power guard/HOST_ILIM": {
+          "length_mm": 4.14,
+          "vias": 0,
+          "segments": 3
+        },
+        "/USB-C power and qualification/DISCHARGE": {
+          "length_mm": 2.994,
+          "vias": 0,
+          "segments": 2
+        },
+        "/USB-C power and qualification/5V_MAIN": {
+          "length_mm": 13.038,
+          "vias": 0,
+          "segments": 15
+        },
+        "/AMIGA_5V": {
+          "length_mm": 73.311,
+          "vias": 5,
+          "segments": 21
+        },
+        "/RP2350B and support/RP_XIN": {
+          "length_mm": 8.344,
+          "vias": 2,
+          "segments": 5
+        },
+        "/Protected USB input/EFUSE_OVLO": {
+          "length_mm": 4.951,
+          "vias": 0,
+          "segments": 3
+        },
+        "/Z_LDS_N": {
+          "length_mm": 37.832,
+          "vias": 2,
+          "segments": 15
+        },
+        "/Hardware bus interlocks/HI_ACTIVE": {
+          "length_mm": 70.915,
+          "vias": 6,
+          "segments": 29
+        },
+        "/Z_UDS_N": {
+          "length_mm": 10.78,
+          "vias": 2,
+          "segments": 8
+        },
+        "/Hardware bus interlocks/WRITE_CYCLE": {
+          "length_mm": 20.354,
+          "vias": 2,
+          "segments": 9
+        },
+        "/Z_READ": {
+          "length_mm": 67.156,
+          "vias": 6,
+          "segments": 24
+        },
+        "/Hardware bus interlocks/DATA_RECEIVE": {
+          "length_mm": 23.485,
+          "vias": 2,
+          "segments": 9
+        },
+        "/Hardware bus interlocks/DATA_VALID": {
+          "length_mm": 10.58,
+          "vias": 2,
+          "segments": 5
+        },
+        "/Host interface power guard/BUS_CT": {
+          "length_mm": 2.275,
+          "vias": 0,
+          "segments": 1
+        },
+        "/ESP32-S3 module and microSD/SD_CLK_CARD": {
+          "length_mm": 32.9,
+          "vias": 2,
+          "segments": 9
+        },
+        "/WAIT_SINK": {
+          "length_mm": 79.971,
+          "vias": 4,
+          "segments": 15
+        },
+        "/Hardware bus interlocks/READ_DRIVE": {
+          "length_mm": 22.327,
+          "vias": 4,
+          "segments": 12
+        },
+        "/ESP32-S3 module and microSD/SD_DAT2": {
+          "length_mm": 5.17,
+          "vias": 0,
+          "segments": 2
+        },
+        "/ESP32-S3 module and microSD/SD_DAT1": {
+          "length_mm": 5.325,
+          "vias": 0,
+          "segments": 12
+        },
+        "/Host interface power guard/IRQ_OE_N": {
+          "length_mm": 13.513,
+          "vias": 4,
+          "segments": 14
+        },
+        "/IRQ_SINK": {
+          "length_mm": 46.57,
+          "vias": 2,
+          "segments": 10
+        },
+        "/Host interface power guard/WAIT_OE_N": {
+          "length_mm": 9.903,
+          "vias": 2,
+          "segments": 11
+        },
+        "/VBUS_PROTECTED": {
+          "length_mm": 36.031,
+          "vias": 10,
+          "segments": 42
+        },
+        "/USB-C power and qualification/POWER_ALLOW": {
+          "length_mm": 6.118,
+          "vias": 0,
+          "segments": 5
+        },
+        "/USB-C power and qualification/SOFT_START": {
+          "length_mm": 2.7,
+          "vias": 0,
+          "segments": 2
+        },
+        "/USB routing and physical recovery/FLASH_RP": {
+          "length_mm": 237.614,
+          "vias": 14,
+          "segments": 64
+        },
+        "/BUS_ARM": {
+          "length_mm": 22.473,
+          "vias": 2,
+          "segments": 7
+        },
+        "/USB routing and physical recovery/FLASH_ESP": {
+          "length_mm": 169.274,
+          "vias": 15,
+          "segments": 56
+        },
+        "/ESP32-S3 module and microSD/LED_PWR_A": {
+          "length_mm": 9.474,
+          "vias": 0,
+          "segments": 6
+        },
+        "/Host interface power guard/BUS_SENSE": {
+          "length_mm": 7.123,
+          "vias": 0,
+          "segments": 5
+        },
+        "/RP2350B and support/XTAL_OUT": {
+          "length_mm": 5.337,
+          "vias": 2,
+          "segments": 5
+        },
+        "/Host interface power guard/MAIN_CT": {
+          "length_mm": 2.275,
+          "vias": 0,
+          "segments": 1
+        },
+        "/TX_LO_N": {
+          "length_mm": 54.54,
+          "vias": 6,
+          "segments": 21
+        },
+        "/A500 socket and input buffers/AMIGA_A9": {
+          "length_mm": 18.674,
+          "vias": 1,
+          "segments": 4
+        },
+        "/A500 socket and input buffers/AMIGA_A10": {
+          "length_mm": 17.352,
+          "vias": 1,
+          "segments": 3
+        },
+        "/A500 socket and input buffers/AMIGA_A11": {
+          "length_mm": 18.159,
+          "vias": 1,
+          "segments": 7
+        },
+        "/A500 socket and input buffers/AMIGA_A12": {
+          "length_mm": 20.372,
+          "vias": 1,
+          "segments": 7
+        },
+        "/A500 socket and input buffers/AMIGA_A13": {
+          "length_mm": 22.553,
+          "vias": 2,
+          "segments": 8
+        },
+        "/A500 socket and input buffers/AMIGA_A14": {
+          "length_mm": 24.835,
+          "vias": 2,
+          "segments": 8
+        },
+        "/A500 socket and input buffers/AMIGA_A15": {
+          "length_mm": 27.119,
+          "vias": 2,
+          "segments": 8
+        },
+        "/A500 socket and input buffers/AMIGA_A16": {
+          "length_mm": 34.51,
+          "vias": 2,
+          "segments": 11
+        },
+        "/Z_A16": {
+          "length_mm": 59.609,
+          "vias": 6,
+          "segments": 18
+        },
+        "/Z_A14": {
+          "length_mm": 39.896,
+          "vias": 4,
+          "segments": 17
+        },
+        "/Z_A12": {
+          "length_mm": 35.019,
+          "vias": 4,
+          "segments": 15
+        },
+        "/Z_A10": {
+          "length_mm": 32.605,
+          "vias": 4,
+          "segments": 10
+        },
+        "/Protected USB input/VBUS_LIMITED": {
+          "length_mm": 41.898,
+          "vias": 2,
+          "segments": 23
+        },
+        "/USB-C power and qualification/BUCK_SS": {
+          "length_mm": 3.649,
+          "vias": 2,
+          "segments": 4
+        },
+        "/RP2350B and support/RP_VREG_AVDD": {
+          "length_mm": 0.9,
+          "vias": 0,
+          "segments": 1
+        },
+        "/Host interface power guard/HOST_CT": {
+          "length_mm": 2.275,
+          "vias": 0,
+          "segments": 1
+        },
+        "/AMIGA_INT2_N": {
+          "length_mm": 39.961,
+          "vias": 2,
+          "segments": 11
+        },
+        "/AMIGA_XRDY": {
+          "length_mm": 19.575,
+          "vias": 1,
+          "segments": 8
+        },
+        "/Host interface power guard/GUARD_OK_RAW": {
+          "length_mm": 46.83,
+          "vias": 6,
+          "segments": 18
+        },
+        "/USB-C power and qualification/BUCK_SW": {
+          "length_mm": 4.668,
+          "vias": 0,
+          "segments": 6
+        },
+        "/USB-C power and qualification/BUCK_FB": {
+          "length_mm": 5.91,
+          "vias": 4,
+          "segments": 9
+        },
+        "/Protected USB input/EFUSE_ILM": {
+          "length_mm": 5.575,
+          "vias": 2,
+          "segments": 6
+        },
+        "/IRQ_REQ_C": {
+          "length_mm": 8.119,
+          "vias": 0,
+          "segments": 3
+        },
+        "/RP2350B and support/RP_XOUT": {
+          "length_mm": 6.602,
+          "vias": 2,
+          "segments": 6
+        },
+        "/USB routing and physical recovery/RP_BOOT_PULL": {
+          "length_mm": 89.195,
+          "vias": 4,
+          "segments": 21
+        },
+        "/BUS_READY": {
+          "length_mm": 7.025,
+          "vias": 0,
+          "segments": 7
+        },
+        "/DATA_DRIVE": {
+          "length_mm": 2.812,
+          "vias": 0,
+          "segments": 2
+        },
+        "/ACK_REQ": {
+          "length_mm": 65.726,
+          "vias": 6,
+          "segments": 28
+        },
+        "/A500 socket and input buffers/AMIGA_READ": {
+          "length_mm": 24.712,
+          "vias": 1,
+          "segments": 4
+        },
+        "/A500 socket and input buffers/AMIGA_LDS_N": {
+          "length_mm": 26.578,
+          "vias": 1,
+          "segments": 6
+        },
+        "/A500 socket and input buffers/AMIGA_UDS_N": {
+          "length_mm": 36.184,
+          "vias": 1,
+          "segments": 8
+        },
+        "/AMIGA_D0": {
+          "length_mm": 46.671,
+          "vias": 2,
+          "segments": 25
+        },
+        "/AMIGA_D1": {
+          "length_mm": 17.526,
+          "vias": 0,
+          "segments": 16
+        },
+        "/AMIGA_D2": {
+          "length_mm": 13.627,
+          "vias": 2,
+          "segments": 5
+        },
+        "/Host interface power guard/HOST_SENSE": {
+          "length_mm": 7.548,
+          "vias": 2,
+          "segments": 9
+        },
+        "/Protected USB input/EFUSE_DVDT": {
+          "length_mm": 2.584,
+          "vias": 0,
+          "segments": 2
+        },
+        "/BUS_ARM_C": {
+          "length_mm": 11.66,
+          "vias": 2,
+          "segments": 11
+        },
+        "/RUN_MODE_C": {
+          "length_mm": 9.85,
+          "vias": 0,
+          "segments": 3
+        },
+        "/RP_RUN_C": {
+          "length_mm": 11.696,
+          "vias": 2,
+          "segments": 9
+        },
+        "/Z_D0": {
+          "length_mm": 53.695,
+          "vias": 2,
+          "segments": 16
+        },
+        "/Z_D1": {
+          "length_mm": 27.629,
+          "vias": 0,
+          "segments": 9
+        },
+        "/Z_D2": {
+          "length_mm": 17.994,
+          "vias": 2,
+          "segments": 5
+        },
+        "/Z_D3": {
+          "length_mm": 17.994,
+          "vias": 2,
+          "segments": 5
+        },
+        "/Z_D4": {
+          "length_mm": 51.565,
+          "vias": 4,
+          "segments": 24
+        },
+        "/Z_D5": {
+          "length_mm": 54.214,
+          "vias": 4,
+          "segments": 18
+        },
+        "/Z_D6": {
+          "length_mm": 56.27,
+          "vias": 4,
+          "segments": 13
+        },
+        "/Z_D7": {
+          "length_mm": 59.191,
+          "vias": 6,
+          "segments": 14
+        },
+        "/HOST_BERR_N": {
+          "length_mm": 39.885,
+          "vias": 4,
+          "segments": 19
+        },
+        "/Z_CFGIN_N": {
+          "length_mm": 10.754,
+          "vias": 2,
+          "segments": 5
+        },
+        "/IRQ_REQ": {
+          "length_mm": 36.582,
+          "vias": 2,
+          "segments": 11
+        },
+        "/Protected USB input/EFUSE_FAULT_N": {
+          "length_mm": 6.39,
+          "vias": 2,
+          "segments": 6
+        },
+        "/Hardware bus interlocks/SAFE_MODE": {
+          "length_mm": 9.571,
+          "vias": 0,
+          "segments": 7
+        },
+        "/Hardware bus interlocks/SAFE_BASE": {
+          "length_mm": 22.632,
+          "vias": 2,
+          "segments": 12
+        },
+        "/Hardware bus interlocks/SAFE_POWER": {
+          "length_mm": 3.467,
+          "vias": 0,
+          "segments": 6
+        }
+      },
+      "bus": {
+        "host_data": {
+          "joins": 12,
+          "open_nets": 7,
+          "length_mm": 342.643,
+          "vias": 21
+        },
+        "host_address": {
+          "joins": 5,
+          "open_nets": 5,
+          "length_mm": 621.933,
+          "vias": 37
+        },
+        "RP_data": {
+          "joins": 6,
+          "open_nets": 6,
+          "length_mm": 743.733,
+          "vias": 58
+        },
+        "RP_address": {
+          "joins": 14,
+          "open_nets": 14,
+          "length_mm": 422.047,
+          "vias": 44
+        }
+      },
+      "total_length_mm": 7871.48,
+      "via_count": 505
+    }
+  ],
+  "improved": [
+    {
+      "net": "/A500 socket and input buffers/AMIGA_A5",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/A500 socket and input buffers/AMIGA_UDS_N",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/ACK_REQ",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/AMIGA_D0",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/AMIGA_D10",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/AMIGA_D11",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/AMIGA_D13",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/AMIGA_D14",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/AMIGA_D8",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/AMIGA_D9",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/CC2",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/Hardware bus interlocks/ANY_LANE",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/Hardware bus interlocks/CYCLE_OK",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/IRQ_SINK",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/RP2350B and support/RP_DVDD",
+      "trial01": 2,
+      "trial02": 1
+    },
+    {
+      "net": "/RP2350B and support/RP_LX",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/TX_LO_N",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/USB routing and physical recovery/FLASH_ESP",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/WAIT_SINK",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/Z_A10",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/Z_A14",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/Z_A22",
+      "trial01": 2,
+      "trial02": 1
+    },
+    {
+      "net": "/Z_A23",
+      "trial01": 2,
+      "trial02": 1
+    },
+    {
+      "net": "/Z_A8",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/Z_D6",
+      "trial01": 1,
+      "trial02": 0
+    },
+    {
+      "net": "/Z_READ",
+      "trial01": 1,
+      "trial02": 0
+    }
+  ],
+  "regressed": [
+    {
+      "net": "/A500 socket and input buffers/AMIGA_A20",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/A500 socket and input buffers/AMIGA_A4",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/AMIGA_BERR_N",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/AMIGA_BERR_N_C",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/AMIGA_D3",
+      "trial01": 1,
+      "trial02": 2
+    },
+    {
+      "net": "/AMIGA_D4",
+      "trial01": 1,
+      "trial02": 2
+    },
+    {
+      "net": "/AMIGA_D5",
+      "trial01": 1,
+      "trial02": 2
+    },
+    {
+      "net": "/AMIGA_D6",
+      "trial01": 1,
+      "trial02": 2
+    },
+    {
+      "net": "/AMIGA_D7",
+      "trial01": 1,
+      "trial02": 2
+    },
+    {
+      "net": "/AMIGA_DTACK_N",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/AMIGA_DTACK_N_C",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/AMIGA_RESET_N",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/AMIGA_RESET_N_C",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/BUS_ARM",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/BUS_DISABLE",
+      "trial01": 1,
+      "trial02": 2
+    },
+    {
+      "net": "/BUS_PERMIT",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/BUS_READY",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/BUS_READY_C",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/DATA_DRIVE",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/DATA_DRIVE_C",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/HOST_RESET_N",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/Hardware bus interlocks/A20_LOW",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/Hardware bus interlocks/SAFE",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/Host interface power guard/GUARD_OK_RAW",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/IRQ_REQ",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/RP2350B and support/RP_SWCLK",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/RP2350B and support/RP_SWDIO",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/RP2350B and support/RP_VREG_AVDD",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/RUN_MODE",
+      "trial01": 1,
+      "trial02": 2
+    },
+    {
+      "net": "/RX_HI_N",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/RX_LO_N",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/Z_A13",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/Z_A17",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/Z_A18",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/Z_A5",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/Z_A6",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/Z_A9",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/Z_AS_N",
+      "trial01": 1,
+      "trial02": 2
+    },
+    {
+      "net": "/Z_D10",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/Z_D13",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/Z_D15",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/Z_D2",
+      "trial01": 0,
+      "trial02": 1
+    },
+    {
+      "net": "/Z_D3",
+      "trial01": 0,
+      "trial02": 1
+    }
+  ],
+  "limits": "Copper lengths sum all retained segments on branched and incomplete nets; fewer mm/vias can reflect missing routing. Not endpoint length, delay, or route efficiency."
+}

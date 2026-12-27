@@ -1,23 +1,12 @@
-# R6 status — TRIAL 02 READY FOR OWNER EXECUTION
+# R6 status — BOTH TRIALS REVIEWED; AWAITING NEXT SCOPE APPROVAL
 
-Owner approved the one optional revised-placement trial after Trial 01 left 14/16 AMIGA_D nets open. No Kelvin execution by the agent.
+Trial 01 checkpoint: `trials/01-long-20261227T170611Z-saboxuhu/checked-project/integrated-a500-r5.kicad_pcb`, committed in 79264627, **75 joins**.
+Trial 02 input: b8edca63; completed output: `trials/02-long-20261227T180726Z-fw6xcblg/checked-project/integrated-a500-r5.kicad_pcb`, **92 joins**. Raw project adjacent. The commit containing this status retains the new run and comparison evidence.
 
-Input: `trials/02/project/integrated-a500-r5.kicad_pcb` (full project alongside it). Start with [placement rationale and checks](trials/02/README.md); [PNG](trials/02/placement.png) / [SVG](trials/02/placement.svg). Root R6 remains the original unrouted Trial 01 placement. R5 and all Trial 01 results are unchanged.
+Start with [comparative engineering review](trials/02-long-20261227T180726Z-fw6xcblg/REVIEW.md), [side-by-side images](trials/02-long-20261227T180726Z-fw6xcblg/comparison.html), and linked net-by-net changes. Both runs completed normally with the same settings. Trial 02: 28m45s, 505 vias, parity 0, no increased DRC counts. Independent refill/DRC and manufacturing checks agree. No CAD modified by review; root R6, R5, Trial 01 and both placement seeds unchanged.
 
-U20 and its whole support cell move/rotate; both data-buffer banks move near J40's lower contacts. 64 footprint moves. Combined data HPWL falls 45.6%, all bus HPWL 11.0%; RP-side data and non-data bus distances grow, so Trial 02 must be judged on both sides. J40, outline, net assignments, stackup, rules, power-input and ESP/SD placement preserved.
+Trial 02 reduces open host-data nets 14→7, but host data joins only 14→12; RP data joins rise 2→6. Combined data 16→18; control/recovery 12→22. Ground/QSPI complete in both. Trial 02 completes LX but leaves DVDD and introduces VREG_AVDD open. Crystal/flash transitions, buck feedback and power/return geometry remain unqualified. Neither result passes full routability or fabrication acceptance.
 
-Native verification: 214 front-side footprints; zero copper tracks/vias; 736 full joins; parity 0; no clearance/short/courtyard/keepout errors. Remaining 4 J1 hole-clearance, 1 U30 mismatch and 112 silk findings. ERC unchanged at 31. Critical power/USB/return-path quality and fabrication cost remain unqualified.
+RECOMMENDATION: retain Trial 01 as development baseline. Trial 02 is comparative evidence, not a superior whole-board placement. A high-byte-bank hybrid remains hypothetical and is not approved for adoption.
 
-NEXT ACTION: owner executes the following from the workspace root:
-
-```sh
-repos/fujinet-nio-hardware/amiga/integrated-a500-r6/run-trial-02.sh
-```
-
-Input is pinned to **b8edca63**; changes in the working directory cannot silently alter the experiment. Each invocation creates `trials/02-long-<UTC>-<random>/` with a complete disposable project. Same exact Kelvin command as successful Trial 01 except board path: 211 non-USB nets, shove, full checking, force, 43200-second internal budget, no external timeout. Do not run both trials concurrently.
-
-The runner captures command/scope, versions, stdout/stderr, runtime/exit status and hashes; validates a separately refilled copy using native DRC/parity/ERC, identity/manufacturing checks, placement/groups/USB preservation and rule/stackup/protected-file comparisons. `state.json` records completion; inspect `summary.json`, `verification.json`, `placement-preservation.json` and logs. Exit 0 means execution completed, **not** electrical acceptance.
-
-Runner checked with `bash -n` and **--prepare-only**: 736 joins, no increased DRC, parity 0, no preservation changes, Kelvin not executed. Evidence: `trials/02/runner-preflight.json`. The preparation-only scratch copy was removed; the pinned input and evidence remain.
-
-Resume after owner execution: review the new result against Trial 01's 75 joins, grouped by host/RP data, address/control and critical power/return-path quality. Generate routed images and commit results. Do not transfer copper or start another trial automatically.
+ONE NEXT ACTION: obtain approval for focused engineered critical routing on a copy of Trial 01: RP/main power and local returns, crystal, QSPI and USB before ordinary bus repairs. Preserve useful copper; no third broad trial, automatic merge or authoritative transfer. Both permitted placement experiments are used. Existing J1/U30/ERC/silk dispositions, thermal/stencil/enclosure checks and ≤£100 quotation remain before fabrication.

@@ -1,0 +1,2118 @@
+[
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_D10",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/Z_D10] on F.Cu, length 0.6355 mm",
+        "pos": {
+          "x": 67.1375,
+          "y": 92.025
+        },
+        "uuid": "4bd92d85-2c5b-570c-abfc-156aa3580f1c"
+      },
+      {
+        "description": "Pad 43 [/Z_D10] of U20 on F.Cu",
+        "pos": {
+          "x": 68.9,
+          "y": 75.0
+        },
+        "uuid": "60d0d66a-be8d-4663-a387-1adb8fb48999"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_D13",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 46 [/Z_D13] of U20 on F.Cu",
+        "pos": {
+          "x": 68.9,
+          "y": 73.8
+        },
+        "uuid": "8a0dc949-1cd7-4a92-9c32-016e4bb4122b"
+      },
+      {
+        "description": "Track [/Z_D13] on F.Cu, length 0.6000 mm",
+        "pos": {
+          "x": 67.1375,
+          "y": 93.975
+        },
+        "uuid": "866bda5c-f3a0-5a56-afda-1de38305804b"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_D15",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 48 [/Z_D15] of U20 on F.Cu",
+        "pos": {
+          "x": 68.9,
+          "y": 73.0
+        },
+        "uuid": "41e33f24-0065-4c6b-9ec7-a5ac671b3045"
+      },
+      {
+        "description": "Track [/Z_D15] on F.Cu, length 1.3435 mm",
+        "pos": {
+          "x": 67.7375,
+          "y": 95.275
+        },
+        "uuid": "9ff9fde5-7133-5bc9-b6ff-6dc369c78349"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/BUS_DISABLE",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/BUS_DISABLE] on F.Cu, length 0.3359 mm",
+        "pos": {
+          "x": 72.1,
+          "y": 90.8875
+        },
+        "uuid": "2305f6b0-4b95-5b72-90b7-d11be58f9e8b"
+      },
+      {
+        "description": "Pad 1 [/BUS_DISABLE] of R120 on F.Cu",
+        "pos": {
+          "x": 39.0,
+          "y": 75.675
+        },
+        "uuid": "14bc31b6-494a-43db-8dea-897bad81ebd6"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/BUS_DISABLE",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/BUS_DISABLE] on F.Cu, length 4.0835 mm",
+        "pos": {
+          "x": 76.350001,
+          "y": 87.837499
+        },
+        "uuid": "65415fb0-64ae-5fb8-b26f-a9bb759a8753"
+      },
+      {
+        "description": "Track [/BUS_DISABLE] on F.Cu, length 1.6263 mm",
+        "pos": {
+          "x": 70.0,
+          "y": 44.175
+        },
+        "uuid": "94b9e370-68de-5105-a764-71537be8d497"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/USB routing and physical recovery/PC_DP",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad A6 [/USB routing and physical recovery/PC_DP] of J1 on F.Cu",
+        "pos": {
+          "x": 0.68,
+          "y": 81.75
+        },
+        "uuid": "ad248e2b-c61c-4b40-8dc2-5f4d2fde60dd"
+      },
+      {
+        "description": "Pad B6 [/USB routing and physical recovery/PC_DP] of J1 on F.Cu",
+        "pos": {
+          "x": 0.68,
+          "y": 82.75
+        },
+        "uuid": "c49c64b9-3785-4adb-a3bb-46da8e8fdc8c"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/USB routing and physical recovery/PC_DP",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad A6 [/USB routing and physical recovery/PC_DP] of J1 on F.Cu",
+        "pos": {
+          "x": 0.68,
+          "y": 81.75
+        },
+        "uuid": "ad248e2b-c61c-4b40-8dc2-5f4d2fde60dd"
+      },
+      {
+        "description": "Pad 1 [/USB routing and physical recovery/PC_DP] of D2 on F.Cu",
+        "pos": {
+          "x": 2.8625,
+          "y": 81.05
+        },
+        "uuid": "de8d7bff-7bc4-4c37-9b12-c08aeddd4064"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/USB routing and physical recovery/PC_DP",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 1 [/USB routing and physical recovery/PC_DP] of D2 on F.Cu",
+        "pos": {
+          "x": 2.8625,
+          "y": 81.05
+        },
+        "uuid": "de8d7bff-7bc4-4c37-9b12-c08aeddd4064"
+      },
+      {
+        "description": "Pad 6 [/USB routing and physical recovery/PC_DP] of D2 on F.Cu",
+        "pos": {
+          "x": 5.1375,
+          "y": 81.05
+        },
+        "uuid": "75d00d73-80f3-41b1-91e6-219bdc6ab177"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/USB routing and physical recovery/PC_DP",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 6 [/USB routing and physical recovery/PC_DP] of D2 on F.Cu",
+        "pos": {
+          "x": 5.1375,
+          "y": 81.05
+        },
+        "uuid": "75d00d73-80f3-41b1-91e6-219bdc6ab177"
+      },
+      {
+        "description": "Pad 3 [/USB routing and physical recovery/PC_DP] of U2 on F.Cu",
+        "pos": {
+          "x": 33.9,
+          "y": 73.0
+        },
+        "uuid": "9e96f16f-95ef-4fa2-82d4-5b73876793cc"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/USB routing and physical recovery/PC_DP",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 3 [/USB routing and physical recovery/PC_DP] of U2 on F.Cu",
+        "pos": {
+          "x": 33.9,
+          "y": 73.0
+        },
+        "uuid": "9e96f16f-95ef-4fa2-82d4-5b73876793cc"
+      },
+      {
+        "description": "Pad 3 [/USB routing and physical recovery/PC_DP] of U1 on F.Cu",
+        "pos": {
+          "x": 67.1,
+          "y": 53.0
+        },
+        "uuid": "373d0080-807b-4349-9548-bced01a64762"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/USB routing and physical recovery/PC_DM",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad B7 [/USB routing and physical recovery/PC_DM] of J1 on F.Cu",
+        "pos": {
+          "x": 0.68,
+          "y": 81.25
+        },
+        "uuid": "9983e7bd-146e-4256-8e1a-e57afec7f250"
+      },
+      {
+        "description": "Pad A7 [/USB routing and physical recovery/PC_DM] of J1 on F.Cu",
+        "pos": {
+          "x": 0.68,
+          "y": 82.25
+        },
+        "uuid": "c542d2da-401a-4841-953f-314f55378f5a"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/USB routing and physical recovery/PC_DM",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad A7 [/USB routing and physical recovery/PC_DM] of J1 on F.Cu",
+        "pos": {
+          "x": 0.68,
+          "y": 82.25
+        },
+        "uuid": "c542d2da-401a-4841-953f-314f55378f5a"
+      },
+      {
+        "description": "Pad 3 [/USB routing and physical recovery/PC_DM] of D2 on F.Cu",
+        "pos": {
+          "x": 2.8625,
+          "y": 82.95
+        },
+        "uuid": "519eec00-de17-4b0e-9692-5257010180ae"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/USB routing and physical recovery/PC_DM",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 3 [/USB routing and physical recovery/PC_DM] of D2 on F.Cu",
+        "pos": {
+          "x": 2.8625,
+          "y": 82.95
+        },
+        "uuid": "519eec00-de17-4b0e-9692-5257010180ae"
+      },
+      {
+        "description": "Pad 4 [/USB routing and physical recovery/PC_DM] of D2 on F.Cu",
+        "pos": {
+          "x": 5.1375,
+          "y": 82.95
+        },
+        "uuid": "e4ad04f8-1304-4481-af32-65d6cf9e8e2a"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/USB routing and physical recovery/PC_DM",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 4 [/USB routing and physical recovery/PC_DM] of D2 on F.Cu",
+        "pos": {
+          "x": 5.1375,
+          "y": 82.95
+        },
+        "uuid": "e4ad04f8-1304-4481-af32-65d6cf9e8e2a"
+      },
+      {
+        "description": "Pad 7 [/USB routing and physical recovery/PC_DM] of U2 on F.Cu",
+        "pos": {
+          "x": 38.1,
+          "y": 73.5
+        },
+        "uuid": "8f15abf7-cfb3-43ca-b2fd-14969a8be71e"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/USB routing and physical recovery/PC_DM",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 7 [/USB routing and physical recovery/PC_DM] of U2 on F.Cu",
+        "pos": {
+          "x": 38.1,
+          "y": 73.5
+        },
+        "uuid": "8f15abf7-cfb3-43ca-b2fd-14969a8be71e"
+      },
+      {
+        "description": "Pad 7 [/USB routing and physical recovery/PC_DM] of U1 on F.Cu",
+        "pos": {
+          "x": 62.9,
+          "y": 52.5
+        },
+        "uuid": "2a0a2358-e7a4-4cb7-8005-da9166d2447f"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/ESP32-S3 module and microSD/ESP_USB_DM",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 1 [/ESP32-S3 module and microSD/ESP_USB_DM] of R31 on F.Cu",
+        "pos": {
+          "x": 10.5,
+          "y": 41.175
+        },
+        "uuid": "9f26b619-dfd8-4336-8707-72542f4788fe"
+      },
+      {
+        "description": "Pad 13 [/ESP32-S3 module and microSD/ESP_USB_DM] of U30 on F.Cu",
+        "pos": {
+          "x": 10.98,
+          "y": 38.75
+        },
+        "uuid": "c5bd42a7-fbf4-44a9-be6e-56b8e555a6a7"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/ESP_DM",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 2 [/ESP_DM] of R31 on F.Cu",
+        "pos": {
+          "x": 10.5,
+          "y": 42.825
+        },
+        "uuid": "f3ffdc07-1c27-49e2-9d54-2b09afe14f54"
+      },
+      {
+        "description": "Pad 6 [/ESP_DM] of U2 on F.Cu",
+        "pos": {
+          "x": 38.1,
+          "y": 74.0
+        },
+        "uuid": "0a59d3c5-32b0-4cba-9665-956646da5cd8"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/ESP32-S3 module and microSD/ESP_USB_DP",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 14 [/ESP32-S3 module and microSD/ESP_USB_DP] of U30 on F.Cu",
+        "pos": {
+          "x": 12.25,
+          "y": 38.75
+        },
+        "uuid": "f51cc0d2-9239-4d6c-a468-1a1c3ad76e60"
+      },
+      {
+        "description": "Pad 1 [/ESP32-S3 module and microSD/ESP_USB_DP] of R30 on F.Cu",
+        "pos": {
+          "x": 12.5,
+          "y": 41.175
+        },
+        "uuid": "8febd973-58a7-4a77-9560-9b544af680b0"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/RX_HI_N",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 2 [/RX_HI_N] of R53 on F.Cu",
+        "pos": {
+          "x": 79.137499,
+          "y": 88.524999
+        },
+        "uuid": "bf2d3145-08a7-4c2d-9fee-ca7a51f13e2d"
+      },
+      {
+        "description": "Pad 4 [/RX_HI_N] of U78 on F.Cu",
+        "pos": {
+          "x": 48.1375,
+          "y": 36.95
+        },
+        "uuid": "758ececf-03c8-4e28-8a83-957fcc147576"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/A500 socket and input buffers/AMIGA_A4",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 5 [/A500 socket and input buffers/AMIGA_A4] of U40 on F.Cu",
+        "pos": {
+          "x": 82.8625,
+          "y": 62.325
+        },
+        "uuid": "4c306892-d1a3-451c-be78-f7825c37b206"
+      },
+      {
+        "description": "Pad 24 [/A500 socket and input buffers/AMIGA_A4] of J40 on B.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 36.6
+        },
+        "uuid": "e0da1616-2514-4f2b-8e09-f345eb088ad0"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_A7",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 4 [/Z_A7] of U20 on F.Cu",
+        "pos": {
+          "x": 59.1,
+          "y": 69.4
+        },
+        "uuid": "ee78f490-f855-4d2e-8577-8db1b1854b11"
+      },
+      {
+        "description": "Pad 12 [/Z_A7] of U40 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 59.725
+        },
+        "uuid": "41ef5896-9e23-4538-938c-ef47bb4c7556"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_A6",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 3 [/Z_A6] of U20 on F.Cu",
+        "pos": {
+          "x": 59.1,
+          "y": 69.0
+        },
+        "uuid": "c26eab58-b3b0-473b-ad07-38446a10caff"
+      },
+      {
+        "description": "Pad 13 [/Z_A6] of U40 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 60.375
+        },
+        "uuid": "a6db826c-e2af-4423-8495-252e926e703b"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_A5",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 2 [/Z_A5] of U20 on F.Cu",
+        "pos": {
+          "x": 59.1,
+          "y": 68.6
+        },
+        "uuid": "d9de6460-2012-4a80-bdad-cfc0a362aeca"
+      },
+      {
+        "description": "Pad 14 [/Z_A5] of U40 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 61.025
+        },
+        "uuid": "dd19259b-f232-48c3-85a8-1cd420b62bd8"
+      }
+    ]
+  },
+  {
+    "area": "RP core power",
+    "net": "/RP2350B and support/RP_DVDD",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/RP2350B and support/RP_DVDD] on F.Cu, length 5.1008 mm",
+        "pos": {
+          "x": 64.6,
+          "y": 75.4068
+        },
+        "uuid": "7a615deb-b4ee-5a26-b5ee-7697571859b9"
+      },
+      {
+        "description": "Track [/RP2350B and support/RP_DVDD] on F.Cu, length 0.6000 mm",
+        "pos": {
+          "x": 66.2,
+          "y": 67.1
+        },
+        "uuid": "5e5cf34a-5dc8-5f52-9394-a02e22925d12"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/BUS_PERMIT",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/BUS_PERMIT] on F.Cu, length 0.0177 mm",
+        "pos": {
+          "x": 73.1875,
+          "y": 44.9875
+        },
+        "uuid": "19afe955-8d75-592c-8260-d4587648503c"
+      },
+      {
+        "description": "Pad 1 [/BUS_PERMIT] of U61 on F.Cu",
+        "pos": {
+          "x": 38.1375,
+          "y": 87.05
+        },
+        "uuid": "4d386f5d-018a-44dd-bedf-797dd80fcc4e"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/RX_LO_N",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/RX_LO_N] on F.Cu, length 1.5500 mm",
+        "pos": {
+          "x": 79.1375,
+          "y": 102.075
+        },
+        "uuid": "68cf438c-c8be-5bde-b8da-5570cf3fb788"
+      },
+      {
+        "description": "Pad 4 [/RX_LO_N] of U77 on F.Cu",
+        "pos": {
+          "x": 59.1375,
+          "y": 36.95
+        },
+        "uuid": "6835dab8-080f-494f-bf56-84c5f7746cbd"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/Hardware bus interlocks/LO_ACTIVE",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/Hardware bus interlocks/LO_ACTIVE] on B.Cu, length 5.7748 mm",
+        "pos": {
+          "x": 39.0375,
+          "y": 55.75
+        },
+        "uuid": "e2e83dd0-ac92-58f0-bdb1-8b13d278af81"
+      },
+      {
+        "description": "Pad 3 [/Hardware bus interlocks/LO_ACTIVE] of U77 on F.Cu",
+        "pos": {
+          "x": 56.8625,
+          "y": 36.95
+        },
+        "uuid": "938958c3-2ebe-4da7-9dff-4d1719612cbb"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/ACK_REQ_C",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 1 [/ACK_REQ_C] of U84 on F.Cu",
+        "pos": {
+          "x": 49.6,
+          "y": 98.25
+        },
+        "uuid": "933bb50a-d7f8-45c6-a357-2adbd50d5cc1"
+      },
+      {
+        "description": "Pad 2 [/ACK_REQ_C] of U98 on F.Cu",
+        "pos": {
+          "x": 56.6,
+          "y": 26.75
+        },
+        "uuid": "66319e10-5392-4e8e-911a-54bafc6362d8"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_A23",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 12 [/Z_A23] of U42 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 33.725
+        },
+        "uuid": "43878edc-fa4f-492d-aa18-f95aa0e78173"
+      },
+      {
+        "description": "Track [/Z_A23] on F.Cu, length 0.6875 mm",
+        "pos": {
+          "x": 61.0,
+          "y": 77.5875
+        },
+        "uuid": "a3ebde45-7513-57d5-9c80-a36d4f312d6d"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_A22",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 13 [/Z_A22] of U42 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 34.375
+        },
+        "uuid": "7b1462a9-0920-4938-8af3-c17a1c852833"
+      },
+      {
+        "description": "Track [/Z_A22] on F.Cu, length 0.4375 mm",
+        "pos": {
+          "x": 60.6,
+          "y": 77.3375
+        },
+        "uuid": "de5fe326-df94-568b-9802-30942b71160a"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/Hardware bus interlocks/A20_LOW",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 4 [/Hardware bus interlocks/A20_LOW] of U64 on F.Cu",
+        "pos": {
+          "x": 40.1375,
+          "y": 55.0
+        },
+        "uuid": "854999c6-37e0-4469-8800-f69f2bd06ee2"
+      },
+      {
+        "description": "Pad 4 [/Hardware bus interlocks/A20_LOW] of U66 on F.Cu",
+        "pos": {
+          "x": 53.8625,
+          "y": 86.0
+        },
+        "uuid": "bf049966-44bf-4323-b699-387996ab0e32"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_A19",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/Z_A19] on F.Cu, length 0.5165 mm",
+        "pos": {
+          "x": 58.583476,
+          "y": 75.4
+        },
+        "uuid": "7eccff2c-c727-5157-a5f8-cda2b439099c"
+      },
+      {
+        "description": "Pad 16 [/Z_A19] of U42 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 36.325
+        },
+        "uuid": "241386e4-b762-49a8-8b43-894aa68fca9d"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/Hardware bus interlocks/SAFE",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/Hardware bus interlocks/SAFE] on F.Cu, length 8.1871 mm",
+        "pos": {
+          "x": 47.1375,
+          "y": 83.789124
+        },
+        "uuid": "e2fc91e9-f07d-5a21-b54e-636cd6514ac3"
+      },
+      {
+        "description": "Pad 1 [/Hardware bus interlocks/SAFE] of U82 on F.Cu",
+        "pos": {
+          "x": 37.8625,
+          "y": 8.05
+        },
+        "uuid": "1cbf29c2-17d2-4ef4-bb93-eecd2160a097"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_A21",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/Z_A21] on F.Cu, length 0.7071 mm",
+        "pos": {
+          "x": 59.7,
+          "y": 77.4
+        },
+        "uuid": "eb10d293-b2f5-58a0-9c01-75253bb7f162"
+      },
+      {
+        "description": "Pad 14 [/Z_A21] of U42 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 35.025
+        },
+        "uuid": "5937d4ed-8aad-4c19-aefb-28d1d755ffcb"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/A500 socket and input buffers/AMIGA_A20",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 5 [/A500 socket and input buffers/AMIGA_A20] of U42 on F.Cu",
+        "pos": {
+          "x": 82.8625,
+          "y": 36.325
+        },
+        "uuid": "7c1d459b-c74a-464e-a7ce-31cd290bc4f0"
+      },
+      {
+        "description": "Pad 56 [/A500 socket and input buffers/AMIGA_A20] of J40 on B.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 77.239999
+        },
+        "uuid": "8425ac7e-0c44-4288-b007-f48864ef20c4"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/A500 socket and input buffers/AMIGA_A21",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 6 [/A500 socket and input buffers/AMIGA_A21] of U42 on F.Cu",
+        "pos": {
+          "x": 82.8625,
+          "y": 35.675
+        },
+        "uuid": "0f085845-b1b3-4be7-a089-eb34d3ae3b03"
+      },
+      {
+        "description": "Pad 58 [/A500 socket and input buffers/AMIGA_A21] of J40 on B.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 79.78
+        },
+        "uuid": "d1e5a0ca-971e-4fee-83c0-8b0c0e1e9fc2"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/A500 socket and input buffers/AMIGA_A22",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 7 [/A500 socket and input buffers/AMIGA_A22] of U42 on F.Cu",
+        "pos": {
+          "x": 82.8625,
+          "y": 35.025
+        },
+        "uuid": "45be1606-226d-42ed-b2c9-c39c0df50370"
+      },
+      {
+        "description": "Pad 57 [/A500 socket and input buffers/AMIGA_A22] of J40 on F.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 79.78
+        },
+        "uuid": "196c7038-c533-4b06-bf44-c308c844fee6"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/A500 socket and input buffers/AMIGA_A23",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 8 [/A500 socket and input buffers/AMIGA_A23] of U42 on F.Cu",
+        "pos": {
+          "x": 82.8625,
+          "y": 34.375
+        },
+        "uuid": "e446ef78-cc31-43cd-8719-e80747c3bfa6"
+      },
+      {
+        "description": "Pad 59 [/A500 socket and input buffers/AMIGA_A23] of J40 on F.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 82.319999
+        },
+        "uuid": "2fd9bb68-76b6-4cf7-9f11-01540e369b78"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/A500 socket and input buffers/AMIGA_AS_N",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 9 [/A500 socket and input buffers/AMIGA_AS_N] of U42 on F.Cu",
+        "pos": {
+          "x": 82.8625,
+          "y": 33.725
+        },
+        "uuid": "5b47a3a1-9f0a-499b-afff-66bbba69bf90"
+      },
+      {
+        "description": "Pad 74 [/A500 socket and input buffers/AMIGA_AS_N] of J40 on B.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 100.099999
+        },
+        "uuid": "f02cf732-1a54-4f98-8481-6dc6cd09279b"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_AS_N",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 1 [/Z_AS_N] of U64 on F.Cu",
+        "pos": {
+          "x": 40.1375,
+          "y": 53.05
+        },
+        "uuid": "596de780-f53c-45a7-a014-8a7d4fc410c0"
+      },
+      {
+        "description": "Pad 77 [/Z_AS_N] of U20 on F.Cu",
+        "pos": {
+          "x": 61.4,
+          "y": 67.1
+        },
+        "uuid": "556d8e5e-c60a-4854-b4b9-70dcf577809b"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_AS_N",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 77 [/Z_AS_N] of U20 on F.Cu",
+        "pos": {
+          "x": 61.4,
+          "y": 67.1
+        },
+        "uuid": "556d8e5e-c60a-4854-b4b9-70dcf577809b"
+      },
+      {
+        "description": "Pad 11 [/Z_AS_N] of U42 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 33.075
+        },
+        "uuid": "115989b5-df6b-436e-893e-23cbabd67f82"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_A20",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 15 [/Z_A20] of U42 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 35.675
+        },
+        "uuid": "b4442ab4-4a1f-4b9b-b68a-2c178c51107d"
+      },
+      {
+        "description": "Track [/Z_A20] on B.Cu, length 4.0305 mm",
+        "pos": {
+          "x": 48.4875,
+          "y": 60.0
+        },
+        "uuid": "d403f6b2-7199-5834-993f-6cadfea88a51"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_A18",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 18 [/Z_A18] of U20 on F.Cu",
+        "pos": {
+          "x": 59.1,
+          "y": 75.0
+        },
+        "uuid": "7972fed4-06d0-4408-a4c6-abc9b195e5a6"
+      },
+      {
+        "description": "Pad 17 [/Z_A18] of U42 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 36.975
+        },
+        "uuid": "42d11db3-fff3-4b0a-bd7a-8b386e43db11"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_A17",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 17 [/Z_A17] of U20 on F.Cu",
+        "pos": {
+          "x": 59.1,
+          "y": 74.6
+        },
+        "uuid": "42ee7f76-2394-436e-8fc1-ba0786254037"
+      },
+      {
+        "description": "Pad 18 [/Z_A17] of U42 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 37.625
+        },
+        "uuid": "8ece9421-24cd-43c8-86c6-0962ee46466b"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_LDS_N",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 5 [/Z_LDS_N] of U64 on F.Cu",
+        "pos": {
+          "x": 40.1375,
+          "y": 55.65
+        },
+        "uuid": "924e7c8a-5bca-40a5-8e8d-d1493c83d81c"
+      },
+      {
+        "description": "Track [/Z_LDS_N] on F.Cu, length 0.7071 mm",
+        "pos": {
+          "x": 67.3375,
+          "y": 71.975
+        },
+        "uuid": "591b4435-13f7-53c4-ae12-5b0c2531256d"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_UDS_N",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/Z_UDS_N] on F.Cu, length 0.5419 mm",
+        "pos": {
+          "x": 69.441874,
+          "y": 72.6
+        },
+        "uuid": "4d446943-a805-5d15-a2fa-4c5a983eb9af"
+      },
+      {
+        "description": "Pad 9 [/Z_UDS_N] of U64 on F.Cu",
+        "pos": {
+          "x": 45.8625,
+          "y": 56.3
+        },
+        "uuid": "9ecbecda-0e36-401a-b49f-3f7364456793"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/Hardware bus interlocks/DATA_VALID",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 5 [/Hardware bus interlocks/DATA_VALID] of U86 on F.Cu",
+        "pos": {
+          "x": 54.4,
+          "y": 107.75
+        },
+        "uuid": "94f11241-e193-4116-9c72-223d4b867dba"
+      },
+      {
+        "description": "Pad 13 [/Hardware bus interlocks/DATA_VALID] of U64 on F.Cu",
+        "pos": {
+          "x": 45.8625,
+          "y": 53.7
+        },
+        "uuid": "fd43506a-6a1e-45c2-baaa-122b3e506d81"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/RP2350B and support/RP_SWDIO",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "PTH pad 2 [/RP2350B and support/RP_SWDIO] of J20",
+        "pos": {
+          "x": 47.54,
+          "y": 44.0
+        },
+        "uuid": "81c6c31c-9ead-4508-9e6a-871b43bac6b9"
+      },
+      {
+        "description": "Pad 34 [/RP2350B and support/RP_SWDIO] of U20 on F.Cu",
+        "pos": {
+          "x": 65.4,
+          "y": 76.9
+        },
+        "uuid": "f198bbd3-a52e-49c9-bcb5-a99234ba71a3"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/RP2350B and support/RP_SWCLK",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "PTH pad 4 [/RP2350B and support/RP_SWCLK] of J20",
+        "pos": {
+          "x": 52.62,
+          "y": 44.0
+        },
+        "uuid": "f4dfbfc8-88fb-4668-8283-bc616e80440f"
+      },
+      {
+        "description": "Pad 33 [/RP2350B and support/RP_SWCLK] of U20 on F.Cu",
+        "pos": {
+          "x": 65.0,
+          "y": 76.9
+        },
+        "uuid": "be72a064-1dec-4c3a-9ceb-a8c8039022a2"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/BUS_ARM",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/BUS_ARM] on B.Cu, length 11.6000 mm",
+        "pos": {
+          "x": 37.49625,
+          "y": 76.44625
+        },
+        "uuid": "172b370b-9dfa-58e6-8921-4269ade32179"
+      },
+      {
+        "description": "PTH pad 2 [/BUS_ARM] of J60",
+        "pos": {
+          "x": 21.54,
+          "y": 113.0
+        },
+        "uuid": "b5235731-a081-4121-a7dd-06d92b8dab0e"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/ESP_DP",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 2 [/ESP_DP] of R30 on F.Cu",
+        "pos": {
+          "x": 12.5,
+          "y": 42.825
+        },
+        "uuid": "ed6d4aa4-5dc4-47fe-bd60-c53837ef87fb"
+      },
+      {
+        "description": "Pad 4 [/ESP_DP] of U2 on F.Cu",
+        "pos": {
+          "x": 33.9,
+          "y": 73.5
+        },
+        "uuid": "4fbdf4f3-9159-4b37-88aa-18bfc618fb99"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_A15",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 14 [/Z_A15] of U20 on F.Cu",
+        "pos": {
+          "x": 59.1,
+          "y": 73.4
+        },
+        "uuid": "30ae47aa-0825-430a-b863-0b98e105e515"
+      },
+      {
+        "description": "Pad 12 [/Z_A15] of U41 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 46.725
+        },
+        "uuid": "5175a516-f528-4ccb-a385-98fc738e9235"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_A13",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 12 [/Z_A13] of U20 on F.Cu",
+        "pos": {
+          "x": 59.1,
+          "y": 72.6
+        },
+        "uuid": "b87fc17c-9157-466b-8efc-185cdcd2d352"
+      },
+      {
+        "description": "Pad 14 [/Z_A13] of U41 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 48.025
+        },
+        "uuid": "d9f62a89-71d4-4fbb-bb32-9257feb9ed7b"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_A11",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 9 [/Z_A11] of U20 on F.Cu",
+        "pos": {
+          "x": 59.1,
+          "y": 71.4
+        },
+        "uuid": "e7ca5c44-7bda-42f7-a4fd-c31cdca6b63a"
+      },
+      {
+        "description": "Pad 16 [/Z_A11] of U41 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 49.325
+        },
+        "uuid": "c612e232-cafd-4023-95fe-aba1ec1636d3"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_A9",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 7 [/Z_A9] of U20 on F.Cu",
+        "pos": {
+          "x": 59.1,
+          "y": 70.6
+        },
+        "uuid": "93f2f49e-873d-4fd8-be7f-8b047d1856dd"
+      },
+      {
+        "description": "Pad 18 [/Z_A9] of U41 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 50.625
+        },
+        "uuid": "fd4e8fe5-ecc3-4499-8d4a-1615e0af6f6d"
+      }
+    ]
+  },
+  {
+    "area": "RP core power",
+    "net": "/RP2350B and support/RP_VREG_AVDD",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 61 [/RP2350B and support/RP_VREG_AVDD] of U20 on F.Cu",
+        "pos": {
+          "x": 67.8,
+          "y": 67.1
+        },
+        "uuid": "5993376b-6e5c-4dd6-a244-1704e0b919dd"
+      },
+      {
+        "description": "Pad 1 [/RP2350B and support/RP_VREG_AVDD] of C23 on F.Cu",
+        "pos": {
+          "x": 69.2,
+          "y": 65.025
+        },
+        "uuid": "50a62a26-2730-452e-a533-9c73a45d59e0"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_RESET_N",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 1 [/AMIGA_RESET_N] of U100 on F.Cu",
+        "pos": {
+          "x": 67.6,
+          "y": 29.25
+        },
+        "uuid": "5f3f723d-da67-433d-9014-632ca83ba6ba"
+      },
+      {
+        "description": "Pad 53 [/AMIGA_RESET_N] of J40 on F.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 74.7
+        },
+        "uuid": "a7630f96-4de3-41f5-88e9-a167e0ab434c"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_DTACK_N_C",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 2 [/AMIGA_DTACK_N_C] of U100 on F.Cu",
+        "pos": {
+          "x": 67.6,
+          "y": 29.75
+        },
+        "uuid": "fd122ce2-c281-4b07-b5e8-f687724e6734"
+      },
+      {
+        "description": "Pad 7 [/AMIGA_DTACK_N_C] of U43 on F.Cu",
+        "pos": {
+          "x": 82.8625,
+          "y": 76.025
+        },
+        "uuid": "af5b8275-1162-4dce-a697-64b2e744892b"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_BERR_N",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 3 [/AMIGA_BERR_N] of U100 on F.Cu",
+        "pos": {
+          "x": 67.6,
+          "y": 30.25
+        },
+        "uuid": "95b3495c-b750-4d67-9e89-07411a344945"
+      },
+      {
+        "description": "Pad 46 [/AMIGA_BERR_N] of J40 on B.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 64.539999
+        },
+        "uuid": "af6f72e3-1c04-47a2-9836-67d11103863e"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_BERR_N_C",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 5 [/AMIGA_BERR_N_C] of U100 on F.Cu",
+        "pos": {
+          "x": 70.4,
+          "y": 30.75
+        },
+        "uuid": "3b00c65c-72ad-410a-ab96-bf5f2f448174"
+      },
+      {
+        "description": "Pad 8 [/AMIGA_BERR_N_C] of U43 on F.Cu",
+        "pos": {
+          "x": 82.8625,
+          "y": 75.375
+        },
+        "uuid": "4a6ca229-abec-4ebf-9f5a-0666eb9c01ca"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_DTACK_N",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 6 [/AMIGA_DTACK_N] of U100 on F.Cu",
+        "pos": {
+          "x": 70.4,
+          "y": 30.25
+        },
+        "uuid": "1bd8968f-1479-4c73-9c9a-9806b625f5ee"
+      },
+      {
+        "description": "Pad 66 [/AMIGA_DTACK_N] of J40 on B.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 89.939999
+        },
+        "uuid": "9aef923e-586b-4f27-b4e3-9188bf9d4a16"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_RESET_N_C",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 7 [/AMIGA_RESET_N_C] of U100 on F.Cu",
+        "pos": {
+          "x": 70.4,
+          "y": 29.75
+        },
+        "uuid": "df68fed6-d8eb-4aed-b88c-f9a17728ba73"
+      },
+      {
+        "description": "Pad 6 [/AMIGA_RESET_N_C] of U43 on F.Cu",
+        "pos": {
+          "x": 82.8625,
+          "y": 76.675
+        },
+        "uuid": "c2f19360-c3f0-4a56-80d5-9a4aa8c9d999"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/Host interface power guard/GUARD_OK_RAW",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/Host interface power guard/GUARD_OK_RAW] on F.Cu, length 21.6500 mm",
+        "pos": {
+          "x": 68.8625,
+          "y": 19.05
+        },
+        "uuid": "c99ce9c0-a73c-54f6-9776-1317c4887b88"
+      },
+      {
+        "description": "Track [/Host interface power guard/GUARD_OK_RAW] on F.Cu, length 0.3312 mm",
+        "pos": {
+          "x": 69.193718,
+          "y": 40.05
+        },
+        "uuid": "6cce5a93-ac52-57c7-b5ef-02be9f645c97"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/RP2350B and support/RP_USB_DM",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 66 [/RP2350B and support/RP_USB_DM] of U20 on F.Cu",
+        "pos": {
+          "x": 65.8,
+          "y": 67.1
+        },
+        "uuid": "63426719-ae33-4f4d-a9af-c6248a1e5bab"
+      },
+      {
+        "description": "Pad 1 [/RP2350B and support/RP_USB_DM] of R23 on F.Cu",
+        "pos": {
+          "x": 66.0,
+          "y": 58.175
+        },
+        "uuid": "39a1dc6b-c7d9-4445-91e0-a65bc3d211d0"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/RP_DM",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 6 [/RP_DM] of U1 on F.Cu",
+        "pos": {
+          "x": 62.9,
+          "y": 52.0
+        },
+        "uuid": "d06eda67-89bf-4fe2-8f00-08c620cc7e0a"
+      },
+      {
+        "description": "Pad 2 [/RP_DM] of R23 on F.Cu",
+        "pos": {
+          "x": 66.0,
+          "y": 59.825
+        },
+        "uuid": "12f6bef7-9f03-4011-9af9-c83f8d45dbec"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/BUS_READY",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/BUS_READY] on F.Cu, length 0.2566 mm",
+        "pos": {
+          "x": 53.593414,
+          "y": 28.2
+        },
+        "uuid": "d4e46087-a46e-509a-bb26-0ef03ff81a97"
+      },
+      {
+        "description": "Pad 57 [/BUS_READY] of U20 on F.Cu",
+        "pos": {
+          "x": 68.9,
+          "y": 69.4
+        },
+        "uuid": "18cd9773-b27f-4848-b421-68f05d85cc99"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/DATA_DRIVE",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 58 [/DATA_DRIVE] of U20 on F.Cu",
+        "pos": {
+          "x": 68.9,
+          "y": 69.0
+        },
+        "uuid": "1c676d5f-97c0-4a65-9b6f-df3c5ea92e22"
+      },
+      {
+        "description": "Track [/DATA_DRIVE] on F.Cu, length 2.6000 mm",
+        "pos": {
+          "x": 56.6,
+          "y": 27.25
+        },
+        "uuid": "33f680b6-9ef3-5c3e-bd42-58ebcca8b55c"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/DATA_DRIVE_C",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 1 [/DATA_DRIVE_C] of U86 on F.Cu",
+        "pos": {
+          "x": 51.6,
+          "y": 106.25
+        },
+        "uuid": "0a328644-2811-4b28-a68b-2c8f4fc8cfa1"
+      },
+      {
+        "description": "Pad 5 [/DATA_DRIVE_C] of U98 on F.Cu",
+        "pos": {
+          "x": 59.4,
+          "y": 27.75
+        },
+        "uuid": "af99489f-b712-4dd1-8789-414de1a74ff2"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/BUS_READY_C",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 11 [/BUS_READY_C] of U61 on F.Cu",
+        "pos": {
+          "x": 43.8625,
+          "y": 89.0
+        },
+        "uuid": "fdd24400-14f3-453a-b0e1-ff3c33714a3c"
+      },
+      {
+        "description": "Pad 7 [/BUS_READY_C] of U98 on F.Cu",
+        "pos": {
+          "x": 59.4,
+          "y": 26.75
+        },
+        "uuid": "74a69dbe-4140-44d1-ab23-feb4453392f3"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_D1",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Track [/AMIGA_D1] on F.Cu, length 0.4763 mm",
+        "pos": {
+          "x": 81.7125,
+          "y": 103.786827
+        },
+        "uuid": "1f103751-0e51-581c-941f-fd5d1c0486fb"
+      },
+      {
+        "description": "Pad 77 [/AMIGA_D1] of J40 on F.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 105.179999
+        },
+        "uuid": "087b38d0-f665-48ef-8628-f612008111c4"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_D2",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 79 [/AMIGA_D2] of J40 on F.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 107.72
+        },
+        "uuid": "b70da950-236a-409e-b855-50137cd32e97"
+      },
+      {
+        "description": "Track [/AMIGA_D2] on B.Cu, length 9.6750 mm",
+        "pos": {
+          "x": 81.1375,
+          "y": 104.025
+        },
+        "uuid": "6d468c3d-5c29-5564-a29e-fb11380af6f8"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_D3",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 5 [/AMIGA_D3] of U46 on F.Cu",
+        "pos": {
+          "x": 79.1375,
+          "y": 104.675
+        },
+        "uuid": "e726d1c2-e877-4406-b3eb-6a7d7f719f7a"
+      },
+      {
+        "description": "Pad 15 [/AMIGA_D3] of U44 on F.Cu",
+        "pos": {
+          "x": 72.8625,
+          "y": 105.325
+        },
+        "uuid": "06b396cc-ca93-4103-838f-17223646af9c"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_D3",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 81 [/AMIGA_D3] of J40 on F.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 110.259999
+        },
+        "uuid": "100caac0-8952-490b-aaaa-84bd8c4c7ed6"
+      },
+      {
+        "description": "Pad 5 [/AMIGA_D3] of U46 on F.Cu",
+        "pos": {
+          "x": 79.1375,
+          "y": 104.675
+        },
+        "uuid": "e726d1c2-e877-4406-b3eb-6a7d7f719f7a"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_D7",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 9 [/AMIGA_D7] of U46 on F.Cu",
+        "pos": {
+          "x": 79.1375,
+          "y": 107.275
+        },
+        "uuid": "020650db-2924-41b3-96ac-5c6d54459172"
+      },
+      {
+        "description": "Pad 11 [/AMIGA_D7] of U44 on F.Cu",
+        "pos": {
+          "x": 72.8625,
+          "y": 107.925
+        },
+        "uuid": "d0a15723-3b8a-451c-b94a-8cbac3a639e6"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_D7",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 82 [/AMIGA_D7] of J40 on B.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 110.259999
+        },
+        "uuid": "438e9106-275b-43bb-b851-fb5d40fd43fa"
+      },
+      {
+        "description": "Pad 9 [/AMIGA_D7] of U46 on F.Cu",
+        "pos": {
+          "x": 79.1375,
+          "y": 107.275
+        },
+        "uuid": "020650db-2924-41b3-96ac-5c6d54459172"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_D4",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 6 [/AMIGA_D4] of U46 on F.Cu",
+        "pos": {
+          "x": 79.1375,
+          "y": 105.325
+        },
+        "uuid": "7c7fbf9e-a939-47dc-923e-12ea21a5fd64"
+      },
+      {
+        "description": "Pad 14 [/AMIGA_D4] of U44 on F.Cu",
+        "pos": {
+          "x": 72.8625,
+          "y": 105.975
+        },
+        "uuid": "951e60c2-0a05-44e9-a8ac-823d63975779"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_D4",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 83 [/AMIGA_D4] of J40 on F.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 112.8
+        },
+        "uuid": "a6e2cb57-70f2-4ecd-8309-bd634ad1705f"
+      },
+      {
+        "description": "Pad 6 [/AMIGA_D4] of U46 on F.Cu",
+        "pos": {
+          "x": 79.1375,
+          "y": 105.325
+        },
+        "uuid": "7c7fbf9e-a939-47dc-923e-12ea21a5fd64"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_D6",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 8 [/AMIGA_D6] of U46 on F.Cu",
+        "pos": {
+          "x": 79.1375,
+          "y": 106.625
+        },
+        "uuid": "c3513881-ea82-4f77-9bbd-b71fb8553cbf"
+      },
+      {
+        "description": "Pad 12 [/AMIGA_D6] of U44 on F.Cu",
+        "pos": {
+          "x": 72.8625,
+          "y": 107.275
+        },
+        "uuid": "7228f762-64b5-40e5-8ea3-27d50276787b"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_D6",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 84 [/AMIGA_D6] of J40 on B.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 112.8
+        },
+        "uuid": "37cc78be-e30f-4633-8375-2d18c95c3e14"
+      },
+      {
+        "description": "Pad 8 [/AMIGA_D6] of U46 on F.Cu",
+        "pos": {
+          "x": 79.1375,
+          "y": 106.625
+        },
+        "uuid": "c3513881-ea82-4f77-9bbd-b71fb8553cbf"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_D5",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 7 [/AMIGA_D5] of U46 on F.Cu",
+        "pos": {
+          "x": 79.1375,
+          "y": 105.975
+        },
+        "uuid": "7093066c-e714-4362-a29f-b9434f11fecb"
+      },
+      {
+        "description": "Pad 13 [/AMIGA_D5] of U44 on F.Cu",
+        "pos": {
+          "x": 72.8625,
+          "y": 106.625
+        },
+        "uuid": "c5bfec15-0f56-4230-b2db-67a93fc22998"
+      }
+    ]
+  },
+  {
+    "area": "Host connector/buffers",
+    "net": "/AMIGA_D5",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 86 [/AMIGA_D5] of J40 on B.Cu",
+        "pos": {
+          "x": 99.666,
+          "y": 115.34
+        },
+        "uuid": "96b71b9f-72e2-4c70-92ff-37647cc7b2a9"
+      },
+      {
+        "description": "Pad 7 [/AMIGA_D5] of U46 on F.Cu",
+        "pos": {
+          "x": 79.1375,
+          "y": 105.975
+        },
+        "uuid": "7093066c-e714-4362-a29f-b9434f11fecb"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/RUN_MODE",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "PTH pad 2 [/RUN_MODE] of J2",
+        "pos": {
+          "x": 8.54,
+          "y": 110.0
+        },
+        "uuid": "1a9734ca-5b36-430d-8a54-08d5d67e21ea"
+      },
+      {
+        "description": "Pad 3 [/RUN_MODE] of U97 on F.Cu",
+        "pos": {
+          "x": 37.6,
+          "y": 80.25
+        },
+        "uuid": "3e91b713-22b8-4633-817d-4e79c8670136"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/RUN_MODE",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 3 [/RUN_MODE] of U97 on F.Cu",
+        "pos": {
+          "x": 37.6,
+          "y": 80.25
+        },
+        "uuid": "3e91b713-22b8-4633-817d-4e79c8670136"
+      },
+      {
+        "description": "Pad 1 [/RUN_MODE] of R3 on F.Cu",
+        "pos": {
+          "x": 27.175,
+          "y": 70.0
+        },
+        "uuid": "dd40d7c1-b540-4d31-8896-dc9b8f842d67"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/RP2350B and support/RP_USB_DP",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 67 [/RP2350B and support/RP_USB_DP] of U20 on F.Cu",
+        "pos": {
+          "x": 65.4,
+          "y": 67.1
+        },
+        "uuid": "a6ba1485-30c0-484e-bd1d-12454508f5bd"
+      },
+      {
+        "description": "Pad 1 [/RP2350B and support/RP_USB_DP] of R22 on F.Cu",
+        "pos": {
+          "x": 68.0,
+          "y": 58.175
+        },
+        "uuid": "7454658b-ac40-4d10-b86d-b7800ae37116"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/RP_DP",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 4 [/RP_DP] of U1 on F.Cu",
+        "pos": {
+          "x": 67.1,
+          "y": 52.5
+        },
+        "uuid": "249d4bc7-2cb8-4d65-b3e3-341116061b38"
+      },
+      {
+        "description": "Pad 2 [/RP_DP] of R22 on F.Cu",
+        "pos": {
+          "x": 68.0,
+          "y": 59.825
+        },
+        "uuid": "8734ca5f-6908-4086-85b7-8302db27b1cd"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_D1",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 26 [/Z_D1] of U20 on F.Cu",
+        "pos": {
+          "x": 62.2,
+          "y": 76.9
+        },
+        "uuid": "5a0ea448-5ba1-488c-9d87-e56a3b7a8e48"
+      },
+      {
+        "description": "Track [/Z_D1] on F.Cu, length 0.6109 mm",
+        "pos": {
+          "x": 67.1375,
+          "y": 103.375
+        },
+        "uuid": "424ffb13-1c44-5b95-a662-9bb7e388f615"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_D2",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 27 [/Z_D2] of U20 on F.Cu",
+        "pos": {
+          "x": 62.6,
+          "y": 76.9
+        },
+        "uuid": "5eb3a310-bead-4766-aa16-7e40a816dbc7"
+      },
+      {
+        "description": "Track [/Z_D2] on F.Cu, length 0.6000 mm",
+        "pos": {
+          "x": 67.1375,
+          "y": 104.025
+        },
+        "uuid": "4ac6651e-2a6d-52f8-ab6d-84be39aacccd"
+      }
+    ]
+  },
+  {
+    "area": "RP bus GPIO",
+    "net": "/Z_D3",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 28 [/Z_D3] of U20 on F.Cu",
+        "pos": {
+          "x": 63.0,
+          "y": 76.9
+        },
+        "uuid": "5b30d1b6-e79c-4571-b7d5-df8ec6e0672b"
+      },
+      {
+        "description": "Track [/Z_D3] on F.Cu, length 0.6000 mm",
+        "pos": {
+          "x": 67.1375,
+          "y": 104.675
+        },
+        "uuid": "c1ad7b99-486b-572b-8781-a98f932d3538"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/HOST_RESET_N",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 13 [/HOST_RESET_N] of U61 on F.Cu",
+        "pos": {
+          "x": 43.8625,
+          "y": 87.7
+        },
+        "uuid": "2bff4da8-d685-4a6f-ac1c-be0cc631bb07"
+      },
+      {
+        "description": "Pad 14 [/HOST_RESET_N] of U43 on F.Cu",
+        "pos": {
+          "x": 77.1375,
+          "y": 76.025
+        },
+        "uuid": "3b3cde96-d4d6-4711-9b1e-cb519b6057ca"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/USB routing and physical recovery/LINK_DP",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 2 [/USB routing and physical recovery/LINK_DP] of U2 on F.Cu",
+        "pos": {
+          "x": 33.9,
+          "y": 72.5
+        },
+        "uuid": "5f9870cf-47c8-411c-9359-9fbd48f34cf8"
+      },
+      {
+        "description": "Pad 2 [/USB routing and physical recovery/LINK_DP] of U1 on F.Cu",
+        "pos": {
+          "x": 67.1,
+          "y": 53.5
+        },
+        "uuid": "b5fe26b5-18d3-455f-ae63-9e82e4bc5728"
+      }
+    ]
+  },
+  {
+    "area": "USB (excluded)",
+    "net": "/USB routing and physical recovery/LINK_DM",
+    "excluded": true,
+    "endpoints": [
+      {
+        "description": "Pad 8 [/USB routing and physical recovery/LINK_DM] of U2 on F.Cu",
+        "pos": {
+          "x": 38.1,
+          "y": 73.0
+        },
+        "uuid": "12946a4a-0582-450f-9865-4687b2a63fdc"
+      },
+      {
+        "description": "Pad 8 [/USB routing and physical recovery/LINK_DM] of U1 on F.Cu",
+        "pos": {
+          "x": 62.9,
+          "y": 53.0
+        },
+        "uuid": "6c5f4f43-8034-445c-86d2-8e11d7b3c161"
+      }
+    ]
+  },
+  {
+    "area": "Interlock/recovery control",
+    "net": "/IRQ_REQ",
+    "excluded": false,
+    "endpoints": [
+      {
+        "description": "Pad 56 [/IRQ_REQ] of U20 on F.Cu",
+        "pos": {
+          "x": 68.9,
+          "y": 69.8
+        },
+        "uuid": "cc9127cc-80fa-4b4b-96fd-dd0ea20a44f7"
+      },
+      {
+        "description": "Track [/IRQ_REQ] on B.Cu, length 9.5827 mm",
+        "pos": {
+          "x": 54.524,
+          "y": 26.126
+        },
+        "uuid": "d6c8f85a-e5db-519c-9286-bce2f7b71665"
+      }
+    ]
+  }
+]

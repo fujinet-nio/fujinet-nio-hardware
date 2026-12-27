@@ -1,0 +1,19 @@
+{
+  "mode": "run",
+  "source_commit": "b8edca63d2f6e498fd9ccc62eda6152fa0a7abcd",
+  "router_exit_code": 0,
+  "initial_full_joins": 736,
+  "validation_command_failures": [],
+  "changed_protected_files": [],
+  "changed_project_or_rules": [],
+  "stackup_text_changed": false,
+  "raw_project": "project/",
+  "refilled_check_project": "checked-project/",
+  "acceptance": "REVIEW REQUIRED; no automatic transfer",
+  "final_full_joins": 92,
+  "parity": 0,
+  "increased_DRC_counts": {},
+  "drill_in_paste_count": 0,
+  "filled_or_capped_count": 0,
+  "inner_non_ground_track_count": 0
+}

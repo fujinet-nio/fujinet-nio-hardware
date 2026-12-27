@@ -1,0 +1,103 @@
+{
+  "Host connector/buffers": {
+    "joins": 24,
+    "nets": {
+      "/A500 socket and input buffers/AMIGA_A20": 1,
+      "/A500 socket and input buffers/AMIGA_A21": 1,
+      "/A500 socket and input buffers/AMIGA_A22": 1,
+      "/A500 socket and input buffers/AMIGA_A23": 1,
+      "/A500 socket and input buffers/AMIGA_A4": 1,
+      "/A500 socket and input buffers/AMIGA_AS_N": 1,
+      "/AMIGA_BERR_N": 1,
+      "/AMIGA_BERR_N_C": 1,
+      "/AMIGA_D1": 1,
+      "/AMIGA_D2": 1,
+      "/AMIGA_D3": 2,
+      "/AMIGA_D4": 2,
+      "/AMIGA_D5": 2,
+      "/AMIGA_D6": 2,
+      "/AMIGA_D7": 2,
+      "/AMIGA_DTACK_N": 1,
+      "/AMIGA_DTACK_N_C": 1,
+      "/AMIGA_RESET_N": 1,
+      "/AMIGA_RESET_N_C": 1
+    }
+  },
+  "Interlock/recovery control": {
+    "joins": 22,
+    "nets": {
+      "/ACK_REQ_C": 1,
+      "/BUS_ARM": 1,
+      "/BUS_DISABLE": 2,
+      "/BUS_PERMIT": 1,
+      "/BUS_READY": 1,
+      "/BUS_READY_C": 1,
+      "/DATA_DRIVE": 1,
+      "/DATA_DRIVE_C": 1,
+      "/HOST_RESET_N": 1,
+      "/Hardware bus interlocks/A20_LOW": 1,
+      "/Hardware bus interlocks/DATA_VALID": 1,
+      "/Hardware bus interlocks/LO_ACTIVE": 1,
+      "/Hardware bus interlocks/SAFE": 1,
+      "/Host interface power guard/GUARD_OK_RAW": 1,
+      "/IRQ_REQ": 1,
+      "/RP2350B and support/RP_SWCLK": 1,
+      "/RP2350B and support/RP_SWDIO": 1,
+      "/RUN_MODE": 2,
+      "/RX_HI_N": 1,
+      "/RX_LO_N": 1
+    }
+  },
+  "RP bus GPIO": {
+    "joins": 24,
+    "nets": {
+      "/Z_A11": 1,
+      "/Z_A13": 1,
+      "/Z_A15": 1,
+      "/Z_A17": 1,
+      "/Z_A18": 1,
+      "/Z_A19": 1,
+      "/Z_A20": 1,
+      "/Z_A21": 1,
+      "/Z_A22": 1,
+      "/Z_A23": 1,
+      "/Z_A5": 1,
+      "/Z_A6": 1,
+      "/Z_A7": 1,
+      "/Z_A9": 1,
+      "/Z_AS_N": 2,
+      "/Z_D1": 1,
+      "/Z_D10": 1,
+      "/Z_D13": 1,
+      "/Z_D15": 1,
+      "/Z_D2": 1,
+      "/Z_D3": 1,
+      "/Z_LDS_N": 1,
+      "/Z_UDS_N": 1
+    }
+  },
+  "RP core power": {
+    "joins": 2,
+    "nets": {
+      "/RP2350B and support/RP_DVDD": 1,
+      "/RP2350B and support/RP_VREG_AVDD": 1
+    }
+  },
+  "USB (excluded)": {
+    "joins": 20,
+    "nets": {
+      "/ESP32-S3 module and microSD/ESP_USB_DM": 1,
+      "/ESP32-S3 module and microSD/ESP_USB_DP": 1,
+      "/ESP_DM": 1,
+      "/ESP_DP": 1,
+      "/RP2350B and support/RP_USB_DM": 1,
+      "/RP2350B and support/RP_USB_DP": 1,
+      "/RP_DM": 1,
+      "/RP_DP": 1,
+      "/USB routing and physical recovery/LINK_DM": 1,
+      "/USB routing and physical recovery/LINK_DP": 1,
+      "/USB routing and physical recovery/PC_DM": 5,
+      "/USB routing and physical recovery/PC_DP": 5
+    }
+  }
+}

@@ -20,3 +20,8 @@ Connectivity is useful but power/clock quality remains separate: RP_LX and two D
 Matching TX/RX channel order alone missed the physical separation from J40: its data pins are at y=87.4–115.34 mm. Evaluate host branches and MCU branches together. Trial 02 reduces combined data HPWL 45.6% but increases RP-side data and non-data bus estimates; only the owner-run comparison can establish whether that trade improves routability. Native checks preserve the x=87 mm connector exclusion and the RP cell rigid geometry; no electrical pin swaps or routing performed.
 
 Preparation-only runner check passes without starting Kelvin: this verifies disposable copying and all validation plumbing before an expensive owner run. The long-run result, not HPWL alone, will decide whether revised placement is better.
+
+## Trial 02 result — placement HPWL was not a routing predictor
+The 45.6% lower combined-data HPWL did not improve end-to-end completion: host-data open nets fell 14→7, but joins only 14→12 and RP data joins rose 2→6. D3–D7 each became split into three islands (two missing joins). Total opens 75→92, with 20 excluded USB in both. Shorter total saved copper/fewer vias partly reflects missing routes. Match both net completion and island count, and review control/address fallout.
+
+Both broad trials complete in about 29 minutes; more runtime is not indicated. RP_LX improves in Trial 02, while VREG_AVDD, crystal XIN vias and buck-feedback transitions regress. Neither establishes critical-route quality. Retain Trial 01 as the lower-rework baseline; a hybrid is a hypothesis, not a demonstrated win. Stop broad trials and seek a scoped engineered critical-routing pass. Evidence: trials/02-long-20261227T180726Z-fw6xcblg/REVIEW.md.

@@ -1,0 +1,93 @@
+area,net,excluded,endpoint_1,x1_mm,y1_mm,endpoint_2,x2_mm,y2_mm
+RP bus GPIO,/Z_D10,False,"Track [/Z_D10] on F.Cu, length 0.6355 mm",67.1375,92.025,Pad 43 [/Z_D10] of U20 on F.Cu,68.9,75.0
+RP bus GPIO,/Z_D13,False,Pad 46 [/Z_D13] of U20 on F.Cu,68.9,73.8,"Track [/Z_D13] on F.Cu, length 0.6000 mm",67.1375,93.975
+RP bus GPIO,/Z_D15,False,Pad 48 [/Z_D15] of U20 on F.Cu,68.9,73.0,"Track [/Z_D15] on F.Cu, length 1.3435 mm",67.7375,95.275
+Interlock/recovery control,/BUS_DISABLE,False,"Track [/BUS_DISABLE] on F.Cu, length 0.3359 mm",72.1,90.8875,Pad 1 [/BUS_DISABLE] of R120 on F.Cu,39.0,75.675
+Interlock/recovery control,/BUS_DISABLE,False,"Track [/BUS_DISABLE] on F.Cu, length 4.0835 mm",76.350001,87.837499,"Track [/BUS_DISABLE] on F.Cu, length 1.6263 mm",70.0,44.175
+USB (excluded),/USB routing and physical recovery/PC_DP,True,Pad A6 [/USB routing and physical recovery/PC_DP] of J1 on F.Cu,0.68,81.75,Pad B6 [/USB routing and physical recovery/PC_DP] of J1 on F.Cu,0.68,82.75
+USB (excluded),/USB routing and physical recovery/PC_DP,True,Pad A6 [/USB routing and physical recovery/PC_DP] of J1 on F.Cu,0.68,81.75,Pad 1 [/USB routing and physical recovery/PC_DP] of D2 on F.Cu,2.8625,81.05
+USB (excluded),/USB routing and physical recovery/PC_DP,True,Pad 1 [/USB routing and physical recovery/PC_DP] of D2 on F.Cu,2.8625,81.05,Pad 6 [/USB routing and physical recovery/PC_DP] of D2 on F.Cu,5.1375,81.05
+USB (excluded),/USB routing and physical recovery/PC_DP,True,Pad 6 [/USB routing and physical recovery/PC_DP] of D2 on F.Cu,5.1375,81.05,Pad 3 [/USB routing and physical recovery/PC_DP] of U2 on F.Cu,33.9,73.0
+USB (excluded),/USB routing and physical recovery/PC_DP,True,Pad 3 [/USB routing and physical recovery/PC_DP] of U2 on F.Cu,33.9,73.0,Pad 3 [/USB routing and physical recovery/PC_DP] of U1 on F.Cu,67.1,53.0
+USB (excluded),/USB routing and physical recovery/PC_DM,True,Pad B7 [/USB routing and physical recovery/PC_DM] of J1 on F.Cu,0.68,81.25,Pad A7 [/USB routing and physical recovery/PC_DM] of J1 on F.Cu,0.68,82.25
+USB (excluded),/USB routing and physical recovery/PC_DM,True,Pad A7 [/USB routing and physical recovery/PC_DM] of J1 on F.Cu,0.68,82.25,Pad 3 [/USB routing and physical recovery/PC_DM] of D2 on F.Cu,2.8625,82.95
+USB (excluded),/USB routing and physical recovery/PC_DM,True,Pad 3 [/USB routing and physical recovery/PC_DM] of D2 on F.Cu,2.8625,82.95,Pad 4 [/USB routing and physical recovery/PC_DM] of D2 on F.Cu,5.1375,82.95
+USB (excluded),/USB routing and physical recovery/PC_DM,True,Pad 4 [/USB routing and physical recovery/PC_DM] of D2 on F.Cu,5.1375,82.95,Pad 7 [/USB routing and physical recovery/PC_DM] of U2 on F.Cu,38.1,73.5
+USB (excluded),/USB routing and physical recovery/PC_DM,True,Pad 7 [/USB routing and physical recovery/PC_DM] of U2 on F.Cu,38.1,73.5,Pad 7 [/USB routing and physical recovery/PC_DM] of U1 on F.Cu,62.9,52.5
+USB (excluded),/ESP32-S3 module and microSD/ESP_USB_DM,True,Pad 1 [/ESP32-S3 module and microSD/ESP_USB_DM] of R31 on F.Cu,10.5,41.175,Pad 13 [/ESP32-S3 module and microSD/ESP_USB_DM] of U30 on F.Cu,10.98,38.75
+USB (excluded),/ESP_DM,True,Pad 2 [/ESP_DM] of R31 on F.Cu,10.5,42.825,Pad 6 [/ESP_DM] of U2 on F.Cu,38.1,74.0
+USB (excluded),/ESP32-S3 module and microSD/ESP_USB_DP,True,Pad 14 [/ESP32-S3 module and microSD/ESP_USB_DP] of U30 on F.Cu,12.25,38.75,Pad 1 [/ESP32-S3 module and microSD/ESP_USB_DP] of R30 on F.Cu,12.5,41.175
+Interlock/recovery control,/RX_HI_N,False,Pad 2 [/RX_HI_N] of R53 on F.Cu,79.137499,88.524999,Pad 4 [/RX_HI_N] of U78 on F.Cu,48.1375,36.95
+Host connector/buffers,/A500 socket and input buffers/AMIGA_A4,False,Pad 5 [/A500 socket and input buffers/AMIGA_A4] of U40 on F.Cu,82.8625,62.325,Pad 24 [/A500 socket and input buffers/AMIGA_A4] of J40 on B.Cu,99.666,36.6
+RP bus GPIO,/Z_A7,False,Pad 4 [/Z_A7] of U20 on F.Cu,59.1,69.4,Pad 12 [/Z_A7] of U40 on F.Cu,77.1375,59.725
+RP bus GPIO,/Z_A6,False,Pad 3 [/Z_A6] of U20 on F.Cu,59.1,69.0,Pad 13 [/Z_A6] of U40 on F.Cu,77.1375,60.375
+RP bus GPIO,/Z_A5,False,Pad 2 [/Z_A5] of U20 on F.Cu,59.1,68.6,Pad 14 [/Z_A5] of U40 on F.Cu,77.1375,61.025
+RP core power,/RP2350B and support/RP_DVDD,False,"Track [/RP2350B and support/RP_DVDD] on F.Cu, length 5.1008 mm",64.6,75.4068,"Track [/RP2350B and support/RP_DVDD] on F.Cu, length 0.6000 mm",66.2,67.1
+Interlock/recovery control,/BUS_PERMIT,False,"Track [/BUS_PERMIT] on F.Cu, length 0.0177 mm",73.1875,44.9875,Pad 1 [/BUS_PERMIT] of U61 on F.Cu,38.1375,87.05
+Interlock/recovery control,/RX_LO_N,False,"Track [/RX_LO_N] on F.Cu, length 1.5500 mm",79.1375,102.075,Pad 4 [/RX_LO_N] of U77 on F.Cu,59.1375,36.95
+Interlock/recovery control,/Hardware bus interlocks/LO_ACTIVE,False,"Track [/Hardware bus interlocks/LO_ACTIVE] on B.Cu, length 5.7748 mm",39.0375,55.75,Pad 3 [/Hardware bus interlocks/LO_ACTIVE] of U77 on F.Cu,56.8625,36.95
+Interlock/recovery control,/ACK_REQ_C,False,Pad 1 [/ACK_REQ_C] of U84 on F.Cu,49.6,98.25,Pad 2 [/ACK_REQ_C] of U98 on F.Cu,56.6,26.75
+RP bus GPIO,/Z_A23,False,Pad 12 [/Z_A23] of U42 on F.Cu,77.1375,33.725,"Track [/Z_A23] on F.Cu, length 0.6875 mm",61.0,77.5875
+RP bus GPIO,/Z_A22,False,Pad 13 [/Z_A22] of U42 on F.Cu,77.1375,34.375,"Track [/Z_A22] on F.Cu, length 0.4375 mm",60.6,77.3375
+Interlock/recovery control,/Hardware bus interlocks/A20_LOW,False,Pad 4 [/Hardware bus interlocks/A20_LOW] of U64 on F.Cu,40.1375,55.0,Pad 4 [/Hardware bus interlocks/A20_LOW] of U66 on F.Cu,53.8625,86.0
+RP bus GPIO,/Z_A19,False,"Track [/Z_A19] on F.Cu, length 0.5165 mm",58.583476,75.4,Pad 16 [/Z_A19] of U42 on F.Cu,77.1375,36.325
+Interlock/recovery control,/Hardware bus interlocks/SAFE,False,"Track [/Hardware bus interlocks/SAFE] on F.Cu, length 8.1871 mm",47.1375,83.789124,Pad 1 [/Hardware bus interlocks/SAFE] of U82 on F.Cu,37.8625,8.05
+RP bus GPIO,/Z_A21,False,"Track [/Z_A21] on F.Cu, length 0.7071 mm",59.7,77.4,Pad 14 [/Z_A21] of U42 on F.Cu,77.1375,35.025
+Host connector/buffers,/A500 socket and input buffers/AMIGA_A20,False,Pad 5 [/A500 socket and input buffers/AMIGA_A20] of U42 on F.Cu,82.8625,36.325,Pad 56 [/A500 socket and input buffers/AMIGA_A20] of J40 on B.Cu,99.666,77.239999
+Host connector/buffers,/A500 socket and input buffers/AMIGA_A21,False,Pad 6 [/A500 socket and input buffers/AMIGA_A21] of U42 on F.Cu,82.8625,35.675,Pad 58 [/A500 socket and input buffers/AMIGA_A21] of J40 on B.Cu,99.666,79.78
+Host connector/buffers,/A500 socket and input buffers/AMIGA_A22,False,Pad 7 [/A500 socket and input buffers/AMIGA_A22] of U42 on F.Cu,82.8625,35.025,Pad 57 [/A500 socket and input buffers/AMIGA_A22] of J40 on F.Cu,99.666,79.78
+Host connector/buffers,/A500 socket and input buffers/AMIGA_A23,False,Pad 8 [/A500 socket and input buffers/AMIGA_A23] of U42 on F.Cu,82.8625,34.375,Pad 59 [/A500 socket and input buffers/AMIGA_A23] of J40 on F.Cu,99.666,82.319999
+Host connector/buffers,/A500 socket and input buffers/AMIGA_AS_N,False,Pad 9 [/A500 socket and input buffers/AMIGA_AS_N] of U42 on F.Cu,82.8625,33.725,Pad 74 [/A500 socket and input buffers/AMIGA_AS_N] of J40 on B.Cu,99.666,100.099999
+RP bus GPIO,/Z_AS_N,False,Pad 1 [/Z_AS_N] of U64 on F.Cu,40.1375,53.05,Pad 77 [/Z_AS_N] of U20 on F.Cu,61.4,67.1
+RP bus GPIO,/Z_AS_N,False,Pad 77 [/Z_AS_N] of U20 on F.Cu,61.4,67.1,Pad 11 [/Z_AS_N] of U42 on F.Cu,77.1375,33.075
+RP bus GPIO,/Z_A20,False,Pad 15 [/Z_A20] of U42 on F.Cu,77.1375,35.675,"Track [/Z_A20] on B.Cu, length 4.0305 mm",48.4875,60.0
+RP bus GPIO,/Z_A18,False,Pad 18 [/Z_A18] of U20 on F.Cu,59.1,75.0,Pad 17 [/Z_A18] of U42 on F.Cu,77.1375,36.975
+RP bus GPIO,/Z_A17,False,Pad 17 [/Z_A17] of U20 on F.Cu,59.1,74.6,Pad 18 [/Z_A17] of U42 on F.Cu,77.1375,37.625
+RP bus GPIO,/Z_LDS_N,False,Pad 5 [/Z_LDS_N] of U64 on F.Cu,40.1375,55.65,"Track [/Z_LDS_N] on F.Cu, length 0.7071 mm",67.3375,71.975
+RP bus GPIO,/Z_UDS_N,False,"Track [/Z_UDS_N] on F.Cu, length 0.5419 mm",69.441874,72.6,Pad 9 [/Z_UDS_N] of U64 on F.Cu,45.8625,56.3
+Interlock/recovery control,/Hardware bus interlocks/DATA_VALID,False,Pad 5 [/Hardware bus interlocks/DATA_VALID] of U86 on F.Cu,54.4,107.75,Pad 13 [/Hardware bus interlocks/DATA_VALID] of U64 on F.Cu,45.8625,53.7
+Interlock/recovery control,/RP2350B and support/RP_SWDIO,False,PTH pad 2 [/RP2350B and support/RP_SWDIO] of J20,47.54,44.0,Pad 34 [/RP2350B and support/RP_SWDIO] of U20 on F.Cu,65.4,76.9
+Interlock/recovery control,/RP2350B and support/RP_SWCLK,False,PTH pad 4 [/RP2350B and support/RP_SWCLK] of J20,52.62,44.0,Pad 33 [/RP2350B and support/RP_SWCLK] of U20 on F.Cu,65.0,76.9
+Interlock/recovery control,/BUS_ARM,False,"Track [/BUS_ARM] on B.Cu, length 11.6000 mm",37.49625,76.44625,PTH pad 2 [/BUS_ARM] of J60,21.54,113.0
+USB (excluded),/ESP_DP,True,Pad 2 [/ESP_DP] of R30 on F.Cu,12.5,42.825,Pad 4 [/ESP_DP] of U2 on F.Cu,33.9,73.5
+RP bus GPIO,/Z_A15,False,Pad 14 [/Z_A15] of U20 on F.Cu,59.1,73.4,Pad 12 [/Z_A15] of U41 on F.Cu,77.1375,46.725
+RP bus GPIO,/Z_A13,False,Pad 12 [/Z_A13] of U20 on F.Cu,59.1,72.6,Pad 14 [/Z_A13] of U41 on F.Cu,77.1375,48.025
+RP bus GPIO,/Z_A11,False,Pad 9 [/Z_A11] of U20 on F.Cu,59.1,71.4,Pad 16 [/Z_A11] of U41 on F.Cu,77.1375,49.325
+RP bus GPIO,/Z_A9,False,Pad 7 [/Z_A9] of U20 on F.Cu,59.1,70.6,Pad 18 [/Z_A9] of U41 on F.Cu,77.1375,50.625
+RP core power,/RP2350B and support/RP_VREG_AVDD,False,Pad 61 [/RP2350B and support/RP_VREG_AVDD] of U20 on F.Cu,67.8,67.1,Pad 1 [/RP2350B and support/RP_VREG_AVDD] of C23 on F.Cu,69.2,65.025
+Host connector/buffers,/AMIGA_RESET_N,False,Pad 1 [/AMIGA_RESET_N] of U100 on F.Cu,67.6,29.25,Pad 53 [/AMIGA_RESET_N] of J40 on F.Cu,99.666,74.7
+Host connector/buffers,/AMIGA_DTACK_N_C,False,Pad 2 [/AMIGA_DTACK_N_C] of U100 on F.Cu,67.6,29.75,Pad 7 [/AMIGA_DTACK_N_C] of U43 on F.Cu,82.8625,76.025
+Host connector/buffers,/AMIGA_BERR_N,False,Pad 3 [/AMIGA_BERR_N] of U100 on F.Cu,67.6,30.25,Pad 46 [/AMIGA_BERR_N] of J40 on B.Cu,99.666,64.539999
+Host connector/buffers,/AMIGA_BERR_N_C,False,Pad 5 [/AMIGA_BERR_N_C] of U100 on F.Cu,70.4,30.75,Pad 8 [/AMIGA_BERR_N_C] of U43 on F.Cu,82.8625,75.375
+Host connector/buffers,/AMIGA_DTACK_N,False,Pad 6 [/AMIGA_DTACK_N] of U100 on F.Cu,70.4,30.25,Pad 66 [/AMIGA_DTACK_N] of J40 on B.Cu,99.666,89.939999
+Host connector/buffers,/AMIGA_RESET_N_C,False,Pad 7 [/AMIGA_RESET_N_C] of U100 on F.Cu,70.4,29.75,Pad 6 [/AMIGA_RESET_N_C] of U43 on F.Cu,82.8625,76.675
+Interlock/recovery control,/Host interface power guard/GUARD_OK_RAW,False,"Track [/Host interface power guard/GUARD_OK_RAW] on F.Cu, length 21.6500 mm",68.8625,19.05,"Track [/Host interface power guard/GUARD_OK_RAW] on F.Cu, length 0.3312 mm",69.193718,40.05
+USB (excluded),/RP2350B and support/RP_USB_DM,True,Pad 66 [/RP2350B and support/RP_USB_DM] of U20 on F.Cu,65.8,67.1,Pad 1 [/RP2350B and support/RP_USB_DM] of R23 on F.Cu,66.0,58.175
+USB (excluded),/RP_DM,True,Pad 6 [/RP_DM] of U1 on F.Cu,62.9,52.0,Pad 2 [/RP_DM] of R23 on F.Cu,66.0,59.825
+Interlock/recovery control,/BUS_READY,False,"Track [/BUS_READY] on F.Cu, length 0.2566 mm",53.593414,28.2,Pad 57 [/BUS_READY] of U20 on F.Cu,68.9,69.4
+Interlock/recovery control,/DATA_DRIVE,False,Pad 58 [/DATA_DRIVE] of U20 on F.Cu,68.9,69.0,"Track [/DATA_DRIVE] on F.Cu, length 2.6000 mm",56.6,27.25
+Interlock/recovery control,/DATA_DRIVE_C,False,Pad 1 [/DATA_DRIVE_C] of U86 on F.Cu,51.6,106.25,Pad 5 [/DATA_DRIVE_C] of U98 on F.Cu,59.4,27.75
+Interlock/recovery control,/BUS_READY_C,False,Pad 11 [/BUS_READY_C] of U61 on F.Cu,43.8625,89.0,Pad 7 [/BUS_READY_C] of U98 on F.Cu,59.4,26.75
+Host connector/buffers,/AMIGA_D1,False,"Track [/AMIGA_D1] on F.Cu, length 0.4763 mm",81.7125,103.786827,Pad 77 [/AMIGA_D1] of J40 on F.Cu,99.666,105.179999
+Host connector/buffers,/AMIGA_D2,False,Pad 79 [/AMIGA_D2] of J40 on F.Cu,99.666,107.72,"Track [/AMIGA_D2] on B.Cu, length 9.6750 mm",81.1375,104.025
+Host connector/buffers,/AMIGA_D3,False,Pad 5 [/AMIGA_D3] of U46 on F.Cu,79.1375,104.675,Pad 15 [/AMIGA_D3] of U44 on F.Cu,72.8625,105.325
+Host connector/buffers,/AMIGA_D3,False,Pad 81 [/AMIGA_D3] of J40 on F.Cu,99.666,110.259999,Pad 5 [/AMIGA_D3] of U46 on F.Cu,79.1375,104.675
+Host connector/buffers,/AMIGA_D7,False,Pad 9 [/AMIGA_D7] of U46 on F.Cu,79.1375,107.275,Pad 11 [/AMIGA_D7] of U44 on F.Cu,72.8625,107.925
+Host connector/buffers,/AMIGA_D7,False,Pad 82 [/AMIGA_D7] of J40 on B.Cu,99.666,110.259999,Pad 9 [/AMIGA_D7] of U46 on F.Cu,79.1375,107.275
+Host connector/buffers,/AMIGA_D4,False,Pad 6 [/AMIGA_D4] of U46 on F.Cu,79.1375,105.325,Pad 14 [/AMIGA_D4] of U44 on F.Cu,72.8625,105.975
+Host connector/buffers,/AMIGA_D4,False,Pad 83 [/AMIGA_D4] of J40 on F.Cu,99.666,112.8,Pad 6 [/AMIGA_D4] of U46 on F.Cu,79.1375,105.325
+Host connector/buffers,/AMIGA_D6,False,Pad 8 [/AMIGA_D6] of U46 on F.Cu,79.1375,106.625,Pad 12 [/AMIGA_D6] of U44 on F.Cu,72.8625,107.275
+Host connector/buffers,/AMIGA_D6,False,Pad 84 [/AMIGA_D6] of J40 on B.Cu,99.666,112.8,Pad 8 [/AMIGA_D6] of U46 on F.Cu,79.1375,106.625
+Host connector/buffers,/AMIGA_D5,False,Pad 7 [/AMIGA_D5] of U46 on F.Cu,79.1375,105.975,Pad 13 [/AMIGA_D5] of U44 on F.Cu,72.8625,106.625
+Host connector/buffers,/AMIGA_D5,False,Pad 86 [/AMIGA_D5] of J40 on B.Cu,99.666,115.34,Pad 7 [/AMIGA_D5] of U46 on F.Cu,79.1375,105.975
+Interlock/recovery control,/RUN_MODE,False,PTH pad 2 [/RUN_MODE] of J2,8.54,110.0,Pad 3 [/RUN_MODE] of U97 on F.Cu,37.6,80.25
+Interlock/recovery control,/RUN_MODE,False,Pad 3 [/RUN_MODE] of U97 on F.Cu,37.6,80.25,Pad 1 [/RUN_MODE] of R3 on F.Cu,27.175,70.0
+USB (excluded),/RP2350B and support/RP_USB_DP,True,Pad 67 [/RP2350B and support/RP_USB_DP] of U20 on F.Cu,65.4,67.1,Pad 1 [/RP2350B and support/RP_USB_DP] of R22 on F.Cu,68.0,58.175
+USB (excluded),/RP_DP,True,Pad 4 [/RP_DP] of U1 on F.Cu,67.1,52.5,Pad 2 [/RP_DP] of R22 on F.Cu,68.0,59.825
+RP bus GPIO,/Z_D1,False,Pad 26 [/Z_D1] of U20 on F.Cu,62.2,76.9,"Track [/Z_D1] on F.Cu, length 0.6109 mm",67.1375,103.375
+RP bus GPIO,/Z_D2,False,Pad 27 [/Z_D2] of U20 on F.Cu,62.6,76.9,"Track [/Z_D2] on F.Cu, length 0.6000 mm",67.1375,104.025
+RP bus GPIO,/Z_D3,False,Pad 28 [/Z_D3] of U20 on F.Cu,63.0,76.9,"Track [/Z_D3] on F.Cu, length 0.6000 mm",67.1375,104.675
+Interlock/recovery control,/HOST_RESET_N,False,Pad 13 [/HOST_RESET_N] of U61 on F.Cu,43.8625,87.7,Pad 14 [/HOST_RESET_N] of U43 on F.Cu,77.1375,76.025
+USB (excluded),/USB routing and physical recovery/LINK_DP,True,Pad 2 [/USB routing and physical recovery/LINK_DP] of U2 on F.Cu,33.9,72.5,Pad 2 [/USB routing and physical recovery/LINK_DP] of U1 on F.Cu,67.1,53.5
+USB (excluded),/USB routing and physical recovery/LINK_DM,True,Pad 8 [/USB routing and physical recovery/LINK_DM] of U2 on F.Cu,38.1,73.0,Pad 8 [/USB routing and physical recovery/LINK_DM] of U1 on F.Cu,62.9,53.0
+Interlock/recovery control,/IRQ_REQ,False,Pad 56 [/IRQ_REQ] of U20 on F.Cu,68.9,69.8,"Track [/IRQ_REQ] on B.Cu, length 9.5827 mm",54.524,26.126
