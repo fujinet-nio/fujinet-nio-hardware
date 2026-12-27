@@ -1,0 +1,78 @@
+{
+  "before": {
+    "/RP_RUN": {
+      "samples": 23928,
+      "outside": 2369
+    },
+    "/Z_D0": {
+      "samples": 4089,
+      "outside": 683
+    },
+    "/Z_D1": {
+      "samples": 1899,
+      "outside": 350
+    },
+    "/Z_D2": {
+      "samples": 4464,
+      "outside": 656
+    },
+    "/Z_D3": {
+      "samples": 4926,
+      "outside": 779
+    },
+    "/Z_D4": {
+      "samples": 8841,
+      "outside": 937
+    },
+    "/Z_D5": {
+      "samples": 4854,
+      "outside": 381
+    },
+    "/Z_D6": {
+      "samples": 1818,
+      "outside": 343
+    },
+    "/Z_D7": {
+      "samples": 6573,
+      "outside": 952
+    }
+  },
+  "after": {
+    "/RP_RUN": {
+      "samples": 20415,
+      "outside": 2345
+    },
+    "/Z_D0": {
+      "samples": 4119,
+      "outside": 664
+    },
+    "/Z_D1": {
+      "samples": 4350,
+      "outside": 690
+    },
+    "/Z_D2": {
+      "samples": 4506,
+      "outside": 678
+    },
+    "/Z_D3": {
+      "samples": 5037,
+      "outside": 761
+    },
+    "/Z_D4": {
+      "samples": 8895,
+      "outside": 941
+    },
+    "/Z_D5": {
+      "samples": 4899,
+      "outside": 424
+    },
+    "/Z_D6": {
+      "samples": 4209,
+      "outside": 669
+    },
+    "/Z_D7": {
+      "samples": 6372,
+      "outside": 991
+    }
+  }
+}

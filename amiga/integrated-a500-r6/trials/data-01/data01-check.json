@@ -1,0 +1,158 @@
+{
+  "source_sha256": "1f5f641349565beed13de961368d8f2351a3883dd06c50651bd562e590b17b33",
+  "candidate_sha256": "031fffa79925e169429bb9825071b134428b09b07e4788f3ceb33e3226512eac",
+  "before": {
+    "by_net": {
+      "/Z_D1": {
+        "vias": 2,
+        "mm": 15.6407
+      },
+      "/Z_D0": {
+        "vias": 4,
+        "mm": 33.6991
+      },
+      "/Z_D2": {
+        "vias": 4,
+        "mm": 36.7526
+      },
+      "/Z_D3": {
+        "vias": 4,
+        "mm": 40.4045
+      },
+      "/RP_RUN": {
+        "vias": 5,
+        "mm": 197.7029
+      },
+      "/Z_D7": {
+        "vias": 4,
+        "mm": 53.7077
+      },
+      "/Z_D5": {
+        "vias": 2,
+        "mm": 39.8603
+      },
+      "/Z_D6": {
+        "vias": 2,
+        "mm": 14.9469
+      },
+      "/Z_D4": {
+        "vias": 4,
+        "mm": 72.7501
+      }
+    },
+    "vias": 674
+  },
+  "after": {
+    "by_net": {
+      "/Z_D1": {
+        "vias": 4,
+        "mm": 35.74
+      },
+      "/Z_D0": {
+        "vias": 4,
+        "mm": 33.8541
+      },
+      "/Z_D2": {
+        "vias": 4,
+        "mm": 37.0476
+      },
+      "/Z_D3": {
+        "vias": 4,
+        "mm": 41.356
+      },
+      "/RP_RUN": {
+        "vias": 5,
+        "mm": 168.6964
+      },
+      "/Z_D7": {
+        "vias": 4,
+        "mm": 52.0753
+      },
+      "/Z_D5": {
+        "vias": 2,
+        "mm": 40.2118
+      },
+      "/Z_D6": {
+        "vias": 4,
+        "mm": 34.4963
+      },
+      "/Z_D4": {
+        "vias": 4,
+        "mm": 73.158
+      }
+    },
+    "vias": 678
+  },
+  "kicad": "10.0.8",
+  "fixed": {
+    "/Z_D1": 1,
+    "/Z_D6": 1
+  },
+  "added_items": {
+    "/RP_RUN": 6,
+    "/Z_D0": 9,
+    "/Z_D1": 11,
+    "/Z_D2": 6,
+    "/Z_D3": 9,
+    "/Z_D4": 6,
+    "/Z_D5": 7,
+    "/Z_D6": 12,
+    "/Z_D7": 11
+  },
+  "removed_items": {
+    "/RP_RUN": 12,
+    "/Z_D0": 6,
+    "/Z_D2": 4,
+    "/Z_D3": 11,
+    "/Z_D4": 5,
+    "/Z_D5": 6,
+    "/Z_D7": 12
+  },
+  "remaining": {
+    "/AMIGA_D14": 1,
+    "/AMIGA_D13": 1,
+    "/AMIGA_D11": 1,
+    "/AMIGA_D10": 1,
+    "/AMIGA_D9": 1,
+    "/AMIGA_D8": 1,
+    "/A500 socket and input buffers/AMIGA_A5": 1,
+    "/ACK_REQ_C": 1,
+    "/Hardware bus interlocks/ANY_LANE": 1,
+    "/Z_A23": 2,
+    "/Z_A22": 2,
+    "/Z_A19": 1,
+    "/Z_A21": 1,
+    "/A500 socket and input buffers/AMIGA_A21": 1,
+    "/A500 socket and input buffers/AMIGA_A22": 1,
+    "/A500 socket and input buffers/AMIGA_A23": 1,
+    "/A500 socket and input buffers/AMIGA_AS_N": 1,
+    "/Z_AS_N": 1,
+    "/Z_A20": 1,
+    "/Z_LDS_N": 1,
+    "/Z_UDS_N": 1,
+    "/Z_READ": 1,
+    "/WAIT_SINK": 1,
+    "/IRQ_SINK": 1,
+    "/TX_LO_N": 1,
+    "/ACK_REQ": 1,
+    "/A500 socket and input buffers/AMIGA_UDS_N": 1,
+    "/AMIGA_D0": 1,
+    "/AMIGA_D1": 1,
+    "/AMIGA_D2": 1,
+    "/AMIGA_D3": 1,
+    "/AMIGA_D7": 1,
+    "/AMIGA_D4": 1,
+    "/AMIGA_D6": 1,
+    "/AMIGA_D5": 1
+  },
+  "joins": 37,
+  "drc_after": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}

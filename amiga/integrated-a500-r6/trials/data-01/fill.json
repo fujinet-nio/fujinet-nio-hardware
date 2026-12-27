@@ -1,0 +1,56 @@
+{
+  "/Z_D1": {
+    "mm": 20.099,
+    "vias": 2,
+    "outside_mm": 2.745,
+    "outside_beyond_0_8mm": 0.098
+  },
+  "/Z_D0": {
+    "mm": 13.706,
+    "vias": 1,
+    "outside_mm": 1.607,
+    "outside_beyond_0_8mm": 0.524
+  },
+  "/Z_D2": {
+    "mm": 2.503,
+    "vias": 1,
+    "outside_mm": 1.123,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_D3": {
+    "mm": 3.94,
+    "vias": 1,
+    "outside_mm": 1.97,
+    "outside_beyond_0_8mm": 0.571
+  },
+  "/RP_RUN": {
+    "mm": 5.397,
+    "vias": 1,
+    "outside_mm": 1.863,
+    "outside_beyond_0_8mm": 0.807
+  },
+  "/Z_D7": {
+    "mm": 19.428,
+    "vias": 1,
+    "outside_mm": 2.356,
+    "outside_beyond_0_8mm": 1.27
+  },
+  "/Z_D5": {
+    "mm": 17.718,
+    "vias": 1,
+    "outside_mm": 2.222,
+    "outside_beyond_0_8mm": 0.855
+  },
+  "/Z_D6": {
+    "mm": 19.549,
+    "vias": 2,
+    "outside_mm": 2.714,
+    "outside_beyond_0_8mm": 0.299
+  },
+  "/Z_D4": {
+    "mm": 8.275,
+    "vias": 1,
+    "outside_mm": 1.676,
+    "outside_beyond_0_8mm": 0.499
+  }
+}
