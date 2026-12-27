@@ -1,0 +1,157 @@
+{
+  "source_sha256": "cbc4b7870c6b260d8e4b1be24b67fa9e9ec32435e3a69640909134eadc34b704",
+  "candidate_sha256": "9f93584622e6f2486fae019116add6f93237842da541129c6d570f0641bbe894",
+  "before": {
+    "by_net": {
+      "/Hardware bus interlocks/LO_ACTIVE": {
+        "vias": 6,
+        "mm": 46.9612
+      },
+      "/Hardware bus interlocks/CYCLE_OK": {
+        "vias": 6,
+        "mm": 30.5225
+      },
+      "/BUS_DISABLE": {
+        "vias": 6,
+        "mm": 75.0863
+      },
+      "/USB routing and physical recovery/FLASH_ESP": {
+        "vias": 4,
+        "mm": 103.2437
+      },
+      "/RUN_MODE": {
+        "vias": 2,
+        "mm": 19.4735
+      },
+      "/Hardware bus interlocks/DATA_VALID": {
+        "vias": 2,
+        "mm": 10.0
+      },
+      "/Z_READ": {
+        "vias": 4,
+        "mm": 31.6956
+      },
+      "/Hardware bus interlocks/HI_ACTIVE": {
+        "vias": 12,
+        "mm": 91.7482
+      }
+    },
+    "vias": 647
+  },
+  "after": {
+    "by_net": {
+      "/Hardware bus interlocks/LO_ACTIVE": {
+        "vias": 8,
+        "mm": 71.5045
+      },
+      "/Hardware bus interlocks/CYCLE_OK": {
+        "vias": 8,
+        "mm": 49.98
+      },
+      "/BUS_DISABLE": {
+        "vias": 9,
+        "mm": 115.5784
+      },
+      "/USB routing and physical recovery/FLASH_ESP": {
+        "vias": 7,
+        "mm": 147.9782
+      },
+      "/RUN_MODE": {
+        "vias": 5,
+        "mm": 71.6663
+      },
+      "/Hardware bus interlocks/DATA_VALID": {
+        "vias": 4,
+        "mm": 41.3311
+      },
+      "/Z_READ": {
+        "vias": 4,
+        "mm": 31.5678
+      },
+      "/Hardware bus interlocks/HI_ACTIVE": {
+        "vias": 12,
+        "mm": 91.7482
+      }
+    },
+    "vias": 662
+  },
+  "kicad": "10.0.8",
+  "fixed": {
+    "/BUS_DISABLE": 1,
+    "/Hardware bus interlocks/LO_ACTIVE": 1,
+    "/Hardware bus interlocks/CYCLE_OK": 1,
+    "/Hardware bus interlocks/DATA_VALID": 1,
+    "/USB routing and physical recovery/FLASH_ESP": 1,
+    "/RUN_MODE": 1
+  },
+  "added_items": {
+    "/BUS_DISABLE": 13,
+    "/Hardware bus interlocks/LO_ACTIVE": 8,
+    "/Hardware bus interlocks/CYCLE_OK": 10,
+    "/Hardware bus interlocks/HI_ACTIVE": 6,
+    "/Z_READ": 5,
+    "/Hardware bus interlocks/DATA_VALID": 12,
+    "/USB routing and physical recovery/FLASH_ESP": 13,
+    "/RUN_MODE": 17
+  },
+  "removed_items": {
+    "/GND": 1,
+    "/Hardware bus interlocks/HI_ACTIVE": 3,
+    "/Z_READ": 4
+  },
+  "remaining": {
+    "/AMIGA_D14": 1,
+    "/AMIGA_D13": 1,
+    "/AMIGA_D11": 1,
+    "/AMIGA_D10": 1,
+    "/AMIGA_D9": 1,
+    "/AMIGA_D8": 1,
+    "/A500 socket and input buffers/AMIGA_A5": 1,
+    "/Z_A8": 1,
+    "/Z_A7": 1,
+    "/ACK_REQ_C": 1,
+    "/Hardware bus interlocks/ANY_LANE": 1,
+    "/Z_A23": 2,
+    "/Z_A22": 2,
+    "/Z_A19": 1,
+    "/Z_A21": 1,
+    "/A500 socket and input buffers/AMIGA_A21": 1,
+    "/A500 socket and input buffers/AMIGA_A22": 1,
+    "/A500 socket and input buffers/AMIGA_A23": 1,
+    "/A500 socket and input buffers/AMIGA_AS_N": 1,
+    "/Z_AS_N": 1,
+    "/Z_A20": 1,
+    "/Z_LDS_N": 1,
+    "/Z_UDS_N": 1,
+    "/Z_READ": 1,
+    "/WAIT_SINK": 1,
+    "/IRQ_SINK": 1,
+    "/TX_LO_N": 1,
+    "/Z_A15": 1,
+    "/Z_A14": 1,
+    "/Z_A11": 1,
+    "/Z_A10": 1,
+    "/ACK_REQ": 1,
+    "/A500 socket and input buffers/AMIGA_UDS_N": 1,
+    "/AMIGA_D0": 1,
+    "/AMIGA_D1": 1,
+    "/AMIGA_D2": 1,
+    "/AMIGA_D3": 1,
+    "/AMIGA_D7": 1,
+    "/AMIGA_D4": 1,
+    "/AMIGA_D6": 1,
+    "/AMIGA_D5": 1,
+    "/Z_D1": 1,
+    "/Z_D6": 1
+  },
+  "joins": 45,
+  "drc_after": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}

@@ -1,0 +1,50 @@
+{
+  "/Hardware bus interlocks/LO_ACTIVE": {
+    "mm": 24.543,
+    "vias": 2,
+    "outside_mm": 2.097,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Hardware bus interlocks/CYCLE_OK": {
+    "mm": 19.457,
+    "vias": 2,
+    "outside_mm": 2.764,
+    "outside_beyond_0_8mm": 0.649
+  },
+  "/BUS_DISABLE": {
+    "mm": 40.492,
+    "vias": 3,
+    "outside_mm": 2.833,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/USB routing and physical recovery/FLASH_ESP": {
+    "mm": 44.735,
+    "vias": 3,
+    "outside_mm": 4.633,
+    "outside_beyond_0_8mm": 1.999
+  },
+  "/RUN_MODE": {
+    "mm": 52.193,
+    "vias": 3,
+    "outside_mm": 4.499,
+    "outside_beyond_0_8mm": 1.298
+  },
+  "/Hardware bus interlocks/DATA_VALID": {
+    "mm": 31.331,
+    "vias": 2,
+    "outside_mm": 4.926,
+    "outside_beyond_0_8mm": 2.232
+  },
+  "/Z_READ": {
+    "mm": 0.684,
+    "vias": 1,
+    "outside_mm": 0.684,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Hardware bus interlocks/HI_ACTIVE": {
+    "mm": 9.414,
+    "vias": 1,
+    "outside_mm": 2.22,
+    "outside_beyond_0_8mm": 1.093
+  }
+}
