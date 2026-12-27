@@ -1,0 +1,14 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.20 0
+fixall on
+start 5.1375 82.95 F.Cu PC_DN
+follow 6.65 83.2
+follow 6.65 80.7
+follow 6.45 80.5
+follow 6.45 79.045
+follow 7.645 77.85
+follow 17.145 77.85
+commit
+save output.kicad_pcb

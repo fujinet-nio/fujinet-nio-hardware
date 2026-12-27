@@ -1,0 +1,30 @@
+> load input.kicad_pcb
+ok loaded: 7041 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 77.1375 58.975 F.Cu Z_LDS_N
+ok start on /Z_LDS_N, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 78.7375 58.775
+FAIL move: head at 78.194 59.318, 0.768 mm short (ok)
+> click 78.7375 58.775
+ok staged waypoint at 78.1941 59.3184; commit required
+> commit
+ok committed (+2 -0 items)
+> save lds-escape.kicad_pcb
+ok saved lds-escape.kicad_pcb (+2 -0 items)
+> start 78.7375 58.775 In2.Cu Z_LDS_N
+FAIL start: nothing of that net under the point
+> move 58.7 57.6
+FAIL move: head at 0.000 0.000, 82.240 mm short (router false)
+> click 58.7 57.6
+FAIL fix: no active track placement
+> commit
+ok committed (+0 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+2 -0 items)

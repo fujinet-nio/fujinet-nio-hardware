@@ -1,0 +1,20 @@
+> load input.kicad_pcb
+ok loaded: 7047 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 1.925 81.25 F.Cu PC_DN
+ok start on /USB routing and physical recovery/PC_DN, width 0.1500 gap 0.1500 via 0.600/0.300
+> move 1.95 82.65
+ok
+> click 1.95 82.65
+ok staged waypoint at 1.9500 82.6500; commit required
+> commit
+ok committed (+2 -0 items)
+> save dn-second.kicad_pcb
+ok saved dn-second.kicad_pcb (+2 -0 items)

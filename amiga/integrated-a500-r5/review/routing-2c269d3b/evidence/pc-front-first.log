@@ -1,0 +1,20 @@
+> load input.kicad_pcb
+ok loaded: 7060 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.20 0
+ok
+> fixall on
+ok
+> start 6.1 81.05 F.Cu PC_DP
+ok start on /USB routing and physical recovery/PC_DP, width 0.2000 gap 0.1500 via 0.600/0.300
+> move 6.1 78.9
+ok
+> click 6.1 78.9
+ok staged waypoint at 6.1000 78.9000; commit required
+> commit
+ok committed (+1 -0 items)
+> save pc-front-first.kicad_pcb
+ok saved pc-front-first.kicad_pcb (+1 -0 items)

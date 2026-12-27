@@ -1,0 +1,34 @@
+> load input.kicad_pcb
+ok loaded: 7066 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.20 0
+ok
+> fixall on
+ok
+> start 17 77.5 F.Cu PC_DP
+ok start on /USB routing and physical recovery/PC_DP, width 0.2000 gap 0.1500 via 0.600/0.300
+> follow 17 75.5
+ok follow staged 17.000 75.500; commit required
+> finish 19.9 75.5
+ok staged placement end at 18.1000 75.5000; commit required
+> commit
+ok committed (+16 -12 items)
+> save pc-positive-second.kicad_pcb
+ok saved pc-positive-second.kicad_pcb (+16 -12 items)
+> start 5.1375 82.95 F.Cu PC_DN
+ok start on /USB routing and physical recovery/PC_DN, width 0.2000 gap 0.1500 via 0.600/0.300
+> follow 6.45 82.95
+FAIL follow: stuck at 6.097 83.213 heading for 6.450 82.950
+> follow 6.45 79.045
+FAIL follow: stuck at 6.097 83.213 heading for 6.450 79.045
+> follow 7.645 77.85
+FAIL follow: stuck at 6.097 83.213 heading for 7.645 77.850
+> follow 17.145 77.85
+FAIL follow: stuck at 6.097 83.213 heading for 17.145 77.850
+> commit
+ok committed (+3 -0 items)
+> save pc-both-trunk.kicad_pcb
+ok saved pc-both-trunk.kicad_pcb (+19 -12 items)

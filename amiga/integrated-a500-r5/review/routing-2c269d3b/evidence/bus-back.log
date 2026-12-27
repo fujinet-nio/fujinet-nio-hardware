@@ -1,0 +1,42 @@
+> load input.kicad_pcb
+ok loaded: 7041 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 78.1 70.6 B.Cu Z_D8
+ok start on /Z_D8, width 0.1500 gap 0.2500 via 0.450/0.200
+> finish 75.4 73.4
+ok staged placement end at 75.4000 73.4000; commit required
+> commit
+ok committed (+11 -8 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+11 -8 items)
+> start 78.1 71.5 B.Cu Z_D9
+ok start on /Z_D9, width 0.1500 gap 0.2500 via 0.450/0.200
+> finish 75.2 71.7
+ok staged placement end at 76.4000 71.6172; commit required
+> commit
+ok committed (+10 -2 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+21 -10 items)
+> start 81.8 73 F.Cu AMIGA_D9
+ok start on /AMIGA_D9, width 0.1500 gap 0.2500 via 0.450/0.200
+> finish 82.1993 72.275
+ok staged placement end at 81.7750 72.6993; commit required
+> commit
+ok committed (+2 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+23 -10 items)
+> start 81.8 73 B.Cu AMIGA_D9
+ok start on /AMIGA_D9, width 0.1500 gap 0.2500 via 0.450/0.200
+> finish 84.3 83.4
+ok staged placement end at 84.3000 83.4000; commit required
+> commit
+ok committed (+4 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+27 -10 items)

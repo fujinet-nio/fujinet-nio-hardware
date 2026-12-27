@@ -1,0 +1,20 @@
+> load input.kicad_pcb
+ok loaded: 7043 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.35 0
+ok
+> fixall on
+ok
+> start 6.1 81.05 B.Cu PC_DP
+ok start on /USB routing and physical recovery/PC_DP, width 0.3500 gap 0.1500 via 0.600/0.300
+> move 2.3 80.95
+ok
+> click 2.3 80.95
+ok staged placement end at 2.3000 80.9500; commit required
+> commit
+ok committed (+2 -0 items)
+> save crossover-first.kicad_pcb
+ok saved crossover-first.kicad_pcb (+2 -0 items)

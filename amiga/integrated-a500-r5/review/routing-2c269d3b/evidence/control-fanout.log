@@ -1,0 +1,58 @@
+> load input.kicad_pcb
+ok loaded: 7088 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 42.8625 84.95 F.Cu WAIT_SINK
+ok start on /WAIT_SINK, width 0.1500 gap 0.2500 via 0.450/0.200
+> finish 41.5 86.3
+ok staged placement end at 41.5000 86.3000; commit required
+> commit
+ok committed (+38 -20 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+38 -20 items)
+> start 43.447689 82.35 F.Cu READ_DRIVE
+ok start on /Hardware bus interlocks/READ_DRIVE, width 0.1500 gap 0.2500 via 0.450/0.200
+> finish 44.6 83.5
+ok staged placement end at 44.6000 83.5000; commit required
+> commit
+ok committed (+3 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+41 -20 items)
+> start 54.6 39.25 F.Cu IRQ_OE_N
+ok start on /Host interface power guard/IRQ_OE_N, width 0.1500 gap 0.2500 via 0.450/0.200
+> finish 53.6 38.6
+ok staged placement end at 53.6000 38.6000; commit required
+> commit
+ok committed (+3 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+44 -20 items)
+> start 55.6 37.45 F.Cu IRQ_OE_N
+ok start on /Host interface power guard/IRQ_OE_N, width 0.1500 gap 0.2500 via 0.450/0.200
+> finish 56.1 37.3
+ok staged placement end at 56.1000 37.3000; commit required
+> commit
+ok committed (+2 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+46 -20 items)
+> start 60.8625 59.95 F.Cu HI_ACTIVE
+ok start on /Hardware bus interlocks/HI_ACTIVE, width 0.1500 gap 0.2500 via 0.450/0.200
+> finish 61.9 61.4
+ok staged placement end at 61.9000 61.4000; commit required
+> commit
+ok committed (+54 -36 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+100 -56 items)
+> start 53.6 38.6 B.Cu IRQ_OE_N
+ok start on /Host interface power guard/IRQ_OE_N, width 0.1500 gap 0.2500 via 0.450/0.200
+> finish 56.1 37.3
+ok staged placement end at 56.1000 37.3000; commit required
+> commit
+ok committed (+3 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+103 -56 items)

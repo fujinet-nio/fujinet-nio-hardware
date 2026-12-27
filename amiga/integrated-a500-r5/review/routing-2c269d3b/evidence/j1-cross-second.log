@@ -1,0 +1,32 @@
+> load crossover-first.kicad_pcb
+ok loaded: 7045 tracks, 214 footprints, rules no
+> policy shove
+ok
+> mode single
+ok
+> size 0.35 0
+ok
+> fixall on
+ok
+> start 2.3 80.95 B.Cu PC_DP
+ok start on /USB routing and physical recovery/PC_DP, width 0.3500 gap 0.2500 via 0.600/0.300
+> move 1.5 81.75
+ok
+> click 1.5 81.75
+ok staged placement end at 1.5000 81.7500; commit required
+> commit
+ok committed (+1 -0 items)
+> save crossover-complete.kicad_pcb
+ok saved crossover-complete.kicad_pcb (+1 -0 items)
+> size 0.15 0
+ok
+> start 0.68 81.25 F.Cu PC_DN
+ok start on /USB routing and physical recovery/PC_DN, width 0.1500 gap 0.2500 via 0.600/0.300
+> move 1.975 81.25
+FAIL move: head at 1.925 81.250, 0.050 mm short (ok)
+> click 1.975 81.25
+ok staged waypoint at 1.9250 81.2500; commit required
+> commit
+ok committed (+1 -0 items)
+> save dn-first.kicad_pcb
+ok saved dn-first.kicad_pcb (+2 -0 items)

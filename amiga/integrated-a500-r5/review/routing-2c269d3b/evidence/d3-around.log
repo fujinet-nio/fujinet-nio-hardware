@@ -1,0 +1,30 @@
+> load input.kicad_pcb
+ok loaded: 7078 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 78.8 95.5 F.Cu Z_D3
+ok start on /Z_D3, width 0.1500 gap 0.2500 via 0.450/0.200
+> follow 79.2 95.5
+ok follow staged 79.200 95.500; commit required
+> follow 79.2 94.3
+ok follow staged 79.200 94.300; commit required
+> finish 77.9 94.775736
+ok staged placement end at 78.8000 94.7757; commit required
+> commit
+ok committed (+38 -29 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+38 -29 items)
+> start 78.2 102.7 In2.Cu Z_D3
+ok start on /Z_D3, width 0.1500 gap 0.2500 via 0.450/0.200
+> finish 41.00093 64.295759
+ok staged placement end at 81.2160 104.5108; commit required
+> commit
+ok committed (+2 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+40 -29 items)

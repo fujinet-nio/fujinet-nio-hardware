@@ -1,0 +1,29 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on
+start 42.8625 84.95 F.Cu WAIT_SINK
+finish 41.5 86.3
+commit
+save output.kicad_pcb
+start 43.447689 82.35 F.Cu READ_DRIVE
+finish 44.6 83.5
+commit
+save output.kicad_pcb
+start 54.6 39.25 F.Cu IRQ_OE_N
+finish 53.6 38.6
+commit
+save output.kicad_pcb
+start 55.6 37.45 F.Cu IRQ_OE_N
+finish 56.1 37.3
+commit
+save output.kicad_pcb
+start 60.8625 59.95 F.Cu HI_ACTIVE
+finish 61.9 61.4
+commit
+save output.kicad_pcb
+start 53.6 38.6 B.Cu IRQ_OE_N
+finish 56.1 37.3
+commit
+save output.kicad_pcb

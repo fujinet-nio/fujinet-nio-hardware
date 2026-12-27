@@ -1,0 +1,9 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.20 0
+fixall on
+start 6.05 82.1 B.Cu VBUS_PROTECTED
+finish 6.9 83.5
+commit
+save output.kicad_pcb

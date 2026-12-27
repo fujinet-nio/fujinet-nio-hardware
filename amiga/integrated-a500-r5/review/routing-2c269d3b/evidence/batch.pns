@@ -1,0 +1,5 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on

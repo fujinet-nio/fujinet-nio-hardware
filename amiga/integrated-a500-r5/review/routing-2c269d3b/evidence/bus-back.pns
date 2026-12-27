@@ -1,0 +1,21 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on
+start 78.1 70.6 B.Cu Z_D8
+finish 75.4 73.4
+commit
+save output.kicad_pcb
+start 78.1 71.5 B.Cu Z_D9
+finish 75.2 71.7
+commit
+save output.kicad_pcb
+start 81.8 73 F.Cu AMIGA_D9
+finish 82.1993 72.275
+commit
+save output.kicad_pcb
+start 81.8 73 B.Cu AMIGA_D9
+finish 84.3 83.4
+commit
+save output.kicad_pcb

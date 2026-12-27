@@ -1,0 +1,39 @@
+{
+  "injected_items": [
+    "17994e97-b62e-4ea9-b525-9999849c3ae2",
+    "2f33d556-58ad-4e65-901a-0c2c4bee10c8"
+  ],
+  "disallowed": [
+    {
+      "description": "Items not allowed (rule 'USB no layer transitions in this pass')",
+      "items": [
+        {
+          "description": "Via [/USB routing and physical recovery/PC_DP] on F.Cu - B.Cu",
+          "pos": {
+            "x": 10.0,
+            "y": 10.0
+          },
+          "uuid": "2f33d556-58ad-4e65-901a-0c2c4bee10c8"
+        }
+      ],
+      "severity": "error",
+      "type": "items_not_allowed"
+    },
+    {
+      "description": "Items not allowed (rule 'USB stay on front over In1')",
+      "items": [
+        {
+          "description": "Track [/USB routing and physical recovery/PC_DP] on B.Cu, length 2.0000 mm",
+          "pos": {
+            "x": 10.0,
+            "y": 10.0
+          },
+          "uuid": "17994e97-b62e-4ea9-b525-9999849c3ae2"
+        }
+      ],
+      "severity": "error",
+      "type": "items_not_allowed"
+    }
+  ],
+  "both_rejected": true
+}

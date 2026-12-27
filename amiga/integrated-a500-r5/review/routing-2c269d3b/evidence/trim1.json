@@ -1,0 +1,248 @@
+[
+  {
+    "uuid": "49ad09d0-26c4-408b-b535-9ae85d56b95c",
+    "net": "/Z_D12",
+    "type": "PCB_TRACK",
+    "length_mm": 0.8485281374238571
+  },
+  {
+    "uuid": "ae1286c8-f1b1-4dcd-a793-abb49a7e42ee",
+    "net": "/Z_D13",
+    "type": "PCB_TRACK",
+    "length_mm": 0.7778174593052024
+  },
+  {
+    "uuid": "6c03744c-374c-4bf4-9fa0-7a8d8cbaec1c",
+    "net": "/Z_D14",
+    "type": "PCB_TRACK",
+    "length_mm": 2.121320343559643
+  },
+  {
+    "uuid": "5823b1b3-1c85-4f66-a851-7199de34cd9c",
+    "net": "/AMIGA_D11",
+    "type": "PCB_TRACK",
+    "length_mm": 0.5
+  },
+  {
+    "uuid": "257b9b4b-daec-44e5-9ac0-439796810db6",
+    "net": "/AMIGA_D10",
+    "type": "PCB_TRACK",
+    "length_mm": 0.28284271247461906
+  },
+  {
+    "uuid": "31ee8cee-4143-49f4-812c-d29b4e911842",
+    "net": "/AMIGA_D8",
+    "type": "PCB_TRACK",
+    "length_mm": 0.1
+  },
+  {
+    "uuid": "79a6f4a6-095d-4b02-95b7-55f4f10db88d",
+    "net": "/ESP_BOOT_N",
+    "type": "PCB_TRACK",
+    "length_mm": 0.6
+  },
+  {
+    "uuid": "85e4bdbc-b689-4b81-8a38-c7007ab92c06",
+    "net": "/Z_A6",
+    "type": "PCB_VIA",
+    "length_mm": 0.0
+  },
+  {
+    "uuid": "39e692b7-7fd2-4364-8230-598f8c75cb71",
+    "net": "/Z_A5",
+    "type": "PCB_TRACK",
+    "length_mm": 3.9
+  },
+  {
+    "uuid": "0c955deb-6d83-42ad-8c7a-c977d54448a7",
+    "net": "/Z_A4",
+    "type": "PCB_TRACK",
+    "length_mm": 0.7
+  },
+  {
+    "uuid": "b35c3faa-ba58-4e52-8b9c-d40359ced896",
+    "net": "/Hardware bus interlocks/WRITE_RECEIVE",
+    "type": "PCB_VIA",
+    "length_mm": 0.0
+  },
+  {
+    "uuid": "7798749a-9c63-4a07-a449-b672da160019",
+    "net": "/Hardware bus interlocks/WAIT_PENDING",
+    "type": "PCB_TRACK",
+    "length_mm": 0.42426406871192857
+  },
+  {
+    "uuid": "e9addd0c-2243-4049-a161-57982554b511",
+    "net": "/Hardware bus interlocks/WAIT_PENDING",
+    "type": "PCB_TRACK",
+    "length_mm": 0.42426406871192857
+  },
+  {
+    "uuid": "b717ac3b-3582-4dc6-8d9d-f14aa9c286c8",
+    "net": "/Z_A20",
+    "type": "PCB_TRACK",
+    "length_mm": 0.34899538028174526
+  },
+  {
+    "uuid": "422e2f35-a3f6-49d6-9ae8-4054724f5599",
+    "net": "/Z_A18",
+    "type": "PCB_TRACK",
+    "length_mm": 0.78556
+  },
+  {
+    "uuid": "9b74780e-d76e-42b2-92f4-2d0cf6b73830",
+    "net": "/Z_A18",
+    "type": "PCB_TRACK",
+    "length_mm": 0.012498819464253415
+  },
+  {
+    "uuid": "7bd9c148-494a-48ff-a981-f7b41b293325",
+    "net": "/Hardware bus interlocks/WRITE_CYCLE",
+    "type": "PCB_TRACK",
+    "length_mm": 0.8485281374238571
+  },
+  {
+    "uuid": "bd4a240a-73a4-4e3e-b848-6e7857e844e5",
+    "net": "/Hardware bus interlocks/WRITE_CYCLE",
+    "type": "PCB_TRACK",
+    "length_mm": 0.9899494936611666
+  },
+  {
+    "uuid": "f54b495c-e0c9-49c2-b117-411512c0f360",
+    "net": "/Z_READ",
+    "type": "PCB_TRACK",
+    "length_mm": 5.4
+  },
+  {
+    "uuid": "98c3fb5f-0832-4fde-82a2-ebe6fe666701",
+    "net": "/RP2350B and support/RP_SWCLK",
+    "type": "PCB_TRACK",
+    "length_mm": 4.8083261120685235
+  },
+  {
+    "uuid": "9cc28f9b-f459-4711-a3f7-f02316c75465",
+    "net": "/USB routing and physical recovery/FLASH_RP",
+    "type": "PCB_VIA",
+    "length_mm": 0.0
+  },
+  {
+    "uuid": "3a68e26b-b60e-4c34-8577-b259c9886c53",
+    "net": "/USB routing and physical recovery/FLASH_ESP",
+    "type": "PCB_VIA",
+    "length_mm": 0.0
+  },
+  {
+    "uuid": "b25c82b2-4cdc-4845-8408-fc786fbd0f6c",
+    "net": "/USB routing and physical recovery/FLASH_ESP",
+    "type": "PCB_VIA",
+    "length_mm": 0.0
+  },
+  {
+    "uuid": "358a8abf-1161-4e90-99e3-3cf1bf9990ca",
+    "net": "/Z_A15",
+    "type": "PCB_TRACK",
+    "length_mm": 0.85
+  },
+  {
+    "uuid": "82c5c66a-adb9-45b7-94b7-931e0a1df786",
+    "net": "/Z_A14",
+    "type": "PCB_TRACK",
+    "length_mm": 3.252691193458119
+  },
+  {
+    "uuid": "3a49792e-bd0e-487f-9082-df48aab55c2d",
+    "net": "/Z_A14",
+    "type": "PCB_TRACK",
+    "length_mm": 6.256146
+  },
+  {
+    "uuid": "d14bc87f-469d-4bc8-827d-dcc16bf1b5f2",
+    "net": "/Z_A14",
+    "type": "PCB_TRACK",
+    "length_mm": 11.490488022708522
+  },
+  {
+    "uuid": "0575ec4b-22f6-485a-8bf3-49501f27812f",
+    "net": "/Z_A13",
+    "type": "PCB_TRACK",
+    "length_mm": 6.646803743153547
+  },
+  {
+    "uuid": "049d9205-3a11-48d6-94c6-21a46389485a",
+    "net": "/Z_A13",
+    "type": "PCB_TRACK",
+    "length_mm": 0.012500233677815787
+  },
+  {
+    "uuid": "c8df9362-53c3-4a8d-9840-84923b69a1a5",
+    "net": "/Z_A13",
+    "type": "PCB_TRACK",
+    "length_mm": 0.012500233677815787
+  },
+  {
+    "uuid": "64d56a8e-e053-4fcc-b669-dc59e7cba1e8",
+    "net": "/Z_A12",
+    "type": "PCB_TRACK",
+    "length_mm": 1.055373
+  },
+  {
+    "uuid": "e3794885-fd27-4ea3-81ba-96213d73066d",
+    "net": "/Z_A10",
+    "type": "PCB_TRACK",
+    "length_mm": 1.8
+  },
+  {
+    "uuid": "8aed968e-bc6f-441b-9cd3-544e3001e7ef",
+    "net": "/Z_A10",
+    "type": "PCB_VIA",
+    "length_mm": 0.0
+  },
+  {
+    "uuid": "6b7a489c-f1b3-4c1a-b368-51850fce69d8",
+    "net": "/AMIGA_D4",
+    "type": "PCB_TRACK",
+    "length_mm": 0.4
+  },
+  {
+    "uuid": "d8c9622f-161f-4597-9645-e9df8699bfea",
+    "net": "/RP_RUN_C",
+    "type": "PCB_TRACK",
+    "length_mm": 0.076041
+  },
+  {
+    "uuid": "f166f6f6-f655-433b-a9d8-140fc92425b2",
+    "net": "/RP_RUN_C",
+    "type": "PCB_TRACK",
+    "length_mm": 0.08049703597027658
+  },
+  {
+    "uuid": "112f3c11-fd00-4459-b42a-50ebfdc36fc7",
+    "net": "/RP_RUN_C",
+    "type": "PCB_TRACK",
+    "length_mm": 6.788225099390857
+  },
+  {
+    "uuid": "446d5e31-bb99-476a-a943-31046eb7aadd",
+    "net": "/RP_RUN_C",
+    "type": "PCB_TRACK",
+    "length_mm": 6.788225099390857
+  },
+  {
+    "uuid": "cf585450-09b6-4526-a736-3a93a5a7d431",
+    "net": "/Z_D0",
+    "type": "PCB_VIA",
+    "length_mm": 0.0
+  },
+  {
+    "uuid": "360b062c-0604-426a-ba36-7181e31d36ac",
+    "net": "/Z_CFGIN_N",
+    "type": "PCB_TRACK",
+    "length_mm": 0.7071067811865476
+  },
+  {
+    "uuid": "833cbc0f-58f6-4f05-bd36-f88cd4a00669",
+    "net": "/Z_CFGIN_N",
+    "type": "PCB_TRACK",
+    "length_mm": 1.2727922061357857
+  }
+]

@@ -1,0 +1,25 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on
+start 77.1375 94.675 F.Cu Z_D3
+finish 78.8 95.5
+commit
+save output.kicad_pcb
+start 77.1375 102.675 F.Cu Z_D3
+finish 78.2 102.7
+commit
+save output.kicad_pcb
+start 77.1375 101.375 F.Cu Z_D5
+finish 75.5 101
+commit
+save output.kicad_pcb
+start 78.8 95.5 In2.Cu Z_D3
+finish 78.2 102.7
+commit
+save output.kicad_pcb
+start 75.5 101 In2.Cu Z_D5
+finish 78.3 97.3
+commit
+save output.kicad_pcb

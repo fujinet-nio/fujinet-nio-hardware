@@ -1,0 +1,28 @@
+> load input.kicad_pcb
+ok loaded: 7069 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.20 0
+ok
+> fixall on
+ok
+> start 5.1375 82.95 F.Cu PC_DN
+ok start on /USB routing and physical recovery/PC_DN, width 0.2000 gap 0.1500 via 0.600/0.300
+> follow 6.65 83.2
+FAIL follow: stuck at 6.250 83.200 heading for 6.650 83.200
+> follow 6.65 80.7
+FAIL follow: stuck at 5.809 82.525 heading for 6.650 80.700
+> follow 6.45 80.5
+FAIL follow: stuck at 5.809 82.525 heading for 6.450 80.500
+> follow 6.45 79.045
+FAIL follow: stuck at 5.809 82.525 heading for 6.450 79.045
+> follow 7.645 77.85
+FAIL follow: stuck at 5.809 82.525 heading for 7.645 77.850
+> follow 17.145 77.85
+FAIL follow: stuck at 6.250 83.137 heading for 17.145 77.850
+> commit
+ok committed (+15 -4 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+15 -4 items)

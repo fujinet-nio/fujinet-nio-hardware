@@ -1,0 +1,254 @@
+(version 1)
+
+
+(rule "USB controlled F.Cu width"
+ (condition "A.hasNetclass('USB90_F_In1')")
+ (constraint track_width (min 0.195mm) (opt 0.20mm) (max 0.205mm))
+ (constraint diff_pair_gap (min 0.145mm) (opt 0.15mm) (max 0.155mm)))
+(rule "USB stay on front over In1"
+ (condition "A.hasNetclass('USB90_F_In1') && A.Layer != 'F.Cu' && !(A.NetName == '/USB routing and physical recovery/PC_DP' && A.Layer == 'B.Cu' && A.enclosedByArea('R5_J1_DP_CROSSOVER'))")
+ (constraint disallow track))
+(rule "USB no layer transitions in this pass"
+ (condition "A.hasNetclass('USB90_F_In1') && !(A.NetName == '/USB routing and physical recovery/PC_DP' && (A.enclosedByArea('R5_J1_DP_VIA_A') || A.enclosedByArea('R5_J1_DP_VIA_B')))")
+ (constraint disallow via))
+(rule "RP USB routing targets"
+ (condition "A.NetName == '/RP_DP' || A.NetName == '/RP_DN'")
+ (constraint diff_pair_uncoupled (max 8mm))
+ (constraint skew (max 2mm)))
+(rule "In1 continuous ground reference"
+ (condition "A.Layer == 'In1.Cu' && A.NetName != '/GND'")
+ (constraint disallow track zone))
+(rule "USB isolated microstrip environment"
+ (condition "A.hasNetclass('USB90_F_In1') && A.Type == 'Track' && B.Type != 'Pad' && !AB.isCoupledDiffPair()")
+ (constraint clearance (min 0.6mm)))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(rule "R5_RP_REGULATOR"
+ (condition "(A.NetName != '/3V3' && A.NetName != '/GND' && A.NetName != '/RP2350B and support/RP_DVDD' && A.NetName != '/RP2350B and support/RP_LX' && A.NetName != '/RP2350B and support/RP_VREG_AVDD') && A.intersectsArea('R5_RP_REGULATOR')")
+ (constraint disallow track via))
+
+(rule "R5_RP_CRYSTAL"
+ (condition "(A.NetName != '/GND' && A.NetName != '/RP2350B and support/RP_XIN' && A.NetName != '/RP2350B and support/RP_XOUT' && A.NetName != '/RP2350B and support/XTAL_OUT') && A.intersectsArea('R5_RP_CRYSTAL')")
+ (constraint disallow track via))
+
+(rule "R5_MAIN_BUCK"
+ (condition "(A.NetName != '/3V3' && A.NetName != '/GND' && A.NetName != '/USB-C power and qualification/5V_MAIN' && A.NetName != '/USB-C power and qualification/BUCK_FB' && A.NetName != '/USB-C power and qualification/BUCK_SS' && A.NetName != '/USB-C power and qualification/BUCK_SW') && A.intersectsArea('R5_MAIN_BUCK')")
+ (constraint disallow track via))
+
+(rule "R5_Bus_hold_up"
+ (condition "(A.NetName != '/3V3_BUS' && A.NetName != '/GND') && A.intersectsArea('R5_Bus_hold_up')")
+ (constraint disallow track via))
+
+(rule "R5_Host_supply"
+ (condition "(A.NetName != '/3V3_BUS' && A.NetName != '/AMIGA_5V' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/HOST_5V_LIMITED' && A.NetName != '/Host interface power guard/HOST_ILIM' && A.NetName != '/Host interface power guard/HOST_LDO_IN') && A.intersectsArea('R5_Host_supply')")
+ (constraint disallow track via))
+
+(rule "R5_Host_supervisor"
+ (condition "(A.NetName != '/3V3_BUS' && A.NetName != '/AMIGA_5V' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/GUARD_OK_RAW' && A.NetName != '/Host interface power guard/HOST_CT' && A.NetName != '/Host interface power guard/HOST_SENSE') && A.intersectsArea('R5_Host_supervisor')")
+ (constraint disallow track via))
+
+(rule "R5_Bus_supervisor"
+ (condition "(A.NetName != '/3V3_BUS' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/BUS_CT' && A.NetName != '/Host interface power guard/BUS_SENSE' && A.NetName != '/Host interface power guard/GUARD_OK_RAW') && A.intersectsArea('R5_Bus_supervisor')")
+ (constraint disallow track via))
+
+(rule "R5_Main_supervisor"
+ (condition "(A.NetName != '/3V3' && A.NetName != '/3V3_BUS' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/GUARD_OK_RAW' && A.NetName != '/Host interface power guard/MAIN_CT' && A.NetName != '/Host interface power guard/MAIN_SENSE') && A.intersectsArea('R5_Main_supervisor')")
+ (constraint disallow track via))
+
+(rule "R5_Hardware_disable"
+ (condition "(A.NetName != '/3V3_BUS' && A.NetName != '/BUS_DISABLE' && A.NetName != '/BUS_PERMIT' && A.NetName != '/GND' && A.NetName != '/Host interface power guard/GUARD_OK_RAW') && A.intersectsArea('R5_Hardware_disable')")
+ (constraint disallow track via))
+
+(rule "R5_LOCAL_MUX_FANOUT geometry"
+ (condition "A.hasNetclass('USB90_F_In1') && A.enclosedByArea('R5_LOCAL_MUX_FANOUT')")
+ (constraint track_width (min 0.15mm) (opt 0.20mm) (max 0.205mm))
+ (constraint clearance (min 0.125mm))
+ (constraint diff_pair_gap (min 0.125mm) (opt 0.15mm) (max 2mm)))
+
+(rule "R5_LOCAL_R_FANOUT geometry"
+ (condition "A.hasNetclass('USB90_F_In1') && A.enclosedByArea('R5_LOCAL_R_FANOUT')")
+ (constraint track_width (min 0.15mm) (opt 0.20mm) (max 0.205mm))
+ (constraint clearance (min 0.125mm))
+ (constraint diff_pair_gap (min 0.125mm) (opt 0.15mm) (max 2mm)))
+
+(rule "R5_USB_U2_ESCAPE geometry"
+ (condition "A.hasNetclass('USB90_F_In1') && A.enclosedByArea('R5_USB_U2_ESCAPE')")
+ (constraint track_width (min 0.15mm) (opt 0.20mm) (max 0.205mm))
+ (constraint clearance (min 0.125mm))
+ (constraint diff_pair_gap (min 0.125mm) (opt 0.15mm) (max 2mm)))
+
+(rule "R5_USB_U1_ESCAPE geometry"
+ (condition "A.hasNetclass('USB90_F_In1') && A.enclosedByArea('R5_USB_U1_ESCAPE')")
+ (constraint track_width (min 0.15mm) (opt 0.20mm) (max 0.205mm))
+ (constraint clearance (min 0.125mm))
+ (constraint diff_pair_gap (min 0.125mm) (opt 0.15mm) (max 2mm)))
+
+(rule "R5_USB_ESP_ESCAPE geometry"
+ (condition "A.hasNetclass('USB90_F_In1') && A.enclosedByArea('R5_USB_ESP_ESCAPE')")
+ (constraint track_width (min 0.15mm) (opt 0.20mm) (max 0.205mm))
+ (constraint clearance (min 0.125mm))
+ (constraint diff_pair_gap (min 0.125mm) (opt 0.15mm) (max 2mm)))
+
+(rule "R5_USB_RP_ESCAPE geometry"
+ (condition "A.hasNetclass('USB90_F_In1') && A.enclosedByArea('R5_USB_RP_ESCAPE')")
+ (constraint track_width (min 0.15mm) (opt 0.20mm) (max 0.205mm))
+ (constraint clearance (min 0.125mm))
+ (constraint diff_pair_gap (min 0.125mm) (opt 0.15mm) (max 2mm)))
+
+(rule "R5_USB_CONNECTOR_ESCAPE geometry"
+ (condition "A.hasNetclass('USB90_F_In1') && A.enclosedByArea('R5_USB_CONNECTOR_ESCAPE')")
+ (constraint track_width (min 0.15mm) (opt 0.20mm) (max 0.205mm))
+ (constraint clearance (min 0.125mm))
+ (constraint diff_pair_gap (min 0.125mm) (opt 0.15mm) (max 2mm)))
+
+(rule "J1 DP crossover single conductor impedance"
+ (condition "A.NetName == '/USB routing and physical recovery/PC_DP' && A.Layer == 'B.Cu' && A.enclosedByArea('R5_J1_DP_CROSSOVER')")
+ (constraint track_width (min 0.345mm) (opt 0.35mm) (max 0.355mm))
+ (constraint clearance (min 0.6mm)))
+(rule "J1 DP via plane antipads"
+ (condition "A.NetName == '/USB routing and physical recovery/PC_DP' && A.Type == 'Via' && B.Type == 'Zone'")
+ (constraint clearance (min 0.25mm)))
+(rule "J1 crossover continuous In2 reference"
+ (condition "A.Layer == 'In2.Cu' && A.NetName != '/GND' && A.intersectsArea('R5_J1_DP_REFERENCE')")
+ (constraint disallow track zone))
+(rule "J1 crossover exclude foreign antipads"
+ (condition "A.Type == 'Via' && A.NetName != '/GND' && A.NetName != '/USB routing and physical recovery/PC_DP' && A.intersectsArea('R5_J1_DP_REFERENCE')")
+ (constraint disallow via))
+
+(rule "J1 DP short front landing"
+ (condition "A.NetName == '/USB routing and physical recovery/PC_DP' && A.Layer == 'F.Cu' && A.enclosedByArea('R5_J1_DP_LANDING')")
+ (constraint track_width (min 0.195mm) (opt 0.20mm) (max 0.205mm))
+ (constraint clearance (min 0.125mm)))

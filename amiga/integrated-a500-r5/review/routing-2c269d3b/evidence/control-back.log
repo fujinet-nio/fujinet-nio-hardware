@@ -1,0 +1,26 @@
+> load input.kicad_pcb
+ok loaded: 7135 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 44.6 83.5 B.Cu READ_DRIVE
+ok start on /Hardware bus interlocks/READ_DRIVE, width 0.1500 gap 0.2500 via 0.450/0.200
+> finish 54.4 93.9
+ok staged placement end at 46.1250 83.9507; commit required
+> commit
+ok committed (+17 -7 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+17 -7 items)
+> start 61.9 61.4 B.Cu HI_ACTIVE
+ok start on /Hardware bus interlocks/HI_ACTIVE, width 0.1500 gap 0.2500 via 0.450/0.200
+> finish 57.4 99.1
+ok staged placement end at 60.5346 61.5069; commit required
+> commit
+ok committed (+26 -12 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+43 -19 items)
