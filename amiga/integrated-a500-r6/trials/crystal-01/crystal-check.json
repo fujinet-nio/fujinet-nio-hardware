@@ -1,0 +1,125 @@
+{
+  "source_sha256": "5d9ab2f48282399b11d164cc43cd5737d68727bd00640d01ec50b2238e8863e1",
+  "candidate_sha256": "07c1b176da89ed07853650482af916466af72fdd543c0df85d7fb01407db6ee7",
+  "before": {
+    "by_net": {
+      "/RP2350B and support/RP_XIN": {
+        "vias": 0,
+        "mm": 16.6227
+      },
+      "/RP2350B and support/RP_XOUT": {
+        "vias": 2,
+        "mm": 7.3647
+      },
+      "/RP2350B and support/XTAL_OUT": {
+        "vias": 0,
+        "mm": 8.4772
+      }
+    },
+    "vias": 599
+  },
+  "after": {
+    "by_net": {
+      "/RP2350B and support/RP_XIN": {
+        "vias": 0,
+        "mm": 8.6259
+      },
+      "/RP2350B and support/RP_XOUT": {
+        "vias": 0,
+        "mm": 8.9317
+      },
+      "/RP2350B and support/XTAL_OUT": {
+        "vias": 0,
+        "mm": 5.3367
+      }
+    },
+    "vias": 603
+  },
+  "kicad": "10.0.8",
+  "fixed": {},
+  "added_items": {
+    "/GND": 17,
+    "/RP2350B and support/RP_XIN": 6,
+    "/RP2350B and support/XTAL_OUT": 2,
+    "/RP2350B and support/RP_XOUT": 7
+  },
+  "removed_items": {
+    "/GND": 17,
+    "/RP2350B and support/RP_XIN": 12,
+    "/RP2350B and support/XTAL_OUT": 7,
+    "/RP2350B and support/RP_XOUT": 6
+  },
+  "remaining": {
+    "/AMIGA_D14": 1,
+    "/AMIGA_D13": 1,
+    "/AMIGA_D11": 1,
+    "/AMIGA_D10": 1,
+    "/AMIGA_D9": 1,
+    "/AMIGA_D8": 1,
+    "/BUS_DISABLE": 1,
+    "/USB routing and physical recovery/PC_DP": 5,
+    "/USB routing and physical recovery/PC_DM": 5,
+    "/ESP32-S3 module and microSD/ESP_USB_DM": 1,
+    "/ESP_DM": 1,
+    "/ESP32-S3 module and microSD/ESP_USB_DP": 1,
+    "/A500 socket and input buffers/AMIGA_A5": 1,
+    "/Z_A8": 1,
+    "/Z_A7": 1,
+    "/Hardware bus interlocks/LO_ACTIVE": 1,
+    "/ACK_REQ_C": 1,
+    "/Hardware bus interlocks/ANY_LANE": 1,
+    "/Hardware bus interlocks/CYCLE_OK": 1,
+    "/Z_A23": 2,
+    "/Z_A22": 2,
+    "/Z_A19": 1,
+    "/Z_A21": 1,
+    "/A500 socket and input buffers/AMIGA_A21": 1,
+    "/A500 socket and input buffers/AMIGA_A22": 1,
+    "/A500 socket and input buffers/AMIGA_A23": 1,
+    "/A500 socket and input buffers/AMIGA_AS_N": 1,
+    "/Z_AS_N": 1,
+    "/Z_A20": 1,
+    "/Z_LDS_N": 1,
+    "/Z_UDS_N": 1,
+    "/Z_READ": 1,
+    "/Hardware bus interlocks/DATA_VALID": 1,
+    "/WAIT_SINK": 1,
+    "/IRQ_SINK": 1,
+    "/USB routing and physical recovery/FLASH_ESP": 1,
+    "/ESP_DP": 1,
+    "/TX_LO_N": 1,
+    "/Z_A15": 1,
+    "/Z_A14": 1,
+    "/Z_A11": 1,
+    "/Z_A10": 1,
+    "/RP2350B and support/RP_USB_DM": 1,
+    "/RP_DM": 1,
+    "/ACK_REQ": 1,
+    "/A500 socket and input buffers/AMIGA_UDS_N": 1,
+    "/AMIGA_D0": 1,
+    "/AMIGA_D1": 1,
+    "/AMIGA_D2": 1,
+    "/AMIGA_D3": 1,
+    "/AMIGA_D7": 1,
+    "/AMIGA_D4": 1,
+    "/AMIGA_D6": 1,
+    "/AMIGA_D5": 1,
+    "/RUN_MODE": 1,
+    "/RP2350B and support/RP_USB_DP": 1,
+    "/RP_DP": 1,
+    "/Z_D1": 1,
+    "/Z_D6": 1,
+    "/USB routing and physical recovery/LINK_DP": 1,
+    "/USB routing and physical recovery/LINK_DM": 1
+  },
+  "joins": 71,
+  "drc_unchanged": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 61,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}

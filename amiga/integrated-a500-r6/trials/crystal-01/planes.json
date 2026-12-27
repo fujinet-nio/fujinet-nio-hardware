@@ -1,0 +1,30 @@
+{
+  "before": {
+    "/RP2350B and support/RP_XIN": {
+      "samples": 2037,
+      "outside": 0
+    },
+    "/RP2350B and support/XTAL_OUT": {
+      "samples": 1050,
+      "outside": 0
+    },
+    "/RP2350B and support/RP_XOUT": {
+      "samples": 900,
+      "outside": 256
+    }
+  },
+  "after": {
+    "/RP2350B and support/RP_XIN": {
+      "samples": 1062,
+      "outside": 0
+    },
+    "/RP2350B and support/XTAL_OUT": {
+      "samples": 651,
+      "outside": 0
+    },
+    "/RP2350B and support/RP_XOUT": {
+      "samples": 1104,
+      "outside": 0
+    }
+  }
+}
