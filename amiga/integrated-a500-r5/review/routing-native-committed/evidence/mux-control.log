@@ -1,0 +1,34 @@
+> load integrated-a500-r5.kicad_pcb
+ok loaded: 6157 tracks, 214 footprints, rules yes
+> policy walk
+ok
+> mode single
+ok
+> size 0.2 0
+ok
+> fixall on
+ok
+> start 57.4 39.75 F.Cu
+ok start on /BUS_PERMIT, width 0.2000 gap 0.2500 via 0.450/0.200
+> move 56 39.75
+FAIL move: head at 56.243 39.993, 0.344 mm short (ok)
+> fix 56 39.75
+ok staged waypoint at 56.2432 39.9932; commit required
+> move 56 38.25
+FAIL move: head at 56.150 39.110, 0.873 mm short (ok)
+> fix 56 38.25
+ok staged waypoint at 56.1500 39.1096; commit required
+> finish 54.6 38.25
+FAIL fix: no provisional progress (blocked or zero length)
+> commit
+ok committed (+5 -0 items)
+> start 24.1 75.5 F.Cu
+ok start on /USB routing and physical recovery/LINK_DN, width 0.2000 gap 0.1500 via 0.600/0.300
+> move 26 75.5
+FAIL move: head at 24.269 75.500, 1.731 mm short (ok)
+> finish 27.9 75.5
+ok staged placement end at 24.3686 75.6000; commit required
+> commit
+ok committed (+2 -0 items)
+> save mux-control.kicad_pcb
+ok saved mux-control.kicad_pcb (+7 -0 items)

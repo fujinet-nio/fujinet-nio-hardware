@@ -1,0 +1,18 @@
+> load integrated-a500-r5.kicad_pcb
+ok loaded: 6176 tracks, 214 footprints, rules yes
+> policy walk
+ok
+> mode single
+ok
+> size 0.2 0
+ok
+> start 77.675 102.025 B.Cu Z_D4
+ok start on /Z_D4, width 0.2000 gap 0.2500 via 0.450/0.200
+> move 77.6 101.7
+FAIL move: head at 77.600 102.000, 0.300 mm short (ok)
+> finish 77.564772 101.35
+ok staged placement end at 77.5648 102.0000; commit required
+> commit
+ok committed (+2 -0 items)
+> save data-gap.kicad_pcb
+ok saved data-gap.kicad_pcb (+2 -0 items)

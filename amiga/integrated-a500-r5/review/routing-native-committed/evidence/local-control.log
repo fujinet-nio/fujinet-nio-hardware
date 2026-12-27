@@ -1,0 +1,40 @@
+> load integrated-a500-r5.kicad_pcb
+ok loaded: 6157 tracks, 214 footprints, rules yes
+> policy walk
+ok
+> mode single
+ok
+> size 0.2 0
+ok
+> start 57.4 39.75 F.Cu
+ok start on /BUS_PERMIT, width 0.2000 gap 0.2500 via 0.450/0.200
+> move 56 40.5
+ok
+> finish 54.6 38.25
+ok staged route end at 56.1500 39.1096; commit required
+> commit
+ok committed (+3 -0 items)
+> start 76.5 98.9 F.Cu
+ok start on /Z_D7, width 0.2000 gap 0.2500 via 0.450/0.200
+> move 75.5 98
+FAIL move: head at 75.947 98.447, 0.633 mm short (ok)
+> finish 77.1 97.3
+ok staged route end at 77.1000 98.3500; commit required
+> commit
+ok committed (+3 -0 items)
+> start 43.9 85.4 B.Cu
+ok start on /Hardware bus interlocks/CYCLE_OK, width 0.2000 gap 0.2500 via 0.450/0.200
+> move 44.7 85.4
+FAIL move: head at 44.670 85.370, 0.042 mm short (ok)
+> fix 44.7 85.4
+ok staged route end at 44.6702 85.3702; commit required
+> layer F.Cu
+ok
+> fix 44.7 85.4
+ok staged route end at 44.6702 85.3702; commit required
+> finish 42.8625 84.3
+ok staged route end at 42.8625 84.3000; commit required
+> commit
+ok committed (+2 -0 items)
+> save local-control.kicad_pcb
+ok saved local-control.kicad_pcb (+8 -0 items)

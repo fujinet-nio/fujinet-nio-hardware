@@ -1,0 +1,82 @@
+> load routing-input.kicad_pcb
+ok loaded: 6157 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.2 0
+ok
+> fixall on
+ok
+> start 43.9 85.4 B.Cu CYCLE_OK
+ok start on /Hardware bus interlocks/CYCLE_OK, width 0.2000 gap 0.2500 via 0.450/0.200
+> via
+ok
+> fix 43.9 85.4
+ok staged placement end at 43.9000 85.4000; commit required
+> commit
+ok committed (+1 -0 items)
+> start 43.9 85.4 F.Cu CYCLE_OK
+FAIL start: The routing start point violates DRC.
+> move 44.3 84.3
+FAIL move: head at 0.000 0.000, 95.231 mm short (router false)
+> finish 42.8625 84.3
+FAIL fix: no active track placement
+> commit
+ok committed (+0 -0 items)
+> save local-vias.kicad_pcb
+ok saved local-vias.kicad_pcb (+1 -0 items)
+> start 76.7 94 B.Cu Z_D2
+ok start on /Z_D2, width 0.2000 gap 0.2500 via 0.450/0.200
+> move 76 94
+ok
+> via
+ok
+> fix 76 94
+ok staged waypoint at 76.2627 94.0899; commit required
+> commit
+ok committed (+17 -13 items)
+> start 76 94 F.Cu Z_D2
+FAIL start: The routing start point violates DRC.
+> finish 76.7 94
+FAIL fix: no active track placement
+> commit
+ok committed (+0 -0 items)
+> save local-vias.kicad_pcb
+ok saved local-vias.kicad_pcb (+18 -13 items)
+> start 77.1375 102.025 F.Cu Z_D4
+ok start on /Z_D4, width 0.2000 gap 0.2500 via 0.450/0.200
+> move 76 102.025
+ok
+> via
+ok
+> fix 76 102.025
+ok staged waypoint at 76.0000 102.0250; commit required
+> commit
+ok committed (+23 -16 items)
+> start 76 102.025 B.Cu Z_D4
+ok start on /Z_D4, width 0.2000 gap 0.2500 via 0.450/0.200
+> finish 77.7 102
+ok staged placement end at 77.7000 102.0000; commit required
+> commit
+ok committed (+21 -13 items)
+> save local-vias.kicad_pcb
+ok saved local-vias.kicad_pcb (+62 -42 items)
+> start 76.6 71.4 F.Cu Z_D9
+ok start on /Z_D9, width 0.2000 gap 0.2500 via 0.450/0.200
+> move 75.2 71.4
+FAIL move: head at 76.425 71.400, 1.225 mm short (ok)
+> via
+ok
+> fix 75.2 71.4
+ok staged placement end at 76.5000 71.4000; commit required
+> commit
+ok committed (+9 -8 items)
+> start 75.2 71.4 B.Cu Z_D9
+ok start on /Z_D9, width 0.2000 gap 0.2500 via 0.450/0.200
+> finish 75.2 71.7
+ok staged placement end at 75.2000 71.4000; commit required
+> commit
+ok committed (+0 -0 items)
+> save local-vias.kicad_pcb
+ok saved local-vias.kicad_pcb (+71 -50 items)

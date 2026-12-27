@@ -1,0 +1,20 @@
+> load routing-input.kicad_pcb
+ok loaded: 6157 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.2 0
+ok
+> fixall on
+ok
+> start 43.9 85.4 B.Cu
+ok start on /Hardware bus interlocks/CYCLE_OK, width 0.2000 gap 0.2500 via 0.450/0.200
+> via
+ok
+> fix 43.9 85.4
+ok staged placement end at 43.9000 85.4000; commit required
+> layer F.Cu
+ok
+> move 44.3 84.3
+Segmentation fault (core dumped)

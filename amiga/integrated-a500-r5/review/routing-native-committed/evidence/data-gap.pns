@@ -1,0 +1,9 @@
+load integrated-a500-r5.kicad_pcb
+policy walk
+mode single
+size 0.2 0
+start 77.675 102.025 B.Cu Z_D4
+move 77.6 101.7
+finish 77.564772 101.35
+commit
+save data-gap.kicad_pcb

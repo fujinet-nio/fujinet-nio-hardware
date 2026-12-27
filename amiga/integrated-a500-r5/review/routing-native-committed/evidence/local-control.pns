@@ -1,0 +1,20 @@
+load integrated-a500-r5.kicad_pcb
+policy walk
+mode single
+size 0.2 0
+start 57.4 39.75 F.Cu
+move 56 40.5
+finish 54.6 38.25
+commit
+start 76.5 98.9 F.Cu
+move 75.5 98
+finish 77.1 97.3
+commit
+start 43.9 85.4 B.Cu
+move 44.7 85.4
+fix 44.7 85.4
+layer F.Cu
+fix 44.7 85.4
+finish 42.8625 84.3
+commit
+save local-control.kicad_pcb

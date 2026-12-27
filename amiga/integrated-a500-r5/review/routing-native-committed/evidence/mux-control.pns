@@ -1,0 +1,17 @@
+load integrated-a500-r5.kicad_pcb
+policy walk
+mode single
+size 0.2 0
+fixall on
+start 57.4 39.75 F.Cu
+move 56 39.75
+fix 56 39.75
+move 56 38.25
+fix 56 38.25
+finish 54.6 38.25
+commit
+start 24.1 75.5 F.Cu
+move 26 75.5
+finish 27.9 75.5
+commit
+save mux-control.kicad_pcb

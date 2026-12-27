@@ -1,0 +1,41 @@
+load routing-input.kicad_pcb
+policy shove
+mode single
+size 0.2 0
+fixall on
+start 43.9 85.4 B.Cu CYCLE_OK
+via
+fix 43.9 85.4
+commit
+start 43.9 85.4 F.Cu CYCLE_OK
+move 44.3 84.3
+finish 42.8625 84.3
+commit
+save local-vias.kicad_pcb
+start 76.7 94 B.Cu Z_D2
+move 76 94
+via
+fix 76 94
+commit
+start 76 94 F.Cu Z_D2
+finish 76.7 94
+commit
+save local-vias.kicad_pcb
+start 77.1375 102.025 F.Cu Z_D4
+move 76 102.025
+via
+fix 76 102.025
+commit
+start 76 102.025 B.Cu Z_D4
+finish 77.7 102
+commit
+save local-vias.kicad_pcb
+start 76.6 71.4 F.Cu Z_D9
+move 75.2 71.4
+via
+fix 75.2 71.4
+commit
+start 75.2 71.4 B.Cu Z_D9
+finish 75.2 71.7
+commit
+save local-vias.kicad_pcb
