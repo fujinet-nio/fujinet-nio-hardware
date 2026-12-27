@@ -27,3 +27,6 @@ Milestone 1 outcome: retain provisional placement; do not freeze. Trial 01 hit t
 Superseding the paused trial recommendation: owner approved a duration-only repeat of Trial 01. Pin 22e9d0ea input/scope, preserve shove and checks, set 43200 seconds internally and remove external timeout. Retain raw and separately refilled results; no automatic transfer. Owner executes the standalone script. Unlimited mode was not assumed.
 
 Extended-trial review decision: retain the 75-join experimental result as a worthwhile development checkpoint, not a placement freeze or production transfer. Prioritise RP power/crystal/flash returns and USB space before completing ordinary bus/control nets. No design edits made in review.
+
+## Trial 02 supersedes the next-action recommendation
+Owner approved revised placement, not critical routing. Place data banks near J40 lower contacts and rotate/translate the intact RP cell toward them; keep address buffers in place. 64 footprints move; connector exclusion unchanged. Accept increased RP-data/non-data wire estimates in exchange for 45.6% lower combined data HPWL. See trials/02/README.md and placement-comparison.json. Trial 01 remains the immutable comparison; no routed copper transferred.

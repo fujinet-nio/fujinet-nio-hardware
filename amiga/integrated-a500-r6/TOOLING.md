@@ -26,3 +26,6 @@ Raw project/ is retained untouched after Kelvin. Native KiCad CLI refills and sa
 `--prepare-only` skips routing and exercises extraction and checks. `bash -n run-trial-01-long.sh` plus that mode passed; evidence/long-runner-preflight.json records the result. The actual extended routing has not been executed by the agent.
 
 Owner-run result: trials/01-long-20261227T170611Z-saboxuhu, Kelvin 0.2.0 completed in 1749.645 s. Fresh native review checks reproduce 75 joins/parity 0. REVIEW.md links grouped opens, saved-copper metrics and PNG/SVG exports. review-analysis.py is read-only; screenshots omit plane fills using a temporary rendering copy. No extra router run was made.
+
+## Trial 02 preparation
+MCP move_footprint/update_silkscreen/edit_text used for candidate edits; native pcbnew read-back and KiCad CLI refill/DRC/parity/ERC used independently. Full project in trials/02/project; change manifest and comparison evidence alongside. Root placement and Trial 01 remain unchanged. Standalone runner will pin this candidate and reuse Trial 01 settings/validation; agent must not execute routing.

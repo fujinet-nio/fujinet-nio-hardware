@@ -9,4 +9,4 @@ Use existing MCP/native KiCad/Kelvin tools; no new router infrastructure. PCB AP
 
 Before long runs record input, command, output and completion check in STATUS.md. Commit meaningful checkpoints and all six handover files. Never push or update workspace submodule pins. Stop at Milestone 1 review; no production routing/fabrication. Prototype £100 ceiling is unverified until a later quote.
 
-Current review boundary: the owner-run extended Trial 01 is complete and reviewed. Read STATUS.md and its linked review. Experimental copper is committed separately; root R6 remains unrouted. Do not rerun the long script, route, move parts or transfer copper without the next approval.
+Current review boundary: owner approved preparation of the one optional revised-placement Trial 02, not agent execution. Root R6 and Trial 01 stay unchanged; revised input lives in trials/02/project. Read STATUS.md for the pinned standalone runner and next action. Owner executes; do not route or transfer copper without subsequent approval.
