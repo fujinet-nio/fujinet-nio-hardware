@@ -1,0 +1,36 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on
+start 46.282115 58.188910 In2.Cu ACK_REQ
+move 47.299733 79.335332
+finish 47.299733 79.335332
+commit
+save join-ACK_REQ.kicad_pcb
+start 47.813605 57.050000 In2.Cu DATA_DRIVE
+move 49.050000 80.200000
+finish 49.050000 80.200000
+commit
+save join-DATA_DRIVE.kicad_pcb
+start 56.725000 47.200000 In2.Cu HOST_RESET_N
+move 76.256216 57.114763
+finish 76.256216 57.114763
+commit
+save join-HOST_RESET_N.kicad_pcb
+start 44.600000 78.800000 In2.Cu RP_RUN_C
+move 52.300000 80.200000
+finish 52.300000 80.200000
+commit
+save join-RP_RUN_C.kicad_pcb
+start 75.593412 48.893412 In2.Cu Z_A17
+move 36.349998 62.956209
+finish 36.349998 62.956209
+commit
+save join-Z_A17.kicad_pcb
+start 75.916054 48.091054 In2.Cu Z_A18
+move 37.717885 63.011090
+finish 37.717885 63.011090
+commit
+save join-Z_A18.kicad_pcb
+save output.kicad_pcb

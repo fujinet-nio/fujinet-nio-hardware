@@ -1,0 +1,73 @@
+{
+  "protected_original_copper_items": 1450,
+  "changed_or_missing_protected_items": [],
+  "open_join_changes": {
+    "/3V3": [
+      8,
+      6
+    ],
+    "/A500 socket and input buffers/AMIGA_A1": [
+      1,
+      0
+    ],
+    "/Z_A4": [
+      1,
+      0
+    ],
+    "/Z_A3": [
+      1,
+      0
+    ],
+    "/BUS_PERMIT": [
+      1,
+      0
+    ],
+    "/Z_A21": [
+      1,
+      0
+    ],
+    "/Z_A20": [
+      1,
+      0
+    ],
+    "/Z_READ": [
+      2,
+      1
+    ],
+    "/RP2350B and support/RP_SWCLK": [
+      1,
+      0
+    ],
+    "/Z_A15": [
+      1,
+      0
+    ],
+    "/Z_A9": [
+      1,
+      0
+    ],
+    "/BUS_READY_C": [
+      1,
+      0
+    ],
+    "/Z_D0": [
+      1,
+      0
+    ],
+    "/Z_D7": [
+      2,
+      1
+    ]
+  },
+  "open_join_regressions": {},
+  "new_track_layers": {
+    "F.Cu": 215,
+    "B.Cu": 102,
+    "In2.Cu": 271
+  },
+  "non_ground_tracks_on_In1": [],
+  "front_side_footprints": 214,
+  "baseline_copper_items": 6176,
+  "candidate_copper_items": 6653,
+  "rules_unchanged": true
+}

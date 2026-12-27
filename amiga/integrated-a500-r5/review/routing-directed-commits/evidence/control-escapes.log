@@ -1,0 +1,190 @@
+> load input.kicad_pcb
+ok loaded: 6532 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 37.1 61.8 F.Cu 3V3
+ok start on /3V3, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 35.275 61.8
+FAIL move: head at 37.100 61.800, 1.825 mm short (ok)
+> finish 35.275 61.8
+ok staged placement end at 36.5493 61.8250; commit required
+> commit
+ok committed (+3 -0 items)
+> save core-supply.kicad_pcb
+ok saved core-supply.kicad_pcb (+3 -0 items)
+> start 55.6625 47.2 F.Cu HOST_RESET_N
+ok start on /HOST_RESET_N, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 56.8 47.2
+ok
+> via
+ok
+> fix 56.8 47.2
+ok staged waypoint at 56.7250 47.2000; commit required
+> commit
+ok committed (+15 -13 items)
+> save control-0.kicad_pcb
+ok saved control-0.kicad_pcb (+18 -13 items)
+> start 77.1375 57.025 F.Cu HOST_RESET_N
+ok start on /HOST_RESET_N, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 75.8 57.025
+ok
+> via
+ok
+> fix 75.8 57.025
+ok staged waypoint at 76.2562 57.1148; commit required
+> commit
+ok committed (+7 -1 items)
+> save control-1.kicad_pcb
+ok saved control-1.kicad_pcb (+25 -14 items)
+> start 62.4 69.75 F.Cu RP_RUN_C
+ok start on /RP_RUN_C, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 63.5 69.75
+FAIL move: head at 63.500 69.925, 0.175 mm short (ok)
+> via
+ok
+> fix 63.5 69.75
+ok staged waypoint at 63.4000 69.9250; commit required
+> commit
+ok committed (+3 -0 items)
+> save control-2.kicad_pcb
+ok saved control-2.kicad_pcb (+28 -14 items)
+> start 51.4 48.7 F.Cu RP_RUN_C
+ok start on /RP_RUN_C, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 52 49.5
+FAIL move: head at 52.000 48.900, 0.600 mm short (ok)
+> via
+ok
+> fix 52 49.5
+ok staged waypoint at 51.4569 48.9250; commit required
+> commit
+ok committed (+16 -10 items)
+> save control-3.kicad_pcb
+ok saved control-3.kicad_pcb (+44 -24 items)
+> start 62.4 70.75 F.Cu RUN_MODE_C
+ok start on /RUN_MODE_C, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 63.5 70.75
+FAIL move: head at 63.075 70.750, 0.425 mm short (ok)
+> via
+ok
+> fix 63.5 70.75
+ok staged waypoint at 63.0750 70.7500; commit required
+> commit
+ok committed (+1 -0 items)
+> save control-4.kicad_pcb
+ok saved control-4.kicad_pcb (+45 -24 items)
+> start 49.9375 48.5 F.Cu RUN_MODE_C
+ok start on /RUN_MODE_C, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 48.8 48.5
+ok
+> via
+ok
+> fix 48.8 48.5
+ok staged waypoint at 48.8000 48.5000; commit required
+> commit
+ok committed (+2 -0 items)
+> save control-5.kicad_pcb
+ok saved control-5.kicad_pcb (+47 -24 items)
+> start 42.8625 82.35 F.Cu READ_DRIVE
+ok start on /Hardware bus interlocks/READ_DRIVE, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 44 82.35
+FAIL move: head at 43.863 82.487, 0.194 mm short (ok)
+> via
+ok
+> fix 44 82.35
+ok staged waypoint at 43.5500 82.4523; commit required
+> commit
+ok committed (+3 -0 items)
+> save control-6.kicad_pcb
+ok saved control-6.kicad_pcb (+50 -24 items)
+> start 55.5 95 F.Cu READ_DRIVE
+ok start on /Hardware bus interlocks/READ_DRIVE, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 56 94.5
+ok
+> via
+ok
+> fix 56 94.5
+ok staged waypoint at 56.0000 94.5000; commit required
+> commit
+ok committed (+2 -0 items)
+> save control-7.kicad_pcb
+ok saved control-7.kicad_pcb (+52 -24 items)
+> start 48 80.2 F.Cu DATA_DRIVE
+ok start on /DATA_DRIVE, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 49.2 80.2
+ok
+> via
+ok
+> fix 49.2 80.2
+ok staged placement end at 49.0500 80.2000; commit required
+> commit
+ok committed (+8 -4 items)
+> save control-8.kicad_pcb
+ok saved control-8.kicad_pcb (+60 -28 items)
+> start 53.4 80.25 F.Cu ACK_REQ
+ok start on /ACK_REQ, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 54.6 80.25
+FAIL move: head at 54.200 80.250, 0.400 mm short (ok)
+> via
+ok
+> fix 54.6 80.25
+ok staged waypoint at 54.2000 80.2500; commit required
+> commit
+ok committed (+1 -0 items)
+> save control-9.kicad_pcb
+ok saved control-9.kicad_pcb (+61 -28 items)
+> start 47.85 79.6 F.Cu ACK_REQ
+ok start on /ACK_REQ, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 47.1 78.8
+FAIL move: head at 47.300 79.200, 0.447 mm short (ok)
+> via
+ok
+> fix 47.1 78.8
+ok staged waypoint at 47.2997 79.3353; commit required
+> commit
+ok committed (+11 -7 items)
+> save control-10.kicad_pcb
+ok saved control-10.kicad_pcb (+72 -35 items)
+> start 63.8625 48.95 F.Cu Z_A23
+ok start on /Z_A23, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 65.0 48.95
+FAIL move: head at 64.863 48.813, 0.194 mm short (ok)
+> via
+ok
+> fix 65.0 48.95
+ok staged waypoint at 64.6017 48.8619; commit required
+> commit
+ok committed (+8 -2 items)
+> save control-11.kicad_pcb
+ok saved control-11.kicad_pcb (+80 -37 items)
+> start 77.1375 47.975 F.Cu Z_A18
+ok start on /Z_A18, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 75.8 47.975
+ok
+> via
+ok
+> fix 75.8 47.975
+ok staged waypoint at 75.9161 48.0911; commit required
+> commit
+ok committed (+3 -0 items)
+> save control-12.kicad_pcb
+ok saved control-12.kicad_pcb (+83 -37 items)
+> start 77.1375 48.625 F.Cu Z_A17
+ok start on /Z_A17, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 75.8 49.1
+FAIL move: head at 75.699 48.999, 0.142 mm short (ok)
+> via
+ok
+> fix 75.8 49.1
+ok staged waypoint at 75.5934 48.8934; commit required
+> commit
+ok committed (+3 -0 items)
+> save control-13.kicad_pcb
+ok saved control-13.kicad_pcb (+86 -37 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+86 -37 items)

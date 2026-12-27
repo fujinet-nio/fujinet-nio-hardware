@@ -1,0 +1,21 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.2 0
+fixall on
+start 37.7 61.8 F.Cu 3V3
+via
+fix 37.7 61.8
+commit
+save power-core.kicad_pcb
+start 41.31 65.53 F.Cu 3V3
+via
+fix 41.31 65.53
+commit
+save power-south.kicad_pcb
+start 53.4 79.25 F.Cu 3V3
+move 54.6 79.25
+via
+fix 54.6 79.25
+commit
+save output.kicad_pcb

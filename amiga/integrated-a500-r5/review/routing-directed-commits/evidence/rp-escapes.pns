@@ -1,0 +1,150 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.125 0
+fixall on
+start 38.2 55.1 F.Cu Z_A3
+move 38.2 53.8
+via
+fix 38.2 53.8
+commit
+save escape-80.kicad_pcb
+start 38.6 55.1 F.Cu Z_A2
+move 38.6 54.3
+via
+fix 38.6 54.3
+commit
+save escape-79.kicad_pcb
+start 39.0 55.1 F.Cu Z_A1
+move 39.0 53.8
+via
+fix 39.0 53.8
+commit
+save escape-78.kicad_pcb
+start 39.4 55.1 F.Cu Z_AS_N
+move 39.4 54.3
+via
+fix 39.4 54.3
+commit
+save escape-77.kicad_pcb
+start 37.1 56.2 F.Cu Z_A4
+move 35.8 56.2
+via
+fix 35.8 56.2
+commit
+save escape-1.kicad_pcb
+start 37.1 60.2 F.Cu Z_A12
+move 36 60.2
+via
+fix 36 60.2
+commit
+save escape-11.kicad_pcb
+start 37.1 60.6 F.Cu Z_A13
+move 35.5 60.6
+via
+fix 35.5 60.6
+commit
+save escape-12.kicad_pcb
+start 37.1 61.0 F.Cu Z_A14
+move 36 61.0
+via
+fix 36 61.0
+commit
+save escape-13.kicad_pcb
+start 37.1 61.4 F.Cu Z_A15
+move 35.5 61.4
+via
+fix 35.5 61.4
+commit
+save escape-14.kicad_pcb
+start 37.1 62.6 F.Cu Z_A17
+move 36 62.6
+via
+fix 36 62.6
+commit
+save escape-17.kicad_pcb
+start 37.1 63.0 F.Cu Z_A18
+move 35.5 63.0
+via
+fix 35.5 63.0
+commit
+save escape-18.kicad_pcb
+start 37.1 63.4 F.Cu Z_A19
+move 36 63.4
+via
+fix 36 63.4
+commit
+save escape-19.kicad_pcb
+start 37.1 63.8 F.Cu Z_A20
+move 35.5 63.8
+via
+fix 35.5 63.8
+commit
+save escape-20.kicad_pcb
+start 38.2 64.9 F.Cu Z_A21
+move 38.2 66.0
+via
+fix 38.2 66.0
+commit
+save escape-21.kicad_pcb
+start 39.0 64.9 F.Cu Z_A23
+move 39.0 65.6
+via
+fix 39.0 65.6
+commit
+save escape-23.kicad_pcb
+start 40.2 64.9 F.Cu Z_D1
+move 40.2 65.7
+via
+fix 40.2 65.7
+commit
+save escape-26.kicad_pcb
+start 41.0 64.9 F.Cu Z_D3
+move 41 66.1
+via
+fix 41 66.1
+commit
+save escape-28.kicad_pcb
+start 43.0 64.9 F.Cu RP_SWCLK
+move 43 66.0
+via
+fix 43 66.0
+commit
+save escape-33.kicad_pcb
+start 45.0 64.9 F.Cu Z_D6
+move 45 65.8
+via
+fix 45 65.8
+commit
+save escape-38.kicad_pcb
+start 45.4 64.9 F.Cu Z_D7
+move 45.4 66.35
+via
+fix 45.4 66.35
+commit
+save escape-39.kicad_pcb
+start 46.9 61.0 F.Cu Z_D15
+move 48 61.0
+via
+fix 48 61.0
+commit
+save escape-48.kicad_pcb
+start 46.9 59.0 F.Cu Z_READ
+move 48 59.0
+via
+fix 48 59.0
+commit
+save escape-53.kicad_pcb
+start 46.9 58.2 F.Cu ACK_REQ
+move 48 58.2
+via
+fix 48 58.2
+commit
+save escape-55.kicad_pcb
+start 46.9 57.0 F.Cu DATA_DRIVE
+move 48 57.0
+via
+fix 48 57.0
+commit
+save escape-58.kicad_pcb
+save output.kicad_pcb

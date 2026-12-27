@@ -1,0 +1,14 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on
+start 38.55 61.386397 B.Cu IRQ_REQ
+move 38.55 61.1
+fix 38.55 61.1
+move 37.060008 61.1
+fix 37.060008 61.1
+move 37.060008 61.65
+finish 37.060008 61.65
+commit
+save output.kicad_pcb

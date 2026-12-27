@@ -1,0 +1,36 @@
+> load input.kicad_pcb
+ok loaded: 6639 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 31.520041 60.624999 In2.Cu Z_A13
+ok start on /Z_A13, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 32.103404 60.041635
+FAIL move: head at 31.520 60.625, 0.825 mm short (ok)
+> finish 32.103404 60.041635
+FAIL fix: no provisional progress (blocked or zero length)
+> commit
+ok committed (+0 -0 items)
+> save cluster-Z_A13.kicad_pcb
+ok saved cluster-Z_A13.kicad_pcb (+0 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+0 -0 items)
+> size 0.2 0
+ok
+> start 37.7 61.8 F.Cu 3V3
+ok start on /3V3, width 0.2000 gap 0.2500 via 0.450/0.200
+> move 38.5 61.8
+ok
+> via
+ok
+> fix 38.5 61.8
+ok staged waypoint at 38.2000 61.8000; commit required
+> commit
+ok committed (+11 -6 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+11 -6 items)

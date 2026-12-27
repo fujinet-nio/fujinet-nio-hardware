@@ -1,0 +1,34 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on
+start 76.900000 37.800000 F.Cu Z_A9
+move 62.200000 37.800000
+finish 62.200000 37.800000
+commit
+save output.kicad_pcb
+start 39.8 64.9 F.Cu Z_D0
+move 39.8 66.1
+via
+fix 39.8 66.1
+commit
+save output.kicad_pcb
+start 49 68.5 F.Cu Z_D0
+move 49.4 69.2
+via
+fix 49.4 69.2
+commit
+save output.kicad_pcb
+start 83 27.4 F.Cu AMIGA_A1
+move 83.7 27.4
+via
+fix 83.7 27.4
+commit
+save output.kicad_pcb
+start 83.1 84.1 F.Cu RX_HI_N
+move 83.8 84.1
+via
+fix 83.8 84.1
+commit
+save output.kicad_pcb

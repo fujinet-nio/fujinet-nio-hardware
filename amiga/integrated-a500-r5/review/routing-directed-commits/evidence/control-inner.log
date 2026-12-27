@@ -1,0 +1,72 @@
+> load input.kicad_pcb
+ok loaded: 6578 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 46.282115 58.188910 In2.Cu ACK_REQ
+ok start on /ACK_REQ, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 47.299733 79.335332
+ok
+> finish 47.299733 79.335332
+ok staged placement end at 46.7500 58.8240; commit required
+> commit
+ok committed (+42 -38 items)
+> save join-ACK_REQ.kicad_pcb
+ok saved join-ACK_REQ.kicad_pcb (+42 -38 items)
+> start 47.813605 57.050000 In2.Cu DATA_DRIVE
+ok start on /DATA_DRIVE, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 49.050000 80.200000
+ok
+> finish 49.050000 80.200000
+ok staged placement end at 49.0500 61.6071; commit required
+> commit
+ok committed (+51 -38 items)
+> save join-DATA_DRIVE.kicad_pcb
+ok saved join-DATA_DRIVE.kicad_pcb (+93 -76 items)
+> start 56.725000 47.200000 In2.Cu HOST_RESET_N
+ok start on /HOST_RESET_N, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 76.256216 57.114763
+ok
+> finish 76.256216 57.114763
+ok staged placement end at 56.6445 37.5030; commit required
+> commit
+ok committed (+8 -0 items)
+> save join-HOST_RESET_N.kicad_pcb
+ok saved join-HOST_RESET_N.kicad_pcb (+101 -76 items)
+> start 44.600000 78.800000 In2.Cu RP_RUN_C
+ok start on /RP_RUN_C, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 52.300000 80.200000
+ok
+> finish 52.300000 80.200000
+ok staged placement end at 52.3000 80.2000; commit required
+> commit
+ok committed (+7 -0 items)
+> save join-RP_RUN_C.kicad_pcb
+ok saved join-RP_RUN_C.kicad_pcb (+108 -76 items)
+> start 75.593412 48.893412 In2.Cu Z_A17
+ok start on /Z_A17, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 36.349998 62.956209
+ok
+> finish 36.349998 62.956209
+ok staged placement end at 77.6478 52.6318; commit required
+> commit
+ok committed (+4 -0 items)
+> save join-Z_A17.kicad_pcb
+ok saved join-Z_A17.kicad_pcb (+112 -76 items)
+> start 75.916054 48.091054 In2.Cu Z_A18
+ok start on /Z_A18, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 37.717885 63.011090
+ok
+> finish 37.717885 63.011090
+ok staged placement end at 79.5750 52.5356; commit required
+> commit
+ok committed (+2 -0 items)
+> save join-Z_A18.kicad_pcb
+ok saved join-Z_A18.kicad_pcb (+114 -76 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+114 -76 items)

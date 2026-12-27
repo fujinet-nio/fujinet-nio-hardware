@@ -1,0 +1,300 @@
+> load input.kicad_pcb
+ok loaded: 6235 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.125 0
+ok
+> fixall on
+ok
+> start 38.2 55.1 F.Cu Z_A3
+ok start on /Z_A3, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 38.2 53.8
+FAIL move: head at 38.312 53.829, 0.116 mm short (ok)
+> via
+ok
+> fix 38.2 53.8
+ok staged waypoint at 38.3937 54.2948; commit required
+> commit
+ok committed (+3 -0 items)
+> save escape-80.kicad_pcb
+ok saved escape-80.kicad_pcb (+3 -0 items)
+> start 38.6 55.1 F.Cu Z_A2
+ok start on /Z_A2, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 38.6 54.3
+FAIL move: head at 38.806 54.300, 0.206 mm short (ok)
+> via
+ok
+> fix 38.6 54.3
+ok staged waypoint at 38.8062 54.3000; commit required
+> commit
+ok committed (+3 -0 items)
+> save escape-79.kicad_pcb
+ok saved escape-79.kicad_pcb (+6 -0 items)
+> start 39.0 55.1 F.Cu Z_A1
+ok start on /Z_A1, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 39.0 53.8
+FAIL move: head at 39.056 54.288, 0.491 mm short (ok)
+> via
+ok
+> fix 39.0 53.8
+ok staged waypoint at 39.0562 54.2878; commit required
+> commit
+ok committed (+2 -0 items)
+> save escape-78.kicad_pcb
+ok saved escape-78.kicad_pcb (+8 -0 items)
+> start 39.4 55.1 F.Cu Z_AS_N
+ok start on /Z_AS_N, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 39.4 54.3
+FAIL move: head at 39.306 54.538, 0.256 mm short (ok)
+> via
+ok
+> fix 39.4 54.3
+ok staged waypoint at 39.3062 54.5378; commit required
+> commit
+ok committed (+2 -0 items)
+> save escape-77.kicad_pcb
+ok saved escape-77.kicad_pcb (+10 -0 items)
+> start 37.1 56.2 F.Cu Z_A4
+ok start on /Z_A4, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 35.8 56.2
+ok
+> via
+ok
+> fix 35.8 56.2
+ok staged waypoint at 35.8000 56.2000; commit required
+> commit
+ok committed (+2 -0 items)
+> save escape-1.kicad_pcb
+ok saved escape-1.kicad_pcb (+12 -0 items)
+> start 37.1 60.2 F.Cu Z_A12
+ok start on /Z_A12, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 36 60.2
+ok
+> via
+ok
+> fix 36 60.2
+ok staged waypoint at 36.0000 60.2000; commit required
+> commit
+ok committed (+1 -0 items)
+> save escape-11.kicad_pcb
+ok saved escape-11.kicad_pcb (+13 -0 items)
+> start 37.1 60.6 F.Cu Z_A13
+ok start on /Z_A13, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 35.5 60.6
+ok
+> via
+ok
+> fix 35.5 60.6
+ok staged waypoint at 35.4982 60.6250; commit required
+> commit
+ok committed (+36 -28 items)
+> save escape-12.kicad_pcb
+ok saved escape-12.kicad_pcb (+49 -28 items)
+> start 37.1 61.0 F.Cu Z_A14
+ok start on /Z_A14, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 36 61.0
+FAIL move: head at 36.587 61.096, 0.595 mm short (ok)
+> via
+ok
+> fix 36 61.0
+ok staged waypoint at 37.8500 62.2765; commit required
+> commit
+ok committed (+7 -0 items)
+> save escape-13.kicad_pcb
+ok saved escape-13.kicad_pcb (+56 -28 items)
+> start 37.1 61.4 F.Cu Z_A15
+ok start on /Z_A15, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 35.5 61.4
+FAIL move: head at 36.587 61.400, 1.087 mm short (ok)
+> via
+ok
+> fix 35.5 61.4
+ok staged waypoint at 36.4000 61.4000; commit required
+> commit
+ok committed (+27 -22 items)
+> save escape-14.kicad_pcb
+ok saved escape-14.kicad_pcb (+83 -50 items)
+> start 37.1 62.6 F.Cu Z_A17
+ok start on /Z_A17, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 36 62.6
+FAIL move: head at 36.000 62.913, 0.312 mm short (ok)
+> via
+ok
+> fix 36 62.6
+ok staged waypoint at 36.3500 62.9562; commit required
+> commit
+ok committed (+3 -0 items)
+> save escape-17.kicad_pcb
+ok saved escape-17.kicad_pcb (+86 -50 items)
+> start 37.1 63.0 F.Cu Z_A18
+ok start on /Z_A18, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 35.5 63.0
+ok
+> via
+ok
+> fix 35.5 63.0
+ok staged waypoint at 37.7179 63.0111; commit required
+> commit
+ok committed (+17 -12 items)
+> save escape-18.kicad_pcb
+ok saved escape-18.kicad_pcb (+103 -62 items)
+> start 37.1 63.4 F.Cu Z_A19
+ok start on /Z_A19, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 36 63.4
+ok
+> via
+ok
+> fix 36 63.4
+ok staged waypoint at 35.7827 63.0500; commit required
+> commit
+ok committed (+3 -0 items)
+> save escape-19.kicad_pcb
+ok saved escape-19.kicad_pcb (+106 -62 items)
+> start 37.1 63.8 F.Cu Z_A20
+ok start on /Z_A20, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 35.5 63.8
+ok
+> via
+ok
+> fix 35.5 63.8
+ok staged waypoint at 35.5000 63.8000; commit required
+> commit
+ok committed (+23 -16 items)
+> save escape-20.kicad_pcb
+ok saved escape-20.kicad_pcb (+129 -78 items)
+> start 38.2 64.9 F.Cu Z_A21
+ok start on /Z_A21, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 38.2 66.0
+ok
+> via
+ok
+> fix 38.2 66.0
+ok staged waypoint at 38.2000 66.0000; commit required
+> commit
+ok committed (+12 -7 items)
+> save escape-21.kicad_pcb
+ok saved escape-21.kicad_pcb (+141 -85 items)
+> start 39.0 64.9 F.Cu Z_A23
+ok start on /Z_A23, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 39.0 65.6
+ok
+> via
+ok
+> fix 39.0 65.6
+ok staged waypoint at 39.0111 64.2821; commit required
+> commit
+ok committed (+3 -0 items)
+> save escape-23.kicad_pcb
+ok saved escape-23.kicad_pcb (+144 -85 items)
+> start 40.2 64.9 F.Cu Z_D1
+ok start on /Z_D1, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 40.2 65.7
+ok
+> via
+ok
+> fix 40.2 65.7
+ok staged waypoint at 40.2000 65.7000; commit required
+> commit
+ok committed (+1 -0 items)
+> save escape-26.kicad_pcb
+ok saved escape-26.kicad_pcb (+145 -85 items)
+> start 41.0 64.9 F.Cu Z_D3
+ok start on /Z_D3, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 41 66.1
+FAIL move: head at 41.013 65.380, 0.720 mm short (ok)
+> via
+ok
+> fix 41 66.1
+ok staged waypoint at 41.0005 64.2961; commit required
+> commit
+ok committed (+3 -0 items)
+> save escape-28.kicad_pcb
+ok saved escape-28.kicad_pcb (+148 -85 items)
+> start 43.0 64.9 F.Cu RP_SWCLK
+ok start on /RP2350B and support/RP_SWCLK, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 43 66.0
+FAIL move: head at 43.019 65.812, 0.188 mm short (ok)
+> via
+ok
+> fix 43 66.0
+ok staged waypoint at 43.2182 65.6500; commit required
+> commit
+ok committed (+3 -0 items)
+> save escape-33.kicad_pcb
+ok saved escape-33.kicad_pcb (+151 -85 items)
+> start 45.0 64.9 F.Cu Z_D6
+ok start on /Z_D6, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 45 65.8
+ok
+> via
+ok
+> fix 45 65.8
+ok staged waypoint at 45.0500 65.6136; commit required
+> commit
+ok committed (+3 -0 items)
+> save escape-38.kicad_pcb
+ok saved escape-38.kicad_pcb (+154 -85 items)
+> start 45.4 64.9 F.Cu Z_D7
+ok start on /Z_D7, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 45.4 66.35
+FAIL move: head at 45.457 65.437, 0.915 mm short (ok)
+> via
+ok
+> fix 45.4 66.35
+ok staged waypoint at 45.4566 65.4368; commit required
+> commit
+ok committed (+2 -0 items)
+> save escape-39.kicad_pcb
+ok saved escape-39.kicad_pcb (+156 -85 items)
+> start 46.9 61.0 F.Cu Z_D15
+ok start on /Z_D15, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 48 61.0
+FAIL move: head at 48.000 61.013, 0.013 mm short (ok)
+> via
+ok
+> fix 48 61.0
+ok staged waypoint at 48.0000 61.0125; commit required
+> commit
+ok committed (+2 -0 items)
+> save escape-48.kicad_pcb
+ok saved escape-48.kicad_pcb (+158 -85 items)
+> start 46.9 59.0 F.Cu Z_READ
+ok start on /Z_READ, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 48 59.0
+FAIL move: head at 47.888 59.000, 0.113 mm short (ok)
+> via
+ok
+> fix 48 59.0
+ok staged waypoint at 47.7250 59.0000; commit required
+> commit
+ok committed (+25 -21 items)
+> save escape-53.kicad_pcb
+ok saved escape-53.kicad_pcb (+183 -106 items)
+> start 46.9 58.2 F.Cu ACK_REQ
+ok start on /ACK_REQ, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 48 58.2
+ok
+> via
+ok
+> fix 48 58.2
+ok staged waypoint at 46.2821 58.1889; commit required
+> commit
+ok committed (+45 -40 items)
+> save escape-55.kicad_pcb
+ok saved escape-55.kicad_pcb (+228 -146 items)
+> start 46.9 57.0 F.Cu DATA_DRIVE
+ok start on /DATA_DRIVE, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 48 57.0
+ok
+> via
+ok
+> fix 48 57.0
+ok staged waypoint at 47.8136 57.0500; commit required
+> commit
+ok committed (+3 -0 items)
+> save escape-58.kicad_pcb
+ok saved escape-58.kicad_pcb (+231 -146 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+231 -146 items)

@@ -1,0 +1,112 @@
+> load input.kicad_pcb
+ok loaded: 6320 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 35.800000 56.200000 In2.Cu Z_A4
+ok start on /Z_A4, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 60.400000 38.700000
+ok
+> finish 60.400000 38.700000
+ok staged placement end at 31.8620 52.9690; commit required
+> commit
+ok committed (+3 -0 items)
+> save inner-Z_A4.kicad_pcb
+ok saved inner-Z_A4.kicad_pcb (+3 -0 items)
+> start 38.393710 54.294751 In2.Cu Z_A3
+ok start on /Z_A3, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 43.500000 46.600000
+ok
+> finish 43.500000 46.600000
+ok staged placement end at 43.5000 46.6000; commit required
+> commit
+ok committed (+3 -0 items)
+> save inner-Z_A3.kicad_pcb
+ok saved inner-Z_A3.kicad_pcb (+6 -0 items)
+> start 35.782696 63.050001 In2.Cu Z_A19
+ok start on /Z_A19, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 55.600000 51.100000
+ok
+> finish 55.600000 51.100000
+ok staged placement end at 37.0071 69.6929; commit required
+> commit
+ok committed (+3 -0 items)
+> save inner-Z_A19.kicad_pcb
+ok saved inner-Z_A19.kicad_pcb (+9 -0 items)
+> start 38.200000 66.000000 In2.Cu Z_A21
+ok start on /Z_A21, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 59.800000 55.000000
+ok
+> finish 59.800000 55.000000
+ok staged placement end at 42.0522 72.7478; commit required
+> commit
+ok committed (+3 -0 items)
+> save inner-Z_A21.kicad_pcb
+ok saved inner-Z_A21.kicad_pcb (+12 -0 items)
+> start 35.500000 63.800000 In2.Cu Z_A20
+ok start on /Z_A20, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 54.000000 57.300000
+ok
+> finish 54.000000 57.300000
+ok staged placement end at 32.0869 57.3000; commit required
+> commit
+ok committed (+4 -0 items)
+> save inner-Z_A20.kicad_pcb
+ok saved inner-Z_A20.kicad_pcb (+16 -0 items)
+> start 47.724997 59.000000 In2.Cu Z_READ
+ok start on /Z_READ, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 62.000000 58.300000
+ok
+> finish 62.000000 58.300000
+ok staged placement end at 62.0000 58.3000; commit required
+> commit
+ok committed (+9 -0 items)
+> save inner-Z_READ.kicad_pcb
+ok saved inner-Z_READ.kicad_pcb (+25 -0 items)
+> start 43.218199 65.650000 In2.Cu RP_SWCLK
+ok start on /RP2350B and support/RP_SWCLK, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 29.400000 62.300000
+ok
+> finish 29.400000 62.300000
+ok staged placement end at 29.4000 62.3000; commit required
+> commit
+ok committed (+8 -3 items)
+> save inner-RP_SWCLK.kicad_pcb
+ok saved inner-RP_SWCLK.kicad_pcb (+33 -3 items)
+> start 36.400000 61.400000 In2.Cu Z_A15
+ok start on /Z_A15, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 41.000000 26.800000
+ok
+> finish 41.000000 26.800000
+ok staged placement end at 41.0000 63.7195; commit required
+> commit
+ok committed (+13 -5 items)
+> save inner-Z_A15.kicad_pcb
+ok saved inner-Z_A15.kicad_pcb (+46 -8 items)
+> start 37.850002 62.276467 In2.Cu Z_A14
+ok start on /Z_A14, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 38.100000 31.700000
+FAIL move: head at 37.850 62.276, 30.577 mm short (ok)
+> finish 38.100000 31.700000
+ok staged placement end at 38.1000 59.8637; commit required
+> commit
+ok committed (+18 -9 items)
+> save inner-Z_A14.kicad_pcb
+ok saved inner-Z_A14.kicad_pcb (+64 -17 items)
+> start 35.498206 60.625000 In2.Cu Z_A13
+ok start on /Z_A13, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 47.500000 49.000000
+FAIL move: head at 35.498 60.625, 16.709 mm short (ok)
+> finish 47.500000 49.000000
+ok staged placement end at 38.7760 58.3250; commit required
+> commit
+ok committed (+19 -15 items)
+> save inner-Z_A13.kicad_pcb
+ok saved inner-Z_A13.kicad_pcb (+83 -32 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+83 -32 items)

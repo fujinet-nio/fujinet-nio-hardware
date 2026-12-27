@@ -1,0 +1,70 @@
+> load input.kicad_pcb
+ok loaded: 6176 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 76.600000 71.400000 F.Cu Z_D9
+ok start on /Z_D9, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 75.200000 71.700000
+FAIL move: head at 76.350 71.526, 1.163 mm short (ok)
+> finish 75.200000 71.700000
+ok staged placement end at 76.3500 71.5257; commit required
+> commit
+ok committed (+10 -6 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+10 -6 items)
+> start 57.400000 39.750000 F.Cu BUS_PERMIT
+ok start on /BUS_PERMIT, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 54.600000 38.250000
+ok
+> finish 54.600000 38.250000
+ok staged placement end at 54.6000 38.2500; commit required
+> commit
+ok committed (+17 -4 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+27 -10 items)
+> start 47.850000 79.600000 F.Cu ACK_REQ
+ok start on /ACK_REQ, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 53.400000 80.250000
+FAIL move: head at 47.850 79.600, 5.588 mm short (ok)
+> finish 53.400000 80.250000
+ok staged placement end at 47.8757 79.9000; commit required
+> commit
+ok committed (+2 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+29 -10 items)
+> start 62.225000 70.675000 B.Cu BUS_READY_C
+ok start on /BUS_READY_C, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 56.775000 68.925000
+ok
+> finish 56.775000 68.925000
+ok staged placement end at 56.7750 68.9250; commit required
+> commit
+ok committed (+9 -5 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+38 -15 items)
+> start 77.564772 101.350000 B.Cu Z_D4
+ok start on /Z_D4, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 77.700000 102.000000
+FAIL move: head at 77.700 101.375, 0.625 mm short (ok)
+> finish 77.700000 102.000000
+ok staged placement end at 77.7000 101.3750; commit required
+> commit
+ok committed (+2 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+40 -15 items)
+> start 76.500000 98.900000 F.Cu Z_D7
+ok start on /Z_D7, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 76.500000 97.300000
+ok
+> finish 76.500000 97.300000
+ok staged placement end at 76.5000 97.3000; commit required
+> commit
+ok committed (+6 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+46 -15 items)

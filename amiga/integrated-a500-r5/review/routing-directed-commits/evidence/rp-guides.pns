@@ -1,0 +1,41 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on
+start 60.400000 38.700000 In2.Cu Z_A4
+follow 30 45 30 56
+finish 35.800000 56.200000
+commit
+save guide-Z_A4.kicad_pcb
+start 55.600000 51.100000 In2.Cu Z_A19
+follow 53 66 33 66
+finish 35.782696 63.050001
+commit
+save guide-Z_A19.kicad_pcb
+start 54.000000 57.300000 In2.Cu Z_A20
+follow 53 65.8 33 65.8
+finish 35.500000 63.800000
+commit
+save guide-Z_A20.kicad_pcb
+start 59.800000 55.000000 In2.Cu Z_A21
+follow 53 66.2 38.2 66.2
+finish 38.200000 66.000000
+commit
+save guide-Z_A21.kicad_pcb
+start 41.000000 26.800000 In2.Cu Z_A15
+follow 30 49 30 61
+finish 36.400000 61.400000
+commit
+save guide-Z_A15.kicad_pcb
+start 38.100000 31.700000 In2.Cu Z_A14
+follow 29.5 48 29.5 62
+finish 37.850002 62.276467
+commit
+save guide-Z_A14.kicad_pcb
+start 47.500000 49.000000 In2.Cu Z_A13
+follow 30.5 49 30.5 60.625
+finish 35.498206 60.625000
+commit
+save guide-Z_A13.kicad_pcb
+save output.kicad_pcb

@@ -1,0 +1,56 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on
+start 35.800000 56.200000 In2.Cu Z_A4
+move 60.400000 38.700000
+finish 60.400000 38.700000
+commit
+save inner-Z_A4.kicad_pcb
+start 38.393710 54.294751 In2.Cu Z_A3
+move 43.500000 46.600000
+finish 43.500000 46.600000
+commit
+save inner-Z_A3.kicad_pcb
+start 35.782696 63.050001 In2.Cu Z_A19
+move 55.600000 51.100000
+finish 55.600000 51.100000
+commit
+save inner-Z_A19.kicad_pcb
+start 38.200000 66.000000 In2.Cu Z_A21
+move 59.800000 55.000000
+finish 59.800000 55.000000
+commit
+save inner-Z_A21.kicad_pcb
+start 35.500000 63.800000 In2.Cu Z_A20
+move 54.000000 57.300000
+finish 54.000000 57.300000
+commit
+save inner-Z_A20.kicad_pcb
+start 47.724997 59.000000 In2.Cu Z_READ
+move 62.000000 58.300000
+finish 62.000000 58.300000
+commit
+save inner-Z_READ.kicad_pcb
+start 43.218199 65.650000 In2.Cu RP_SWCLK
+move 29.400000 62.300000
+finish 29.400000 62.300000
+commit
+save inner-RP_SWCLK.kicad_pcb
+start 36.400000 61.400000 In2.Cu Z_A15
+move 41.000000 26.800000
+finish 41.000000 26.800000
+commit
+save inner-Z_A15.kicad_pcb
+start 37.850002 62.276467 In2.Cu Z_A14
+move 38.100000 31.700000
+finish 38.100000 31.700000
+commit
+save inner-Z_A14.kicad_pcb
+start 35.498206 60.625000 In2.Cu Z_A13
+move 47.500000 49.000000
+finish 47.500000 49.000000
+commit
+save inner-Z_A13.kicad_pcb
+save output.kicad_pcb

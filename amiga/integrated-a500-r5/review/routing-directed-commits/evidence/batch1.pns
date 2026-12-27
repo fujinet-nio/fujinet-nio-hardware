@@ -1,0 +1,35 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on
+start 76.600000 71.400000 F.Cu Z_D9
+move 75.200000 71.700000
+finish 75.200000 71.700000
+commit
+save output.kicad_pcb
+start 57.400000 39.750000 F.Cu BUS_PERMIT
+move 54.600000 38.250000
+finish 54.600000 38.250000
+commit
+save output.kicad_pcb
+start 47.850000 79.600000 F.Cu ACK_REQ
+move 53.400000 80.250000
+finish 53.400000 80.250000
+commit
+save output.kicad_pcb
+start 62.225000 70.675000 B.Cu BUS_READY_C
+move 56.775000 68.925000
+finish 56.775000 68.925000
+commit
+save output.kicad_pcb
+start 77.564772 101.350000 B.Cu Z_D4
+move 77.700000 102.000000
+finish 77.700000 102.000000
+commit
+save output.kicad_pcb
+start 76.500000 98.900000 F.Cu Z_D7
+move 76.500000 97.300000
+finish 76.500000 97.300000
+commit
+save output.kicad_pcb

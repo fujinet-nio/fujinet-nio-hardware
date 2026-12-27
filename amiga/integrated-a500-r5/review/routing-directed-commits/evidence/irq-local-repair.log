@@ -1,0 +1,28 @@
+> load input.kicad_pcb
+ok loaded: 6616 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 38.55 61.386397 B.Cu IRQ_REQ
+ok start on /IRQ_REQ, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 38.55 61.1
+ok
+> fix 38.55 61.1
+ok staged waypoint at 38.5500 61.1000; commit required
+> move 37.060008 61.1
+ok
+> fix 37.060008 61.1
+ok staged waypoint at 37.0600 61.1000; commit required
+> move 37.060008 61.65
+ok
+> finish 37.060008 61.65
+ok staged placement end at 37.0600 61.6500; commit required
+> commit
+ok committed (+5 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+5 -0 items)

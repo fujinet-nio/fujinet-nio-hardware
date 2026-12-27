@@ -1,0 +1,68 @@
+> load input.kicad_pcb
+ok loaded: 6207 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 76.900000 37.800000 F.Cu Z_A9
+ok start on /Z_A9, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 62.200000 37.800000
+ok
+> finish 62.200000 37.800000
+ok staged placement end at 62.3000 37.8000; commit required
+> commit
+ok committed (+5 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+5 -0 items)
+> start 39.8 64.9 F.Cu Z_D0
+ok start on /Z_D0, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 39.8 66.1
+ok
+> via
+ok
+> fix 39.8 66.1
+ok staged waypoint at 39.8500 66.0421; commit required
+> commit
+ok committed (+3 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+8 -0 items)
+> start 49 68.5 F.Cu Z_D0
+ok start on /Z_D0, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 49.4 69.2
+ok
+> via
+ok
+> fix 49.4 69.2
+ok staged placement end at 49.3788 69.3067; commit required
+> commit
+ok committed (+10 -3 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+18 -3 items)
+> start 83 27.4 F.Cu AMIGA_A1
+ok start on /A500 socket and input buffers/AMIGA_A1, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 83.7 27.4
+ok
+> via
+ok
+> fix 83.7 27.4
+ok staged placement end at 83.0000 27.4000; commit required
+> commit
+ok committed (+1 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+19 -3 items)
+> start 83.1 84.1 F.Cu RX_HI_N
+ok start on /RX_HI_N, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 83.8 84.1
+FAIL move: head at 83.800 84.075, 0.025 mm short (ok)
+> via
+ok
+> fix 83.8 84.1
+ok staged waypoint at 83.5472 83.9836; commit required
+> commit
+ok committed (+3 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+22 -3 items)

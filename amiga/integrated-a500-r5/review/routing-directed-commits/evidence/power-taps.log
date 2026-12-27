@@ -1,0 +1,42 @@
+> load input.kicad_pcb
+ok loaded: 6520 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.2 0
+ok
+> fixall on
+ok
+> start 37.7 61.8 F.Cu 3V3
+ok start on /3V3, width 0.2000 gap 0.2500 via 0.450/0.200
+> via
+ok
+> fix 37.7 61.8
+FAIL fix: no provisional progress (blocked or zero length)
+> commit
+ok committed (+0 -0 items)
+> save power-core.kicad_pcb
+ok saved power-core.kicad_pcb (+0 -0 items)
+> start 41.31 65.53 F.Cu 3V3
+ok start on /3V3, width 0.2000 gap 0.2500 via 0.450/0.200
+> via
+ok
+> fix 41.31 65.53
+ok staged placement end at 41.3413 65.5670; commit required
+> commit
+ok committed (+26 -25 items)
+> save power-south.kicad_pcb
+ok saved power-south.kicad_pcb (+26 -25 items)
+> start 53.4 79.25 F.Cu 3V3
+ok start on /3V3, width 0.2000 gap 0.2500 via 0.450/0.200
+> move 54.6 79.25
+FAIL move: head at 54.302 79.462, 0.365 mm short (ok)
+> via
+ok
+> fix 54.6 79.25
+ok staged waypoint at 54.4000 79.2500; commit required
+> commit
+ok committed (+34 -23 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+60 -48 items)

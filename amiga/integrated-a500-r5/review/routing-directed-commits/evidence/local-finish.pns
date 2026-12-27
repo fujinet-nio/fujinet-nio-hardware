@@ -1,0 +1,18 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on
+start 31.520041 60.624999 In2.Cu Z_A13
+move 32.103404 60.041635
+finish 32.103404 60.041635
+commit
+save cluster-Z_A13.kicad_pcb
+save output.kicad_pcb
+size 0.2 0
+start 37.7 61.8 F.Cu 3V3
+move 38.5 61.8
+via
+fix 38.5 61.8
+commit
+save output.kicad_pcb

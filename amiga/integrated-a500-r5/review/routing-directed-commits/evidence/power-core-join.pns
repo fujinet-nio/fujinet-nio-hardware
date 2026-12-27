@@ -1,0 +1,10 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.2 0
+fixall on
+start 36 62.5 In2.Cu 3V3
+move 38.2 61.8
+finish 38.2 61.8
+commit
+save output.kicad_pcb
