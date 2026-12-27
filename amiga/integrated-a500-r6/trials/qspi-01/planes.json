@@ -1,0 +1,54 @@
+{
+  "before": {
+    "/RP_BOOT_N": {
+      "samples": 1821,
+      "outside": 439
+    },
+    "/RP2350B and support/QSPI_SD1": {
+      "samples": 1353,
+      "outside": 342
+    },
+    "/RP2350B and support/QSPI_SD2": {
+      "samples": 1266,
+      "outside": 368
+    },
+    "/RP2350B and support/QSPI_SD0": {
+      "samples": 1599,
+      "outside": 362
+    },
+    "/RP2350B and support/QSPI_SCLK": {
+      "samples": 2133,
+      "outside": 345
+    },
+    "/RP2350B and support/QSPI_SD3": {
+      "samples": 2709,
+      "outside": 468
+    }
+  },
+  "after": {
+    "/RP_BOOT_N": {
+      "samples": 1821,
+      "outside": 439
+    },
+    "/RP2350B and support/QSPI_SD1": {
+      "samples": 1353,
+      "outside": 342
+    },
+    "/RP2350B and support/QSPI_SD2": {
+      "samples": 1278,
+      "outside": 376
+    },
+    "/RP2350B and support/QSPI_SD0": {
+      "samples": 1797,
+      "outside": 72
+    },
+    "/RP2350B and support/QSPI_SCLK": {
+      "samples": 2121,
+      "outside": 0
+    },
+    "/RP2350B and support/QSPI_SD3": {
+      "samples": 2757,
+      "outside": 448
+    }
+  }
+}
