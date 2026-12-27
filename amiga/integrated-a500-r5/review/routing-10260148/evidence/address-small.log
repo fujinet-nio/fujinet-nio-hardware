@@ -1,0 +1,42 @@
+> load input.kicad_pcb
+ok loaded: 6653 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.125 0
+ok
+> fixall on
+ok
+> start 47.299997 60.712130 In2.Cu Z_A19
+ok start on /Z_A19, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 35.782696 63.050001
+FAIL move: head at 47.287 60.717, 11.739 mm short (ok)
+> click 35.782696 63.050001
+ok staged placement end at 47.2875 60.7173; commit required
+> commit
+ok committed (+2 -0 items)
+> save cluster-Z_A19.kicad_pcb
+ok saved cluster-Z_A19.kicad_pcb (+2 -0 items)
+> start 29.525000 48.000000 In2.Cu Z_A14
+ok start on /Z_A14, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 35.322918 61.976041
+ok
+> click 35.322918 61.976041
+ok staged placement end at 35.3229 61.9760; commit required
+> commit
+ok committed (+8 -0 items)
+> save cluster-Z_A14.kicad_pcb
+ok saved cluster-Z_A14.kicad_pcb (+10 -0 items)
+> start 31.520041 60.624999 In2.Cu Z_A13
+ok start on /Z_A13, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 32.103404 60.041635
+FAIL move: head at 31.529 60.616, 0.813 mm short (ok)
+> click 32.103404 60.041635
+ok staged placement end at 31.5289 60.6162; commit required
+> commit
+ok committed (+1 -0 items)
+> save cluster-Z_A13.kicad_pcb
+ok saved cluster-Z_A13.kicad_pcb (+11 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+11 -0 items)

@@ -1,0 +1,29 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.125 0
+fixall on
+start 35.498206 60.625 B.Cu Z_A13
+move 47.5 49
+click 47.5 49
+commit
+save address-back.kicad_pcb
+size 0.15 0
+start 0.68 81.75 F.Cu PC_DP
+move -0.5 81.75
+click -0.5 81.75
+move -0.5 82.75
+click -0.5 82.75
+move 0.68 82.75
+click 0.68 82.75
+commit
+save usb-positive-duplicate.kicad_pcb
+start 0.68 81.25 F.Cu PC_DN
+move 1.5 81.25
+click 1.5 81.25
+move 1.5 82.25
+click 1.5 82.25
+move 0.68 82.25
+click 0.68 82.25
+commit
+save output.kicad_pcb

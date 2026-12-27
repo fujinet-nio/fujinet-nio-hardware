@@ -1,0 +1,58 @@
+> load input.kicad_pcb
+ok loaded: 6664 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.125 0
+ok
+> fixall on
+ok
+> start 35.498206 60.625 B.Cu Z_A13
+ok start on /Z_A13, width 0.1250 gap 0.2500 via 0.450/0.200
+> move 47.5 49
+FAIL move: head at 32.712 49.000, 14.787 mm short (ok)
+> click 47.5 49
+ok staged placement end at 31.9875 49.0000; commit required
+> commit
+ok committed (+5 -0 items)
+> save address-back.kicad_pcb
+ok saved address-back.kicad_pcb (+5 -0 items)
+> size 0.15 0
+ok
+> start 0.68 81.75 F.Cu PC_DP
+ok start on /USB routing and physical recovery/PC_DP, width 0.1500 gap 0.1500 via 0.600/0.300
+> move -0.5 81.75
+ok
+> click -0.5 81.75
+ok staged waypoint at -0.5000 81.7500; commit required
+> move -0.5 82.75
+ok
+> click -0.5 82.75
+ok staged waypoint at -0.5000 82.7500; commit required
+> move 0.68 82.75
+ok
+> click 0.68 82.75
+ok staged placement end at 0.6800 82.7500; commit required
+> commit
+ok committed (+11 -3 items)
+> save usb-positive-duplicate.kicad_pcb
+ok saved usb-positive-duplicate.kicad_pcb (+16 -3 items)
+> start 0.68 81.25 F.Cu PC_DN
+ok start on /USB routing and physical recovery/PC_DN, width 0.1500 gap 0.1500 via 0.600/0.300
+> move 1.5 81.25
+ok
+> click 1.5 81.25
+ok staged waypoint at 1.5000 81.2500; commit required
+> move 1.5 82.25
+ok
+> click 1.5 82.25
+ok staged waypoint at 1.5000 82.2500; commit required
+> move 0.68 82.25
+ok
+> click 0.68 82.25
+ok staged placement end at 0.6800 82.2500; commit required
+> commit
+ok committed (+3 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+19 -3 items)

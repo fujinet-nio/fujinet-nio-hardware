@@ -1,0 +1,50 @@
+> load input.kicad_pcb
+ok loaded: 6790 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 75.400000 73.400000 F.Cu Z_D8
+ok start on /Z_D8, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 77.137500 70.725000
+FAIL move: head at 75.069 72.793, 2.925 mm short (ok)
+> click 77.137500 70.725000
+ok staged placement end at 75.0691 72.7934; commit required
+> commit
+ok committed (+2 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+2 -0 items)
+> start 99.666000 105.179999 F.Cu AMIGA_D1
+ok start on /AMIGA_D1, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 86.500000 104.900000
+FAIL move: head at 86.500 100.600, 4.300 mm short (ok)
+> click 86.500000 104.900000
+ok staged placement end at 86.5000 104.9000; commit required
+> commit
+ok committed (+20 -8 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+22 -8 items)
+> start 62.400000 70.750000 F.Cu RUN_MODE_C
+ok start on /RUN_MODE_C, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 49.937500 48.500000
+FAIL move: head at 62.400 70.750, 25.502 mm short (ok)
+> click 49.937500 48.500000
+ok staged placement end at 62.4000 70.7500; commit required
+> commit
+ok committed (+0 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+22 -8 items)
+> start 51.456920 48.925000 F.Cu RP_RUN_C
+ok start on /RP_RUN_C, width 0.1500 gap 0.2500 via 0.450/0.200
+> move 62.400000 69.750000
+FAIL move: head at 51.457 48.925, 23.525 mm short (ok)
+> click 62.400000 69.750000
+ok staged placement end at 51.4569 48.9250; commit required
+> commit
+ok committed (+0 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+22 -8 items)

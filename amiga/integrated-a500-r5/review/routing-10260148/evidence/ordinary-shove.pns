@@ -1,0 +1,36 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on
+start 75.916054 48.091054 In2.Cu Z_A18
+move 37.717885 63.011090
+click 37.717885 63.011090
+commit
+save cluster-Z_A18.kicad_pcb
+start 75.575000 50.559008 In2.Cu Z_A17
+move 36.349998 62.956209
+click 36.349998 62.956209
+commit
+save cluster-Z_A17.kicad_pcb
+start 32.103404 60.041635 In2.Cu Z_A13
+move 31.528880 60.616160
+click 31.528880 60.616160
+commit
+save cluster-Z_A13.kicad_pcb
+start 49.050000 61.607068 In2.Cu DATA_DRIVE
+move 49.050000 80.200000
+click 49.050000 80.200000
+commit
+save cluster-DATA_DRIVE.kicad_pcb
+start 47.189684 79.335332 In2.Cu ACK_REQ
+move 46.749997 58.823959
+click 46.749997 58.823959
+commit
+save cluster-ACK_REQ.kicad_pcb
+start 76.256216 57.114763 In2.Cu HOST_RESET_N
+move 60.900000 43.089949
+click 60.900000 43.089949
+commit
+save cluster-HOST_RESET_N.kicad_pcb
+save output.kicad_pcb

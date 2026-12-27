@@ -1,0 +1,49 @@
+{
+  "protected_original_copper_items": 1450,
+  "changed_or_missing_protected_items": [],
+  "open_join_changes": {
+    "/Z_D15": [
+      1,
+      0
+    ],
+    "/3V3": [
+      6,
+      3
+    ],
+    "/USB routing and physical recovery/PC_DP": [
+      4,
+      3
+    ],
+    "/USB routing and physical recovery/PC_DN": [
+      4,
+      3
+    ],
+    "/Z_A14": [
+      1,
+      0
+    ],
+    "/AMIGA_D1": [
+      1,
+      0
+    ],
+    "/Z_D1": [
+      1,
+      0
+    ],
+    "/HOST_RESET_N": [
+      1,
+      0
+    ]
+  },
+  "open_join_regressions": {},
+  "new_track_layers": {
+    "F.Cu": 134,
+    "B.Cu": 29,
+    "In2.Cu": 81
+  },
+  "non_ground_tracks_on_In1": [],
+  "front_side_footprints": 214,
+  "baseline_copper_items": 6653,
+  "candidate_copper_items": 6814,
+  "rules_unchanged": true
+}

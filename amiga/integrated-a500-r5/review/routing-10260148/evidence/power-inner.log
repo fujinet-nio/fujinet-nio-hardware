@@ -1,0 +1,32 @@
+> load input.kicad_pcb
+ok loaded: 6680 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.25 0
+ok
+> fixall on
+ok
+> start 59.100000 50.700000 In2.Cu 3V3
+ok start on /3V3, width 0.2500 gap 0.2500 via 0.450/0.200
+> move 62.000000 52.500000
+ok
+> click 62.000000 52.500000
+ok staged placement end at 62.0000 52.5000; commit required
+> commit
+ok committed (+2 -0 items)
+> save power-1.kicad_pcb
+ok saved power-1.kicad_pcb (+2 -0 items)
+> start 36.100000 57.800000 In2.Cu 3V3
+ok start on /3V3, width 0.2500 gap 0.2500 via 0.450/0.200
+> move 38.200000 61.800000
+FAIL move: head at 36.434 58.406, 3.826 mm short (ok)
+> click 38.200000 61.800000
+ok staged placement end at 36.4336 58.4058; commit required
+> commit
+ok committed (+2 -0 items)
+> save power-2.kicad_pcb
+ok saved power-2.kicad_pcb (+4 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+4 -0 items)

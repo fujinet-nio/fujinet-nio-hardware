@@ -1,0 +1,70 @@
+> load input.kicad_pcb
+ok loaded: 6681 tracks, 214 footprints, rules yes
+> policy shove
+ok
+> mode single
+ok
+> size 0.15 0
+ok
+> fixall on
+ok
+> start 0.68 81.75 F.Cu PC_DP
+ok start on /USB routing and physical recovery/PC_DP, width 0.1500 gap 0.1500 via 0.600/0.300
+> move 0 81.75
+ok
+> click 0 81.75
+ok staged placement end at 0.0000 81.7500; commit required
+> move 0 82.75
+FAIL placement ended: commit or abort before continuing
+> click 0 82.75
+FAIL placement ended: commit or abort before continuing
+> move 0.68 82.75
+FAIL placement ended: commit or abort before continuing
+> click 0.68 82.75
+FAIL placement ended: commit or abort before continuing
+> commit
+ok committed (+1 -0 items)
+> save usb-fanout-fixed.kicad_pcb
+ok saved usb-fanout-fixed.kicad_pcb (+1 -0 items)
+> size 0.2 0
+ok
+> start 27.9 76.5 F.Cu 3V3
+ok start on /3V3, width 0.2000 gap 0.2500 via 0.450/0.200
+> move 25.8 79
+FAIL move: head at 27.225 76.650, 2.748 mm short (ok)
+> click 25.8 79
+ok staged placement end at 27.2250 76.6500; commit required
+> commit
+ok committed (+2 -0 items)
+> save mux-supply.kicad_pcb
+ok saved mux-supply.kicad_pcb (+3 -0 items)
+> start 42.8625 81.05 F.Cu 3V3
+ok start on /3V3, width 0.2000 gap 0.2500 via 0.450/0.200
+> move 41.7 79.2
+FAIL move: head at 42.235 80.825, 1.711 mm short (ok)
+> click 41.7 79.2
+ok staged placement end at 42.2346 80.8250; commit required
+> commit
+ok committed (+2 -0 items)
+> save logic-supply.kicad_pcb
+ok saved logic-supply.kicad_pcb (+5 -0 items)
+> start 77.1375 60.925 F.Cu 3V3
+ok start on /3V3, width 0.2000 gap 0.2500 via 0.450/0.200
+> move 72.9 61.6
+FAIL move: head at 76.285 60.925, 3.451 mm short (ok)
+> click 72.9 61.6
+ok staged placement end at 76.2846 60.9250; commit required
+> commit
+ok committed (+1 -0 items)
+> save buffer-supply.kicad_pcb
+ok saved buffer-supply.kicad_pcb (+6 -0 items)
+> start 36.1 57.8 B.Cu 3V3
+ok start on /3V3, width 0.2000 gap 0.2500 via 0.450/0.200
+> move 36 62.5
+FAIL move: head at 36.650 59.290, 3.275 mm short (ok)
+> click 36 62.5
+ok staged placement end at 36.6500 59.2904; commit required
+> commit
+ok committed (+2 -0 items)
+> save output.kicad_pcb
+ok saved output.kicad_pcb (+8 -0 items)

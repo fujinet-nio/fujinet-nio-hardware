@@ -1,0 +1,21 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.125 0
+fixall on
+start 47.299997 60.712130 In2.Cu Z_A19
+move 35.782696 63.050001
+click 35.782696 63.050001
+commit
+save cluster-Z_A19.kicad_pcb
+start 29.525000 48.000000 In2.Cu Z_A14
+move 35.322918 61.976041
+click 35.322918 61.976041
+commit
+save cluster-Z_A14.kicad_pcb
+start 31.520041 60.624999 In2.Cu Z_A13
+move 32.103404 60.041635
+click 32.103404 60.041635
+commit
+save cluster-Z_A13.kicad_pcb
+save output.kicad_pcb

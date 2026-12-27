@@ -1,0 +1,35 @@
+load input.kicad_pcb
+policy shove
+mode single
+size 0.15 0
+fixall on
+start 0.68 81.75 F.Cu PC_DP
+move 0 81.75
+click 0 81.75
+move 0 82.75
+click 0 82.75
+move 0.68 82.75
+click 0.68 82.75
+commit
+save usb-fanout-fixed.kicad_pcb
+size 0.2 0
+start 27.9 76.5 F.Cu 3V3
+move 25.8 79
+click 25.8 79
+commit
+save mux-supply.kicad_pcb
+start 42.8625 81.05 F.Cu 3V3
+move 41.7 79.2
+click 41.7 79.2
+commit
+save logic-supply.kicad_pcb
+start 77.1375 60.925 F.Cu 3V3
+move 72.9 61.6
+click 72.9 61.6
+commit
+save buffer-supply.kicad_pcb
+start 36.1 57.8 B.Cu 3V3
+move 36 62.5
+click 36 62.5
+commit
+save output.kicad_pcb
