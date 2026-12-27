@@ -1,5 +1,4 @@
 {
-  "project_identical_to_40bbfed9_after_refill": false,
   "file_comparison": {
     "~integrated-a500-r5.kicad_pcb.lck": false,
     "~integrated-a500-r5.kicad_sch.lck": false,
@@ -32,5 +31,12 @@
   },
   "accepted_and_authoritative_unchanged": true,
   "modified_copper_nets": [],
-  "newly_connected_nets": []
+  "newly_connected_nets": [],
+  "extra_local_session_files": [
+    "~integrated-a500-r5.kicad_pcb.lck",
+    "~integrated-a500-r5.kicad_sch.lck",
+    "~integrated-a500-r5.kicad_pro.lck",
+    "integrated-a500-r5.kicad_prl"
+  ],
+  "tracked_project_identical_to_40bbfed9_after_refill": true
 }
