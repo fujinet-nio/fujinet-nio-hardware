@@ -1,0 +1,161 @@
+[
+  {
+    "name": "R5: ESP recovery buttons provisional - visual review pending"
+  },
+  {
+    "name": "R5: U99 control cell - visual review pending"
+  },
+  {
+    "name": "R5: RP2350 support cell - approved milestone 1"
+  },
+  {
+    "name": "R5: RP run flash control - visual review pending"
+  },
+  {
+    "name": "R5: U85 control cell - visual review pending"
+  },
+  {
+    "name": "R5: U46 buffer cell - visual review pending"
+  },
+  {
+    "name": "R5: U44 buffer cell - visual review pending"
+  },
+  {
+    "name": "R5: U61 control cell - visual review pending"
+  },
+  {
+    "name": "R5: RP recovery buttons provisional - visual review pending"
+  },
+  {
+    "name": "R5: PWR indicator provisional - visual review pending"
+  },
+  {
+    "name": "R5: U40 buffer cell - visual review pending"
+  },
+  {
+    "name": "R5: Bus hold-up - visual review pending"
+  },
+  {
+    "name": "R5: Host supply - visual review pending"
+  },
+  {
+    "name": "R5: U41 buffer cell - visual review pending"
+  },
+  {
+    "name": "R5: U84 control cell - visual review pending"
+  },
+  {
+    "name": "R5: SWD service provisional - visual review pending"
+  },
+  {
+    "name": "R5: U77 control cell - visual review pending"
+  },
+  {
+    "name": "R5: U64 control cell - visual review pending"
+  },
+  {
+    "name": "R5: U82 control cell - visual review pending"
+  },
+  {
+    "name": "R5: Host input conditioning - visual review pending"
+  },
+  {
+    "name": "R5: USB eFuse and reverse blocking - approved milestone 2"
+  },
+  {
+    "name": "R5: boot mode pulls - visual review pending"
+  },
+  {
+    "name": "R5: Main switch and buck - approved milestone 2"
+  },
+  {
+    "name": "R5: U45 buffer cell - visual review pending"
+  },
+  {
+    "name": "R5: U73 control cell - visual review pending"
+  },
+  {
+    "name": "R5: U79 control cell - visual review pending"
+  },
+  {
+    "name": "R5: RP boot flash control - visual review pending"
+  },
+  {
+    "name": "R5: XRDY IRQ guard - visual review pending"
+  },
+  {
+    "name": "R5: U71 control cell - visual review pending"
+  },
+  {
+    "name": "R5: bus arm jumper provisional - visual review pending"
+  },
+  {
+    "name": "R5: USB mux cell - approved"
+  },
+  {
+    "name": "R5: U47 buffer cell - visual review pending"
+  },
+  {
+    "name": "R5: Host supervisor - visual review pending"
+  },
+  {
+    "name": "R5: RP reset conditioning - visual review pending"
+  },
+  {
+    "name": "R5: DISK indicator provisional - visual review pending"
+  },
+  {
+    "name": "R5: Bus supervisor - visual review pending"
+  },
+  {
+    "name": "R5: CC qualification and AON - approved milestone 2"
+  },
+  {
+    "name": "R5: NET indicator provisional - visual review pending"
+  },
+  {
+    "name": "R5: microSD support - visual review pending"
+  },
+  {
+    "name": "R5: Main supervisor - visual review pending"
+  },
+  {
+    "name": "R5: U72 control cell - visual review pending"
+  },
+  {
+    "name": "R5: indicator GPIO bias - visual review pending"
+  },
+  {
+    "name": "R5: mode selector provisional - visual review pending"
+  },
+  {
+    "name": "R5: U66 control cell - visual review pending"
+  },
+  {
+    "name": "R5: U86 control cell - visual review pending"
+  },
+  {
+    "name": "R5: U78 control cell - visual review pending"
+  },
+  {
+    "name": "R5: U42 buffer cell - visual review pending"
+  },
+  {
+    "name": "R5: USB connector and ESD - approved milestone 2"
+  },
+  {
+    "name": "R5: UART service provisional - visual review pending"
+  },
+  {
+    "name": "R5: ESP32 support - visual review pending"
+  },
+  {
+    "name": "R5: U98 control cell - visual review pending"
+  },
+  {
+    "name": "R5: U43 buffer cell - visual review pending"
+  },
+  {
+    "name": "R5: Hardware disable - visual review pending"
+  }
+]

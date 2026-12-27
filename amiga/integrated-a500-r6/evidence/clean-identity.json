@@ -1,0 +1,11 @@
+{
+  "electrical_footprint_identity_equal": true,
+  "J40_position_equal": true,
+  "tracks": 0,
+  "groups": 0,
+  "locked_footprints": [
+    "J40"
+  ],
+  "layers": 4,
+  "source_sha256": "51f08ba681685ddbd199e7bb4e1fdf27f17a219cd9151cb8a131cade5c910895"
+}

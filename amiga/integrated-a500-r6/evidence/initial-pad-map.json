@@ -1,0 +1,10902 @@
+[
+  {
+    "ref": "U45",
+    "xy": [
+      80.0,
+      73.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/TX_HI_N",
+        "xy": [
+          77.1375,
+          70.075
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Z_D8",
+        "xy": [
+          77.1375,
+          70.725
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/Z_D9",
+        "xy": [
+          77.1375,
+          71.375
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/Z_D10",
+        "xy": [
+          77.1375,
+          72.025
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/Z_D11",
+        "xy": [
+          77.1375,
+          72.675
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/Z_D12",
+        "xy": [
+          77.1375,
+          73.325
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/Z_D13",
+        "xy": [
+          77.1375,
+          73.975
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/Z_D14",
+        "xy": [
+          77.1375,
+          74.625
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/Z_D15",
+        "xy": [
+          77.1375,
+          75.275
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/GND",
+        "xy": [
+          77.1375,
+          75.925
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/AMIGA_D15",
+        "xy": [
+          82.8625,
+          75.925
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/AMIGA_D14",
+        "xy": [
+          82.8625,
+          75.275
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/AMIGA_D13",
+        "xy": [
+          82.8625,
+          74.625
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/AMIGA_D12",
+        "xy": [
+          82.8625,
+          73.975
+        ]
+      },
+      {
+        "number": "15",
+        "net": "/AMIGA_D11",
+        "xy": [
+          82.8625,
+          73.325
+        ]
+      },
+      {
+        "number": "16",
+        "net": "/AMIGA_D10",
+        "xy": [
+          82.8625,
+          72.675
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/AMIGA_D9",
+        "xy": [
+          82.8625,
+          72.025
+        ]
+      },
+      {
+        "number": "18",
+        "net": "/AMIGA_D8",
+        "xy": [
+          82.8625,
+          71.375
+        ]
+      },
+      {
+        "number": "19",
+        "net": "/BUS_DISABLE",
+        "xy": [
+          82.8625,
+          70.725
+        ]
+      },
+      {
+        "number": "20",
+        "net": "/3V3_BUS",
+        "xy": [
+          82.8625,
+          70.075
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U21",
+    "xy": [
+      34.0,
+      48.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP_BOOT_N",
+        "xy": [
+          32.095,
+          51.5875
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/RP2350B and support/QSPI_SD1",
+        "xy": [
+          33.365,
+          51.5875
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/RP2350B and support/QSPI_SD2",
+        "xy": [
+          34.635,
+          51.5875
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/GND",
+        "xy": [
+          35.905,
+          51.5875
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/RP2350B and support/QSPI_SD0",
+        "xy": [
+          35.905,
+          44.4125
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/RP2350B and support/QSPI_SCLK",
+        "xy": [
+          34.635,
+          44.4125
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/RP2350B and support/QSPI_SD3",
+        "xy": [
+          33.365,
+          44.4125
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/3V3",
+        "xy": [
+          32.095,
+          44.4125
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "J1",
+    "xy": [
+      -3.0,
+      82.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          -0.395,
+          79.11
+        ]
+      },
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          -0.395,
+          84.89
+        ]
+      },
+      {
+        "number": "A1",
+        "net": "/GND",
+        "xy": [
+          0.68,
+          78.8
+        ]
+      },
+      {
+        "number": "A4",
+        "net": "/VBUS_C",
+        "xy": [
+          0.68,
+          79.6
+        ]
+      },
+      {
+        "number": "A5",
+        "net": "/CC1",
+        "xy": [
+          0.68,
+          80.75
+        ]
+      },
+      {
+        "number": "A6",
+        "net": "/USB routing and physical recovery/PC_DP",
+        "xy": [
+          0.68,
+          81.75
+        ]
+      },
+      {
+        "number": "A7",
+        "net": "/USB routing and physical recovery/PC_DM",
+        "xy": [
+          0.68,
+          82.25
+        ]
+      },
+      {
+        "number": "A8",
+        "net": "unconnected-(J1-SBU1-PadA8)",
+        "xy": [
+          0.68,
+          83.25
+        ]
+      },
+      {
+        "number": "A9",
+        "net": "/VBUS_C",
+        "xy": [
+          0.68,
+          84.4
+        ]
+      },
+      {
+        "number": "A12",
+        "net": "/GND",
+        "xy": [
+          0.68,
+          85.2
+        ]
+      },
+      {
+        "number": "B1",
+        "net": "/GND",
+        "xy": [
+          0.68,
+          85.2
+        ]
+      },
+      {
+        "number": "B4",
+        "net": "/VBUS_C",
+        "xy": [
+          0.68,
+          84.4
+        ]
+      },
+      {
+        "number": "B5",
+        "net": "/CC2",
+        "xy": [
+          0.68,
+          83.75
+        ]
+      },
+      {
+        "number": "B6",
+        "net": "/USB routing and physical recovery/PC_DP",
+        "xy": [
+          0.68,
+          82.75
+        ]
+      },
+      {
+        "number": "B7",
+        "net": "/USB routing and physical recovery/PC_DM",
+        "xy": [
+          0.68,
+          81.25
+        ]
+      },
+      {
+        "number": "B8",
+        "net": "unconnected-(J1-SBU2-PadB8)",
+        "xy": [
+          0.68,
+          80.25
+        ]
+      },
+      {
+        "number": "B9",
+        "net": "/VBUS_C",
+        "xy": [
+          0.68,
+          79.6
+        ]
+      },
+      {
+        "number": "B12",
+        "net": "/GND",
+        "xy": [
+          0.68,
+          78.8
+        ]
+      },
+      {
+        "number": "SH",
+        "net": "/GND",
+        "xy": [
+          0.105,
+          77.68
+        ]
+      },
+      {
+        "number": "SH",
+        "net": "/GND",
+        "xy": [
+          -4.075,
+          77.68
+        ]
+      },
+      {
+        "number": "SH",
+        "net": "/GND",
+        "xy": [
+          0.105,
+          86.32
+        ]
+      },
+      {
+        "number": "SH",
+        "net": "/GND",
+        "xy": [
+          -4.075,
+          86.32
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C128",
+    "xy": [
+      68.8,
+      53.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          68.8,
+          54.275
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          68.8,
+          52.725
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R31",
+    "xy": [
+      10.5,
+      42.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP32-S3 module and microSD/ESP_USB_DM",
+        "xy": [
+          10.5,
+          41.175
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP_DM",
+        "xy": [
+          10.5,
+          42.825
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C31",
+    "xy": [
+      50.0,
+      61.7
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          49.225,
+          61.7
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          50.775,
+          61.7
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U30",
+    "xy": [
+      1.0,
+      30.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          2.06,
+          32.9
+        ]
+      },
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          3.46,
+          32.9
+        ]
+      },
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          4.86,
+          32.9
+        ]
+      },
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          2.06,
+          31.5
+        ]
+      },
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          3.46,
+          31.5
+        ]
+      },
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          4.86,
+          31.5
+        ]
+      },
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          2.06,
+          30.1
+        ]
+      },
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          3.46,
+          30.1
+        ]
+      },
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          4.86,
+          30.1
+        ]
+      },
+      {
+        "number": "1",
+        "net": "/GND",
+        "xy": [
+          -4.26,
+          38.75
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/3V3",
+        "xy": [
+          -2.99,
+          38.75
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/ESP_EN",
+        "xy": [
+          -1.72,
+          38.75
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/ESP32-S3 module and microSD/LED_NET_GPIO",
+        "xy": [
+          -0.45,
+          38.75
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/ESP32-S3 module and microSD/LED_DISK_GPIO",
+        "xy": [
+          0.82,
+          38.75
+        ]
+      },
+      {
+        "number": "6",
+        "net": "unconnected-(U30-IO6-Pad6)",
+        "xy": [
+          2.09,
+          38.75
+        ]
+      },
+      {
+        "number": "7",
+        "net": "unconnected-(U30-IO7-Pad7)",
+        "xy": [
+          3.36,
+          38.75
+        ]
+      },
+      {
+        "number": "8",
+        "net": "unconnected-(U30-IO15-Pad8)",
+        "xy": [
+          4.63,
+          38.75
+        ]
+      },
+      {
+        "number": "9",
+        "net": "unconnected-(U30-IO16-Pad9)",
+        "xy": [
+          5.9,
+          38.75
+        ]
+      },
+      {
+        "number": "10",
+        "net": "unconnected-(U30-IO17-Pad10)",
+        "xy": [
+          7.17,
+          38.75
+        ]
+      },
+      {
+        "number": "11",
+        "net": "unconnected-(U30-IO18-Pad11)",
+        "xy": [
+          8.44,
+          38.75
+        ]
+      },
+      {
+        "number": "12",
+        "net": "unconnected-(U30-IO8-Pad12)",
+        "xy": [
+          9.71,
+          38.75
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/ESP32-S3 module and microSD/ESP_USB_DM",
+        "xy": [
+          10.98,
+          38.75
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/ESP32-S3 module and microSD/ESP_USB_DP",
+        "xy": [
+          12.25,
+          38.75
+        ]
+      },
+      {
+        "number": "15",
+        "net": "unconnected-(U30-IO3-Pad15)",
+        "xy": [
+          13.5,
+          36.985
+        ]
+      },
+      {
+        "number": "16",
+        "net": "/ESP32-S3 module and microSD/ESP_STRAP46",
+        "xy": [
+          13.5,
+          35.715
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/ESP32-S3 module and microSD/SD_MISO",
+        "xy": [
+          13.5,
+          34.445
+        ]
+      },
+      {
+        "number": "18",
+        "net": "/ESP32-S3 module and microSD/SD_CS",
+        "xy": [
+          13.5,
+          33.175
+        ]
+      },
+      {
+        "number": "19",
+        "net": "/ESP32-S3 module and microSD/SD_MOSI",
+        "xy": [
+          13.5,
+          31.905
+        ]
+      },
+      {
+        "number": "20",
+        "net": "/ESP32-S3 module and microSD/SD_CLK",
+        "xy": [
+          13.5,
+          30.635
+        ]
+      },
+      {
+        "number": "21",
+        "net": "unconnected-(U30-IO13-Pad21)",
+        "xy": [
+          13.5,
+          29.365
+        ]
+      },
+      {
+        "number": "22",
+        "net": "unconnected-(U30-IO14-Pad22)",
+        "xy": [
+          13.5,
+          28.095
+        ]
+      },
+      {
+        "number": "23",
+        "net": "/ESP32-S3 module and microSD/ESP_VBUS_VALID",
+        "xy": [
+          13.5,
+          26.825
+        ]
+      },
+      {
+        "number": "24",
+        "net": "unconnected-(U30-IO47-Pad24)",
+        "xy": [
+          13.5,
+          25.555
+        ]
+      },
+      {
+        "number": "25",
+        "net": "unconnected-(U30-IO48-Pad25)",
+        "xy": [
+          13.5,
+          24.285
+        ]
+      },
+      {
+        "number": "26",
+        "net": "/ESP32-S3 module and microSD/ESP_STRAP45",
+        "xy": [
+          13.5,
+          23.015
+        ]
+      },
+      {
+        "number": "27",
+        "net": "/ESP_BOOT_N",
+        "xy": [
+          12.25,
+          21.25
+        ]
+      },
+      {
+        "number": "28",
+        "net": "unconnected-(U30-IO35-Pad28)",
+        "xy": [
+          10.98,
+          21.25
+        ]
+      },
+      {
+        "number": "29",
+        "net": "unconnected-(U30-IO36-Pad29)",
+        "xy": [
+          9.71,
+          21.25
+        ]
+      },
+      {
+        "number": "30",
+        "net": "unconnected-(U30-IO37-Pad30)",
+        "xy": [
+          8.44,
+          21.25
+        ]
+      },
+      {
+        "number": "31",
+        "net": "unconnected-(U30-IO38-Pad31)",
+        "xy": [
+          7.17,
+          21.25
+        ]
+      },
+      {
+        "number": "32",
+        "net": "unconnected-(U30-IO39-Pad32)",
+        "xy": [
+          5.9,
+          21.25
+        ]
+      },
+      {
+        "number": "33",
+        "net": "unconnected-(U30-IO40-Pad33)",
+        "xy": [
+          4.63,
+          21.25
+        ]
+      },
+      {
+        "number": "34",
+        "net": "unconnected-(U30-IO41-Pad34)",
+        "xy": [
+          3.36,
+          21.25
+        ]
+      },
+      {
+        "number": "35",
+        "net": "unconnected-(U30-IO42-Pad35)",
+        "xy": [
+          2.09,
+          21.25
+        ]
+      },
+      {
+        "number": "36",
+        "net": "/ESP32-S3 module and microSD/ESP_RXD0",
+        "xy": [
+          0.82,
+          21.25
+        ]
+      },
+      {
+        "number": "37",
+        "net": "/ESP32-S3 module and microSD/ESP_TXD0",
+        "xy": [
+          -0.45,
+          21.25
+        ]
+      },
+      {
+        "number": "38",
+        "net": "unconnected-(U30-IO2-Pad38)",
+        "xy": [
+          -1.72,
+          21.25
+        ]
+      },
+      {
+        "number": "39",
+        "net": "unconnected-(U30-IO1-Pad39)",
+        "xy": [
+          -2.99,
+          21.25
+        ]
+      },
+      {
+        "number": "40",
+        "net": "/GND",
+        "xy": [
+          -4.26,
+          21.25
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/GND",
+        "xy": [
+          2.76,
+          32.9
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/GND",
+        "xy": [
+          4.16,
+          32.9
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/GND",
+        "xy": [
+          2.06,
+          32.2
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/GND",
+        "xy": [
+          3.46,
+          32.2
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/GND",
+        "xy": [
+          4.86,
+          32.2
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/GND",
+        "xy": [
+          2.76,
+          31.5
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/GND",
+        "xy": [
+          3.46,
+          31.5
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/GND",
+        "xy": [
+          4.16,
+          31.5
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/GND",
+        "xy": [
+          2.06,
+          30.8
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/GND",
+        "xy": [
+          3.46,
+          30.8
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/GND",
+        "xy": [
+          4.86,
+          30.8
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/GND",
+        "xy": [
+          2.76,
+          30.1
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/GND",
+        "xy": [
+          4.16,
+          30.1
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C95",
+    "xy": [
+      55.8,
+      83.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          55.8,
+          84.275
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          55.8,
+          82.725
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R53",
+    "xy": [
+      82.8625,
+      86.3
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          82.8625,
+          87.125
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/RX_HI_N",
+        "xy": [
+          82.8625,
+          85.475
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R131",
+    "xy": [
+      3.5,
+      16.5
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP32-S3 module and microSD/LED_NET_GPIO",
+        "xy": [
+          4.325,
+          16.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP32-S3 module and microSD/LED_NET_A",
+        "xy": [
+          2.675,
+          16.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "SW1",
+    "xy": [
+      27.0,
+      112.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP_RUN",
+        "xy": [
+          27.0,
+          112.0
+        ]
+      },
+      {
+        "number": "1",
+        "net": "/RP_RUN",
+        "xy": [
+          33.5,
+          112.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          27.0,
+          116.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          33.5,
+          116.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C3",
+    "xy": [
+      9.0,
+      78.5
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_AON",
+        "xy": [
+          8.225,
+          78.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          9.775,
+          78.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R132",
+    "xy": [
+      9.0,
+      16.5
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP32-S3 module and microSD/LED_DISK_GPIO",
+        "xy": [
+          9.825,
+          16.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP32-S3 module and microSD/LED_DISK_A",
+        "xy": [
+          8.175,
+          16.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C123",
+    "xy": [
+      24.2,
+      89.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_AON",
+        "xy": [
+          24.2,
+          88.225
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          24.2,
+          89.775
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U40",
+    "xy": [
+      80.0,
+      25.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/GND",
+        "xy": [
+          82.8625,
+          27.925
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/A500 socket and input buffers/AMIGA_A1",
+        "xy": [
+          82.8625,
+          27.275
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/A500 socket and input buffers/AMIGA_A2",
+        "xy": [
+          82.8625,
+          26.625
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/A500 socket and input buffers/AMIGA_A3",
+        "xy": [
+          82.8625,
+          25.975
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/A500 socket and input buffers/AMIGA_A4",
+        "xy": [
+          82.8625,
+          25.325
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/A500 socket and input buffers/AMIGA_A5",
+        "xy": [
+          82.8625,
+          24.675
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/A500 socket and input buffers/AMIGA_A6",
+        "xy": [
+          82.8625,
+          24.025
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/A500 socket and input buffers/AMIGA_A7",
+        "xy": [
+          82.8625,
+          23.375
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/A500 socket and input buffers/AMIGA_A8",
+        "xy": [
+          82.8625,
+          22.725
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/GND",
+        "xy": [
+          82.8625,
+          22.075
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/Z_A8",
+        "xy": [
+          77.1375,
+          22.075
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/Z_A7",
+        "xy": [
+          77.1375,
+          22.725
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/Z_A6",
+        "xy": [
+          77.1375,
+          23.375
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/Z_A5",
+        "xy": [
+          77.1375,
+          24.025
+        ]
+      },
+      {
+        "number": "15",
+        "net": "/Z_A4",
+        "xy": [
+          77.1375,
+          24.675
+        ]
+      },
+      {
+        "number": "16",
+        "net": "/Z_A3",
+        "xy": [
+          77.1375,
+          25.325
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/Z_A2",
+        "xy": [
+          77.1375,
+          25.975
+        ]
+      },
+      {
+        "number": "18",
+        "net": "/Z_A1",
+        "xy": [
+          77.1375,
+          26.625
+        ]
+      },
+      {
+        "number": "19",
+        "net": "/GND",
+        "xy": [
+          77.1375,
+          27.275
+        ]
+      },
+      {
+        "number": "20",
+        "net": "/3V3",
+        "xy": [
+          77.1375,
+          27.925
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R33",
+    "xy": [
+      16.5,
+      35.7
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP32-S3 module and microSD/ESP_STRAP46",
+        "xy": [
+          15.675,
+          35.7
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          17.325,
+          35.7
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U3",
+    "xy": [
+      9.5,
+      81.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/CC1",
+        "xy": [
+          8.775,
+          80.8
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/CC2",
+        "xy": [
+          8.775,
+          81.2
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/USB-C power and qualification/CC_PORT",
+        "xy": [
+          8.9,
+          81.825
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/USB-C power and qualification/CC_VBUS_DET",
+        "xy": [
+          9.3,
+          81.825
+        ]
+      },
+      {
+        "number": "5",
+        "net": "unconnected-(U3-ADDR{slash}ORIENT-Pad5)",
+        "xy": [
+          9.7,
+          81.825
+        ]
+      },
+      {
+        "number": "6",
+        "net": "unconnected-(U3-INT_N{slash}OUT3-Pad6)",
+        "xy": [
+          10.1,
+          81.825
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/USB-C power and qualification/CC_LOW_CURRENT",
+        "xy": [
+          10.225,
+          81.2
+        ]
+      },
+      {
+        "number": "8",
+        "net": "unconnected-(U3-SCL{slash}OUT2-Pad8)",
+        "xy": [
+          10.225,
+          80.8
+        ]
+      },
+      {
+        "number": "9",
+        "net": "unconnected-(U3-ID-Pad9)",
+        "xy": [
+          10.1,
+          80.175
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/GND",
+        "xy": [
+          9.7,
+          80.175
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/GND",
+        "xy": [
+          9.3,
+          80.175
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/3V3_AON",
+        "xy": [
+          8.9,
+          80.175
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R35",
+    "xy": [
+      19.0,
+      26.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP32-S3 module and microSD/ESP_VBUS_VALID",
+        "xy": [
+          19.0,
+          26.825
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          19.0,
+          25.175
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C54",
+    "xy": [
+      82.8625,
+      89.7
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          82.8625,
+          90.475
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          82.8625,
+          88.925
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C113",
+    "xy": [
+      65.0,
+      85.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          67.2,
+          85.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          62.8,
+          85.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R113",
+    "xy": [
+      48.5,
+      31.8
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/MAIN_SENSE",
+        "xy": [
+          48.5,
+          30.975
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          48.5,
+          32.625
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C112",
+    "xy": [
+      45.0,
+      20.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          45.775,
+          20.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          44.225,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R101",
+    "xy": [
+      1.7,
+      98.6
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Protected USB input/EFUSE_UVLO",
+        "xy": [
+          2.525,
+          98.6
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          0.875,
+          98.6
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R12",
+    "xy": [
+      12.25,
+      18.2
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          12.25,
+          17.375
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP_BOOT_N",
+        "xy": [
+          12.25,
+          19.025
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "L20",
+    "xy": [
+      45.0,
+      51.35
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP2350B and support/RP_LX",
+        "xy": [
+          45.7,
+          51.35
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/RP2350B and support/RP_DVDD",
+        "xy": [
+          44.3,
+          51.35
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C55",
+    "xy": [
+      82.8625,
+      67.7
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          82.8625,
+          68.475
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          82.8625,
+          66.925
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R122",
+    "xy": [
+      52.0,
+      42.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/BUS_PERMIT",
+        "xy": [
+          51.175,
+          42.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          52.825,
+          42.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R52",
+    "xy": [
+      82.8625,
+      108.3
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          82.8625,
+          109.125
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/RX_LO_N",
+        "xy": [
+          82.8625,
+          107.475
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R4",
+    "xy": [
+      8.0,
+      84.4
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB-C power and qualification/CC_PORT",
+        "xy": [
+          8.0,
+          83.575
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          8.0,
+          85.225
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U77",
+    "xy": [
+      66.0,
+      103.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Hardware bus interlocks/WRITE_RECEIVE",
+        "xy": [
+          64.8625,
+          102.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          64.8625,
+          103.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/Hardware bus interlocks/LO_ACTIVE",
+        "xy": [
+          64.8625,
+          103.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/RX_LO_N",
+        "xy": [
+          67.1375,
+          103.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/3V3",
+        "xy": [
+          67.1375,
+          103.0
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/3V3",
+        "xy": [
+          67.1375,
+          102.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C8",
+    "xy": [
+      33.0,
+      98.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          34.475,
+          98.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          31.525,
+          98.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U84",
+    "xy": [
+      60.0,
+      78.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ACK_REQ_C",
+        "xy": [
+          58.6,
+          77.25
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Hardware bus interlocks/ANY_LANE",
+        "xy": [
+          58.6,
+          77.75
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/Hardware bus interlocks/WAIT_PENDING",
+        "xy": [
+          58.6,
+          78.25
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/GND",
+        "xy": [
+          58.6,
+          78.75
+        ]
+      },
+      {
+        "number": "5",
+        "net": "unconnected-(U84-Q-Pad5)",
+        "xy": [
+          61.4,
+          78.75
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/Hardware bus interlocks/CYCLE_OK",
+        "xy": [
+          61.4,
+          78.25
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/3V3",
+        "xy": [
+          61.4,
+          77.75
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/3V3",
+        "xy": [
+          61.4,
+          77.25
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R120",
+    "xy": [
+      58.0,
+      66.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/BUS_DISABLE",
+        "xy": [
+          58.0,
+          65.175
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Host interface power guard/GUARD_RESET_BASE",
+        "xy": [
+          58.0,
+          66.825
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C27",
+    "xy": [
+      34.5,
+      61.8
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          35.275,
+          61.8
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          33.725,
+          61.8
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U66",
+    "xy": [
+      61.0,
+      47.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Z_A23",
+        "xy": [
+          63.8625,
+          48.95
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Z_A22",
+        "xy": [
+          63.8625,
+          48.3
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/Hardware bus interlocks/IO_TOP",
+        "xy": [
+          63.8625,
+          47.65
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/Hardware bus interlocks/A20_LOW",
+        "xy": [
+          63.8625,
+          47.0
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/Z_A19",
+        "xy": [
+          63.8625,
+          46.35
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/Hardware bus interlocks/IO_WINDOW",
+        "xy": [
+          63.8625,
+          45.7
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/GND",
+        "xy": [
+          63.8625,
+          45.05
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/Hardware bus interlocks/CYCLE_OK",
+        "xy": [
+          58.1375,
+          45.05
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/Hardware bus interlocks/SAFE",
+        "xy": [
+          58.1375,
+          45.7
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/Hardware bus interlocks/AS_ACTIVE",
+        "xy": [
+          58.1375,
+          46.35
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/Hardware bus interlocks/IO_WINDOW",
+        "xy": [
+          58.1375,
+          47.0
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/Hardware bus interlocks/IO_TOP",
+        "xy": [
+          58.1375,
+          47.65
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/Z_A21",
+        "xy": [
+          58.1375,
+          48.3
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/3V3",
+        "xy": [
+          58.1375,
+          48.95
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "D4",
+    "xy": [
+      56.5,
+      19.95
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/HOST_LDO_IN",
+        "xy": [
+          54.5,
+          19.95
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Host interface power guard/HOST_5V_LIMITED",
+        "xy": [
+          58.5,
+          19.95
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U42",
+    "xy": [
+      80.0,
+      47.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/GND",
+        "xy": [
+          82.8625,
+          49.925
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/A500 socket and input buffers/AMIGA_A17",
+        "xy": [
+          82.8625,
+          49.275
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/A500 socket and input buffers/AMIGA_A18",
+        "xy": [
+          82.8625,
+          48.625
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/A500 socket and input buffers/AMIGA_A19",
+        "xy": [
+          82.8625,
+          47.975
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/A500 socket and input buffers/AMIGA_A20",
+        "xy": [
+          82.8625,
+          47.325
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/A500 socket and input buffers/AMIGA_A21",
+        "xy": [
+          82.8625,
+          46.675
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/A500 socket and input buffers/AMIGA_A22",
+        "xy": [
+          82.8625,
+          46.025
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/A500 socket and input buffers/AMIGA_A23",
+        "xy": [
+          82.8625,
+          45.375
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/A500 socket and input buffers/AMIGA_AS_N",
+        "xy": [
+          82.8625,
+          44.725
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/GND",
+        "xy": [
+          82.8625,
+          44.075
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/Z_AS_N",
+        "xy": [
+          77.1375,
+          44.075
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/Z_A23",
+        "xy": [
+          77.1375,
+          44.725
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/Z_A22",
+        "xy": [
+          77.1375,
+          45.375
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/Z_A21",
+        "xy": [
+          77.1375,
+          46.025
+        ]
+      },
+      {
+        "number": "15",
+        "net": "/Z_A20",
+        "xy": [
+          77.1375,
+          46.675
+        ]
+      },
+      {
+        "number": "16",
+        "net": "/Z_A19",
+        "xy": [
+          77.1375,
+          47.325
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/Z_A18",
+        "xy": [
+          77.1375,
+          47.975
+        ]
+      },
+      {
+        "number": "18",
+        "net": "/Z_A17",
+        "xy": [
+          77.1375,
+          48.625
+        ]
+      },
+      {
+        "number": "19",
+        "net": "/GND",
+        "xy": [
+          77.1375,
+          49.275
+        ]
+      },
+      {
+        "number": "20",
+        "net": "/3V3",
+        "xy": [
+          77.1375,
+          49.925
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C57",
+    "xy": [
+      77.1375,
+      86.3
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          77.1375,
+          85.525
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          77.1375,
+          87.075
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R110",
+    "xy": [
+      60.0,
+      15.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/HOST_ILIM",
+        "xy": [
+          60.0,
+          15.825
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          60.0,
+          14.175
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R14",
+    "xy": [
+      24.5,
+      95.7
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB-C power and qualification/DISCHARGE",
+        "xy": [
+          24.5,
+          96.525
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/USB-C power and qualification/5V_MAIN",
+        "xy": [
+          24.5,
+          94.875
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C110",
+    "xy": [
+      66.8,
+      20.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/AMIGA_5V",
+        "xy": [
+          66.025,
+          20.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          67.575,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C26",
+    "xy": [
+      34.5,
+      57.8
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          35.275,
+          57.8
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          33.725,
+          57.8
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C21",
+    "xy": [
+      38.5,
+      71.1
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP2350B and support/RP_XIN",
+        "xy": [
+          39.275,
+          71.1
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          37.725,
+          71.1
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R103",
+    "xy": [
+      14.0,
+      90.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Protected USB input/EFUSE_OVLO",
+        "xy": [
+          14.0,
+          90.825
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          14.0,
+          89.175
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "H3",
+    "xy": [
+      83.5,
+      117.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          83.5,
+          117.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U64",
+    "xy": [
+      58.0,
+      58.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Z_AS_N",
+        "xy": [
+          55.1375,
+          56.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Hardware bus interlocks/AS_ACTIVE",
+        "xy": [
+          55.1375,
+          56.7
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/Z_A20",
+        "xy": [
+          55.1375,
+          57.35
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/Hardware bus interlocks/A20_LOW",
+        "xy": [
+          55.1375,
+          58.0
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/Z_LDS_N",
+        "xy": [
+          55.1375,
+          58.65
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/Hardware bus interlocks/LO_ACTIVE",
+        "xy": [
+          55.1375,
+          59.3
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/GND",
+        "xy": [
+          55.1375,
+          59.95
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/Hardware bus interlocks/HI_ACTIVE",
+        "xy": [
+          60.8625,
+          59.95
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/Z_UDS_N",
+        "xy": [
+          60.8625,
+          59.3
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/Hardware bus interlocks/WRITE_CYCLE",
+        "xy": [
+          60.8625,
+          58.65
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/Z_READ",
+        "xy": [
+          60.8625,
+          58.0
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/Hardware bus interlocks/DATA_RECEIVE",
+        "xy": [
+          60.8625,
+          57.35
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/Hardware bus interlocks/DATA_VALID",
+        "xy": [
+          60.8625,
+          56.7
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/3V3",
+        "xy": [
+          60.8625,
+          56.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C56",
+    "xy": [
+      77.1375,
+      108.3
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          77.1375,
+          107.525
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          77.1375,
+          109.075
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C116",
+    "xy": [
+      57.1375,
+      34.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/BUS_CT",
+        "xy": [
+          57.1375,
+          33.225
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          57.1375,
+          34.775
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R36",
+    "xy": [
+      16.5,
+      30.6
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP32-S3 module and microSD/SD_CLK",
+        "xy": [
+          15.675,
+          30.6
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP32-S3 module and microSD/SD_CLK_CARD",
+        "xy": [
+          17.325,
+          30.6
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U71",
+    "xy": [
+      40.0,
+      83.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Hardware bus interlocks/CYCLE_OK",
+        "xy": [
+          37.1375,
+          81.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Z_READ",
+        "xy": [
+          37.1375,
+          81.7
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/Hardware bus interlocks/CYCLE_OK",
+        "xy": [
+          37.1375,
+          82.35
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/Hardware bus interlocks/WRITE_CYCLE",
+        "xy": [
+          37.1375,
+          83.0
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/Hardware bus interlocks/DATA_RECEIVE",
+        "xy": [
+          37.1375,
+          83.65
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/Hardware bus interlocks/WRITE_RECEIVE",
+        "xy": [
+          37.1375,
+          84.3
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/GND",
+        "xy": [
+          37.1375,
+          84.95
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/WAIT_SINK",
+        "xy": [
+          42.8625,
+          84.95
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/Hardware bus interlocks/CYCLE_OK",
+        "xy": [
+          42.8625,
+          84.3
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/Hardware bus interlocks/WAIT_PENDING",
+        "xy": [
+          42.8625,
+          83.65
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/3V3",
+        "xy": [
+          42.8625,
+          83.0
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/Hardware bus interlocks/READ_DRIVE",
+        "xy": [
+          42.8625,
+          82.35
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/Hardware bus interlocks/DATA_VALID",
+        "xy": [
+          42.8625,
+          81.7
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/3V3",
+        "xy": [
+          42.8625,
+          81.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R100",
+    "xy": [
+      1.7,
+      96.5
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/VBUS_C",
+        "xy": [
+          0.875,
+          96.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Protected USB input/EFUSE_UVLO",
+        "xy": [
+          2.525,
+          96.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "J30",
+    "xy": [
+      3.2,
+      60.5
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP32-S3 module and microSD/SD_DAT2",
+        "xy": [
+          10.925,
+          63.275
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP32-S3 module and microSD/SD_CS",
+        "xy": [
+          10.925,
+          62.175
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/ESP32-S3 module and microSD/SD_MOSI",
+        "xy": [
+          10.925,
+          61.075
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/3V3",
+        "xy": [
+          10.925,
+          59.975
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/ESP32-S3 module and microSD/SD_CLK_CARD",
+        "xy": [
+          10.925,
+          58.875
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/GND",
+        "xy": [
+          10.925,
+          57.775
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/ESP32-S3 module and microSD/SD_MISO",
+        "xy": [
+          10.925,
+          56.675
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/ESP32-S3 module and microSD/SD_DAT1",
+        "xy": [
+          10.925,
+          55.575
+        ]
+      },
+      {
+        "number": "9",
+        "net": "unconnected-(J30-DET_B-Pad9)",
+        "xy": [
+          10.925,
+          54.625
+        ]
+      },
+      {
+        "number": "10",
+        "net": "unconnected-(J30-DET_A-Pad10)",
+        "xy": [
+          0.425,
+          53.675
+        ]
+      },
+      {
+        "number": "SH",
+        "net": "/GND",
+        "xy": [
+          6.625,
+          53.675
+        ]
+      },
+      {
+        "number": "SH",
+        "net": "/GND",
+        "xy": [
+          -3.725,
+          53.675
+        ]
+      },
+      {
+        "number": "SH",
+        "net": "/GND",
+        "xy": [
+          10.925,
+          64.825
+        ]
+      },
+      {
+        "number": "SH",
+        "net": "/GND",
+        "xy": [
+          -4.175,
+          67.175
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R11",
+    "xy": [
+      2.0,
+      41.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          2.0,
+          42.325
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP_EN",
+        "xy": [
+          2.0,
+          40.675
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C119",
+    "xy": [
+      57.1375,
+      26.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          57.1375,
+          26.775
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          57.1375,
+          25.225
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "SW3",
+    "xy": [
+      52.0,
+      112.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP_EN",
+        "xy": [
+          52.0,
+          112.0
+        ]
+      },
+      {
+        "number": "1",
+        "net": "/ESP_EN",
+        "xy": [
+          58.5,
+          112.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          52.0,
+          116.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          58.5,
+          116.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U93",
+    "xy": [
+      56.0,
+      39.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/BUS_PERMIT",
+        "xy": [
+          54.6,
+          38.25
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/WAIT_SINK",
+        "xy": [
+          54.6,
+          38.75
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/Host interface power guard/IRQ_OE_N",
+        "xy": [
+          54.6,
+          39.25
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/GND",
+        "xy": [
+          54.6,
+          39.75
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/BUS_PERMIT",
+        "xy": [
+          57.4,
+          39.75
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/IRQ_SINK",
+        "xy": [
+          57.4,
+          39.25
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/Host interface power guard/WAIT_OE_N",
+        "xy": [
+          57.4,
+          38.75
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/3V3_BUS",
+        "xy": [
+          57.4,
+          38.25
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "J20",
+    "xy": [
+      49.0,
+      9.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          49.0,
+          9.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/RP2350B and support/RP_SWDIO",
+        "xy": [
+          51.54,
+          9.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/GND",
+        "xy": [
+          54.08,
+          9.0
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/RP2350B and support/RP_SWCLK",
+        "xy": [
+          56.62,
+          9.0
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/RP_RUN",
+        "xy": [
+          59.16,
+          9.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C117",
+    "xy": [
+      44.5,
+      96.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          41.7,
+          96.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          47.3,
+          96.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U73",
+    "xy": [
+      58.0,
+      96.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Hardware bus interlocks/READ_DRIVE",
+        "xy": [
+          56.8625,
+          95.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          56.8625,
+          96.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/Hardware bus interlocks/HI_ACTIVE",
+        "xy": [
+          56.8625,
+          96.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/TX_HI_N",
+        "xy": [
+          59.1375,
+          96.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/3V3",
+        "xy": [
+          59.1375,
+          96.0
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/3V3",
+        "xy": [
+          59.1375,
+          95.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U4",
+    "xy": [
+      21.0,
+      95.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/VBUS_PROTECTED",
+        "xy": [
+          19.8625,
+          94.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          19.8625,
+          95.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/USB-C power and qualification/POWER_ALLOW",
+        "xy": [
+          19.8625,
+          95.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/USB-C power and qualification/SOFT_START",
+        "xy": [
+          22.1375,
+          95.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/USB-C power and qualification/DISCHARGE",
+        "xy": [
+          22.1375,
+          95.0
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/USB-C power and qualification/5V_MAIN",
+        "xy": [
+          22.1375,
+          94.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "Q1",
+    "xy": [
+      4.5,
+      47.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB routing and physical recovery/FLASH_RP",
+        "xy": [
+          5.4375,
+          47.95
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          5.4375,
+          46.05
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/ESP_EN",
+        "xy": [
+          3.5625,
+          47.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C100",
+    "xy": [
+      6.0,
+      99.7
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/VBUS_C",
+        "xy": [
+          6.0,
+          98.925
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          6.0,
+          100.475
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "J60",
+    "xy": [
+      19.0,
+      113.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          19.0,
+          113.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/BUS_ARM",
+        "xy": [
+          21.54,
+          113.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "Q4",
+    "xy": [
+      17.0,
+      18.5
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB routing and physical recovery/FLASH_ESP",
+        "xy": [
+          17.9375,
+          19.45
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          17.9375,
+          17.55
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/ESP_BOOT_N",
+        "xy": [
+          16.0625,
+          18.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "Q5",
+    "xy": [
+      56.0,
+      70.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/GUARD_RESET_BASE",
+        "xy": [
+          55.0625,
+          69.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          55.0625,
+          70.95
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/RP_RUN",
+        "xy": [
+          56.9375,
+          70.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C51",
+    "xy": [
+      77.1375,
+      41.3
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          77.1375,
+          40.525
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          77.1375,
+          42.075
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R30",
+    "xy": [
+      12.5,
+      42.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP32-S3 module and microSD/ESP_USB_DP",
+        "xy": [
+          12.5,
+          41.175
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP_DP",
+        "xy": [
+          12.5,
+          42.825
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C111",
+    "xy": [
+      52.0,
+      23.2
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/HOST_LDO_IN",
+        "xy": [
+          52.0,
+          22.425
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          52.0,
+          23.975
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C127",
+    "xy": [
+      32.799999,
+      16.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          32.799999,
+          17.275
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          32.799999,
+          15.725
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R130",
+    "xy": [
+      -2.0,
+      16.5
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          -1.175,
+          16.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP32-S3 module and microSD/LED_PWR_A",
+        "xy": [
+          -2.825,
+          16.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "D2",
+    "xy": [
+      4.0,
+      82.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB routing and physical recovery/PC_DP",
+        "xy": [
+          2.8625,
+          81.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          2.8625,
+          82.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/USB routing and physical recovery/PC_DM",
+        "xy": [
+          2.8625,
+          82.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/USB routing and physical recovery/PC_DM",
+        "xy": [
+          5.1375,
+          82.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/VBUS_PROTECTED",
+        "xy": [
+          5.1375,
+          82.0
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/USB routing and physical recovery/PC_DP",
+        "xy": [
+          5.1375,
+          81.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R10",
+    "xy": [
+      49.8,
+      69.4
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          49.8,
+          70.225
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/RP_RUN",
+        "xy": [
+          49.8,
+          68.575
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C88",
+    "xy": [
+      34.5,
+      79.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          34.5,
+          80.275
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          34.5,
+          78.725
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C122",
+    "xy": [
+      68.8,
+      36.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          68.8,
+          36.775
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          68.8,
+          35.225
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R114",
+    "xy": [
+      61.5,
+      28.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          61.5,
+          27.175
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Host interface power guard/BUS_SENSE",
+        "xy": [
+          61.5,
+          28.825
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C22",
+    "xy": [
+      46.0,
+      73.3
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP2350B and support/XTAL_OUT",
+        "xy": [
+          45.225,
+          73.3
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          46.775,
+          73.3
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "J131",
+    "xy": [
+      3.5,
+      7.8
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP32-S3 module and microSD/LED_NET_A",
+        "xy": [
+          3.5,
+          7.8
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          3.5,
+          10.34
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C115",
+    "xy": [
+      44.1375,
+      34.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/MAIN_CT",
+        "xy": [
+          44.1375,
+          33.225
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          44.1375,
+          34.775
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U72",
+    "xy": [
+      66.0,
+      96.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Hardware bus interlocks/READ_DRIVE",
+        "xy": [
+          64.8625,
+          95.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          64.8625,
+          96.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/Hardware bus interlocks/LO_ACTIVE",
+        "xy": [
+          64.8625,
+          96.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/TX_LO_N",
+        "xy": [
+          67.1375,
+          96.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/3V3",
+        "xy": [
+          67.1375,
+          96.0
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/3V3",
+        "xy": [
+          67.1375,
+          95.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U41",
+    "xy": [
+      80.0,
+      36.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/GND",
+        "xy": [
+          82.8625,
+          38.925
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/A500 socket and input buffers/AMIGA_A9",
+        "xy": [
+          82.8625,
+          38.275
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/A500 socket and input buffers/AMIGA_A10",
+        "xy": [
+          82.8625,
+          37.625
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/A500 socket and input buffers/AMIGA_A11",
+        "xy": [
+          82.8625,
+          36.975
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/A500 socket and input buffers/AMIGA_A12",
+        "xy": [
+          82.8625,
+          36.325
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/A500 socket and input buffers/AMIGA_A13",
+        "xy": [
+          82.8625,
+          35.675
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/A500 socket and input buffers/AMIGA_A14",
+        "xy": [
+          82.8625,
+          35.025
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/A500 socket and input buffers/AMIGA_A15",
+        "xy": [
+          82.8625,
+          34.375
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/A500 socket and input buffers/AMIGA_A16",
+        "xy": [
+          82.8625,
+          33.725
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/GND",
+        "xy": [
+          82.8625,
+          33.075
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/Z_A16",
+        "xy": [
+          77.1375,
+          33.075
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/Z_A15",
+        "xy": [
+          77.1375,
+          33.725
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/Z_A14",
+        "xy": [
+          77.1375,
+          34.375
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/Z_A13",
+        "xy": [
+          77.1375,
+          35.025
+        ]
+      },
+      {
+        "number": "15",
+        "net": "/Z_A12",
+        "xy": [
+          77.1375,
+          35.675
+        ]
+      },
+      {
+        "number": "16",
+        "net": "/Z_A11",
+        "xy": [
+          77.1375,
+          36.325
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/Z_A10",
+        "xy": [
+          77.1375,
+          36.975
+        ]
+      },
+      {
+        "number": "18",
+        "net": "/Z_A9",
+        "xy": [
+          77.1375,
+          37.625
+        ]
+      },
+      {
+        "number": "19",
+        "net": "/GND",
+        "xy": [
+          77.1375,
+          38.275
+        ]
+      },
+      {
+        "number": "20",
+        "net": "/3V3",
+        "xy": [
+          77.1375,
+          38.925
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R34",
+    "xy": [
+      16.5,
+      26.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          16.5,
+          25.175
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP32-S3 module and microSD/ESP_VBUS_VALID",
+        "xy": [
+          16.5,
+          26.825
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C28",
+    "xy": [
+      39.4,
+      68.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          39.4,
+          67.225
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          39.4,
+          68.775
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C102",
+    "xy": [
+      14.0,
+      96.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Protected USB input/VBUS_LIMITED",
+        "xy": [
+          14.0,
+          96.775
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          14.0,
+          95.225
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C5",
+    "xy": [
+      20.2,
+      85.5
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_AON",
+        "xy": [
+          20.2,
+          84.725
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          20.2,
+          86.275
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C9",
+    "xy": [
+      27.8,
+      89.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB-C power and qualification/BUCK_SS",
+        "xy": [
+          28.575,
+          89.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          27.025,
+          89.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R1",
+    "xy": [
+      30.0,
+      78.2
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB routing and physical recovery/FLASH_RP",
+        "xy": [
+          29.175,
+          78.2
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          30.825,
+          78.2
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R24",
+    "xy": [
+      47.2,
+      51.65
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          47.2,
+          51.175
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/RP2350B and support/RP_VREG_AVDD",
+        "xy": [
+          47.2,
+          52.125
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C60",
+    "xy": [
+      31.1375,
+      26.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          31.1375,
+          26.775
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          31.1375,
+          25.225
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C114",
+    "xy": [
+      31.1375,
+      34.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/HOST_CT",
+        "xy": [
+          31.1375,
+          33.225
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          31.1375,
+          34.775
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "D130",
+    "xy": [
+      -2.0,
+      13.8
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/GND",
+        "xy": [
+          -1.2125,
+          13.8
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP32-S3 module and microSD/LED_PWR_A",
+        "xy": [
+          -2.7875,
+          13.8
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U95",
+    "xy": [
+      63.0,
+      19.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/AMIGA_5V",
+        "xy": [
+          64.1375,
+          19.95
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          64.1375,
+          19.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/AMIGA_5V",
+        "xy": [
+          64.1375,
+          18.05
+        ]
+      },
+      {
+        "number": "4",
+        "net": "unconnected-(U95-~{FAULT}-Pad4)",
+        "xy": [
+          61.8625,
+          18.05
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/Host interface power guard/HOST_ILIM",
+        "xy": [
+          61.8625,
+          19.0
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/Host interface power guard/HOST_5V_LIMITED",
+        "xy": [
+          61.8625,
+          19.95
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "Y20",
+    "xy": [
+      42.0,
+      72.2
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP2350B and support/RP_XIN",
+        "xy": [
+          41.15,
+          71.1
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          41.15,
+          73.3
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/RP2350B and support/XTAL_OUT",
+        "xy": [
+          42.85,
+          73.3
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/GND",
+        "xy": [
+          42.85,
+          71.1
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U94",
+    "xy": [
+      65.0,
+      39.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/WAIT_OE_N",
+        "xy": [
+          63.6,
+          38.25
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          63.6,
+          38.75
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/AMIGA_INT2_N",
+        "xy": [
+          63.6,
+          39.25
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/GND",
+        "xy": [
+          63.6,
+          39.75
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/GND",
+        "xy": [
+          66.4,
+          39.75
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/AMIGA_XRDY",
+        "xy": [
+          66.4,
+          39.25
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/Host interface power guard/IRQ_OE_N",
+        "xy": [
+          66.4,
+          38.75
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/3V3_BUS",
+        "xy": [
+          66.4,
+          38.25
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U9",
+    "xy": [
+      17.0,
+      97.4
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Protected USB input/VBUS_LIMITED",
+        "xy": [
+          16.1625,
+          96.75
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          16.1625,
+          97.4
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/VBUS_PROTECTED",
+        "xy": [
+          16.1625,
+          98.05
+        ]
+      },
+      {
+        "number": "4",
+        "net": "unconnected-(U9-NC-Pad4)",
+        "xy": [
+          17.8375,
+          98.05
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/GND",
+        "xy": [
+          17.8375,
+          97.4
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/VBUS_PROTECTED",
+        "xy": [
+          17.8375,
+          96.75
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R121",
+    "xy": [
+      54.0,
+      66.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/GUARD_RESET_BASE",
+        "xy": [
+          54.0,
+          66.825
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          54.0,
+          65.175
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U100",
+    "xy": [
+      65.0,
+      56.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/AMIGA_RESET_N",
+        "xy": [
+          63.6,
+          55.25
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/AMIGA_DTACK_N_C",
+        "xy": [
+          63.6,
+          55.75
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/AMIGA_BERR_N",
+        "xy": [
+          63.6,
+          56.25
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/GND",
+        "xy": [
+          63.6,
+          56.75
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/AMIGA_BERR_N_C",
+        "xy": [
+          66.4,
+          56.75
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/AMIGA_DTACK_N",
+        "xy": [
+          66.4,
+          56.25
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/AMIGA_RESET_N_C",
+        "xy": [
+          66.4,
+          55.75
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/3V3",
+        "xy": [
+          66.4,
+          55.25
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "H2",
+    "xy": [
+      83.5,
+      7.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          83.5,
+          7.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U90",
+    "xy": [
+      43.0,
+      30.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/GUARD_OK_RAW",
+        "xy": [
+          41.8625,
+          29.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          41.8625,
+          30.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/3V3_BUS",
+        "xy": [
+          41.8625,
+          30.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/Host interface power guard/MAIN_CT",
+        "xy": [
+          44.1375,
+          30.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/Host interface power guard/MAIN_SENSE",
+        "xy": [
+          44.1375,
+          30.0
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/3V3_BUS",
+        "xy": [
+          44.1375,
+          29.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U5",
+    "xy": [
+      31.0,
+      93.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          31.42,
+          93.42
+        ]
+      },
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          31.42,
+          92.58
+        ]
+      },
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          30.58,
+          93.42
+        ]
+      },
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          30.58,
+          92.58
+        ]
+      },
+      {
+        "number": "1",
+        "net": "/USB-C power and qualification/BUCK_SW",
+        "xy": [
+          32.4625,
+          93.75
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/USB-C power and qualification/BUCK_SW",
+        "xy": [
+          32.4625,
+          93.25
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/USB-C power and qualification/BUCK_SW",
+        "xy": [
+          32.4625,
+          92.75
+        ]
+      },
+      {
+        "number": "4",
+        "net": "unconnected-(U5-PG-Pad4)",
+        "xy": [
+          32.4625,
+          92.25
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/USB-C power and qualification/BUCK_FB",
+        "xy": [
+          31.75,
+          91.5375
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/GND",
+        "xy": [
+          31.25,
+          91.5375
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/GND",
+        "xy": [
+          30.75,
+          91.5375
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/GND",
+        "xy": [
+          30.25,
+          91.5375
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/USB-C power and qualification/BUCK_SS",
+        "xy": [
+          29.5375,
+          92.25
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/USB-C power and qualification/5V_MAIN",
+        "xy": [
+          29.5375,
+          92.75
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/USB-C power and qualification/5V_MAIN",
+        "xy": [
+          29.5375,
+          93.25
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/USB-C power and qualification/5V_MAIN",
+        "xy": [
+          29.5375,
+          93.75
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/USB-C power and qualification/5V_MAIN",
+        "xy": [
+          30.25,
+          94.4625
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/3V3",
+        "xy": [
+          30.75,
+          94.4625
+        ]
+      },
+      {
+        "number": "15",
+        "net": "/GND",
+        "xy": [
+          31.25,
+          94.4625
+        ]
+      },
+      {
+        "number": "16",
+        "net": "/GND",
+        "xy": [
+          31.75,
+          94.4625
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/GND",
+        "xy": [
+          31.59,
+          93.59
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/GND",
+        "xy": [
+          31.59,
+          92.41
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/GND",
+        "xy": [
+          31.0,
+          93.0
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/GND",
+        "xy": [
+          31.0,
+          93.0
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/GND",
+        "xy": [
+          30.41,
+          93.59
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/GND",
+        "xy": [
+          30.41,
+          92.41
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R6",
+    "xy": [
+      13.5,
+      81.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_AON",
+        "xy": [
+          12.675,
+          81.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/USB-C power and qualification/CC_LOW_CURRENT",
+        "xy": [
+          14.325,
+          81.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U47",
+    "xy": [
+      80.0,
+      81.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RX_HI_N",
+        "xy": [
+          82.8625,
+          83.925
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/AMIGA_D8",
+        "xy": [
+          82.8625,
+          83.275
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/AMIGA_D9",
+        "xy": [
+          82.8625,
+          82.625
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/AMIGA_D10",
+        "xy": [
+          82.8625,
+          81.975
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/AMIGA_D11",
+        "xy": [
+          82.8625,
+          81.325
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/AMIGA_D12",
+        "xy": [
+          82.8625,
+          80.675
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/AMIGA_D13",
+        "xy": [
+          82.8625,
+          80.025
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/AMIGA_D14",
+        "xy": [
+          82.8625,
+          79.375
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/AMIGA_D15",
+        "xy": [
+          82.8625,
+          78.725
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/GND",
+        "xy": [
+          82.8625,
+          78.075
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/Z_D15",
+        "xy": [
+          77.1375,
+          78.075
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/Z_D14",
+        "xy": [
+          77.1375,
+          78.725
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/Z_D13",
+        "xy": [
+          77.1375,
+          79.375
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/Z_D12",
+        "xy": [
+          77.1375,
+          80.025
+        ]
+      },
+      {
+        "number": "15",
+        "net": "/Z_D11",
+        "xy": [
+          77.1375,
+          80.675
+        ]
+      },
+      {
+        "number": "16",
+        "net": "/Z_D10",
+        "xy": [
+          77.1375,
+          81.325
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/Z_D9",
+        "xy": [
+          77.1375,
+          81.975
+        ]
+      },
+      {
+        "number": "18",
+        "net": "/Z_D8",
+        "xy": [
+          77.1375,
+          82.625
+        ]
+      },
+      {
+        "number": "19",
+        "net": "/BUS_DISABLE",
+        "xy": [
+          77.1375,
+          83.275
+        ]
+      },
+      {
+        "number": "20",
+        "net": "/3V3",
+        "xy": [
+          77.1375,
+          83.925
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R119",
+    "xy": [
+      68.8,
+      40.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          68.8,
+          40.825
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Host interface power guard/IRQ_OE_N",
+        "xy": [
+          68.8,
+          39.175
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C43",
+    "xy": [
+      13.4,
+      59.2
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          13.4,
+          59.975
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          13.4,
+          58.425
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "L1",
+    "xy": [
+      36.0,
+      94.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB-C power and qualification/BUCK_SW",
+        "xy": [
+          36.0,
+          92.815
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/3V3",
+        "xy": [
+          36.0,
+          95.185
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C37",
+    "xy": [
+      34.5,
+      59.8
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP2350B and support/RP_DVDD",
+        "xy": [
+          35.275,
+          59.8
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          33.725,
+          59.8
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R116",
+    "xy": [
+      45.0,
+      40.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          45.0,
+          40.825
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Host interface power guard/GUARD_OK_RAW",
+        "xy": [
+          45.0,
+          39.175
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R104",
+    "xy": [
+      14.0,
+      93.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Protected USB input/EFUSE_ILM",
+        "xy": [
+          13.175,
+          93.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          14.825,
+          93.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R32",
+    "xy": [
+      16.5,
+      23.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP32-S3 module and microSD/ESP_STRAP45",
+        "xy": [
+          15.675,
+          23.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          17.325,
+          23.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R23",
+    "xy": [
+      42.8,
+      48.4
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP2350B and support/RP_USB_DM",
+        "xy": [
+          42.8,
+          49.225
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/RP_DM",
+        "xy": [
+          42.8,
+          47.575
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "D3",
+    "xy": [
+      4.0,
+      78.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/CC1",
+        "xy": [
+          3.1125,
+          77.35
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/CC2",
+        "xy": [
+          3.1125,
+          78.65
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/GND",
+        "xy": [
+          4.8875,
+          78.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R50",
+    "xy": [
+      77.1375,
+      89.7
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          77.1375,
+          88.875
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/TX_LO_N",
+        "xy": [
+          77.1375,
+          90.525
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C4",
+    "xy": [
+      13.8,
+      85.5
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/VBUS_PROTECTED",
+        "xy": [
+          13.8,
+          84.725
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          13.8,
+          86.275
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C94",
+    "xy": [
+      70.8,
+      44.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          70.8,
+          45.275
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          70.8,
+          43.725
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C29",
+    "xy": [
+      41.4,
+      68.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          41.4,
+          67.225
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          41.4,
+          68.775
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C2",
+    "xy": [
+      24.0,
+      72.3
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          23.225,
+          72.3
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          24.775,
+          72.3
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R51",
+    "xy": [
+      77.1375,
+      67.7
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          77.1375,
+          66.875
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/TX_HI_N",
+        "xy": [
+          77.1375,
+          68.525
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U78",
+    "xy": [
+      58.0,
+      103.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Hardware bus interlocks/WRITE_RECEIVE",
+        "xy": [
+          56.8625,
+          102.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          56.8625,
+          103.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/Hardware bus interlocks/HI_ACTIVE",
+        "xy": [
+          56.8625,
+          103.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/RX_HI_N",
+        "xy": [
+          59.1375,
+          103.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/3V3",
+        "xy": [
+          59.1375,
+          103.0
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/3V3",
+        "xy": [
+          59.1375,
+          102.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U82",
+    "xy": [
+      36.0,
+      20.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Hardware bus interlocks/SAFE",
+        "xy": [
+          34.8625,
+          19.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/IRQ_REQ_C",
+        "xy": [
+          34.8625,
+          20.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/GND",
+        "xy": [
+          34.8625,
+          20.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/IRQ_SINK",
+        "xy": [
+          37.1375,
+          20.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/3V3",
+        "xy": [
+          37.1375,
+          19.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R21",
+    "xy": [
+      46.4,
+      70.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP2350B and support/XTAL_OUT",
+        "xy": [
+          46.4,
+          70.825
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/RP2350B and support/RP_XOUT",
+        "xy": [
+          46.4,
+          69.175
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C42",
+    "xy": [
+      13.4,
+      55.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          13.4,
+          56.275
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          13.4,
+          54.725
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C81",
+    "xy": [
+      69.8,
+      93.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          69.8,
+          94.275
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          69.8,
+          92.725
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "Q3",
+    "xy": [
+      28.0,
+      58.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB routing and physical recovery/FLASH_RP",
+        "xy": [
+          27.0625,
+          57.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          27.0625,
+          58.95
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/USB routing and physical recovery/RP_BOOT_PULL",
+        "xy": [
+          28.9375,
+          58.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C34",
+    "xy": [
+      42.0,
+      52.4
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          42.0,
+          53.175
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          42.0,
+          51.625
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U98",
+    "xy": [
+      52.0,
+      80.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/BUS_READY",
+        "xy": [
+          50.6,
+          79.25
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ACK_REQ_C",
+        "xy": [
+          50.6,
+          79.75
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/DATA_DRIVE",
+        "xy": [
+          50.6,
+          80.25
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/GND",
+        "xy": [
+          50.6,
+          80.75
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/DATA_DRIVE_C",
+        "xy": [
+          53.4,
+          80.75
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/ACK_REQ",
+        "xy": [
+          53.4,
+          80.25
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/BUS_READY_C",
+        "xy": [
+          53.4,
+          79.75
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/3V3",
+        "xy": [
+          53.4,
+          79.25
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C73",
+    "xy": [
+      61.0,
+      53.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          61.0,
+          53.775
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          61.0,
+          52.225
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "H4",
+    "xy": [
+      -2.5,
+      117.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          -2.5,
+          117.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "J40",
+    "xy": [
+      105.0,
+      62.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/GND",
+        "xy": [
+          99.666,
+          8.66
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          99.666,
+          8.66
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/GND",
+        "xy": [
+          99.666,
+          11.2
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/GND",
+        "xy": [
+          99.666,
+          11.2
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/AMIGA_5V",
+        "xy": [
+          99.666,
+          13.74
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/AMIGA_5V",
+        "xy": [
+          99.666,
+          13.74
+        ]
+      },
+      {
+        "number": "7",
+        "net": "unconnected-(J40-7M(NC)-Pad7)",
+        "xy": [
+          99.666,
+          16.28
+        ]
+      },
+      {
+        "number": "8",
+        "net": "unconnected-(J40--12V-Pad8)",
+        "xy": [
+          99.666,
+          16.28
+        ]
+      },
+      {
+        "number": "9",
+        "net": "unconnected-(J40-NC-Pad9)",
+        "xy": [
+          99.666,
+          18.82
+        ]
+      },
+      {
+        "number": "10",
+        "net": "unconnected-(J40-+12V-Pad10)",
+        "xy": [
+          99.666,
+          18.82
+        ]
+      },
+      {
+        "number": "11",
+        "net": "unconnected-(J40-NC-Pad11)",
+        "xy": [
+          99.666,
+          21.36
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/GND",
+        "xy": [
+          99.666,
+          21.36
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/GND",
+        "xy": [
+          99.666,
+          23.9
+        ]
+      },
+      {
+        "number": "14",
+        "net": "unconnected-(J40-CCKQ-Pad14)",
+        "xy": [
+          99.666,
+          23.9
+        ]
+      },
+      {
+        "number": "15",
+        "net": "unconnected-(J40-CDAC-Pad15)",
+        "xy": [
+          99.666,
+          26.44
+        ]
+      },
+      {
+        "number": "16",
+        "net": "unconnected-(J40-CCK-Pad16)",
+        "xy": [
+          99.666,
+          26.44
+        ]
+      },
+      {
+        "number": "17",
+        "net": "unconnected-(J40-OVR-Pad17)",
+        "xy": [
+          99.666,
+          28.98
+        ]
+      },
+      {
+        "number": "18",
+        "net": "/AMIGA_XRDY",
+        "xy": [
+          99.666,
+          28.98
+        ]
+      },
+      {
+        "number": "19",
+        "net": "/AMIGA_INT2_N",
+        "xy": [
+          99.666,
+          31.52
+        ]
+      },
+      {
+        "number": "20",
+        "net": "unconnected-(J40-NC-Pad20)",
+        "xy": [
+          99.666,
+          31.52
+        ]
+      },
+      {
+        "number": "21",
+        "net": "/A500 socket and input buffers/AMIGA_A5",
+        "xy": [
+          99.666,
+          34.06
+        ]
+      },
+      {
+        "number": "22",
+        "net": "unconnected-(J40-INT6-Pad22)",
+        "xy": [
+          99.666,
+          34.06
+        ]
+      },
+      {
+        "number": "23",
+        "net": "/A500 socket and input buffers/AMIGA_A6",
+        "xy": [
+          99.666,
+          36.6
+        ]
+      },
+      {
+        "number": "24",
+        "net": "/A500 socket and input buffers/AMIGA_A4",
+        "xy": [
+          99.666,
+          36.6
+        ]
+      },
+      {
+        "number": "25",
+        "net": "/GND",
+        "xy": [
+          99.666,
+          39.14
+        ]
+      },
+      {
+        "number": "26",
+        "net": "/A500 socket and input buffers/AMIGA_A3",
+        "xy": [
+          99.666,
+          39.14
+        ]
+      },
+      {
+        "number": "27",
+        "net": "/A500 socket and input buffers/AMIGA_A2",
+        "xy": [
+          99.666,
+          41.68
+        ]
+      },
+      {
+        "number": "28",
+        "net": "/A500 socket and input buffers/AMIGA_A7",
+        "xy": [
+          99.666,
+          41.68
+        ]
+      },
+      {
+        "number": "29",
+        "net": "/A500 socket and input buffers/AMIGA_A1",
+        "xy": [
+          99.666,
+          44.22
+        ]
+      },
+      {
+        "number": "30",
+        "net": "/A500 socket and input buffers/AMIGA_A8",
+        "xy": [
+          99.666,
+          44.22
+        ]
+      },
+      {
+        "number": "31",
+        "net": "unconnected-(J40-FC0-Pad31)",
+        "xy": [
+          99.666,
+          46.76
+        ]
+      },
+      {
+        "number": "32",
+        "net": "/A500 socket and input buffers/AMIGA_A9",
+        "xy": [
+          99.666,
+          46.76
+        ]
+      },
+      {
+        "number": "33",
+        "net": "unconnected-(J40-FC1-Pad33)",
+        "xy": [
+          99.666,
+          49.3
+        ]
+      },
+      {
+        "number": "34",
+        "net": "/A500 socket and input buffers/AMIGA_A10",
+        "xy": [
+          99.666,
+          49.3
+        ]
+      },
+      {
+        "number": "35",
+        "net": "unconnected-(J40-FC2-Pad35)",
+        "xy": [
+          99.666,
+          51.84
+        ]
+      },
+      {
+        "number": "36",
+        "net": "/A500 socket and input buffers/AMIGA_A11",
+        "xy": [
+          99.666,
+          51.84
+        ]
+      },
+      {
+        "number": "37",
+        "net": "/GND",
+        "xy": [
+          99.666,
+          54.38
+        ]
+      },
+      {
+        "number": "38",
+        "net": "/A500 socket and input buffers/AMIGA_A12",
+        "xy": [
+          99.666,
+          54.38
+        ]
+      },
+      {
+        "number": "39",
+        "net": "/A500 socket and input buffers/AMIGA_A13",
+        "xy": [
+          99.666,
+          56.92
+        ]
+      },
+      {
+        "number": "40",
+        "net": "unconnected-(J40-IPL0-Pad40)",
+        "xy": [
+          99.666,
+          56.92
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/A500 socket and input buffers/AMIGA_A14",
+        "xy": [
+          99.666,
+          59.46
+        ]
+      },
+      {
+        "number": "42",
+        "net": "unconnected-(J40-IPL1-Pad42)",
+        "xy": [
+          99.666,
+          59.46
+        ]
+      },
+      {
+        "number": "43",
+        "net": "/A500 socket and input buffers/AMIGA_A15",
+        "xy": [
+          99.666,
+          62.0
+        ]
+      },
+      {
+        "number": "44",
+        "net": "unconnected-(J40-IPL2-Pad44)",
+        "xy": [
+          99.666,
+          62.0
+        ]
+      },
+      {
+        "number": "45",
+        "net": "/A500 socket and input buffers/AMIGA_A16",
+        "xy": [
+          99.666,
+          64.539999
+        ]
+      },
+      {
+        "number": "46",
+        "net": "/AMIGA_BERR_N",
+        "xy": [
+          99.666,
+          64.539999
+        ]
+      },
+      {
+        "number": "47",
+        "net": "/A500 socket and input buffers/AMIGA_A17",
+        "xy": [
+          99.666,
+          67.079999
+        ]
+      },
+      {
+        "number": "48",
+        "net": "unconnected-(J40-VPA-Pad48)",
+        "xy": [
+          99.666,
+          67.079999
+        ]
+      },
+      {
+        "number": "49",
+        "net": "/GND",
+        "xy": [
+          99.666,
+          69.619999
+        ]
+      },
+      {
+        "number": "50",
+        "net": "unconnected-(J40-E-Pad50)",
+        "xy": [
+          99.666,
+          69.619999
+        ]
+      },
+      {
+        "number": "51",
+        "net": "unconnected-(J40-VMA-Pad51)",
+        "xy": [
+          99.666,
+          72.159999
+        ]
+      },
+      {
+        "number": "52",
+        "net": "/A500 socket and input buffers/AMIGA_A18",
+        "xy": [
+          99.666,
+          72.159999
+        ]
+      },
+      {
+        "number": "53",
+        "net": "/AMIGA_RESET_N",
+        "xy": [
+          99.666,
+          74.7
+        ]
+      },
+      {
+        "number": "54",
+        "net": "/A500 socket and input buffers/AMIGA_A19",
+        "xy": [
+          99.666,
+          74.7
+        ]
+      },
+      {
+        "number": "55",
+        "net": "unconnected-(J40-HLT-Pad55)",
+        "xy": [
+          99.666,
+          77.239999
+        ]
+      },
+      {
+        "number": "56",
+        "net": "/A500 socket and input buffers/AMIGA_A20",
+        "xy": [
+          99.666,
+          77.239999
+        ]
+      },
+      {
+        "number": "57",
+        "net": "/A500 socket and input buffers/AMIGA_A22",
+        "xy": [
+          99.666,
+          79.78
+        ]
+      },
+      {
+        "number": "58",
+        "net": "/A500 socket and input buffers/AMIGA_A21",
+        "xy": [
+          99.666,
+          79.78
+        ]
+      },
+      {
+        "number": "59",
+        "net": "/A500 socket and input buffers/AMIGA_A23",
+        "xy": [
+          99.666,
+          82.319999
+        ]
+      },
+      {
+        "number": "60",
+        "net": "unconnected-(J40-BR-Pad60)",
+        "xy": [
+          99.666,
+          82.319999
+        ]
+      },
+      {
+        "number": "61",
+        "net": "/GND",
+        "xy": [
+          99.666,
+          84.86
+        ]
+      },
+      {
+        "number": "62",
+        "net": "unconnected-(J40-BGACK-Pad62)",
+        "xy": [
+          99.666,
+          84.86
+        ]
+      },
+      {
+        "number": "63",
+        "net": "/AMIGA_D15",
+        "xy": [
+          99.666,
+          87.399999
+        ]
+      },
+      {
+        "number": "64",
+        "net": "unconnected-(J40-BG-Pad64)",
+        "xy": [
+          99.666,
+          87.399999
+        ]
+      },
+      {
+        "number": "65",
+        "net": "/AMIGA_D14",
+        "xy": [
+          99.666,
+          89.939999
+        ]
+      },
+      {
+        "number": "66",
+        "net": "/AMIGA_DTACK_N",
+        "xy": [
+          99.666,
+          89.939999
+        ]
+      },
+      {
+        "number": "67",
+        "net": "/AMIGA_D13",
+        "xy": [
+          99.666,
+          92.48
+        ]
+      },
+      {
+        "number": "68",
+        "net": "/A500 socket and input buffers/AMIGA_READ",
+        "xy": [
+          99.666,
+          92.48
+        ]
+      },
+      {
+        "number": "69",
+        "net": "/AMIGA_D12",
+        "xy": [
+          99.666,
+          95.019999
+        ]
+      },
+      {
+        "number": "70",
+        "net": "/A500 socket and input buffers/AMIGA_LDS_N",
+        "xy": [
+          99.666,
+          95.019999
+        ]
+      },
+      {
+        "number": "71",
+        "net": "/AMIGA_D11",
+        "xy": [
+          99.666,
+          97.56
+        ]
+      },
+      {
+        "number": "72",
+        "net": "/A500 socket and input buffers/AMIGA_UDS_N",
+        "xy": [
+          99.666,
+          97.56
+        ]
+      },
+      {
+        "number": "73",
+        "net": "/GND",
+        "xy": [
+          99.666,
+          100.099999
+        ]
+      },
+      {
+        "number": "74",
+        "net": "/A500 socket and input buffers/AMIGA_AS_N",
+        "xy": [
+          99.666,
+          100.099999
+        ]
+      },
+      {
+        "number": "75",
+        "net": "/AMIGA_D0",
+        "xy": [
+          99.666,
+          102.64
+        ]
+      },
+      {
+        "number": "76",
+        "net": "/AMIGA_D10",
+        "xy": [
+          99.666,
+          102.64
+        ]
+      },
+      {
+        "number": "77",
+        "net": "/AMIGA_D1",
+        "xy": [
+          99.666,
+          105.179999
+        ]
+      },
+      {
+        "number": "78",
+        "net": "/AMIGA_D9",
+        "xy": [
+          99.666,
+          105.179999
+        ]
+      },
+      {
+        "number": "79",
+        "net": "/AMIGA_D2",
+        "xy": [
+          99.666,
+          107.72
+        ]
+      },
+      {
+        "number": "80",
+        "net": "/AMIGA_D8",
+        "xy": [
+          99.666,
+          107.72
+        ]
+      },
+      {
+        "number": "81",
+        "net": "/AMIGA_D3",
+        "xy": [
+          99.666,
+          110.259999
+        ]
+      },
+      {
+        "number": "82",
+        "net": "/AMIGA_D7",
+        "xy": [
+          99.666,
+          110.259999
+        ]
+      },
+      {
+        "number": "83",
+        "net": "/AMIGA_D4",
+        "xy": [
+          99.666,
+          112.8
+        ]
+      },
+      {
+        "number": "84",
+        "net": "/AMIGA_D6",
+        "xy": [
+          99.666,
+          112.8
+        ]
+      },
+      {
+        "number": "85",
+        "net": "/GND",
+        "xy": [
+          99.666,
+          115.34
+        ]
+      },
+      {
+        "number": "86",
+        "net": "/AMIGA_D5",
+        "xy": [
+          99.666,
+          115.34
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C126",
+    "xy": [
+      55.8,
+      77.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          55.8,
+          78.275
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          55.8,
+          76.725
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C120",
+    "xy": [
+      52.0,
+      38.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          51.225,
+          38.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          52.775,
+          38.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R60",
+    "xy": [
+      35.5,
+      28.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/AMIGA_5V",
+        "xy": [
+          35.5,
+          27.175
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Host interface power guard/HOST_SENSE",
+        "xy": [
+          35.5,
+          28.825
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C101",
+    "xy": [
+      1.7,
+      94.4
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Protected USB input/EFUSE_DVDT",
+        "xy": [
+          2.65,
+          94.4
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          0.75,
+          94.4
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U6",
+    "xy": [
+      17.0,
+      86.5
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/VBUS_PROTECTED",
+        "xy": [
+          15.8625,
+          85.55
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          15.8625,
+          86.5
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/VBUS_PROTECTED",
+        "xy": [
+          15.8625,
+          87.45
+        ]
+      },
+      {
+        "number": "4",
+        "net": "unconnected-(U6-NC-Pad4)",
+        "xy": [
+          18.1375,
+          87.45
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/3V3_AON",
+        "xy": [
+          18.1375,
+          85.55
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R5",
+    "xy": [
+      10.5,
+      84.4
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/VBUS_C",
+        "xy": [
+          10.5,
+          85.225
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/USB-C power and qualification/CC_VBUS_DET",
+        "xy": [
+          10.5,
+          83.575
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U97",
+    "xy": [
+      61.0,
+      70.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP_RUN",
+        "xy": [
+          59.6,
+          69.25
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/BUS_ARM_C",
+        "xy": [
+          59.6,
+          69.75
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/RUN_MODE",
+        "xy": [
+          59.6,
+          70.25
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/GND",
+        "xy": [
+          59.6,
+          70.75
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/RUN_MODE_C",
+        "xy": [
+          62.4,
+          70.75
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/BUS_ARM",
+        "xy": [
+          62.4,
+          70.25
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/RP_RUN_C",
+        "xy": [
+          62.4,
+          69.75
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/3V3",
+        "xy": [
+          62.4,
+          69.25
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "Q2",
+    "xy": [
+      53.0,
+      74.5
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB routing and physical recovery/FLASH_ESP",
+        "xy": [
+          52.0625,
+          73.55
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          52.0625,
+          75.45
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/RP_RUN",
+        "xy": [
+          53.9375,
+          74.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C53",
+    "xy": [
+      77.1375,
+      63.3
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          77.1375,
+          62.525
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          77.1375,
+          64.075
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R7",
+    "xy": [
+      33.0,
+      88.3
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          33.0,
+          87.475
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/USB-C power and qualification/BUCK_FB",
+        "xy": [
+          33.0,
+          89.125
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C25",
+    "xy": [
+      45.0,
+      53.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP2350B and support/RP_DVDD",
+        "xy": [
+          44.485,
+          53.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          45.515,
+          53.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C50",
+    "xy": [
+      77.1375,
+      30.299999
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          77.1375,
+          29.524999
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          77.1375,
+          31.074999
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R13",
+    "xy": [
+      28.1,
+      49.3
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP_BOOT_N",
+        "xy": [
+          28.1,
+          50.125
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/USB routing and physical recovery/RP_BOOT_PULL",
+        "xy": [
+          28.1,
+          48.475
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C30",
+    "xy": [
+      50.0,
+      63.8
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          49.225,
+          63.8
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          50.775,
+          63.8
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C32",
+    "xy": [
+      50.0,
+      55.4
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          49.225,
+          55.4
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          50.775,
+          55.4
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "J2",
+    "xy": [
+      6.0,
+      110.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          6.0,
+          110.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/RUN_MODE",
+        "xy": [
+          8.54,
+          110.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/3V3",
+        "xy": [
+          6.0,
+          112.54
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/USB routing and physical recovery/FLASH_RP",
+        "xy": [
+          8.54,
+          112.54
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/3V3",
+        "xy": [
+          6.0,
+          115.08
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/USB routing and physical recovery/FLASH_ESP",
+        "xy": [
+          8.54,
+          115.08
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C23",
+    "xy": [
+      47.2,
+      53.5
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP2350B and support/RP_VREG_AVDD",
+        "xy": [
+          47.2,
+          53.025
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          47.2,
+          53.975
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R3",
+    "xy": [
+      68.0,
+      73.5
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RUN_MODE",
+        "xy": [
+          67.175,
+          73.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          68.825,
+          73.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C121",
+    "xy": [
+      59.8,
+      36.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          59.8,
+          36.775
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          59.8,
+          35.225
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C38",
+    "xy": [
+      50.0,
+      59.6
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP2350B and support/RP_DVDD",
+        "xy": [
+          49.225,
+          59.6
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          50.775,
+          59.6
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "H1",
+    "xy": [
+      18.0,
+      7.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "",
+        "net": "",
+        "xy": [
+          18.0,
+          7.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U60",
+    "xy": [
+      30.0,
+      30.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/GUARD_OK_RAW",
+        "xy": [
+          28.8625,
+          29.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          28.8625,
+          30.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/3V3_BUS",
+        "xy": [
+          28.8625,
+          30.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/Host interface power guard/HOST_CT",
+        "xy": [
+          31.1375,
+          30.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/Host interface power guard/HOST_SENSE",
+        "xy": [
+          31.1375,
+          30.0
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/3V3_BUS",
+        "xy": [
+          31.1375,
+          29.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C70",
+    "xy": [
+      55.6625,
+      44.2
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          55.6625,
+          44.975
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          55.6625,
+          43.425
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R22",
+    "xy": [
+      41.0,
+      48.4
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP2350B and support/RP_USB_DP",
+        "xy": [
+          41.0,
+          49.225
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/RP_DP",
+        "xy": [
+          41.0,
+          47.575
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C7",
+    "xy": [
+      27.0,
+      95.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB-C power and qualification/5V_MAIN",
+        "xy": [
+          27.0,
+          93.525
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          27.0,
+          96.475
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U44",
+    "xy": [
+      80.0,
+      95.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/TX_LO_N",
+        "xy": [
+          77.1375,
+          92.075
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Z_D0",
+        "xy": [
+          77.1375,
+          92.725
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/Z_D1",
+        "xy": [
+          77.1375,
+          93.375
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/Z_D2",
+        "xy": [
+          77.1375,
+          94.025
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/Z_D3",
+        "xy": [
+          77.1375,
+          94.675
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/Z_D4",
+        "xy": [
+          77.1375,
+          95.325
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/Z_D5",
+        "xy": [
+          77.1375,
+          95.975
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/Z_D6",
+        "xy": [
+          77.1375,
+          96.625
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/Z_D7",
+        "xy": [
+          77.1375,
+          97.275
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/GND",
+        "xy": [
+          77.1375,
+          97.925
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/AMIGA_D7",
+        "xy": [
+          82.8625,
+          97.925
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/AMIGA_D6",
+        "xy": [
+          82.8625,
+          97.275
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/AMIGA_D5",
+        "xy": [
+          82.8625,
+          96.625
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/AMIGA_D4",
+        "xy": [
+          82.8625,
+          95.975
+        ]
+      },
+      {
+        "number": "15",
+        "net": "/AMIGA_D3",
+        "xy": [
+          82.8625,
+          95.325
+        ]
+      },
+      {
+        "number": "16",
+        "net": "/AMIGA_D2",
+        "xy": [
+          82.8625,
+          94.675
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/AMIGA_D1",
+        "xy": [
+          82.8625,
+          94.025
+        ]
+      },
+      {
+        "number": "18",
+        "net": "/AMIGA_D0",
+        "xy": [
+          82.8625,
+          93.375
+        ]
+      },
+      {
+        "number": "19",
+        "net": "/BUS_DISABLE",
+        "xy": [
+          82.8625,
+          92.725
+        ]
+      },
+      {
+        "number": "20",
+        "net": "/3V3_BUS",
+        "xy": [
+          82.8625,
+          92.075
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C39",
+    "xy": [
+      43.8,
+      68.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RP2350B and support/RP_DVDD",
+        "xy": [
+          43.8,
+          67.225
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          43.8,
+          68.775
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C36",
+    "xy": [
+      38.0,
+      52.4
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          38.0,
+          53.175
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          38.0,
+          51.625
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C86",
+    "xy": [
+      69.8,
+      100.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          69.8,
+          101.275
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          69.8,
+          99.725
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U43",
+    "xy": [
+      80.0,
+      58.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/GND",
+        "xy": [
+          82.8625,
+          60.925
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/A500 socket and input buffers/AMIGA_UDS_N",
+        "xy": [
+          82.8625,
+          60.275
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/A500 socket and input buffers/AMIGA_LDS_N",
+        "xy": [
+          82.8625,
+          59.625
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/A500 socket and input buffers/AMIGA_READ",
+        "xy": [
+          82.8625,
+          58.975
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/GND",
+        "xy": [
+          82.8625,
+          58.325
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/AMIGA_RESET_N_C",
+        "xy": [
+          82.8625,
+          57.675
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/AMIGA_DTACK_N_C",
+        "xy": [
+          82.8625,
+          57.025
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/AMIGA_BERR_N_C",
+        "xy": [
+          82.8625,
+          56.375
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/GND",
+        "xy": [
+          82.8625,
+          55.725
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/GND",
+        "xy": [
+          82.8625,
+          55.075
+        ]
+      },
+      {
+        "number": "11",
+        "net": "unconnected-(U43-Y7-Pad11)",
+        "xy": [
+          77.1375,
+          55.075
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/HOST_BERR_N",
+        "xy": [
+          77.1375,
+          55.725
+        ]
+      },
+      {
+        "number": "13",
+        "net": "unconnected-(U43-Y5-Pad13)",
+        "xy": [
+          77.1375,
+          56.375
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/HOST_RESET_N",
+        "xy": [
+          77.1375,
+          57.025
+        ]
+      },
+      {
+        "number": "15",
+        "net": "/Z_CFGIN_N",
+        "xy": [
+          77.1375,
+          57.675
+        ]
+      },
+      {
+        "number": "16",
+        "net": "/Z_READ",
+        "xy": [
+          77.1375,
+          58.325
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/Z_LDS_N",
+        "xy": [
+          77.1375,
+          58.975
+        ]
+      },
+      {
+        "number": "18",
+        "net": "/Z_UDS_N",
+        "xy": [
+          77.1375,
+          59.625
+        ]
+      },
+      {
+        "number": "19",
+        "net": "/GND",
+        "xy": [
+          77.1375,
+          60.275
+        ]
+      },
+      {
+        "number": "20",
+        "net": "/3V3",
+        "xy": [
+          77.1375,
+          60.925
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "J132",
+    "xy": [
+      9.0,
+      7.8
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP32-S3 module and microSD/LED_DISK_A",
+        "xy": [
+          9.0,
+          7.8
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          9.0,
+          10.34
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "SW2",
+    "xy": [
+      38.0,
+      112.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB routing and physical recovery/RP_BOOT_PULL",
+        "xy": [
+          38.0,
+          112.0
+        ]
+      },
+      {
+        "number": "1",
+        "net": "/USB routing and physical recovery/RP_BOOT_PULL",
+        "xy": [
+          44.5,
+          112.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          38.0,
+          116.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          44.5,
+          116.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R102",
+    "xy": [
+      11.7,
+      90.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/VBUS_C",
+        "xy": [
+          11.7,
+          89.175
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Protected USB input/EFUSE_OVLO",
+        "xy": [
+          11.7,
+          90.825
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C1",
+    "xy": [
+      32.0,
+      72.3
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          31.225,
+          72.3
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          32.775,
+          72.3
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R2",
+    "xy": [
+      22.0,
+      78.2
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB routing and physical recovery/FLASH_ESP",
+        "xy": [
+          21.175,
+          78.2
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          22.825,
+          78.2
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U2",
+    "xy": [
+      22.0,
+      75.5
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB routing and physical recovery/FLASH_ESP",
+        "xy": [
+          19.9,
+          74.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/USB routing and physical recovery/LINK_DP",
+        "xy": [
+          19.9,
+          75.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/USB routing and physical recovery/PC_DP",
+        "xy": [
+          19.9,
+          75.5
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/ESP_DP",
+        "xy": [
+          19.9,
+          76.0
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/GND",
+        "xy": [
+          19.9,
+          76.5
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/ESP_DM",
+        "xy": [
+          24.1,
+          76.5
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/USB routing and physical recovery/PC_DM",
+        "xy": [
+          24.1,
+          76.0
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/USB routing and physical recovery/LINK_DM",
+        "xy": [
+          24.1,
+          75.5
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/USB routing and physical recovery/FLASH_RP",
+        "xy": [
+          24.1,
+          75.0
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/3V3",
+        "xy": [
+          24.1,
+          74.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "SW4",
+    "xy": [
+      63.0,
+      112.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP_BOOT_N",
+        "xy": [
+          63.0,
+          112.0
+        ]
+      },
+      {
+        "number": "1",
+        "net": "/ESP_BOOT_N",
+        "xy": [
+          69.5,
+          112.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          63.0,
+          116.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          69.5,
+          116.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C33",
+    "xy": [
+      50.0,
+      57.5
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          49.225,
+          57.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          50.775,
+          57.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U86",
+    "xy": [
+      52.0,
+      86.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/DATA_DRIVE_C",
+        "xy": [
+          50.6,
+          85.25
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/3V3",
+        "xy": [
+          50.6,
+          85.75
+        ]
+      },
+      {
+        "number": "3",
+        "net": "unconnected-(U86-~{Q}-Pad3)",
+        "xy": [
+          50.6,
+          86.25
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/GND",
+        "xy": [
+          50.6,
+          86.75
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/Hardware bus interlocks/DATA_VALID",
+        "xy": [
+          53.4,
+          86.75
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/Hardware bus interlocks/CYCLE_OK",
+        "xy": [
+          53.4,
+          86.25
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/3V3",
+        "xy": [
+          53.4,
+          85.75
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/3V3",
+        "xy": [
+          53.4,
+          85.25
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R115",
+    "xy": [
+      61.5,
+      31.8
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/BUS_SENSE",
+        "xy": [
+          61.5,
+          30.975
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          61.5,
+          32.625
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R118",
+    "xy": [
+      61.3,
+      40.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          61.3,
+          40.825
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Host interface power guard/WAIT_OE_N",
+        "xy": [
+          61.3,
+          39.175
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R41",
+    "xy": [
+      15.0,
+      52.5
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          15.825,
+          52.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP32-S3 module and microSD/SD_DAT1",
+        "xy": [
+          14.175,
+          52.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C24",
+    "xy": [
+      45.0,
+      53.94
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          44.485,
+          53.94
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          45.515,
+          53.94
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R64",
+    "xy": [
+      47.0,
+      80.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/BUS_READY",
+        "xy": [
+          47.85,
+          81.2
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/DATA_DRIVE",
+        "xy": [
+          47.85,
+          80.4
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/ACK_REQ",
+        "xy": [
+          47.85,
+          79.6
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/IRQ_REQ",
+        "xy": [
+          47.85,
+          78.8
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/GND",
+        "xy": [
+          46.15,
+          78.8
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/GND",
+        "xy": [
+          46.15,
+          79.6
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/GND",
+        "xy": [
+          46.15,
+          80.4
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/GND",
+        "xy": [
+          46.15,
+          81.2
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R20",
+    "xy": [
+      30.0,
+      52.4
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          30.0,
+          53.225
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/RP_BOOT_N",
+        "xy": [
+          30.0,
+          51.575
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C75",
+    "xy": [
+      58.1375,
+      51.5
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          58.1375,
+          50.725
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          58.1375,
+          52.275
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U20",
+    "xy": [
+      42.0,
+      60.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Z_A4",
+        "xy": [
+          37.1,
+          56.2
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Z_A5",
+        "xy": [
+          37.1,
+          56.6
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/Z_A6",
+        "xy": [
+          37.1,
+          57.0
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/Z_A7",
+        "xy": [
+          37.1,
+          57.4
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/3V3",
+        "xy": [
+          37.1,
+          57.8
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/Z_A8",
+        "xy": [
+          37.1,
+          58.2
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/Z_A9",
+        "xy": [
+          37.1,
+          58.6
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/Z_A10",
+        "xy": [
+          37.1,
+          59.0
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/Z_A11",
+        "xy": [
+          37.1,
+          59.4
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/RP2350B and support/RP_DVDD",
+        "xy": [
+          37.1,
+          59.8
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/Z_A12",
+        "xy": [
+          37.1,
+          60.2
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/Z_A13",
+        "xy": [
+          37.1,
+          60.6
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/Z_A14",
+        "xy": [
+          37.1,
+          61.0
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/Z_A15",
+        "xy": [
+          37.1,
+          61.4
+        ]
+      },
+      {
+        "number": "15",
+        "net": "/3V3",
+        "xy": [
+          37.1,
+          61.8
+        ]
+      },
+      {
+        "number": "16",
+        "net": "/Z_A16",
+        "xy": [
+          37.1,
+          62.2
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/Z_A17",
+        "xy": [
+          37.1,
+          62.6
+        ]
+      },
+      {
+        "number": "18",
+        "net": "/Z_A18",
+        "xy": [
+          37.1,
+          63.0
+        ]
+      },
+      {
+        "number": "19",
+        "net": "/Z_A19",
+        "xy": [
+          37.1,
+          63.4
+        ]
+      },
+      {
+        "number": "20",
+        "net": "/Z_A20",
+        "xy": [
+          37.1,
+          63.8
+        ]
+      },
+      {
+        "number": "21",
+        "net": "/Z_A21",
+        "xy": [
+          38.2,
+          64.9
+        ]
+      },
+      {
+        "number": "22",
+        "net": "/Z_A22",
+        "xy": [
+          38.6,
+          64.9
+        ]
+      },
+      {
+        "number": "23",
+        "net": "/Z_A23",
+        "xy": [
+          39.0,
+          64.9
+        ]
+      },
+      {
+        "number": "24",
+        "net": "/3V3",
+        "xy": [
+          39.4,
+          64.9
+        ]
+      },
+      {
+        "number": "25",
+        "net": "/Z_D0",
+        "xy": [
+          39.8,
+          64.9
+        ]
+      },
+      {
+        "number": "26",
+        "net": "/Z_D1",
+        "xy": [
+          40.2,
+          64.9
+        ]
+      },
+      {
+        "number": "27",
+        "net": "/Z_D2",
+        "xy": [
+          40.6,
+          64.9
+        ]
+      },
+      {
+        "number": "28",
+        "net": "/Z_D3",
+        "xy": [
+          41.0,
+          64.9
+        ]
+      },
+      {
+        "number": "29",
+        "net": "/3V3",
+        "xy": [
+          41.4,
+          64.9
+        ]
+      },
+      {
+        "number": "30",
+        "net": "/RP2350B and support/RP_XIN",
+        "xy": [
+          41.8,
+          64.9
+        ]
+      },
+      {
+        "number": "31",
+        "net": "/RP2350B and support/RP_XOUT",
+        "xy": [
+          42.2,
+          64.9
+        ]
+      },
+      {
+        "number": "32",
+        "net": "/RP2350B and support/RP_DVDD",
+        "xy": [
+          42.6,
+          64.9
+        ]
+      },
+      {
+        "number": "33",
+        "net": "/RP2350B and support/RP_SWCLK",
+        "xy": [
+          43.0,
+          64.9
+        ]
+      },
+      {
+        "number": "34",
+        "net": "/RP2350B and support/RP_SWDIO",
+        "xy": [
+          43.4,
+          64.9
+        ]
+      },
+      {
+        "number": "35",
+        "net": "/RP_RUN",
+        "xy": [
+          43.8,
+          64.9
+        ]
+      },
+      {
+        "number": "36",
+        "net": "/Z_D4",
+        "xy": [
+          44.2,
+          64.9
+        ]
+      },
+      {
+        "number": "37",
+        "net": "/Z_D5",
+        "xy": [
+          44.6,
+          64.9
+        ]
+      },
+      {
+        "number": "38",
+        "net": "/Z_D6",
+        "xy": [
+          45.0,
+          64.9
+        ]
+      },
+      {
+        "number": "39",
+        "net": "/Z_D7",
+        "xy": [
+          45.4,
+          64.9
+        ]
+      },
+      {
+        "number": "40",
+        "net": "/Z_D8",
+        "xy": [
+          45.8,
+          64.9
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/3V3",
+        "xy": [
+          46.9,
+          63.8
+        ]
+      },
+      {
+        "number": "42",
+        "net": "/Z_D9",
+        "xy": [
+          46.9,
+          63.4
+        ]
+      },
+      {
+        "number": "43",
+        "net": "/Z_D10",
+        "xy": [
+          46.9,
+          63.0
+        ]
+      },
+      {
+        "number": "44",
+        "net": "/Z_D11",
+        "xy": [
+          46.9,
+          62.6
+        ]
+      },
+      {
+        "number": "45",
+        "net": "/Z_D12",
+        "xy": [
+          46.9,
+          62.2
+        ]
+      },
+      {
+        "number": "46",
+        "net": "/Z_D13",
+        "xy": [
+          46.9,
+          61.8
+        ]
+      },
+      {
+        "number": "47",
+        "net": "/Z_D14",
+        "xy": [
+          46.9,
+          61.4
+        ]
+      },
+      {
+        "number": "48",
+        "net": "/Z_D15",
+        "xy": [
+          46.9,
+          61.0
+        ]
+      },
+      {
+        "number": "49",
+        "net": "/Z_UDS_N",
+        "xy": [
+          46.9,
+          60.6
+        ]
+      },
+      {
+        "number": "50",
+        "net": "/3V3",
+        "xy": [
+          46.9,
+          60.2
+        ]
+      },
+      {
+        "number": "51",
+        "net": "/RP2350B and support/RP_DVDD",
+        "xy": [
+          46.9,
+          59.8
+        ]
+      },
+      {
+        "number": "52",
+        "net": "/Z_LDS_N",
+        "xy": [
+          46.9,
+          59.4
+        ]
+      },
+      {
+        "number": "53",
+        "net": "/Z_READ",
+        "xy": [
+          46.9,
+          59.0
+        ]
+      },
+      {
+        "number": "54",
+        "net": "/Z_CFGIN_N",
+        "xy": [
+          46.9,
+          58.6
+        ]
+      },
+      {
+        "number": "55",
+        "net": "/ACK_REQ",
+        "xy": [
+          46.9,
+          58.2
+        ]
+      },
+      {
+        "number": "56",
+        "net": "/IRQ_REQ",
+        "xy": [
+          46.9,
+          57.8
+        ]
+      },
+      {
+        "number": "57",
+        "net": "/BUS_READY",
+        "xy": [
+          46.9,
+          57.4
+        ]
+      },
+      {
+        "number": "58",
+        "net": "/DATA_DRIVE",
+        "xy": [
+          46.9,
+          57.0
+        ]
+      },
+      {
+        "number": "59",
+        "net": "/3V3",
+        "xy": [
+          46.9,
+          56.6
+        ]
+      },
+      {
+        "number": "60",
+        "net": "/3V3",
+        "xy": [
+          46.9,
+          56.2
+        ]
+      },
+      {
+        "number": "61",
+        "net": "/RP2350B and support/RP_VREG_AVDD",
+        "xy": [
+          45.8,
+          55.1
+        ]
+      },
+      {
+        "number": "62",
+        "net": "/GND",
+        "xy": [
+          45.4,
+          55.1
+        ]
+      },
+      {
+        "number": "63",
+        "net": "/RP2350B and support/RP_LX",
+        "xy": [
+          45.0,
+          55.1
+        ]
+      },
+      {
+        "number": "64",
+        "net": "/3V3",
+        "xy": [
+          44.6,
+          55.1
+        ]
+      },
+      {
+        "number": "65",
+        "net": "/RP2350B and support/RP_DVDD",
+        "xy": [
+          44.2,
+          55.1
+        ]
+      },
+      {
+        "number": "66",
+        "net": "/RP2350B and support/RP_USB_DM",
+        "xy": [
+          43.8,
+          55.1
+        ]
+      },
+      {
+        "number": "67",
+        "net": "/RP2350B and support/RP_USB_DP",
+        "xy": [
+          43.4,
+          55.1
+        ]
+      },
+      {
+        "number": "68",
+        "net": "/3V3",
+        "xy": [
+          43.0,
+          55.1
+        ]
+      },
+      {
+        "number": "69",
+        "net": "/3V3",
+        "xy": [
+          42.6,
+          55.1
+        ]
+      },
+      {
+        "number": "70",
+        "net": "/RP2350B and support/QSPI_SD3",
+        "xy": [
+          42.2,
+          55.1
+        ]
+      },
+      {
+        "number": "71",
+        "net": "/RP2350B and support/QSPI_SCLK",
+        "xy": [
+          41.8,
+          55.1
+        ]
+      },
+      {
+        "number": "72",
+        "net": "/RP2350B and support/QSPI_SD0",
+        "xy": [
+          41.4,
+          55.1
+        ]
+      },
+      {
+        "number": "73",
+        "net": "/RP2350B and support/QSPI_SD2",
+        "xy": [
+          41.0,
+          55.1
+        ]
+      },
+      {
+        "number": "74",
+        "net": "/RP2350B and support/QSPI_SD1",
+        "xy": [
+          40.6,
+          55.1
+        ]
+      },
+      {
+        "number": "75",
+        "net": "/RP_BOOT_N",
+        "xy": [
+          40.2,
+          55.1
+        ]
+      },
+      {
+        "number": "76",
+        "net": "/3V3",
+        "xy": [
+          39.8,
+          55.1
+        ]
+      },
+      {
+        "number": "77",
+        "net": "/Z_AS_N",
+        "xy": [
+          39.4,
+          55.1
+        ]
+      },
+      {
+        "number": "78",
+        "net": "/Z_A1",
+        "xy": [
+          39.0,
+          55.1
+        ]
+      },
+      {
+        "number": "79",
+        "net": "/Z_A2",
+        "xy": [
+          38.6,
+          55.1
+        ]
+      },
+      {
+        "number": "80",
+        "net": "/Z_A3",
+        "xy": [
+          38.2,
+          55.1
+        ]
+      },
+      {
+        "number": "81",
+        "net": "/GND",
+        "xy": [
+          40.8,
+          58.8
+        ]
+      },
+      {
+        "number": "81",
+        "net": "/GND",
+        "xy": [
+          40.8,
+          59.975
+        ]
+      },
+      {
+        "number": "81",
+        "net": "/GND",
+        "xy": [
+          40.8,
+          61.2
+        ]
+      },
+      {
+        "number": "81",
+        "net": "/GND",
+        "xy": [
+          42.0,
+          58.8
+        ]
+      },
+      {
+        "number": "81",
+        "net": "/GND",
+        "xy": [
+          42.0,
+          60.0
+        ]
+      },
+      {
+        "number": "81",
+        "net": "/GND",
+        "xy": [
+          42.0,
+          60.0
+        ]
+      },
+      {
+        "number": "81",
+        "net": "/GND",
+        "xy": [
+          42.0,
+          61.2
+        ]
+      },
+      {
+        "number": "81",
+        "net": "/GND",
+        "xy": [
+          43.2,
+          58.8
+        ]
+      },
+      {
+        "number": "81",
+        "net": "/GND",
+        "xy": [
+          43.2,
+          60.0
+        ]
+      },
+      {
+        "number": "81",
+        "net": "/GND",
+        "xy": [
+          43.2,
+          61.2
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U92",
+    "xy": [
+      48.0,
+      38.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/GUARD_OK_RAW",
+        "xy": [
+          46.8625,
+          37.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          46.8625,
+          38.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/BUS_DISABLE",
+        "xy": [
+          46.8625,
+          38.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/BUS_PERMIT",
+        "xy": [
+          49.1375,
+          38.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/3V3_BUS",
+        "xy": [
+          49.1375,
+          38.0
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/BUS_DISABLE",
+        "xy": [
+          49.1375,
+          37.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R111",
+    "xy": [
+      66.0,
+      91.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          65.175,
+          91.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          66.825,
+          91.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C40",
+    "xy": [
+      -0.5,
+      41.5
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          -0.5,
+          40.725
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          -0.5,
+          42.275
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C124",
+    "xy": [
+      27.3,
+      91.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB-C power and qualification/5V_MAIN",
+        "xy": [
+          28.075,
+          91.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          26.525,
+          91.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C41",
+    "xy": [
+      -3.0,
+      41.5
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          -3.0,
+          40.725
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          -3.0,
+          42.275
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U8",
+    "xy": [
+      8.0,
+      95.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/GND",
+        "xy": [
+          5.22,
+          93.095
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Protected USB input/EFUSE_DVDT",
+        "xy": [
+          5.22,
+          94.365
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/Protected USB input/EFUSE_UVLO",
+        "xy": [
+          5.22,
+          95.635
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/VBUS_C",
+        "xy": [
+          5.22,
+          96.905
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/Protected USB input/VBUS_LIMITED",
+        "xy": [
+          10.78,
+          96.905
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/Protected USB input/EFUSE_FAULT_N",
+        "xy": [
+          10.78,
+          95.635
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/Protected USB input/EFUSE_ILM",
+        "xy": [
+          10.78,
+          94.365
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/Protected USB input/EFUSE_OVLO",
+        "xy": [
+          10.78,
+          93.095
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/GND",
+        "xy": [
+          7.3975,
+          94.225
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/GND",
+        "xy": [
+          7.3975,
+          95.775
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/GND",
+        "xy": [
+          8.6025,
+          94.225
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/GND",
+        "xy": [
+          8.6025,
+          95.775
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U61",
+    "xy": [
+      52.8,
+      48.5
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/BUS_PERMIT",
+        "xy": [
+          49.9375,
+          46.55
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/BUS_PERMIT",
+        "xy": [
+          49.9375,
+          47.2
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/RP_RUN_C",
+        "xy": [
+          49.9375,
+          47.85
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/RUN_MODE_C",
+        "xy": [
+          49.9375,
+          48.5
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/BUS_ARM_C",
+        "xy": [
+          49.9375,
+          49.15
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/Hardware bus interlocks/SAFE_MODE",
+        "xy": [
+          49.9375,
+          49.8
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/GND",
+        "xy": [
+          49.9375,
+          50.45
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/Hardware bus interlocks/SAFE_BASE",
+        "xy": [
+          55.6625,
+          50.45
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/Hardware bus interlocks/SAFE_POWER",
+        "xy": [
+          55.6625,
+          49.8
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/Hardware bus interlocks/SAFE_MODE",
+        "xy": [
+          55.6625,
+          49.15
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/BUS_READY_C",
+        "xy": [
+          55.6625,
+          48.5
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/Hardware bus interlocks/SAFE_POWER",
+        "xy": [
+          55.6625,
+          47.85
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/HOST_RESET_N",
+        "xy": [
+          55.6625,
+          47.2
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/3V3",
+        "xy": [
+          55.6625,
+          46.55
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R105",
+    "xy": [
+      11.5,
+      100.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_AON",
+        "xy": [
+          11.5,
+          101.325
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Protected USB input/EFUSE_FAULT_N",
+        "xy": [
+          11.5,
+          99.675
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R134",
+    "xy": [
+      21.0,
+      19.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP32-S3 module and microSD/LED_DISK_GPIO",
+        "xy": [
+          21.0,
+          19.825
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          21.0,
+          18.175
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U7",
+    "xy": [
+      21.0,
+      90.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "unconnected-(U7-NC-Pad1)",
+        "xy": [
+          19.8625,
+          89.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/USB-C power and qualification/CC_LOW_CURRENT",
+        "xy": [
+          19.8625,
+          90.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/GND",
+        "xy": [
+          19.8625,
+          90.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/USB-C power and qualification/POWER_ALLOW",
+        "xy": [
+          22.1375,
+          90.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/3V3_AON",
+        "xy": [
+          22.1375,
+          89.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R63",
+    "xy": [
+      68.0,
+      76.5
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/BUS_ARM",
+        "xy": [
+          67.175,
+          76.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          68.825,
+          76.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C93",
+    "xy": [
+      63.8,
+      75.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          63.8,
+          76.275
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          63.8,
+          74.725
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R8",
+    "xy": [
+      31.0,
+      88.3
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB-C power and qualification/BUCK_FB",
+        "xy": [
+          31.0,
+          89.125
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          31.0,
+          87.475
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C20",
+    "xy": [
+      31.5,
+      41.3
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          31.5,
+          42.075
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          31.5,
+          40.525
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R37",
+    "xy": [
+      16.5,
+      61.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          17.35,
+          62.2
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/3V3",
+        "xy": [
+          17.35,
+          61.4
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/3V3",
+        "xy": [
+          17.35,
+          60.6
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/3V3",
+        "xy": [
+          17.35,
+          59.8
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/ESP32-S3 module and microSD/SD_MISO",
+        "xy": [
+          15.65,
+          59.8
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/ESP32-S3 module and microSD/SD_MOSI",
+        "xy": [
+          15.65,
+          60.6
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/ESP32-S3 module and microSD/SD_CS",
+        "xy": [
+          15.65,
+          61.4
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/ESP32-S3 module and microSD/SD_DAT2",
+        "xy": [
+          15.65,
+          62.2
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C125",
+    "xy": [
+      65.2,
+      69.25
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          64.425,
+          69.25
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          65.975,
+          69.25
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U46",
+    "xy": [
+      80.0,
+      103.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/RX_LO_N",
+        "xy": [
+          82.8625,
+          105.925
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/AMIGA_D0",
+        "xy": [
+          82.8625,
+          105.275
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/AMIGA_D1",
+        "xy": [
+          82.8625,
+          104.625
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/AMIGA_D2",
+        "xy": [
+          82.8625,
+          103.975
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/AMIGA_D3",
+        "xy": [
+          82.8625,
+          103.325
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/AMIGA_D4",
+        "xy": [
+          82.8625,
+          102.675
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/AMIGA_D5",
+        "xy": [
+          82.8625,
+          102.025
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/AMIGA_D6",
+        "xy": [
+          82.8625,
+          101.375
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/AMIGA_D7",
+        "xy": [
+          82.8625,
+          100.725
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/GND",
+        "xy": [
+          82.8625,
+          100.075
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/Z_D7",
+        "xy": [
+          77.1375,
+          100.075
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/Z_D6",
+        "xy": [
+          77.1375,
+          100.725
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/Z_D5",
+        "xy": [
+          77.1375,
+          101.375
+        ]
+      },
+      {
+        "number": "14",
+        "net": "/Z_D4",
+        "xy": [
+          77.1375,
+          102.025
+        ]
+      },
+      {
+        "number": "15",
+        "net": "/Z_D3",
+        "xy": [
+          77.1375,
+          102.675
+        ]
+      },
+      {
+        "number": "16",
+        "net": "/Z_D2",
+        "xy": [
+          77.1375,
+          103.325
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/Z_D1",
+        "xy": [
+          77.1375,
+          103.975
+        ]
+      },
+      {
+        "number": "18",
+        "net": "/Z_D0",
+        "xy": [
+          77.1375,
+          104.625
+        ]
+      },
+      {
+        "number": "19",
+        "net": "/BUS_DISABLE",
+        "xy": [
+          77.1375,
+          105.275
+        ]
+      },
+      {
+        "number": "20",
+        "net": "/3V3",
+        "xy": [
+          77.1375,
+          105.925
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C52",
+    "xy": [
+      77.1375,
+      52.3
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          77.1375,
+          51.525
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          77.1375,
+          53.075
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R117",
+    "xy": [
+      48.0,
+      42.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          48.0,
+          42.825
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/BUS_DISABLE",
+        "xy": [
+          48.0,
+          41.175
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C35",
+    "xy": [
+      40.0,
+      52.4
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          40.0,
+          53.175
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          40.0,
+          51.625
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R112",
+    "xy": [
+      48.5,
+      28.0
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          48.5,
+          27.175
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Host interface power guard/MAIN_SENSE",
+        "xy": [
+          48.5,
+          28.825
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U1",
+    "xy": [
+      30.0,
+      75.5
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB routing and physical recovery/FLASH_RP",
+        "xy": [
+          27.9,
+          74.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/USB routing and physical recovery/LINK_DP",
+        "xy": [
+          27.9,
+          75.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/USB routing and physical recovery/PC_DP",
+        "xy": [
+          27.9,
+          75.5
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/RP_DP",
+        "xy": [
+          27.9,
+          76.0
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/GND",
+        "xy": [
+          27.9,
+          76.5
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/RP_DM",
+        "xy": [
+          32.1,
+          76.5
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/USB routing and physical recovery/PC_DM",
+        "xy": [
+          32.1,
+          76.0
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/USB routing and physical recovery/LINK_DM",
+        "xy": [
+          32.1,
+          75.5
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/USB routing and physical recovery/FLASH_ESP",
+        "xy": [
+          32.1,
+          75.0
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/3V3",
+        "xy": [
+          32.1,
+          74.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C87",
+    "xy": [
+      61.8,
+      100.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          61.8,
+          101.275
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          61.8,
+          99.725
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U96",
+    "xy": [
+      49.0,
+      19.0
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/HOST_LDO_IN",
+        "xy": [
+          50.1375,
+          19.95
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          50.1375,
+          19.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/Host interface power guard/HOST_LDO_IN",
+        "xy": [
+          50.1375,
+          18.05
+        ]
+      },
+      {
+        "number": "4",
+        "net": "unconnected-(U96-NC-Pad4)",
+        "xy": [
+          47.8625,
+          18.05
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/3V3_BUS",
+        "xy": [
+          47.8625,
+          19.95
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U91",
+    "xy": [
+      56.0,
+      30.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/GUARD_OK_RAW",
+        "xy": [
+          54.8625,
+          29.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          54.8625,
+          30.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/3V3_BUS",
+        "xy": [
+          54.8625,
+          30.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/Host interface power guard/BUS_CT",
+        "xy": [
+          57.1375,
+          30.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/Host interface power guard/BUS_SENSE",
+        "xy": [
+          57.1375,
+          30.0
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/3V3_BUS",
+        "xy": [
+          57.1375,
+          29.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U99",
+    "xy": [
+      29.0,
+      19.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "unconnected-(U99-NC-Pad1)",
+        "xy": [
+          27.8625,
+          18.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/IRQ_REQ",
+        "xy": [
+          27.8625,
+          19.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/GND",
+        "xy": [
+          27.8625,
+          19.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/IRQ_REQ_C",
+        "xy": [
+          30.1375,
+          19.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/3V3",
+        "xy": [
+          30.1375,
+          18.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "J130",
+    "xy": [
+      -2.0,
+      7.8
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP32-S3 module and microSD/LED_PWR_A",
+        "xy": [
+          -2.0,
+          7.8
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          -2.0,
+          10.34
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C10",
+    "xy": [
+      4.5,
+      41.5
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP_EN",
+        "xy": [
+          4.5,
+          40.725
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          4.5,
+          42.275
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U79",
+    "xy": [
+      32.0,
+      83.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Hardware bus interlocks/LO_ACTIVE",
+        "xy": [
+          30.8625,
+          82.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/Hardware bus interlocks/HI_ACTIVE",
+        "xy": [
+          30.8625,
+          83.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/GND",
+        "xy": [
+          30.8625,
+          83.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/Hardware bus interlocks/ANY_LANE",
+        "xy": [
+          33.1375,
+          83.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/3V3",
+        "xy": [
+          33.1375,
+          82.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "D132",
+    "xy": [
+      9.0,
+      13.8
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/GND",
+        "xy": [
+          9.7875,
+          13.8
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP32-S3 module and microSD/LED_DISK_A",
+        "xy": [
+          8.2125,
+          13.8
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R133",
+    "xy": [
+      21.0,
+      15.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/ESP32-S3 module and microSD/LED_NET_GPIO",
+        "xy": [
+          21.0,
+          15.825
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          21.0,
+          14.175
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "R61",
+    "xy": [
+      35.5,
+      31.8
+    ],
+    "angle": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Host interface power guard/HOST_SENSE",
+        "xy": [
+          35.5,
+          30.975
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          35.5,
+          32.625
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "J31",
+    "xy": [
+      28.0,
+      9.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/GND",
+        "xy": [
+          28.0,
+          9.0
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP32-S3 module and microSD/ESP_TXD0",
+        "xy": [
+          30.54,
+          9.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/ESP32-S3 module and microSD/ESP_RXD0",
+        "xy": [
+          33.08,
+          9.0
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/ESP_EN",
+        "xy": [
+          35.62,
+          9.0
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/ESP_BOOT_N",
+        "xy": [
+          38.16,
+          9.0
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C82",
+    "xy": [
+      61.8,
+      93.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          61.8,
+          94.275
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          61.8,
+          92.725
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C118",
+    "xy": [
+      44.1375,
+      26.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3_BUS",
+        "xy": [
+          44.1375,
+          26.775
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          44.1375,
+          25.225
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C80",
+    "xy": [
+      42.8625,
+      78.0
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          42.8625,
+          78.775
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          42.8625,
+          77.225
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C91",
+    "xy": [
+      39.8,
+      17.5
+    ],
+    "angle": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/3V3",
+        "xy": [
+          39.8,
+          18.275
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/GND",
+        "xy": [
+          39.8,
+          16.725
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "C6",
+    "xy": [
+      21.0,
+      98.5
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/USB-C power and qualification/SOFT_START",
+        "xy": [
+          21.775,
+          98.5
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/VBUS_PROTECTED",
+        "xy": [
+          20.225,
+          98.5
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "U85",
+    "xy": [
+      67.5,
+      47.0
+    ],
+    "angle": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/Hardware bus interlocks/SAFE_BASE",
+        "xy": [
+          66.3625,
+          46.05
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/HOST_BERR_N",
+        "xy": [
+          66.3625,
+          47.0
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/GND",
+        "xy": [
+          66.3625,
+          47.95
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/Hardware bus interlocks/SAFE",
+        "xy": [
+          68.6375,
+          47.95
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/3V3",
+        "xy": [
+          68.6375,
+          46.05
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "D131",
+    "xy": [
+      3.5,
+      13.8
+    ],
+    "angle": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "/GND",
+        "xy": [
+          4.2875,
+          13.8
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/ESP32-S3 module and microSD/LED_NET_A",
+        "xy": [
+          2.7125,
+          13.8
+        ]
+      }
+    ]
+  }
+]

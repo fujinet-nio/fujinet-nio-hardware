@@ -1,0 +1,6 @@
+# R6 lessons
+R5 dense-layout Kelvin tests closed none of 15 selected joins, even with shove. This is evidence about populated R5, not clean R6. Start from actual pad ordering; test routing before freezing placement. A buffer rotation can remove crossing pressure; chip and bypass geometry must be assessed together.
+
+Native pcbnew removed-object wrappers must remain referenced until save/process exit in this environment. Temporary group/zone deletion lists caused SWIG lifetime errors during clean-copy preparation. No failed initialisation modified R5; the saved clean copy is the recovery point. Do not repeat initialisation.
+
+No R6 routing trial yet. No failed-routing conclusions yet.

@@ -1,0 +1,3 @@
+(version 1)
+(rule "Continuous inner ground reference" (condition "A.NetName != '/GND' && (A.Layer == 'In1.Cu' || A.Layer == 'In2.Cu')") (constraint disallow track zone))
+(rule "Ordinary through vias" (condition "A.Via_Type == 'Micro' || A.Via_Type == 'Blind/buried'") (constraint disallow via))

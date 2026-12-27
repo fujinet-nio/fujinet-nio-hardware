@@ -1,0 +1,20 @@
+{
+  "source": "../integrated-a500-r5/integrated-a500-r5.kicad_pcb",
+  "source_sha256": "51f08ba681685ddbd199e7bb4e1fdf27f17a219cd9151cb8a131cade5c910895",
+  "removed_zones": [
+    "",
+    "",
+    "",
+    "",
+    "R5 reserved buffer corridor"
+  ],
+  "initial_tracks": 0,
+  "footprints": 214,
+  "groups_removed": 53,
+  "board_bbox_mm": [
+    -6.05,
+    3.45,
+    111.1,
+    117.1
+  ]
+}
