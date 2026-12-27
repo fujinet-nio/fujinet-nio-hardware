@@ -1,0 +1,62 @@
+{
+  "before": {
+    "/Z_A6": {
+      "samples": 2016,
+      "outside": 353
+    },
+    "/Z_A3": {
+      "samples": 3618,
+      "outside": 724
+    },
+    "/Z_A13": {
+      "samples": 2367,
+      "outside": 347
+    },
+    "/Z_A12": {
+      "samples": 2502,
+      "outside": 383
+    },
+    "/Z_A9": {
+      "samples": 2295,
+      "outside": 298
+    }
+  },
+  "after": {
+    "/Z_A6": {
+      "samples": 2022,
+      "outside": 348
+    },
+    "/Z_A3": {
+      "samples": 3660,
+      "outside": 654
+    },
+    "/Z_A15": {
+      "samples": 2469,
+      "outside": 296
+    },
+    "/Z_A14": {
+      "samples": 2433,
+      "outside": 315
+    },
+    "/Z_A13": {
+      "samples": 2490,
+      "outside": 328
+    },
+    "/Z_A12": {
+      "samples": 2499,
+      "outside": 376
+    },
+    "/Z_A11": {
+      "samples": 2550,
+      "outside": 285
+    },
+    "/Z_A10": {
+      "samples": 2307,
+      "outside": 293
+    },
+    "/Z_A9": {
+      "samples": 2379,
+      "outside": 339
+    }
+  }
+}
