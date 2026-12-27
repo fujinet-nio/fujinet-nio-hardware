@@ -14,3 +14,5 @@ Production routing and fabrication require later review. Connectivity alone is i
 Optional revised-placement trial remains unused; there is no measured obstruction supporting a revision. Paused for review, not a production-routing acceptance.
 
 Owner-approved continuation: repeat identical Trial 01 placement/scope with a 12-hour internal budget, no external watchdog. Standalone runner committed; owner will launch. This is a duration-only repeat, not the optional revised-placement trial. Await result review before further work.
+
+Extended trial review complete: 661 joins closed, 75 remain (20 excluded USB). Partial routability demonstrated; critical electrical quality and full connectivity remain unmet. Review evidence committed separately; root PCB remains unrouted. Await focused critical-routing approval.

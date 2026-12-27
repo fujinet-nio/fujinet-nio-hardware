@@ -1,3 +1,5 @@
+> Current status: the owner-run extended Trial 01 completed with **736 → 75 joins**. See [the latest review](trials/01-long-20261227T170611Z-saboxuhu/REVIEW.md) and STATUS.md. The original ten-minute outcome below is historical.
+
 # FujiNet A500 R6 — Milestone 1 review
 
 **Recommendation: do not freeze placement or start production routing. The first routability test is inconclusive.** The clean R6 project and whole-board provisional placement are committed; R5 and every R5 candidate are untouched. Read STATUS.md first when resuming.

@@ -10,3 +10,8 @@ Native DRC truncates unconnected listings at 499 on this board. Use pcbnew Build
 Trial 01 (Kelvin 0.2.0, 211 selected nets, --shove, --force, internal/external 600 s): timed out after 600.080 s with empty logs and no saved copper. The input/output have 736 native joins. This does not establish that the placement is blocked, nor that no internal routes were found. A retry is worthwhile only under a reviewed plan that yields partial saved evidence; no placement-specific retry is justified by this result. Second trial unused.
 
 For the approved long repeat, eliminate the external watchdog so Kelvin can complete its own save/check path under the 12-hour internal budget. The preparation-only runner test validated extraction and post-checks without consuming a routing trial. Long-run routing outcome remains unknown.
+
+## Owner-run extended Trial 01 — reviewed
+The identical placement/scope completed in 1749.645 s with a 12-hour internal budget and no external watchdog: 736 → 75 joins. Thus the earlier ten-minute timeout did not establish a layout failure. Walkaround closed 655, shove added six; 20 of the remaining joins are excluded USB, 55 are targeted opens. No need to repeat the same full-board run.
+
+Connectivity is useful but power/clock quality remains separate: RP_LX and two DVDD joins are open, connected main rails are narrow/branched, QSPI uses two vias per signal, and XOUT uses two vias. Ground-plane continuity must be checked around antipads even when no inner signal tracks exist. Prioritise critical circuits and USB space before locking the 661 completed connections. See the extended trial REVIEW.md and metrics; no further routing occurred during review.

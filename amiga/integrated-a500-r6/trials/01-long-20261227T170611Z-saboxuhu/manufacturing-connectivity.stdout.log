@@ -1,0 +1,1 @@
+{"identity_and_pad_nets_preserved": true, "J40_exact_pad_geometry_preserved": true, "outline_preserved": true, "joins": 75, "parity": 0, "vias": 577, "violations": {"hole_clearance": 4, "silk_overlap": 61, "silk_over_copper": 64, "lib_footprint_mismatch": 1, "silk_edge_clearance": 1}}

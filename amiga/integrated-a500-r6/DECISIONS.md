@@ -25,3 +25,5 @@ Retained mechanical limits: ESP antenna all-layer exclusion x=-26.75..-5.75, y=6
 Milestone 1 outcome: retain provisional placement; do not freeze. Trial 01 hit the external 600 s cap with no saved result, so no physical failure area or justified second placement trial can be inferred. A partial-result test plan must be reviewed next.
 
 Superseding the paused trial recommendation: owner approved a duration-only repeat of Trial 01. Pin 22e9d0ea input/scope, preserve shove and checks, set 43200 seconds internally and remove external timeout. Retain raw and separately refilled results; no automatic transfer. Owner executes the standalone script. Unlimited mode was not assumed.
+
+Extended-trial review decision: retain the 75-join experimental result as a worthwhile development checkpoint, not a placement freeze or production transfer. Prioritise RP power/crystal/flash returns and USB space before completing ordinary bus/control nets. No design edits made in review.

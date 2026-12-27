@@ -1,0 +1,29 @@
+Saving because of --force, although blocked: true
+persisted: false
+replayed: false
+saved:
+  accept: "do {save: true, accept: [\"capped\"]}"
+  differs[1]: "unconnected_items: 499 before, 75 after"
+  no: capped
+  why: "a rule has more errors than are listed, so a new one cannot be ruled out"
+verify:
+  drc:
+    better[1]{fewer,rule,severity}:
+      424,unconnected_items,error
+    coverage:
+      input: live
+      parity: compared
+      tracks: all
+      zones: as_filled
+    errors[2]: 503,79
+    not_countable[1]: unconnected_items
+    scope: board
+    warnings[2]: 127,127
+  erc:
+    coverage:
+      input: live
+    errors[2]: 31,31
+    scope: schematic
+    warnings[2]: 0,0
+  library_checks: ran against 225 symbol and 156 footprint libraries
+  revision: 1
