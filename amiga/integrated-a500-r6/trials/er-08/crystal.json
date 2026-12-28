@@ -1,0 +1,315 @@
+{
+  "sha256": "2d16ede3510ce5d3a05a93968bd5e60c8a30a75b15b7a109762d2be95895ec9c",
+  "parts": {
+    "U20": "RP2350B",
+    "Y20": "ABM8-272-T3 12MHz",
+    "R21": "1k",
+    "C21": "15p C0G",
+    "C22": "15p C0G"
+  },
+  "routes": {
+    "RP_XIN": {
+      "pieces_mm": {
+        "U20.30 to Y20.1": 6.7509,
+        "Y20.1 to C21.1": 1.875
+      },
+      "points": [
+        [
+          58.2,
+          55.1
+        ],
+        [
+          58.2,
+          53.56
+        ],
+        [
+          57.86,
+          53.22
+        ],
+        [
+          57.86,
+          50.44
+        ],
+        [
+          58.85,
+          49.45
+        ],
+        [
+          58.85,
+          48.9
+        ],
+        [
+          60.725,
+          48.9
+        ]
+      ],
+      "widths": [
+        0.18
+      ],
+      "outside_In1_mm": 0,
+      "outside_In2_mm": 0,
+      "outside_both_mm": 0
+    },
+    "RP_XOUT": {
+      "pieces_mm": {
+        "U20.31 to R21.2": 8.93168
+      },
+      "points": [
+        [
+          57.8,
+          55.1
+        ],
+        [
+          57.8,
+          53.81
+        ],
+        [
+          57.48,
+          53.49
+        ],
+        [
+          57.48,
+          50.68
+        ],
+        [
+          56.95,
+          50.15
+        ],
+        [
+          54.995,
+          50.15
+        ],
+        [
+          54.32,
+          50.825
+        ],
+        [
+          53.6,
+          50.825
+        ]
+      ],
+      "widths": [
+        0.18
+      ],
+      "outside_In1_mm": 0,
+      "outside_In2_mm": 0,
+      "outside_both_mm": 0
+    },
+    "XTAL_OUT": {
+      "pieces_mm": {
+        "R21.1 to C22.1": 2.9617,
+        "C22.1 to Y20.3": 2.375
+      },
+      "points": [
+        [
+          53.6,
+          49.175
+        ],
+        [
+          54.775,
+          48.0
+        ],
+        [
+          54.775,
+          46.7
+        ],
+        [
+          57.15,
+          46.7
+        ]
+      ],
+      "widths": [
+        0.2
+      ],
+      "outside_In1_mm": 0,
+      "outside_In2_mm": 0,
+      "outside_both_mm": 0
+    }
+  },
+  "ground": {
+    "C21.2": {
+      "path": [
+        [
+          62.275,
+          48.9
+        ],
+        [
+          63.125,
+          48.9
+        ]
+      ],
+      "mm": 0.85,
+      "planes": [
+        true,
+        true
+      ]
+    },
+    "C22.2": {
+      "path": [
+        [
+          53.225,
+          46.7
+        ],
+        [
+          52.78,
+          47.145
+        ],
+        [
+          52.78,
+          47.6
+        ]
+      ],
+      "mm": 1.08433,
+      "planes": [
+        true,
+        true
+      ]
+    },
+    "Y20.2": {
+      "path": [
+        [
+          58.85,
+          46.7
+        ],
+        [
+          57.8,
+          47.75
+        ]
+      ],
+      "mm": 1.48492,
+      "planes": [
+        true,
+        true
+      ]
+    },
+    "Y20.4": {
+      "path": [
+        [
+          57.15,
+          48.9
+        ],
+        [
+          56.05,
+          48.9
+        ]
+      ],
+      "mm": 1.1,
+      "planes": [
+        true,
+        true
+      ]
+    }
+  },
+  "prior": [
+    {
+      "sha256": "169522858e50c9e0e7ce61b541ee52794a16714bd875c8d8800b72d32ff3daa6",
+      "differences": []
+    },
+    {
+      "sha256": "469be47eaf42b981ef2f0a562869f3f03aa5afbd4a85105743afe98cecec07fb",
+      "differences": []
+    }
+  ],
+  "local_swclk_gaps_mm": [
+    [
+      "Z_A21",
+      0.21
+    ],
+    [
+      "Z_A21",
+      0.21
+    ],
+    [
+      "Z_A21",
+      0.298
+    ],
+    [
+      "Z_A21",
+      0.1355
+    ],
+    [
+      "XTAL_OUT",
+      0.1375
+    ]
+  ],
+  "body_grid": {
+    "both": 20000
+  },
+  "front_edge_gap_mm": {
+    "RP_XIN / 3V3": 0.134807,
+    "RP_XIN / RP_DVDD": 0.57,
+    "RP_XIN / Z_D3": 0.464394,
+    "RP_XIN / Z_D2": 0.799106,
+    "RP_XIN / RP_SWCLK": 0.97,
+    "XTAL_OUT / RP_SWCLK": 0.1375,
+    "RP_XOUT / 3V3": 0.534807,
+    "RP_XOUT / RP_DVDD": 0.17,
+    "RP_XOUT / RP_SWCLK": 0.300009,
+    "RP_XOUT / Z_D3": 0.818599,
+    "RP_XOUT / RP_SWDIO": 0.97,
+    "XTAL_OUT / Z_A19": 0.716068,
+    "XTAL_OUT / Z_A21": 0.472296
+  },
+  "rear_projection_mm": {
+    "/RX_LO_N": {
+      "overlap": 1.1492,
+      "either_plane_missing": 0.0,
+      "both_missing": 0.0
+    },
+    "/Z_A23": {
+      "overlap": 2.5951,
+      "either_plane_missing": 0.0,
+      "both_missing": 0.0
+    },
+    "/Z_A22": {
+      "overlap": 1.845,
+      "either_plane_missing": 0.0,
+      "both_missing": 0.0
+    },
+    "/Z_A19": {
+      "overlap": 1.5131,
+      "either_plane_missing": 0.0,
+      "both_missing": 0.0
+    },
+    "/Z_A21": {
+      "overlap": 3.9683,
+      "either_plane_missing": 0.0,
+      "both_missing": 0.0
+    },
+    "/Z_D0": {
+      "overlap": 0.3699,
+      "either_plane_missing": 0.0,
+      "both_missing": 0.0
+    },
+    "/Z_D1": {
+      "overlap": 1.6611,
+      "either_plane_missing": 0.0,
+      "both_missing": 0.0
+    },
+    "/Z_D2": {
+      "overlap": 3.4985,
+      "either_plane_missing": 0.0,
+      "both_missing": 0.0
+    },
+    "/Z_D3": {
+      "overlap": 1.175,
+      "either_plane_missing": 0.0,
+      "both_missing": 0.0
+    },
+    "/Z_D5": {
+      "overlap": 2.0243,
+      "either_plane_missing": 0.0,
+      "both_missing": 0.0
+    },
+    "/Z_D6": {
+      "overlap": 1.9984,
+      "either_plane_missing": 0.0,
+      "both_missing": 0.0
+    },
+    "/Z_D7": {
+      "overlap": 1.8984,
+      "either_plane_missing": 0.0,
+      "both_missing": 0.0
+    }
+  }
+}

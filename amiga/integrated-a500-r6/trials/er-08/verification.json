@@ -1,0 +1,14 @@
+{
+  "version": "10.0.8",
+  "baseline": "ER 07 saved candidate",
+  "drc_identities_unchanged": true,
+  "findings": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity": 0,
+  "opens": 0
+}
