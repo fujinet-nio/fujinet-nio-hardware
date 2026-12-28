@@ -1,0 +1,22 @@
+{
+  "kicad": "10.0.8",
+  "sha256": "469be47eaf42b981ef2f0a562869f3f03aa5afbd4a85105743afe98cecec07fb",
+  "unconnected": 0,
+  "parity": 0,
+  "drc_counts": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "identical_reports": [
+    "host02_bus.json",
+    "host03_address.json",
+    "host06_power.json",
+    "host07_links.json",
+    "host08_links.json",
+    "host09_links.json",
+    "host10_links.json"
+  ]
+}
