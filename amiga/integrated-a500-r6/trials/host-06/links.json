@@ -1,0 +1,44 @@
+{
+  "/Z_A19": {
+    "connected": [
+      "U20.19",
+      "U42.16",
+      "U66.5"
+    ],
+    "outstanding": []
+  },
+  "/Z_A20": {
+    "connected": [
+      "U20.20",
+      "U42.15"
+    ],
+    "outstanding": [
+      "U64.3"
+    ]
+  },
+  "/Z_A21": {
+    "connected": [
+      "U20.21",
+      "U42.14"
+    ],
+    "outstanding": [
+      "U66.13"
+    ]
+  },
+  "/Z_A22": {
+    "connected": [
+      "U20.22",
+      "U42.13",
+      "U66.2"
+    ],
+    "outstanding": []
+  },
+  "/Z_A23": {
+    "connected": [
+      "U20.23",
+      "U42.12",
+      "U66.1"
+    ],
+    "outstanding": []
+  }
+}

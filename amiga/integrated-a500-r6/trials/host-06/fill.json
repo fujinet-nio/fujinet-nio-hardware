@@ -1,0 +1,86 @@
+{
+  "/Z_A18": {
+    "mm": 10.853,
+    "vias": 0,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_A21": {
+    "mm": 12.629,
+    "vias": 0,
+    "outside_mm": 0.697,
+    "outside_beyond_0_8mm": 0.697
+  },
+  "/Z_A22_0": {
+    "mm": 13.817,
+    "vias": 0,
+    "outside_mm": 1.692,
+    "outside_beyond_0_8mm": 1.692
+  },
+  "/Z_A22_1": {
+    "mm": 52.457,
+    "vias": 3,
+    "outside_mm": 3.661,
+    "outside_beyond_0_8mm": 0.175
+  },
+  "/Z_A23_0": {
+    "mm": 15.004,
+    "vias": 0,
+    "outside_mm": 2.016,
+    "outside_beyond_0_8mm": 2.016
+  },
+  "/Z_A23_1": {
+    "mm": 52.521,
+    "vias": 3,
+    "outside_mm": 3.055,
+    "outside_beyond_0_8mm": 0.449
+  },
+  "/DATA_DRIVE": {
+    "mm": 13.963,
+    "vias": 0,
+    "outside_mm": 0.887,
+    "outside_beyond_0_8mm": 0.887
+  },
+  "/Hardware bus interlocks/LO_ACTIVE": {
+    "mm": 6.102,
+    "vias": 1,
+    "outside_mm": 2.093,
+    "outside_beyond_0_8mm": 1.054
+  },
+  "/RX_HI_N": {
+    "mm": 6.424,
+    "vias": 1,
+    "outside_mm": 0.946,
+    "outside_beyond_0_8mm": 0.399
+  },
+  "/3V3": {
+    "mm": 8.395,
+    "vias": 0,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/GND_0": {
+    "mm": 0.953,
+    "vias": 1,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/GND_1": {
+    "mm": 0.82,
+    "vias": 0,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Hardware bus interlocks/CYCLE_OK": {
+    "mm": 10.028,
+    "vias": 1,
+    "outside_mm": 2.389,
+    "outside_beyond_0_8mm": 1.023
+  },
+  "/Z_A19": {
+    "mm": 55.748,
+    "vias": 2,
+    "outside_mm": 6.409,
+    "outside_beyond_0_8mm": 3.734
+  }
+}

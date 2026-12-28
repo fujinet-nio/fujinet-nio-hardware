@@ -1,0 +1,22 @@
+{
+  "U66.13": {
+    "net": "/Z_A21",
+    "local_exit": "possible via",
+    "front_boundary": [],
+    "hypothetical_track_and_via_omissions": {}
+  },
+  "U64.3": {
+    "net": "/Z_A20",
+    "local_exit": null,
+    "front_boundary": [
+      "/3V3",
+      "/Hardware bus interlocks/A20_LOW",
+      "/Hardware bus interlocks/AS_ACTIVE"
+    ],
+    "hypothetical_track_and_via_omissions": {
+      "/3V3": "front reaches window",
+      "/Hardware bus interlocks/A20_LOW": "possible via",
+      "/Hardware bus interlocks/AS_ACTIVE": "possible via"
+    }
+  }
+}

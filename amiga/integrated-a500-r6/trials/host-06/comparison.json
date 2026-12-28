@@ -1,0 +1,142 @@
+{
+  "before": {
+    "/RX_HI_N": {
+      "samples": 6513,
+      "outside": 1065
+    },
+    "/RP2350B and support/RP_DVDD": {
+      "samples": 4593,
+      "outside": 1050
+    },
+    "/RX_LO_N": {
+      "samples": 8880,
+      "outside": 1368
+    },
+    "/Hardware bus interlocks/LO_ACTIVE": {
+      "samples": 8730,
+      "outside": 1466
+    },
+    "/Hardware bus interlocks/CYCLE_OK": {
+      "samples": 6120,
+      "outside": 1428
+    },
+    "/Z_A23": {
+      "samples": 4422,
+      "outside": 589
+    },
+    "/Z_A22": {
+      "samples": 4284,
+      "outside": 644
+    },
+    "/Z_A19": {
+      "samples": 10575,
+      "outside": 1106
+    },
+    "/Z_A21": {
+      "samples": 4134,
+      "outside": 589
+    },
+    "/Z_A20": {
+      "samples": 3354,
+      "outside": 381
+    },
+    "/Z_A18": {
+      "samples": 4419,
+      "outside": 500
+    },
+    "/RP2350B and support/RP_XIN": {
+      "samples": 1062,
+      "outside": 0
+    },
+    "/RP2350B and support/RP_SWDIO": {
+      "samples": 11418,
+      "outside": 1395
+    },
+    "/RP2350B and support/RP_SWCLK": {
+      "samples": 13800,
+      "outside": 1457
+    },
+    "/RP2350B and support/RP_XOUT": {
+      "samples": 1104,
+      "outside": 0
+    },
+    "/DATA_DRIVE": {
+      "samples": 2976,
+      "outside": 378
+    },
+    "/BUS_READY_C": {
+      "samples": 1986,
+      "outside": 419
+    }
+  },
+  "after": {
+    "/RX_HI_N": {
+      "samples": 6483,
+      "outside": 1043
+    },
+    "/RP2350B and support/RP_DVDD": {
+      "samples": 4593,
+      "outside": 1050
+    },
+    "/RX_LO_N": {
+      "samples": 8880,
+      "outside": 1416
+    },
+    "/Hardware bus interlocks/LO_ACTIVE": {
+      "samples": 8835,
+      "outside": 1455
+    },
+    "/Hardware bus interlocks/CYCLE_OK": {
+      "samples": 6105,
+      "outside": 1426
+    },
+    "/Z_A23": {
+      "samples": 10824,
+      "outside": 1136
+    },
+    "/Z_A22": {
+      "samples": 10689,
+      "outside": 1243
+    },
+    "/Z_A19": {
+      "samples": 10848,
+      "outside": 1379
+    },
+    "/Z_A21": {
+      "samples": 4194,
+      "outside": 640
+    },
+    "/Z_A20": {
+      "samples": 3354,
+      "outside": 381
+    },
+    "/Z_A18": {
+      "samples": 4482,
+      "outside": 500
+    },
+    "/RP2350B and support/RP_XIN": {
+      "samples": 1062,
+      "outside": 0
+    },
+    "/RP2350B and support/RP_SWDIO": {
+      "samples": 11418,
+      "outside": 1395
+    },
+    "/RP2350B and support/RP_SWCLK": {
+      "samples": 13800,
+      "outside": 1503
+    },
+    "/RP2350B and support/RP_XOUT": {
+      "samples": 1104,
+      "outside": 0
+    },
+    "/DATA_DRIVE": {
+      "samples": 2991,
+      "outside": 444
+    },
+    "/BUS_READY_C": {
+      "samples": 1986,
+      "outside": 477
+    }
+  }
+}
