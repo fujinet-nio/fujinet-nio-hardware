@@ -1,0 +1,262 @@
+{
+  "before": {
+    "/Z_D8": {
+      "samples": 2952,
+      "outside": 605
+    },
+    "/Z_D9": {
+      "samples": 2760,
+      "outside": 554
+    },
+    "/Z_D10": {
+      "samples": 2766,
+      "outside": 603
+    },
+    "/Z_D11": {
+      "samples": 3228,
+      "outside": 726
+    },
+    "/Z_D12": {
+      "samples": 3585,
+      "outside": 965
+    },
+    "/Z_D13": {
+      "samples": 2787,
+      "outside": 599
+    },
+    "/Z_D14": {
+      "samples": 2802,
+      "outside": 532
+    },
+    "/Z_D15": {
+      "samples": 3234,
+      "outside": 627
+    },
+    "/AMIGA_D15": {
+      "samples": 11145,
+      "outside": 1687
+    },
+    "/AMIGA_D14": {
+      "samples": 18783,
+      "outside": 682
+    },
+    "/AMIGA_D13": {
+      "samples": 19128,
+      "outside": 627
+    },
+    "/AMIGA_D12": {
+      "samples": 15420,
+      "outside": 2628
+    },
+    "/AMIGA_D11": {
+      "samples": 18786,
+      "outside": 543
+    },
+    "/AMIGA_D10": {
+      "samples": 18609,
+      "outside": 418
+    },
+    "/AMIGA_D9": {
+      "samples": 18693,
+      "outside": 414
+    },
+    "/AMIGA_D8": {
+      "samples": 18798,
+      "outside": 457
+    },
+    "/AMIGA_D0": {
+      "samples": 16275,
+      "outside": 672
+    },
+    "/AMIGA_D1": {
+      "samples": 16803,
+      "outside": 383
+    },
+    "/AMIGA_D2": {
+      "samples": 17298,
+      "outside": 383
+    },
+    "/AMIGA_D3": {
+      "samples": 17793,
+      "outside": 384
+    },
+    "/AMIGA_D7": {
+      "samples": 18579,
+      "outside": 662
+    },
+    "/AMIGA_D4": {
+      "samples": 18297,
+      "outside": 386
+    },
+    "/AMIGA_D6": {
+      "samples": 18753,
+      "outside": 577
+    },
+    "/AMIGA_D5": {
+      "samples": 18858,
+      "outside": 513
+    },
+    "/Z_D0": {
+      "samples": 4119,
+      "outside": 664
+    },
+    "/Z_D1": {
+      "samples": 4350,
+      "outside": 690
+    },
+    "/Z_D2": {
+      "samples": 4506,
+      "outside": 678
+    },
+    "/Z_D3": {
+      "samples": 5103,
+      "outside": 807
+    },
+    "/Z_D4": {
+      "samples": 8895,
+      "outside": 941
+    },
+    "/Z_D5": {
+      "samples": 4899,
+      "outside": 424
+    },
+    "/Z_D6": {
+      "samples": 4209,
+      "outside": 693
+    },
+    "/Z_D7": {
+      "samples": 6372,
+      "outside": 1015
+    }
+  },
+  "after": {
+    "/Z_D8": {
+      "samples": 2952,
+      "outside": 605
+    },
+    "/Z_D9": {
+      "samples": 2760,
+      "outside": 554
+    },
+    "/Z_D10": {
+      "samples": 2766,
+      "outside": 603
+    },
+    "/Z_D11": {
+      "samples": 3228,
+      "outside": 726
+    },
+    "/Z_D12": {
+      "samples": 3585,
+      "outside": 965
+    },
+    "/Z_D13": {
+      "samples": 2787,
+      "outside": 599
+    },
+    "/Z_D14": {
+      "samples": 2802,
+      "outside": 532
+    },
+    "/Z_D15": {
+      "samples": 3234,
+      "outside": 627
+    },
+    "/AMIGA_D15": {
+      "samples": 11145,
+      "outside": 1687
+    },
+    "/AMIGA_D14": {
+      "samples": 18783,
+      "outside": 682
+    },
+    "/AMIGA_D13": {
+      "samples": 19128,
+      "outside": 627
+    },
+    "/AMIGA_D12": {
+      "samples": 15420,
+      "outside": 2628
+    },
+    "/AMIGA_D11": {
+      "samples": 18786,
+      "outside": 543
+    },
+    "/AMIGA_D10": {
+      "samples": 18609,
+      "outside": 418
+    },
+    "/AMIGA_D9": {
+      "samples": 18693,
+      "outside": 414
+    },
+    "/AMIGA_D8": {
+      "samples": 18798,
+      "outside": 457
+    },
+    "/AMIGA_D0": {
+      "samples": 16275,
+      "outside": 672
+    },
+    "/AMIGA_D1": {
+      "samples": 16803,
+      "outside": 383
+    },
+    "/AMIGA_D2": {
+      "samples": 17298,
+      "outside": 383
+    },
+    "/AMIGA_D3": {
+      "samples": 17793,
+      "outside": 384
+    },
+    "/AMIGA_D7": {
+      "samples": 18579,
+      "outside": 662
+    },
+    "/AMIGA_D4": {
+      "samples": 18297,
+      "outside": 386
+    },
+    "/AMIGA_D6": {
+      "samples": 18753,
+      "outside": 577
+    },
+    "/AMIGA_D5": {
+      "samples": 18858,
+      "outside": 513
+    },
+    "/Z_D0": {
+      "samples": 4119,
+      "outside": 664
+    },
+    "/Z_D1": {
+      "samples": 4350,
+      "outside": 690
+    },
+    "/Z_D2": {
+      "samples": 4506,
+      "outside": 678
+    },
+    "/Z_D3": {
+      "samples": 5103,
+      "outside": 807
+    },
+    "/Z_D4": {
+      "samples": 8895,
+      "outside": 941
+    },
+    "/Z_D5": {
+      "samples": 4899,
+      "outside": 424
+    },
+    "/Z_D6": {
+      "samples": 4209,
+      "outside": 693
+    },
+    "/Z_D7": {
+      "samples": 6372,
+      "outside": 1015
+    }
+  }
+}

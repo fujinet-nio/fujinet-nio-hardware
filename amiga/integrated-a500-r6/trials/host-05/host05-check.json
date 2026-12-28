@@ -1,0 +1,99 @@
+{
+  "source_sha256": "bf7c489084f2dc82f69f60e98773a09bec1c89eb19e5bd30062eab3c9924bfca",
+  "candidate_sha256": "aa1e5f84b3c3f8e1ff00b7be8ad26a6ffcff4b6e609f753f004f358b4873ae1c",
+  "before": {
+    "by_net": {
+      "/DATA_DRIVE": {
+        "vias": 2,
+        "mm": 23.7678
+      },
+      "/Hardware bus interlocks/LO_ACTIVE": {
+        "vias": 8,
+        "mm": 71.5045
+      },
+      "/RX_HI_N": {
+        "vias": 6,
+        "mm": 53.7716
+      },
+      "/3V3": {
+        "vias": 34,
+        "mm": 805.7861
+      },
+      "/Z_A19": {
+        "vias": 2,
+        "mm": 27.6903
+      }
+    },
+    "vias": 759
+  },
+  "after": {
+    "by_net": {
+      "/DATA_DRIVE": {
+        "vias": 2,
+        "mm": 24.2483
+      },
+      "/Hardware bus interlocks/LO_ACTIVE": {
+        "vias": 8,
+        "mm": 71.7613
+      },
+      "/RX_HI_N": {
+        "vias": 6,
+        "mm": 53.5798
+      },
+      "/3V3": {
+        "vias": 34,
+        "mm": 805.9962
+      },
+      "/Z_A19": {
+        "vias": 6,
+        "mm": 87.1357
+      }
+    },
+    "vias": 763
+  },
+  "kicad": "10.0.8",
+  "fixed": {
+    "/Z_A19": 1
+  },
+  "added_items": {
+    "/3V3": 4,
+    "/RX_HI_N": 5,
+    "/Hardware bus interlocks/LO_ACTIVE": 5,
+    "/Z_A19": 23,
+    "/DATA_DRIVE": 5
+  },
+  "removed_items": {
+    "/3V3": 2,
+    "/RX_HI_N": 4,
+    "/Hardware bus interlocks/LO_ACTIVE": 3,
+    "/DATA_DRIVE": 1
+  },
+  "remaining": {
+    "/ACK_REQ_C": 1,
+    "/Hardware bus interlocks/ANY_LANE": 1,
+    "/Z_A23": 1,
+    "/Z_A22": 1,
+    "/Z_A21": 1,
+    "/A500 socket and input buffers/AMIGA_AS_N": 1,
+    "/Z_AS_N": 1,
+    "/Z_A20": 1,
+    "/Z_LDS_N": 1,
+    "/Z_UDS_N": 1,
+    "/Z_READ": 1,
+    "/WAIT_SINK": 1,
+    "/IRQ_SINK": 1,
+    "/TX_LO_N": 1,
+    "/ACK_REQ": 1,
+    "/A500 socket and input buffers/AMIGA_UDS_N": 1
+  },
+  "joins": 16,
+  "drc_after": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}

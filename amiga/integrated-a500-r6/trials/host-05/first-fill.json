@@ -1,0 +1,26 @@
+{
+  "/DATA_DRIVE": {
+    "mm": 12.87,
+    "vias": 0,
+    "outside_mm": 0.35,
+    "outside_beyond_0_8mm": 0.35
+  },
+  "/Hardware bus interlocks/LO_ACTIVE": {
+    "mm": 5.257,
+    "vias": 1,
+    "outside_mm": 2.172,
+    "outside_beyond_0_8mm": 1.046
+  },
+  "/RX_HI_N": {
+    "mm": 6.684,
+    "vias": 1,
+    "outside_mm": 1.732,
+    "outside_beyond_0_8mm": 0.696
+  },
+  "/Z_A19": {
+    "mm": 69.257,
+    "vias": 4,
+    "outside_mm": 10.942,
+    "outside_beyond_0_8mm": 7.067
+  }
+}
