@@ -1,0 +1,50 @@
+{
+  "source_sha256": "305bc7a9220dcd49aafd53d6a1469803f687b2aa0be65231a5cd480f1048caeb",
+  "candidate_sha256": "dcac52dfe420949615c8411a18c4c8924783ded0cb413c402b62426732fa8b02",
+  "before": {
+    "by_net": {
+      "/VBUS_PROTECTED": {
+        "vias": 8,
+        "mm": 68.6949
+      },
+      "/GND": {
+        "vias": 120,
+        "mm": 1005.5301
+      }
+    },
+    "vias": 915
+  },
+  "after": {
+    "by_net": {
+      "/VBUS_PROTECTED": {
+        "vias": 10,
+        "mm": 43.5814
+      },
+      "/GND": {
+        "vias": 123,
+        "mm": 1006.5351
+      }
+    },
+    "vias": 920
+  },
+  "kicad": "10.0.8",
+  "fixed": {},
+  "added_items": {
+    "/GND": 5,
+    "/VBUS_PROTECTED": 11
+  },
+  "removed_items": {
+    "/VBUS_PROTECTED": 12
+  },
+  "remaining": {},
+  "joins": 0,
+  "drc_after": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}

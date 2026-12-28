@@ -1,0 +1,114 @@
+{
+  "before": {
+    "/WAIT_SINK": {
+      "mm": 107.2757,
+      "vias": 12,
+      "outside_mm": 14.9277
+    }
+  },
+  "after": {
+    "/WAIT_SINK": {
+      "mm": 107.2757,
+      "vias": 12,
+      "outside_mm": 14.9277
+    }
+  },
+  "nearby": {
+    "/3V3_BUS": {
+      "samples": 163,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/3V3": {
+      "samples": 204,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/3V3_AON": {
+      "samples": 124,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Host interface power guard/HOST_LDO_IN": {
+      "samples": 57,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/AMIGA_5V": {
+      "samples": 426,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/VBUS_PROTECTED": {
+      "samples": 106,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Host interface power guard/GUARD_OK_RAW": {
+      "samples": 99,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Protected USB input/EFUSE_DVDT": {
+      "samples": 60,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/AMIGA_D14": {
+      "samples": 114,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/AMIGA_D13": {
+      "samples": 99,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/AMIGA_D11": {
+      "samples": 70,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/ESP_EN": {
+      "samples": 59,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/ESP32-S3 module and microSD/ESP_TXD0": {
+      "samples": 57,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/ACK_REQ_C": {
+      "samples": 68,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Hardware bus interlocks/ANY_LANE": {
+      "samples": 94,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Hardware bus interlocks/SAFE": {
+      "samples": 60,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/IRQ_SINK": {
+      "samples": 268,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/USB routing and physical recovery/RP_BOOT_PULL": {
+      "samples": 133,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Hardware bus interlocks/SAFE_BASE": {
+      "samples": 106,
+      "lost_mm": 0,
+      "gained_mm": 0
+    }
+  },
+  "changed_via_sites": 17
+}

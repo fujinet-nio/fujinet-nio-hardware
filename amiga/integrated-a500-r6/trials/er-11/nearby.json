@@ -1,0 +1,54 @@
+{
+  "before": {
+    "/WAIT_SINK": {
+      "mm": 107.2757,
+      "vias": 12,
+      "outside_mm": 14.9277
+    }
+  },
+  "after": {
+    "/WAIT_SINK": {
+      "mm": 107.2757,
+      "vias": 12,
+      "outside_mm": 14.9277
+    }
+  },
+  "nearby": {
+    "/VBUS_C": {
+      "samples": 51,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/ESP_EN": {
+      "samples": 256,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/3V3_AON": {
+      "samples": 94,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/VBUS_PROTECTED": {
+      "samples": 222,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/USB routing and physical recovery/PC_DP": {
+      "samples": 180,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/USB routing and physical recovery/PC_DM": {
+      "samples": 188,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/ESP_BOOT_N": {
+      "samples": 41,
+      "lost_mm": 0,
+      "gained_mm": 0
+    }
+  },
+  "changed_via_sites": 5
+}

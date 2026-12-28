@@ -1,0 +1,274 @@
+{
+  "U96.2": {
+    "pad_mm": [
+      50.1375,
+      10.0
+    ],
+    "via_mm": [
+      51.1875,
+      10
+    ],
+    "old_nearest_GND_via_mm": 24.5394,
+    "new_direct_distance_mm": 1.05,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "U95.2": {
+    "pad_mm": [
+      64.1375,
+      10.0
+    ],
+    "via_mm": [
+      65.1875,
+      10
+    ],
+    "old_nearest_GND_via_mm": 17.5652,
+    "new_direct_distance_mm": 1.05,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "C110.2": {
+    "pad_mm": [
+      67.575,
+      11.0
+    ],
+    "via_mm": [
+      68.425,
+      11
+    ],
+    "old_nearest_GND_via_mm": 14.5651,
+    "new_direct_distance_mm": 0.85,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "C111.2": {
+    "pad_mm": [
+      52.0,
+      14.975
+    ],
+    "via_mm": [
+      51.1,
+      14.975
+    ],
+    "old_nearest_GND_via_mm": 19.3089,
+    "new_direct_distance_mm": 0.9,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "C112.2": {
+    "pad_mm": [
+      44.225,
+      11.0
+    ],
+    "via_mm": [
+      44.225,
+      10.1
+    ],
+    "old_nearest_GND_via_mm": 25.4647,
+    "new_direct_distance_mm": 0.9,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "C113.2": {
+    "pad_mm": [
+      78.2,
+      10.0
+    ],
+    "via_mm": [
+      78.2,
+      8.8
+    ],
+    "old_nearest_GND_via_mm": 10.7557,
+    "new_direct_distance_mm": 1.2,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "C117.2": {
+    "pad_mm": [
+      47.3,
+      96.0
+    ],
+    "via_mm": [
+      46.1,
+      94.8
+    ],
+    "old_nearest_GND_via_mm": 6.8066,
+    "new_direct_distance_mm": 1.6971,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "C124.2": {
+    "pad_mm": [
+      26.525,
+      91.0
+    ],
+    "via_mm": [
+      25.675,
+      91
+    ],
+    "old_nearest_GND_via_mm": 1.8039,
+    "new_direct_distance_mm": 0.85,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "U6.2": {
+    "pad_mm": [
+      15.8625,
+      86.5
+    ],
+    "via_mm": [
+      14.82,
+      86.275
+    ],
+    "old_nearest_GND_via_mm": 6.5605,
+    "new_direct_distance_mm": 1.0665,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "C5.2": {
+    "pad_mm": [
+      20.2,
+      86.275
+    ],
+    "via_mm": [
+      21.35,
+      87.425
+    ],
+    "old_nearest_GND_via_mm": 4.7632,
+    "new_direct_distance_mm": 1.6263,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "U8.1": {
+    "pad_mm": [
+      5.22,
+      93.095
+    ],
+    "via_mm": [
+      3.6,
+      93.095
+    ],
+    "old_nearest_GND_via_mm": 8.3361,
+    "new_direct_distance_mm": 1.62,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "C100.2": {
+    "pad_mm": [
+      6.0,
+      100.475
+    ],
+    "via_mm": [
+      6,
+      101.325
+    ],
+    "old_nearest_GND_via_mm": 6.89,
+    "new_direct_distance_mm": 0.85,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "C118.2": {
+    "pad_mm": [
+      41.1375,
+      15.225
+    ],
+    "via_mm": [
+      41.1375,
+      14.375
+    ],
+    "old_nearest_GND_via_mm": 23.4129,
+    "new_direct_distance_mm": 0.85,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "C119.2": {
+    "pad_mm": [
+      71.1375,
+      15.225
+    ],
+    "via_mm": [
+      71.1375,
+      13.175
+    ],
+    "old_nearest_GND_via_mm": 9.0515,
+    "new_direct_distance_mm": 2.05,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "U60.2": {
+    "pad_mm": [
+      28.8625,
+      20.0
+    ],
+    "via_mm": [
+      27.8125,
+      20
+    ],
+    "old_nearest_GND_via_mm": 29.7346,
+    "new_direct_distance_mm": 1.05,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "U90.2": {
+    "pad_mm": [
+      38.8625,
+      20.0
+    ],
+    "via_mm": [
+      37.8125,
+      20
+    ],
+    "old_nearest_GND_via_mm": 21.4452,
+    "new_direct_distance_mm": 1.05,
+    "samples": [
+      72,
+      72
+    ]
+  },
+  "U91.2": {
+    "pad_mm": [
+      68.8625,
+      20.0
+    ],
+    "via_mm": [
+      67.3625,
+      20.35
+    ],
+    "old_nearest_GND_via_mm": 7.9343,
+    "new_direct_distance_mm": 1.5403,
+    "samples": [
+      72,
+      72
+    ]
+  }
+}

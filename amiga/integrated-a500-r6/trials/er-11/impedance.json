@@ -1,0 +1,50 @@
+[
+  {
+    "mask_mm": 0,
+    "step_mm": 0.01,
+    "gap_mm": 0.15,
+    "box_mm": 1.6,
+    "odd_pF_m": 115.797,
+    "differential_ohms": 95.962
+  },
+  {
+    "mask_mm": 0,
+    "step_mm": 0.005,
+    "gap_mm": 0.15,
+    "box_mm": 1.6,
+    "odd_pF_m": 114.785,
+    "differential_ohms": 96.65
+  },
+  {
+    "mask_mm": 0,
+    "step_mm": 0.005,
+    "gap_mm": 0.15,
+    "box_mm": 2.4,
+    "odd_pF_m": 114.776,
+    "differential_ohms": 96.675
+  },
+  {
+    "mask_mm": 0,
+    "step_mm": 0.005,
+    "gap_mm": 0.25,
+    "box_mm": 1.6,
+    "odd_pF_m": 105.736,
+    "differential_ohms": 107.05
+  },
+  {
+    "mask_mm": 0.02,
+    "step_mm": 0.005,
+    "gap_mm": 0.15,
+    "box_mm": 1.6,
+    "odd_pF_m": 130.551,
+    "differential_ohms": 90.641
+  },
+  {
+    "mask_mm": 0.02,
+    "step_mm": 0.005,
+    "gap_mm": 0.25,
+    "box_mm": 1.6,
+    "odd_pF_m": 117.307,
+    "differential_ohms": 101.647
+  }
+]

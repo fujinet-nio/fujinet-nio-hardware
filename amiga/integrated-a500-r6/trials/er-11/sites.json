@@ -1,0 +1,46 @@
+[
+  {
+    "x": 5.76,
+    "y": 77.68,
+    "net": "/GND",
+    "annulus_at_paste": false,
+    "ground_samples": [
+      72,
+      72
+    ]
+  },
+  {
+    "x": 9.15,
+    "y": 76.9,
+    "net": "/VBUS_PROTECTED",
+    "annulus_at_paste": false,
+    "ground_samples": []
+  },
+  {
+    "x": 12.65,
+    "y": 84.25,
+    "net": "/VBUS_PROTECTED",
+    "annulus_at_paste": false,
+    "ground_samples": []
+  },
+  {
+    "x": 9.95,
+    "y": 76.7,
+    "net": "/GND",
+    "annulus_at_paste": false,
+    "ground_samples": [
+      72,
+      72
+    ]
+  },
+  {
+    "x": 12.05,
+    "y": 84.85,
+    "net": "/GND",
+    "annulus_at_paste": false,
+    "ground_samples": [
+      72,
+      72
+    ]
+  }
+]
