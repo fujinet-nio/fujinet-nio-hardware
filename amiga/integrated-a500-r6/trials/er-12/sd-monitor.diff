@@ -1,0 +1,51 @@
+--- a/esp.kicad_sch
++++ b/esp.kicad_sch
+@@ -3211,7 +3211,7 @@
+ 				(justify left)
+ 			)
+ 		)
+-		(property "Value" "47k"
++		(property "Value" "10k"
+ 			(at 335.28 182.88 90)
+ 			(effects
+ 				(font
+@@ -3532,7 +3532,7 @@
+ 				(justify left)
+ 			)
+ 		)
+-		(property "Value" "CAT16-4702F4LF"
++		(property "Value" "CAT16-1002F4LF"
+ 			(at 554.99 119.38 90)
+ 			(effects
+ 				(font
+--- a/integrated-a500-r5.kicad_pcb
++++ b/integrated-a500-r5.kicad_pcb
+@@ -38636,7 +38636,7 @@
+ 				)
+ 			)
+ 		)
+-		(property "Value" "47k"
++		(property "Value" "10k"
+ 			(at 0 1.43 180)
+ 			(layer "F.Fab")
+ 			(uuid "111c6f25-e249-45e4-89b5-fbc922e6742a")
+@@ -43864,7 +43864,7 @@
+ 				)
+ 			)
+ 		)
+-		(property "Value" "CAT16-4702F4LF"
++		(property "Value" "CAT16-1002F4LF"
+ 			(at 0 2.6 180)
+ 			(layer "F.Fab")
+ 			(uuid "9604877a-0e02-40b9-ada8-c7a2d1d49bff")
+--- a/control.kicad_sch
++++ b/control.kicad_sch
+@@ -8278,7 +8278,7 @@
+ 		(at 60.96 327.66)
+ 		(uuid "f2147ac8-94ba-4053-a686-5748563ccc1b")
+ 	)
+-	(text "Host monitor: 0.405V x 11 = 4.455V nominal trip; CT open = 20ms release delay. No host supply drawn for operation."
++	(text "Host monitor 4.48 V nominal falling. CT 100 pF, release typ 1.05 ms. Amiga 5 V feeds 3V3_BUS via U95/D4/U96."
+ 		(exclude_from_sim no)
+ 		(at 223.52 20.32 0.0000)
+ 		(effects
