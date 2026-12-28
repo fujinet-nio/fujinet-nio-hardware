@@ -1,0 +1,67 @@
+{
+  "/USB routing and physical recovery/PC_DP": {
+    "samples": 2265,
+    "lost_mm": 0,
+    "gained_mm": 0
+  },
+  "/USB routing and physical recovery/PC_DM": {
+    "samples": 2306,
+    "lost_mm": 0,
+    "gained_mm": 0
+  },
+  "/ESP32-S3 module and microSD/ESP_USB_DM": {
+    "samples": 107,
+    "lost_mm": 0,
+    "gained_mm": 0
+  },
+  "/ESP_DM": {
+    "samples": 2130,
+    "lost_mm": 0,
+    "gained_mm": 0
+  },
+  "/ESP32-S3 module and microSD/ESP_USB_DP": {
+    "samples": 102,
+    "lost_mm": 0,
+    "gained_mm": 0
+  },
+  "/Z_LDS_N": {
+    "samples": 3602,
+    "lost_mm": 0,
+    "gained_mm": 0
+  },
+  "/ESP_DP": {
+    "samples": 1885,
+    "lost_mm": 0,
+    "gained_mm": 0
+  },
+  "/RP2350B and support/RP_USB_DM": {
+    "samples": 359,
+    "lost_mm": 0,
+    "gained_mm": 0
+  },
+  "/RP_DM": {
+    "samples": 495,
+    "lost_mm": 0.5923466461780386,
+    "gained_mm": 0
+  },
+  "/RP2350B and support/RP_USB_DP": {
+    "samples": 360,
+    "lost_mm": 0,
+    "gained_mm": 0
+  },
+  "/RP_DP": {
+    "samples": 411,
+    "lost_mm": 0,
+    "gained_mm": 0
+  },
+  "/USB routing and physical recovery/LINK_DP": {
+    "samples": 624,
+    "lost_mm": 0.09819445112326394,
+    "gained_mm": 0
+  },
+  "/USB routing and physical recovery/LINK_DM": {
+    "samples": 365,
+    "lost_mm": 0,
+    "gained_mm": 0
+  }
+}

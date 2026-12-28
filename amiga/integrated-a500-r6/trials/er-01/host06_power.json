@@ -1,0 +1,54 @@
+{
+  "pads_reached": 117,
+  "missing": [],
+  "ground": [
+    {
+      "x": 56.8,
+      "y": 58.8,
+      "inner_ground": [
+        true,
+        true
+      ]
+    },
+    {
+      "x": 56.8,
+      "y": 61.2,
+      "inner_ground": [
+        true,
+        true
+      ]
+    },
+    {
+      "x": 55.15,
+      "y": 53.025,
+      "inner_ground": [
+        true,
+        true
+      ]
+    },
+    {
+      "x": 53.75,
+      "y": 64.35,
+      "inner_ground": [
+        true,
+        true
+      ]
+    },
+    {
+      "x": 43.225,
+      "y": 77.02,
+      "inner_ground": [
+        true,
+        true
+      ]
+    },
+    {
+      "x": 40.39,
+      "y": 81.72,
+      "inner_ground": [
+        true,
+        true
+      ]
+    }
+  ]
+}
