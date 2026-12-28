@@ -1,6 +1,6 @@
 # R6 findings and closure tests
 
-[Review index](ELECTRICAL-REVIEW.md) · Baseline ER11 · ER14 plus [power trial](trials/power-review/README.md)
+[Review index](ELECTRICAL-REVIEW.md) · Baseline ER11 · [ER15](trials/er-15/README.md) after [power trial](trials/power-review/README.md)
 
 Keep IDs stable. For each change, record the candidate revision, evidence link and status here. Keep closed rows. Reopen affected rows after design changes. Review completion never closes an issue by itself. Hold means resolve before ordering. Bench means test on an isolated prototype before host use. A closure test can have separate design and bench stages.
 
@@ -13,11 +13,11 @@ Keep IDs stable. For each change, record the candidate revision, evidence link a
 | P02 HOLD | [Power trial](trials/power-review/README.md) C117 | 16SVPC100M proposed on C6 pads. Verify effective part curves, load steps, supply-loss margin with H01, U5 loop, VOS, C124 and feedback. Then B01. |
 | P03 OPEN | [ER06](trials/er-06/README.md) and [ER10](trials/er-10/README.md) | Document peak currents, ground loss, U8 thermal pad and current limit, U95 limit, D4/U96 headroom, C113, U6 bypass and R4 standby strap. Demonstrate rail and thermal margins. |
 | H02 HOLD | [ER13](trials/er-13/README.md) bus timing | Obtain target A500 timing and load limits. Check XRDY assertion/release, data setup, turnaround, voltage margins, off-state inputs and reset during split power. Approve bounded wait recovery and address coexistence before relying on firmware. |
-| S01 TESTED COPY | [Power trial](trials/power-review/README.md) | ER12 pull-ups and corrected monitor note integrated on separate trial. BOM and native checks pass comparison. Verify array lands at ER15 and retain edits on selected project. |
+| S01 TESTED COPY | [Power trial](trials/power-review/README.md) | ER12 pull-ups and corrected monitor note integrated on separate trial. BOM and native checks pass comparison. ER15 confirmed both array land patterns and carried these edits into both copies. Retain on promotion. |
 | U01 OPEN | [ER11](trials/er-11/README.md) USB | Check actual fab stack and impedance, U1 reference, PC stubs, ESP mismatch, D2 clamp path and D3 CC inductance. Record acceptance or revisions and remeasure. |
 | R01 OPEN | [ER14](trials/er-14/README.md) reference gaps | Review strobe, wait, address, RX enable, reset and flash return paths against timing and immunity. Log local dispositions. |
-| M01 HOLD | [ER14 native checks](trials/er-14/README.md) | ER15 resolve J1 holes, silkscreen and U30 mismatch. Confirm 30 J40 external drivers and unused U9 ST disposition individually. No blanket waiver. |
-| M02 OPEN | [ER12](trials/er-12/README.md) fit | ER15 verify J40 contact orientation, edge geometry, U30 housing and metal clearance, card travel, LED leads, J2/J60, buttons and probe access. Confirm L20 dot at DVDD, C117 polarity and assembly data. |
+| M01 HOLD | [ER15](trials/er-15/README.md) | Silk and U30 resolved. 31 ERC dispositions recorded. J1 chamfer trial DRC zero. Obtain actual tail overlap, mask, drill registration and stencil acceptance before approving the changed ground lands. |
+| M02 OPEN | [Fit template](trials/er-15/R6-fit-A4.svg) | Verify physical J40 fit and continuity, screw hardware, SD release recess, USB plug, RF clearance, LED options, probes and buttons. Check C117 polarity, L20 dot and thermal-pad paste/holes before assembly. |
 | C01 HOLD | ER16 prototype cost | Price actual four-layer build with ordinary vias and exact parts, assembly assumptions, delivery and tax. Record quantity and total ≤ £100. No purchase authorised. |
 
 ## Isolated bring-up and firmware

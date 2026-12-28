@@ -2,7 +2,7 @@
 
 **Working project** — [ER 11 candidate](trials/er-11/candidate/integrated-a500-r5.kicad_pro). The inherited R5 filename is intentional. Keep the root board, ER 07 and ER 10 unchanged. No manufacturing or promotion yet. Four layers, ordinary through vias and a £100 hard prototype ceiling. No cost or assembly quote yet.
 
-**Resume with the [power trial](trials/power-review/README.md) and [findings register](FINDINGS.md).** ER11 is the routed baseline. The trial includes the ER12 changes, provisional N supervisors on HOLD, 34.4 kΩ OVLO upper resistor and 100 µF main bulk. Keep both projects separate. ER15 mechanical checks can proceed on this geometry. H01, P01 and P02 still block release. Do not promote or order.
+**Resume at ER16** with the [ER15 J1 trial](trials/er-15/j1-trial/integrated-a500-r5.kicad_pro) for costing only. [Review](trials/er-15/README.md) and [findings register](FINDINGS.md). This copy includes the provisional power changes and HOLD markings. ER11 remains the routed baseline. No promotion, fabrication or purchasing.
 
 | Milestone | Scope and disposition |
 |---|---|
@@ -17,7 +17,7 @@
 | [ER 12](trials/er-12/README.md) | ESP32, access and SD. 10 kΩ pull-up variant tested separately. Firmware and case outstanding. |
 | [ER 13](trials/er-13/README.md) | Static logic checked. Supervisor suffix, electrical margins and timing on hold. |
 | [ER 14](trials/er-14/README.md) | Native regression and reference scan complete. Power and release holds remain. |
-| ER 15 | DRC/ERC dispositions, J1 clearances, connector fit, antenna/mechanical envelope, assembly and DFM. |
+| [ER 15](trials/er-15/README.md) | J1 trial zero DRC, 31 ERC dispositions. Physical and factory checks outstanding. |
 | ER 16 | BOM, actual component packages, availability, fabrication, shipping, tax and prototype cost. |
 | ER 17 | Final native regressions and explicit promotion of the selected project. No automatic transfer. |
 
@@ -25,7 +25,7 @@
 
 - ER 10 — coordinate U8 overvoltage limits with U9/U4 ratings. Resolve the U5 output network with the actual C117 ESR and capacitance, local AVIN and feedback layout, startup load and transient stability evidence. Verify U8 thermal pad, inrush, U95 limit and rail margins. Preserve cold-only mode changes.
 - ER 11 — confirm the actual fab cross section and evaluate the remaining D2 supply inductance, D3 CC paths, disabled mux stubs, U1 reference gaps and ESP programming mismatch. Decide if additional local suppression or rerouting is warranted. No USB compliance claim.
-- Current KiCad 10.0.8 baseline is zero opens and zero parity issues, with 128 DRC findings (four J1 hole clearances, 123 silk and one library mismatch). ER14 reproduced 31 ERC errors. Review proposed dispositions at ER15. Do not waive findings on count alone.
+- ER11 KiCad 10.0.8 baseline is zero opens and zero parity issues, with 128 DRC findings (four J1 hole clearances, 123 silk and one library mismatch). ER14 reproduced 31 ERC errors. ER15 records individual dispositions. Do not waive findings on count alone.
 - Separate physical bring-up from pre-order design review. First energise with the Amiga disconnected, current-limited supplies and bus arm open. Verify sequencing and absence of backfeed, power transients, oscillator, flash and USB before host testing. Require ER 13 safety review before any host connection.
 
 ## Reproduce ER 09–11

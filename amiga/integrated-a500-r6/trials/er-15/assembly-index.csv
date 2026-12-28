@@ -1,0 +1,215 @@
+ref,value,X_mm,Y_mm,deg,ref_layer,footprint
+C1,100n,44.0,76.2,180.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C10,1u,4.5,41.5,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C100,1u 25V X7R,6.0,99.7,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C101,10n 25V C0G,1.7,94.4,180.0,F.Silkscreen,Capacitor_SMD:C_0805_2012Metric
+C102,1u 10V X7R,14.0,96.0,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C110,100n 10V X7R,66.8,11.0,0.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C111,1u 10V X7R,52.0,14.2,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C112,1u 10V X7R,45.0,11.0,180.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C113,100u 6.3V 6SVPC100M,76.0,10.0,0.0,F.Silkscreen,Capacitor_SMD:CP_Elec_5x5.9
+C114,100p 25V C0G 5%,31.1375,24.0,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C115,100p 25V C0G 5%,41.1375,24.0,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C116,100p 25V C0G 5%,71.1375,24.0,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C117,100u 16V 16SVPC100M,44.5,96.0,0.0,F.Fab,Capacitor_SMD:CP_Elec_6.3x5.9
+C118,1u 10V X7R,41.1375,16.0,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C119,1u 10V X7R,71.1375,16.0,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C120,100n 10V X7R,74.0,41.0,0.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C121,100n 10V X7R,84.8,17.0,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C122,100n 10V X7R,84.8,25.0,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C123,100n 10V X7R,24.2,89.0,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C124,100n 10V X7R,27.3,91.0,180.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C125,100n 10V X7R,43.2,79.25,0.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C126,100n 10V X7R,56.8,77.5,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C127,100n 10V X7R,32.799999,6.5,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C128,100n 10V X7R,83.8,85.5,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C2,100n,38.0,69.8,0.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C20,100n,60.5,72.5,0.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C21,15p C0G,61.5,48.9,0.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C22,15p C0G,54.0,46.7,180.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C23,4.7u,52.8,66.5,90.0,F.Silkscreen,candidate:RP_Reference_C9
+C24,4.7u,55.0,66.06,180.0,F.Silkscreen,candidate:RP_Reference_C6
+C25,4.7u,55.0,67.0,180.0,F.Fab,candidate:RP_Reference_C7
+C26,100n,65.5,62.2,0.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C27,100n,65.5,58.2,0.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C28,100n,60.6,52.0,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C29,100n,58.6,52.0,90.0,F.Fab,Capacitor_SMD:C_0603_1608Metric
+C3,100n,9.0,78.5,0.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C30,100n,50.0,56.2,180.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C31,100n,50.0,58.3,180.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C32,100n,50.0,64.6,180.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C33,100n,50.0,62.5,180.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C34,100n,58.0,67.6,-90.0,F.Fab,Capacitor_SMD:C_0603_1608Metric
+C35,100n,60.0,67.6,-90.0,F.Fab,Capacitor_SMD:C_0603_1608Metric
+C36,100n,62.0,67.6,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C37,100n,65.5,60.2,0.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C38,100n,50.0,60.4,180.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C39,4.7u,56.2,52.0,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C4,1u 10V,13.8,85.5,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C40,10u 10V,-0.5,41.5,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C41,100n,-3.0,41.5,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C42,10u 10V,13.4,55.5,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C43,100n,13.4,59.2,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C5,1u 10V,20.2,85.5,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C50,100n,77.1375,67.299999,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C51,100n,77.1375,54.3,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C52,100n,77.1375,41.3,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C53,100n,77.1375,82.3,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C54,100n,63.3,29.8625,0.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C55,100n,36.8625,52.7,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C56,100n,63.3,37.8625,0.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C57,100n,44.8625,52.7,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C6,1n 25V,21.0,98.5,180.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C60,1u 10V X7R,31.1375,16.0,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C7,10u 10V X7R,27.0,95.0,-90.0,F.Silkscreen,Capacitor_SMD:C_1206_3216Metric
+C70,100n,43.8625,84.7,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C73,100n,74.0,84.0,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C75,100n,48.1375,90.5,-90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C8,22u 10V X7R,33.0,98.0,180.0,F.Silkscreen,Capacitor_SMD:C_1206_3216Metric
+C80,100n,63.8625,84.0,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C81,100n,74.8,96.5,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C82,100n,83.8,96.5,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C86,100n,64.8,79.0,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C87,100n,72.0,75.3,0.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C88,100n,30.0,80.5,0.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C9,3.3n,27.8,89.0,180.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C91,100n,42.8,6.5,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C93,100n,54.8,96.5,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C94,100n,64.3,96.5,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+C95,100n,56.8,104.5,90.0,F.Silkscreen,Capacitor_SMD:C_0603_1608Metric
+D130,APT1608SGC PWR,-2.0,13.8,180.0,F.Silkscreen,LED_SMD:LED_0603_1608Metric
+D131,APT1608SGC NET,3.5,13.8,180.0,F.Fab,LED_SMD:LED_0603_1608Metric
+D132,APT1608SYCK DISK,9.0,13.8,180.0,F.Silkscreen,LED_SMD:LED_0603_1608Metric
+D2,USBLC6-2SC6,4.0,82.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-6
+D3,TPD2E2U06DCKR,4.0,78.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-323_SC-70
+D4,SS14-13-F,56.5,10.95,0.0,F.Silkscreen,Diode_SMD:D_SMA
+H1,MountingHole_3.2mm_M3,18.0,7.0,0.0,F.Fab,MountingHole_3.2mm_M3
+H2,MountingHole_3.2mm_M3,83.5,7.0,0.0,F.Fab,MountingHole_3.2mm_M3
+H3,MountingHole_3.2mm_M3,83.5,117.0,0.0,F.Silkscreen,MountingHole_3.2mm_M3
+H4,MountingHole_3.2mm_M3,-2.5,117.0,0.0,F.Silkscreen,MountingHole_3.2mm_M3
+J1,USB4105-GF-A,-3.0,82.0,-90.0,F.Silkscreen,candidate:USB4105_R6_chamfer_trial
+J130,61300211121 (ALT),-2.0,7.8,0.0,F.Silkscreen,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J131,61300211121 (ALT),3.5,7.8,0.0,F.Silkscreen,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J132,61300211121 (ALT),9.0,7.8,0.0,F.Silkscreen,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J2,MODE: 1-2 RUN; 3-4 RP; 5-6 ESP,6.0,110.0,0.0,F.Silkscreen,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical
+J20,SWD: 3V3 reference only,74.0,108.0,90.0,F.Silkscreen,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+J30,DM3AT-SF-PEJM5,3.2,60.5,-90.0,F.Silkscreen,Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5
+J31,UART service (3.3V signals),10.0,106.0,90.0,F.Silkscreen,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+J40,A500 FEMALE mating socket,105.0,62.0,0.0,F.Silkscreen,candidate:A500_ED86_EdgeSolder
+J60,BUS ARM (normally OPEN),19.0,113.0,90.0,F.Silkscreen,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+L1,XAL4020-222MEC 2.2uH,36.0,94.0,-90.0,F.Silkscreen,Inductor_SMD:L_Coilcraft_XAL4020-XXX
+L20,AOTA-B201610S3R3-101-T,55.0,68.65,180.0,F.Silkscreen,candidate:RP_Reference_L1
+Q1,2N7002,4.5,47.0,180.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23
+Q2,2N7002,33.0,69.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23
+Q3,2N7002,26.0,77.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23
+Q4,2N7002,17.0,18.5,180.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23
+Q5,MMBT3904-7-F,34.0,80.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23
+R1,10k,46.0,70.3,180.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R10,10k,50.2,50.6,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R100,24.9k 0.1%,1.7,96.5,0.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R101,10k 0.1%,1.7,98.6,180.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R102,34.4k 0.1% 25ppm/K,11.7,90.0,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R103,10k 0.1% 25ppm/K,14.0,90.0,90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R104,681R 0.1%,14.0,93.0,0.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R105,100k,11.5,100.5,90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R11,10k,2.0,41.5,90.0,F.Fab,Resistor_SMD:R_0603_1608Metric
+R110,133k 1%,60.0,6.0,90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R111,4.7k 1%,76.0,6.0,180.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R112,67.5k 0.1%,45.5,18.0,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R113,10k 0.1%,45.5,21.8,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R114,67.5k 0.1%,75.5,18.0,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R115,10k 0.1%,75.5,21.8,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R116,10k 1%,67.0,43.0,90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R117,100k 1%,70.0,45.0,90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R118,100k 1%,83.0,23.0,90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R119,100k 1%,84.8,29.0,90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R12,10k,12.25,18.2,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R120,22k 1%,39.0,76.5,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R121,100k 1%,32.0,76.0,90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R122,10k 1%,74.0,45.0,0.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R13,1k,71.9,70.7,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R130,1k,-2.0,16.5,180.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R131,1k,3.5,16.5,180.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R132,1k,9.0,16.5,180.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R133,100k,21.0,15.0,90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R134,100k,21.0,19.0,90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R14,1k,24.5,95.7,90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R2,10k,36.0,75.7,0.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R20,10k,70.0,67.6,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R21,1k,53.6,50.0,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R22,27,57.0,73.0,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R23,27,54.82,73.0,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R24,33,52.8,68.35,90.0,F.Silkscreen,candidate:RP_Reference_R3
+R3,10k,28.0,70.0,0.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R30,22,12.5,42.0,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R31,22,10.5,42.0,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R32,10k,16.5,23.0,0.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R33,10k,16.5,35.7,0.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R34,10k,16.5,26.0,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R35,100k,19.0,26.0,90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R36,33,16.5,30.6,0.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R37,CAT16-1002F4LF,16.5,61.0,180.0,F.Silkscreen,Resistor_SMD:R_Array_Concave_4x0603
+R4,100k,8.0,84.4,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R41,10k,15.0,52.5,180.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R5,887k 1%,10.5,84.4,90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R50,10k,63.3,24.1375,180.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R51,10k,31.1375,52.7,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R52,10k,63.3,32.1375,180.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R53,10k,39.1375,52.7,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R6,10k,13.5,81.0,0.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R60,102k 0.1%,35.5,18.0,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R61,10k 0.1%,35.5,21.8,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R63,10k,28.0,73.0,0.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R64,CAT16-1002F4LF,48.0,80.0,180.0,F.Silkscreen,Resistor_SMD:R_Array_Concave_4x0603
+R7,312k 0.1%,33.0,88.3,-90.0,F.Silkscreen,Resistor_SMD:R_0603_1608Metric
+R8,100k 0.1%,31.0,88.3,90.0,F.Fab,Resistor_SMD:R_0603_1608Metric
+SW1,RP RESET,27.0,112.0,0.0,F.Silkscreen,Button_Switch_THT:SW_PUSH_6mm
+SW2,RP BOOTSEL,38.0,112.0,0.0,F.Silkscreen,Button_Switch_THT:SW_PUSH_6mm
+SW3,ESP RESET,51.0,112.0,0.0,F.Silkscreen,Button_Switch_THT:SW_PUSH_6mm
+SW4,ESP BOOT,64.0,112.0,0.0,F.Silkscreen,Button_Switch_THT:SW_PUSH_6mm
+U1,TS3USB30EDGSR,46.0,73.0,180.0,F.Silkscreen,Package_SO:MSOP-10_3x3mm_P0.5mm
+U100,"74LVC3G17DC,125",80.0,88.0,0.0,F.Silkscreen,Package_SO:VSSOP-8_2.3x2mm_P0.5mm
+U2,TS3USB30EDGSR,36.0,73.0,0.0,F.Silkscreen,Package_SO:MSOP-10_3x3mm_P0.5mm
+U20,RP2350B,58.0,60.0,180.0,F.Silkscreen,candidate:RP_Reference_U1
+U21,W25Q128JVSIQ,66.0,72.0,-90.0,F.Silkscreen,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm
+U3,FUSB303BTMX,9.5,81.0,0.0,F.Silkscreen,Package_DFN_QFN:Texas_X2QFN-12_1.6x1.6mm_P0.4mm
+U30,ESP32-S3-WROOM-1-N16R8,1.0,30.0,90.0,F.Silkscreen,candidate:ESP32-S3-WROOM-1_R6
+U4,TPS22917DBVR,21.0,95.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-6
+U40,SN74LVC541APWR,80.0,62.0,180.0,F.Silkscreen,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+U41,SN74LVC541APWR,80.0,49.0,180.0,F.Silkscreen,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+U42,SN74LVC541APWR,80.0,36.0,180.0,F.Silkscreen,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+U43,SN74LVC541APWR,80.0,77.0,180.0,F.Silkscreen,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+U44,SN74LVC541APWR,58.0,27.0,-90.0,F.Silkscreen,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+U45,SN74LVC541APWR,34.0,58.0,0.0,F.Silkscreen,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+U46,SN74LVC541APWR,58.0,35.0,-90.0,F.Fab,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+U47,SN74LVC541APWR,42.0,58.0,0.0,F.Silkscreen,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+U5,TPS62130RGTR,31.0,93.0,180.0,F.Silkscreen,Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U6,AP2112K-3.3TRG1,17.0,86.5,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-5
+U60,HOLD MIC2790N-04VD6-TR,30.0,20.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:TSOT-23-6
+U61,SN74LVC11APWR,41.0,89.0,0.0,F.Silkscreen,Package_SO:TSSOP-14_4.4x5mm_P0.65mm
+U64,SN74LVC04APWR,71.0,89.0,0.0,F.Silkscreen,Package_SO:TSSOP-14_4.4x5mm_P0.65mm
+U66,SN74LVC11APWR,51.0,86.0,180.0,F.Silkscreen,Package_SO:TSSOP-14_4.4x5mm_P0.65mm
+U7,SN74LVC1G14DBVR,21.0,90.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-5
+U71,SN74LVC11APWR,61.0,89.0,0.0,F.Silkscreen,Package_SO:TSSOP-14_4.4x5mm_P0.65mm
+U72,SN74LVC1G10DBVR,71.0,99.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-6
+U73,SN74LVC1G10DBVR,80.0,99.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-6
+U77,SN74LVC1G10DBVR,61.0,79.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-6
+U78,SN74LVC1G10DBVR,72.0,79.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-6
+U79,SN74LVC1G32DBVR,30.0,84.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-5
+U8,TPS259630DDAR,8.0,95.0,0.0,F.Silkscreen,Package_SO:TI_SO-PowerPAD-8
+U82,SN74LVC1G08DBVR,39.0,9.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-5
+U84,SN74LVC1G74DCUR,51.0,99.0,0.0,F.Silkscreen,Package_SO:VSSOP-8_2.3x2mm_P0.5mm
+U85,SN74LVC1G08DBVR,61.0,99.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-5
+U86,SN74LVC1G74DCUR,53.0,107.0,0.0,F.Silkscreen,Package_SO:VSSOP-8_2.3x2mm_P0.5mm
+U9,LM66100DCKR,17.0,97.4,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-363_SC-70-6
+U90,HOLD MIC2790N-04VD6-TR,40.0,20.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:TSOT-23-6
+U91,HOLD MIC2790N-04VD6-TR,70.0,20.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:TSOT-23-6
+U92,SN74LVC2G14DBVR,70.0,41.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-6
+U93,SN74LVC2G132DCUR,81.0,20.0,0.0,F.Silkscreen,Package_SO:VSSOP-8_2.3x2mm_P0.5mm
+U94,SN74LVC2G125DCUR,81.0,28.0,0.0,F.Silkscreen,Package_SO:VSSOP-8_2.3x2mm_P0.5mm
+U95,TPS2553DBVR,63.0,10.0,180.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-6
+U96,AP2112K-3.3TRG1,49.0,10.0,180.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-5
+U97,"74LVC3G17DC,125",39.0,80.0,0.0,F.Silkscreen,Package_SO:VSSOP-8_2.3x2mm_P0.5mm
+U98,"74LVC3G17DC,125",53.0,80.0,0.0,F.Silkscreen,Package_SO:VSSOP-8_2.3x2mm_P0.5mm
+U99,SN74LVC1G17DBVR,29.0,9.0,0.0,F.Silkscreen,Package_TO_SOT_SMD:SOT-23-5
+Y20,ABM8-272-T3 12MHz,58.0,47.8,90.0,F.Silkscreen,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm

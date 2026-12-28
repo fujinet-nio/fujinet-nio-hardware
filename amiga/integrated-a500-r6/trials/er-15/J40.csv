@@ -1,0 +1,87 @@
+pin,copper,x_mm,y_mm,net
+1,F,99.666,8.66,/GND
+2,B,99.666,8.66,/GND
+3,F,99.666,11.2,/GND
+4,B,99.666,11.2,/GND
+5,F,99.666,13.74,/AMIGA_5V
+6,B,99.666,13.74,/AMIGA_5V
+7,F,99.666,16.28,unconnected-(J40-7M(NC)-Pad7)
+8,B,99.666,16.28,unconnected-(J40--12V-Pad8)
+9,F,99.666,18.82,unconnected-(J40-NC-Pad9)
+10,B,99.666,18.82,unconnected-(J40-+12V-Pad10)
+11,F,99.666,21.36,unconnected-(J40-NC-Pad11)
+12,B,99.666,21.36,/GND
+13,F,99.666,23.9,/GND
+14,B,99.666,23.9,unconnected-(J40-CCKQ-Pad14)
+15,F,99.666,26.44,unconnected-(J40-CDAC-Pad15)
+16,B,99.666,26.44,unconnected-(J40-CCK-Pad16)
+17,F,99.666,28.98,unconnected-(J40-OVR-Pad17)
+18,B,99.666,28.98,/AMIGA_XRDY
+19,F,99.666,31.52,/AMIGA_INT2_N
+20,B,99.666,31.52,unconnected-(J40-NC-Pad20)
+21,F,99.666,34.06,/A500 socket and input buffers/AMIGA_A5
+22,B,99.666,34.06,unconnected-(J40-INT6-Pad22)
+23,F,99.666,36.6,/A500 socket and input buffers/AMIGA_A6
+24,B,99.666,36.6,/A500 socket and input buffers/AMIGA_A4
+25,F,99.666,39.14,/GND
+26,B,99.666,39.14,/A500 socket and input buffers/AMIGA_A3
+27,F,99.666,41.68,/A500 socket and input buffers/AMIGA_A2
+28,B,99.666,41.68,/A500 socket and input buffers/AMIGA_A7
+29,F,99.666,44.22,/A500 socket and input buffers/AMIGA_A1
+30,B,99.666,44.22,/A500 socket and input buffers/AMIGA_A8
+31,F,99.666,46.76,unconnected-(J40-FC0-Pad31)
+32,B,99.666,46.76,/A500 socket and input buffers/AMIGA_A9
+33,F,99.666,49.3,unconnected-(J40-FC1-Pad33)
+34,B,99.666,49.3,/A500 socket and input buffers/AMIGA_A10
+35,F,99.666,51.84,unconnected-(J40-FC2-Pad35)
+36,B,99.666,51.84,/A500 socket and input buffers/AMIGA_A11
+37,F,99.666,54.38,/GND
+38,B,99.666,54.38,/A500 socket and input buffers/AMIGA_A12
+39,F,99.666,56.92,/A500 socket and input buffers/AMIGA_A13
+40,B,99.666,56.92,unconnected-(J40-IPL0-Pad40)
+41,F,99.666,59.46,/A500 socket and input buffers/AMIGA_A14
+42,B,99.666,59.46,unconnected-(J40-IPL1-Pad42)
+43,F,99.666,62.0,/A500 socket and input buffers/AMIGA_A15
+44,B,99.666,62.0,unconnected-(J40-IPL2-Pad44)
+45,F,99.666,64.539999,/A500 socket and input buffers/AMIGA_A16
+46,B,99.666,64.539999,/AMIGA_BERR_N
+47,F,99.666,67.079999,/A500 socket and input buffers/AMIGA_A17
+48,B,99.666,67.079999,unconnected-(J40-VPA-Pad48)
+49,F,99.666,69.619999,/GND
+50,B,99.666,69.619999,unconnected-(J40-E-Pad50)
+51,F,99.666,72.159999,unconnected-(J40-VMA-Pad51)
+52,B,99.666,72.159999,/A500 socket and input buffers/AMIGA_A18
+53,F,99.666,74.7,/AMIGA_RESET_N
+54,B,99.666,74.7,/A500 socket and input buffers/AMIGA_A19
+55,F,99.666,77.239999,unconnected-(J40-HLT-Pad55)
+56,B,99.666,77.239999,/A500 socket and input buffers/AMIGA_A20
+57,F,99.666,79.78,/A500 socket and input buffers/AMIGA_A22
+58,B,99.666,79.78,/A500 socket and input buffers/AMIGA_A21
+59,F,99.666,82.319999,/A500 socket and input buffers/AMIGA_A23
+60,B,99.666,82.319999,unconnected-(J40-BR-Pad60)
+61,F,99.666,84.86,/GND
+62,B,99.666,84.86,unconnected-(J40-BGACK-Pad62)
+63,F,99.666,87.399999,/AMIGA_D15
+64,B,99.666,87.399999,unconnected-(J40-BG-Pad64)
+65,F,99.666,89.939999,/AMIGA_D14
+66,B,99.666,89.939999,/AMIGA_DTACK_N
+67,F,99.666,92.48,/AMIGA_D13
+68,B,99.666,92.48,/A500 socket and input buffers/AMIGA_READ
+69,F,99.666,95.019999,/AMIGA_D12
+70,B,99.666,95.019999,/A500 socket and input buffers/AMIGA_LDS_N
+71,F,99.666,97.56,/AMIGA_D11
+72,B,99.666,97.56,/A500 socket and input buffers/AMIGA_UDS_N
+73,F,99.666,100.099999,/GND
+74,B,99.666,100.099999,/A500 socket and input buffers/AMIGA_AS_N
+75,F,99.666,102.64,/AMIGA_D0
+76,B,99.666,102.64,/AMIGA_D10
+77,F,99.666,105.179999,/AMIGA_D1
+78,B,99.666,105.179999,/AMIGA_D9
+79,F,99.666,107.72,/AMIGA_D2
+80,B,99.666,107.72,/AMIGA_D8
+81,F,99.666,110.259999,/AMIGA_D3
+82,B,99.666,110.259999,/AMIGA_D7
+83,F,99.666,112.8,/AMIGA_D4
+84,B,99.666,112.8,/AMIGA_D6
+85,F,99.666,115.34,/GND
+86,B,99.666,115.34,/AMIGA_D5

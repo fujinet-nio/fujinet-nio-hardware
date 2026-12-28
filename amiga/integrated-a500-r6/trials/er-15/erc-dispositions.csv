@@ -1,0 +1,32 @@
+type,reported_pin,net,design_disposition,remaining_check
+pin_to_pin,"Symbol U9 Pin 5 [ST, Open collector, Line]",/GND,Unused ST grounded per TI LM66100 pin 5,Keep local rationale with exact part
+pin_not_driven,"Symbol J40 Pin 53 [RST, Input, Line]",/AMIGA_RESET_N,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 46 [BERR, Input, Inverted]",/AMIGA_BERR_N,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 66 [DTACK, Input, Inverted]",/AMIGA_DTACK_N,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 68 [R/W, Input, Inverted]",/A500 socket and input buffers/AMIGA_READ,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 70 [LDS, Input, Inverted]",/A500 socket and input buffers/AMIGA_LDS_N,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 72 [UDS, Input, Inverted]",/A500 socket and input buffers/AMIGA_UDS_N,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 74 [AS, Input, Inverted]",/A500 socket and input buffers/AMIGA_AS_N,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 29 [A1, Input, Line]",/A500 socket and input buffers/AMIGA_A1,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 27 [A2, Input, Line]",/A500 socket and input buffers/AMIGA_A2,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 26 [A3, Input, Line]",/A500 socket and input buffers/AMIGA_A3,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 24 [A4, Input, Line]",/A500 socket and input buffers/AMIGA_A4,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 21 [A5, Input, Line]",/A500 socket and input buffers/AMIGA_A5,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 23 [A6, Input, Line]",/A500 socket and input buffers/AMIGA_A6,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 28 [A7, Input, Line]",/A500 socket and input buffers/AMIGA_A7,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 30 [A8, Input, Line]",/A500 socket and input buffers/AMIGA_A8,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 32 [A9, Input, Line]",/A500 socket and input buffers/AMIGA_A9,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 34 [A10, Input, Line]",/A500 socket and input buffers/AMIGA_A10,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 36 [A11, Input, Line]",/A500 socket and input buffers/AMIGA_A11,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 38 [A12, Input, Line]",/A500 socket and input buffers/AMIGA_A12,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 39 [A13, Input, Line]",/A500 socket and input buffers/AMIGA_A13,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 41 [A14, Input, Line]",/A500 socket and input buffers/AMIGA_A14,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 43 [A15, Input, Line]",/A500 socket and input buffers/AMIGA_A15,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 45 [A16, Input, Line]",/A500 socket and input buffers/AMIGA_A16,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 47 [A17, Input, Line]",/A500 socket and input buffers/AMIGA_A17,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 52 [A18, Input, Line]",/A500 socket and input buffers/AMIGA_A18,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 54 [A19, Input, Line]",/A500 socket and input buffers/AMIGA_A19,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 56 [A20, Input, Line]",/A500 socket and input buffers/AMIGA_A20,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 58 [A21, Input, Line]",/A500 socket and input buffers/AMIGA_A21,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 57 [A22, Input, Line]",/A500 socket and input buffers/AMIGA_A22,Input from external Amiga,Verify mating continuity and off-host behaviour
+pin_not_driven,"Symbol J40 Pin 59 [A23, Input, Line]",/A500 socket and input buffers/AMIGA_A23,Input from external Amiga,Verify mating continuity and off-host behaviour
