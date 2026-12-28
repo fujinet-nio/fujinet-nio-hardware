@@ -1,0 +1,51 @@
+{
+  "source_sha256": "c45923b084fe707f5867367ad609aa39627ae5d9760ad4b21287697997ea356c",
+  "candidate_sha256": "469be47eaf42b981ef2f0a562869f3f03aa5afbd4a85105743afe98cecec07fb",
+  "before": {
+    "by_net": {
+      "/WAIT_SINK": {
+        "vias": 14,
+        "mm": 111.8459
+      },
+      "/GND": {
+        "vias": 99,
+        "mm": 996.4899
+      }
+    },
+    "vias": 896
+  },
+  "after": {
+    "by_net": {
+      "/WAIT_SINK": {
+        "vias": 12,
+        "mm": 107.2757
+      },
+      "/GND": {
+        "vias": 101,
+        "mm": 993.4925
+      }
+    },
+    "vias": 896
+  },
+  "kicad": "10.0.8",
+  "fixed": {},
+  "added_items": {
+    "/GND": 4,
+    "/WAIT_SINK": 48
+  },
+  "removed_items": {
+    "/GND": 3,
+    "/WAIT_SINK": 45
+  },
+  "remaining": {},
+  "joins": 0,
+  "drc_after": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}

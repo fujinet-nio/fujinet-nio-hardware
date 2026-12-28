@@ -1,0 +1,164 @@
+{
+  "before": {
+    "/WAIT_SINK": {
+      "mm": 111.8459,
+      "vias": 14,
+      "outside_mm": 23.3118
+    }
+  },
+  "after": {
+    "/WAIT_SINK": {
+      "mm": 107.2757,
+      "vias": 12,
+      "outside_mm": 14.9277
+    }
+  },
+  "nearby": {
+    "/AMIGA_D15": {
+      "samples": 124,
+      "lost_mm": 0,
+      "gained_mm": 0.3246
+    },
+    "/3V3": {
+      "samples": 476,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/BUS_PERMIT": {
+      "samples": 118,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Hardware bus interlocks/LO_ACTIVE": {
+      "samples": 298,
+      "lost_mm": 0,
+      "gained_mm": 0.35
+    },
+    "/Hardware bus interlocks/AS_ACTIVE": {
+      "samples": 303,
+      "lost_mm": 0,
+      "gained_mm": 0.3249
+    },
+    "/A500 socket and input buffers/AMIGA_A18": {
+      "samples": 83,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Hardware bus interlocks/HI_ACTIVE": {
+      "samples": 128,
+      "lost_mm": 0,
+      "gained_mm": 0.4435
+    },
+    "/Z_UDS_N": {
+      "samples": 366,
+      "lost_mm": 0,
+      "gained_mm": 0.65
+    },
+    "/Hardware bus interlocks/WRITE_CYCLE": {
+      "samples": 117,
+      "lost_mm": 0,
+      "gained_mm": 0.4972
+    },
+    "/Hardware bus interlocks/DATA_VALID": {
+      "samples": 124,
+      "lost_mm": 0,
+      "gained_mm": 0.4495
+    },
+    "/Host interface power guard/IRQ_OE_N": {
+      "samples": 20,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A9": {
+      "samples": 4,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/AMIGA_INT2_N": {
+      "samples": 15,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/AMIGA_RESET_N": {
+      "samples": 430,
+      "lost_mm": 0,
+      "gained_mm": 0.4994
+    },
+    "/AMIGA_DTACK_N_C": {
+      "samples": 121,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/AMIGA_BERR_N": {
+      "samples": 88,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/HOST_BERR_N": {
+      "samples": 441,
+      "lost_mm": 0,
+      "gained_mm": 0.5488
+    },
+    "/HOST_RESET_N": {
+      "samples": 15,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A1": {
+      "samples": 76,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A7": {
+      "samples": 105,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A8": {
+      "samples": 111,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A17": {
+      "samples": 42,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A20": {
+      "samples": 111,
+      "lost_mm": 0,
+      "gained_mm": 0.3744
+    },
+    "/Hardware bus interlocks/READ_DRIVE": {
+      "samples": 75,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/RP2350B and support/RP_SWDIO": {
+      "samples": 123,
+      "lost_mm": 0,
+      "gained_mm": 0.4995
+    },
+    "/A500 socket and input buffers/AMIGA_A14": {
+      "samples": 41,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A15": {
+      "samples": 86,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A16": {
+      "samples": 121,
+      "lost_mm": 0,
+      "gained_mm": 0.4243
+    },
+    "/AMIGA_D0": {
+      "samples": 60,
+      "lost_mm": 0,
+      "gained_mm": 0
+    }
+  },
+  "changed_via_sites": 22
+}
