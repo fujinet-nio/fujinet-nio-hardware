@@ -1,0 +1,132 @@
+{
+  "trial": "245d558709208b7e96407a1765dd32742e9195cd01890744fa4ccf4d8031ffdd",
+  "native_matches": true,
+  "values_checked": {
+    "R37": "CAT16-1002F4LF",
+    "R41": "10k",
+    "R102": "34.4k 0.1% 25ppm/K",
+    "R103": "10k 0.1% 25ppm/K",
+    "C117": "100u 16V 16SVPC100M",
+    "U60": "HOLD MIC2790N-04VD6-TR",
+    "U90": "HOLD MIC2790N-04VD6-TR",
+    "U91": "HOLD MIC2790N-04VD6-TR"
+  },
+  "initial": {
+    "34400": {
+      "trip_V": [
+        5.183322,
+        5.428645
+      ],
+      "recover_V": [
+        4.78434,
+        5.028426
+      ],
+      "headroom_mV": 71.35
+    },
+    "37400": {
+      "trip_V": [
+        5.533321,
+        5.795678
+      ],
+      "recover_V": [
+        5.107393,
+        5.368405
+      ],
+      "headroom_mV": -295.68
+    }
+  },
+  "temperature_screen": {
+    "34000": {
+      "trip_V": [
+        5.123779,
+        5.393243
+      ],
+      "recover_V": [
+        4.729381,
+        4.995633
+      ],
+      "headroom_mV": 106.76
+    },
+    "34400": {
+      "trip_V": [
+        5.170294,
+        5.44234
+      ],
+      "recover_V": [
+        4.772315,
+        5.041111
+      ],
+      "headroom_mV": 57.66
+    },
+    "34800": {
+      "trip_V": [
+        5.216809,
+        5.491437
+      ],
+      "recover_V": [
+        4.815249,
+        5.086589
+      ],
+      "headroom_mV": 8.56
+    },
+    "37400": {
+      "trip_V": [
+        5.519157,
+        5.810568
+      ],
+      "recover_V": [
+        5.09432,
+        5.382196
+      ],
+      "headroom_mV": -310.57
+    }
+  },
+  "bulk_branch_mOhm": 12.7,
+  "C117": {
+    "0": {
+      "total_uF": 50.6,
+      "charge_A": 0.1011,
+      "effective_uF": [
+        25.3,
+        60.72
+      ],
+      "LC_kHz": [
+        12.57,
+        23.851
+      ],
+      "ideal_droop_mV_500mA_10us": 197.63,
+      "bulk_only_step_mV_500mA": null,
+      "ideal_us_from_3V062648_to_3V_at_1A": 1.585
+    },
+    "100": {
+      "total_uF": 150.6,
+      "charge_A": 0.3008,
+      "effective_uF": [
+        105.3,
+        180.72
+      ],
+      "LC_kHz": [
+        7.286,
+        11.691
+      ],
+      "ideal_droop_mV_500mA_10us": 47.48,
+      "bulk_only_step_mV_500mA": 18.35,
+      "ideal_us_from_3V062648_to_3V_at_1A": 6.597
+    },
+    "220": {
+      "total_uF": 270.6,
+      "charge_A": 0.5405,
+      "effective_uF": [
+        201.3,
+        324.72
+      ],
+      "LC_kHz": [
+        5.436,
+        8.456
+      ],
+      "ideal_droop_mV_500mA_10us": 24.84,
+      "bulk_only_step_mV_500mA": 19.85,
+      "ideal_us_from_3V062648_to_3V_at_1A": 12.611
+    }
+  }
+}

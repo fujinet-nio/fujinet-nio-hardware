@@ -1,0 +1,47 @@
+{
+  "source": "dcac52dfe420949615c8411a18c4c8924783ded0cb413c402b62426732fa8b02",
+  "trial": "245d558709208b7e96407a1765dd32742e9195cd01890744fa4ccf4d8031ffdd",
+  "pcb_identical_except_values": true,
+  "changes": {
+    "R37": [
+      "esp",
+      "CAT16-4702F4LF",
+      "CAT16-1002F4LF"
+    ],
+    "R41": [
+      "esp",
+      "47k",
+      "10k"
+    ],
+    "R102": [
+      "input",
+      "37.4k 0.1%",
+      "34.4k 0.1% 25ppm/K"
+    ],
+    "R103": [
+      "input",
+      "10k 0.1%",
+      "10k 0.1% 25ppm/K"
+    ],
+    "C117": [
+      "guard",
+      "220u 6.3V 6SVPC220M",
+      "100u 16V 16SVPC100M"
+    ],
+    "U60": [
+      "guard",
+      "MIC2790H-04VD6-TR",
+      "HOLD MIC2790N-04VD6-TR"
+    ],
+    "U90": [
+      "guard",
+      "MIC2790H-04VD6-TR",
+      "HOLD MIC2790N-04VD6-TR"
+    ],
+    "U91": [
+      "guard",
+      "MIC2790H-04VD6-TR",
+      "HOLD MIC2790N-04VD6-TR"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 
 **Working project** — [ER 11 candidate](trials/er-11/candidate/integrated-a500-r5.kicad_pro). The inherited R5 filename is intentional. Keep the root board, ER 07 and ER 10 unchanged. No manufacturing or promotion yet. Four layers, ordinary through vias and a £100 hard prototype ceiling. No cost or assembly quote yet.
 
-**Resume with [FINDINGS.md](FINDINGS.md).** Resolve H01, P01 and P02 first. ER15 physical checks can proceed alongside. Keep the ER12 variant separate until coordinated changes. Carry findings forward with evidence at every handover. ER11 remains the only working candidate for these reviews.
+**Resume with the [power trial](trials/power-review/README.md) and [findings register](FINDINGS.md).** ER11 is the routed baseline. The trial includes the ER12 changes, provisional N supervisors on HOLD, 34.4 kΩ OVLO upper resistor and 100 µF main bulk. Keep both projects separate. ER15 mechanical checks can proceed on this geometry. H01, P01 and P02 still block release. Do not promote or order.
 
 | Milestone | Scope and disposition |
 |---|---|

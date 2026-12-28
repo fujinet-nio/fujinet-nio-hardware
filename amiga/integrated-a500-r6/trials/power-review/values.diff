@@ -1,0 +1,255 @@
+--- a/integrated-a500-r5.kicad_pcb
++++ b/integrated-a500-r5.kicad_pcb
+@@ -10168,7 +10168,7 @@
+ 				)
+ 			)
+ 		)
+-		(property "Value" "10k 0.1%"
++		(property "Value" "10k 0.1% 25ppm/K"
+ 			(at 0 1.43 90)
+ 			(layer "F.Fab")
+ 			(uuid "2f4a354a-7b6a-4914-b691-c9183c85ece0")
+@@ -13800,7 +13800,7 @@
+ 				)
+ 			)
+ 		)
+-		(property "Value" "220u 6.3V 6SVPC220M"
++		(property "Value" "100u 16V 16SVPC100M"
+ 			(at 0 4.35 0)
+ 			(layer "F.Fab")
+ 			(uuid "c7606baa-c165-4326-be55-5db144fffafb")
+@@ -22833,7 +22833,7 @@
+ 				)
+ 			)
+ 		)
+-		(property "Value" "MIC2790H-04VD6-TR"
++		(property "Value" "HOLD MIC2790N-04VD6-TR"
+ 			(at 0 2.4 0)
+ 			(layer "F.Fab")
+ 			(uuid "c75693d8-679e-4c26-ae39-c336606b4eb3")
+@@ -34111,7 +34111,7 @@
+ 				)
+ 			)
+ 		)
+-		(property "Value" "MIC2790H-04VD6-TR"
++		(property "Value" "HOLD MIC2790N-04VD6-TR"
+ 			(at 0 2.4 0)
+ 			(layer "F.Fab")
+ 			(uuid "4a8f7b01-758e-4e30-938a-395636a86a24")
+@@ -36726,7 +36726,7 @@
+ 				)
+ 			)
+ 		)
+-		(property "Value" "37.4k 0.1%"
++		(property "Value" "34.4k 0.1% 25ppm/K"
+ 			(at 0 1.43 270)
+ 			(layer "F.Fab")
+ 			(uuid "1105f3c4-3b41-43e9-8cc4-4b85829f1a4b")
+@@ -38636,7 +38636,7 @@
+ 				)
+ 			)
+ 		)
+-		(property "Value" "47k"
++		(property "Value" "10k"
+ 			(at 0 1.43 180)
+ 			(layer "F.Fab")
+ 			(uuid "111c6f25-e249-45e4-89b5-fbc922e6742a")
+@@ -43864,7 +43864,7 @@
+ 				)
+ 			)
+ 		)
+-		(property "Value" "CAT16-4702F4LF"
++		(property "Value" "CAT16-1002F4LF"
+ 			(at 0 2.6 180)
+ 			(layer "F.Fab")
+ 			(uuid "9604877a-0e02-40b9-ada8-c7a2d1d49bff")
+@@ -46152,7 +46152,7 @@
+ 				)
+ 			)
+ 		)
+-		(property "Value" "MIC2790H-04VD6-TR"
++		(property "Value" "HOLD MIC2790N-04VD6-TR"
+ 			(at 0 2.4 0)
+ 			(layer "F.Fab")
+ 			(uuid "e24bfd35-6ee8-4a83-bf70-e3834ece3902")
+--- a/Phase1.kicad_sym
++++ b/Phase1.kicad_sym
+@@ -220,7 +220,7 @@
+ 		)
+ 		(embedded_fonts no)
+ 	)
+-	(symbol "MIC2790H"
++	(symbol "MIC2790_OD_REVIEW"
+ 		(exclude_from_sim no)
+ 		(in_bom yes)
+ 		(on_board yes)
+@@ -236,7 +236,7 @@
+ 				)
+ 			)
+ 		)
+-		(property "Value" "MIC2790H"
++		(property "Value" "MIC2790_OD_REVIEW"
+ 			(at 0 7.62 0)
+ 			(show_name no)
+ 			(do_not_autoplace no)
+@@ -279,7 +279,7 @@
+ 				)
+ 			)
+ 		)
+-		(symbol "MIC2790H_1_1"
++		(symbol "MIC2790_OD_REVIEW_1_1"
+ 			(rectangle
+ 				(start -10.16 6.35)
+ 				(end 10.16 -6.35)
+--- a/input.kicad_sch
++++ b/input.kicad_sch
+@@ -1424,7 +1424,7 @@
+ 				(justify left)
+ 			)
+ 		)
+-		(property "Value" "37.4k 0.1%"
++		(property "Value" "34.4k 0.1% 25ppm/K"
+ 			(at 91.44 63.5 90)
+ 			(effects
+ 				(font
+@@ -1476,7 +1476,7 @@
+ 				(justify left)
+ 			)
+ 		)
+-		(property "Value" "10k 0.1%"
++		(property "Value" "10k 0.1% 25ppm/K"
+ 			(at 91.44 101.6 90)
+ 			(effects
+ 				(font
+@@ -2784,7 +2784,7 @@
+ 		)
+ 		(uuid "6c401b46-2f12-474f-a5a8-6f3ee4670b02")
+ 	)
+-	(text "681R: nominal 1.337A limit. OVLO nominal 5.688V. Latch-off thermal fault: unplug USB to recover."
++	(text "681R: nominal 1.337A limit. OVLO nominal 5.328V. Latch-off thermal fault: unplug USB to recover."
+ 		(exclude_from_sim no)
+ 		(at 223.52 203.2 0.0000)
+ 		(effects
+--- a/guard.kicad_sch
++++ b/guard.kicad_sch
+@@ -698,7 +698,7 @@
+ 			)
+ 			(embedded_fonts no)
+ 		)
+-		(symbol "Phase1:MIC2790H"
++		(symbol "Phase1:MIC2790_OD_REVIEW"
+ 			(exclude_from_sim no)
+ 			(in_bom yes)
+ 			(on_board yes)
+@@ -714,7 +714,7 @@
+ 					)
+ 				)
+ 			)
+-			(property "Value" "MIC2790H"
++			(property "Value" "MIC2790_OD_REVIEW"
+ 				(at 0 7.62 0)
+ 				(show_name no)
+ 				(do_not_autoplace no)
+@@ -757,7 +757,7 @@
+ 					)
+ 				)
+ 			)
+-			(symbol "MIC2790H_1_1"
++			(symbol "MIC2790_OD_REVIEW_1_1"
+ 				(rectangle
+ 					(start -10.16 6.35)
+ 					(end 10.16 -6.35)
+@@ -2882,7 +2882,7 @@
+ 				(justify left)
+ 			)
+ 		)
+-		(property "Value" "220u 6.3V 6SVPC220M"
++		(property "Value" "100u 16V 16SVPC100M"
+ 			(at 351.155 356.87 0)
+ 			(show_name no)
+ 			(do_not_autoplace no)
+@@ -2942,7 +2942,7 @@
+ 		)
+ 	)
+ 	(symbol
+-		(lib_id "Phase1:MIC2790H")
++		(lib_id "Phase1:MIC2790_OD_REVIEW")
+ 		(at 549.91 180.34 0)
+ 		(unit 1)
+ 		(exclude_from_sim no)
+@@ -2962,7 +2962,7 @@
+ 				(justify left)
+ 			)
+ 		)
+-		(property "Value" "MIC2790H-04VD6-TR"
++		(property "Value" "HOLD MIC2790N-04VD6-TR"
+ 			(at 549.91 187.96 0)
+ 			(show_name no)
+ 			(do_not_autoplace no)
+@@ -3834,7 +3834,7 @@
+ 		)
+ 	)
+ 	(symbol
+-		(lib_id "Phase1:MIC2790H")
++		(lib_id "Phase1:MIC2790_OD_REVIEW")
+ 		(at 250.19 119.38 0)
+ 		(unit 1)
+ 		(exclude_from_sim no)
+@@ -3854,7 +3854,7 @@
+ 				(justify left)
+ 			)
+ 		)
+-		(property "Value" "MIC2790H-04VD6-TR"
++		(property "Value" "HOLD MIC2790N-04VD6-TR"
+ 			(at 250.19 127 0)
+ 			(show_name no)
+ 			(do_not_autoplace no)
+@@ -4934,7 +4934,7 @@
+ 		)
+ 	)
+ 	(symbol
+-		(lib_id "Phase1:MIC2790H")
++		(lib_id "Phase1:MIC2790_OD_REVIEW")
+ 		(at 49.53 180.34 0)
+ 		(unit 1)
+ 		(exclude_from_sim no)
+@@ -4954,7 +4954,7 @@
+ 				(justify left)
+ 			)
+ 		)
+-		(property "Value" "MIC2790H-04VD6-TR"
++		(property "Value" "HOLD MIC2790N-04VD6-TR"
+ 			(at 49.53 187.96 0)
+ 			(show_name no)
+ 			(do_not_autoplace no)
+--- a/control.kicad_sch
++++ b/control.kicad_sch
+@@ -8278,7 +8278,7 @@
+ 		(at 60.96 327.66)
+ 		(uuid "f2147ac8-94ba-4053-a686-5748563ccc1b")
+ 	)
+-	(text "Host monitor: 0.405V x 11 = 4.455V nominal trip; CT open = 20ms release delay. No host supply drawn for operation."
++	(text "Host monitor 4.48 V nominal falling. CT 100 pF, release typ 1.05 ms. Amiga 5 V feeds 3V3_BUS via U95/D4/U96."
+ 		(exclude_from_sim no)
+ 		(at 223.52 20.32 0.0000)
+ 		(effects
+--- a/esp.kicad_sch
++++ b/esp.kicad_sch
+@@ -3211,7 +3211,7 @@
+ 				(justify left)
+ 			)
+ 		)
+-		(property "Value" "47k"
++		(property "Value" "10k"
+ 			(at 335.28 182.88 90)
+ 			(effects
+ 				(font
+@@ -3532,7 +3532,7 @@
+ 				(justify left)
+ 			)
+ 		)
+-		(property "Value" "CAT16-4702F4LF"
++		(property "Value" "CAT16-1002F4LF"
+ 			(at 554.99 119.38 90)
+ 			(effects
+ 				(font

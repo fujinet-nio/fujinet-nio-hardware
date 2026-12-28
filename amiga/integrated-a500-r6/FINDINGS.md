@@ -1,6 +1,6 @@
 # R6 findings and closure tests
 
-[Review index](ELECTRICAL-REVIEW.md) · Baseline ER11 · Updated through ER14
+[Review index](ELECTRICAL-REVIEW.md) · Baseline ER11 · ER14 plus [power trial](trials/power-review/README.md)
 
 Keep IDs stable. For each change, record the candidate revision, evidence link and status here. Keep closed rows. Reopen affected rows after design changes. Review completion never closes an issue by itself. Hold means resolve before ordering. Bench means test on an isolated prototype before host use. A closure test can have separate design and bench stages.
 
@@ -8,12 +8,12 @@ Keep IDs stable. For each change, record the candidate revision, evidence link a
 
 | ID and status | Evidence | Required action and closure evidence |
 |---|---|---|
-| H01 HOLD | [ER13](trials/er-13/README.md) U60/90/91 shared outputs | Confirm exact MIC2790 suffix, marking, active-low open drain and pinout with manufacturer or replace with an unambiguous device. Attach evidence and update BOM and symbol. Verify standalone before paralleling. |
-| P01 HOLD | [ER10](trials/er-10/README.md) U8 versus U4/U9 | Define input envelope. Show protection margin including tolerances, drift and transients. ER14 divider calculation gives inadequate margin. |
-| P02 HOLD | [ER14](trials/er-14/README.md) C117 220 µF, 27 mΩ at 100 kHz | Select effective output network, check C8/L1, U5 stability, feedback, VOS and C124. Attach validated design evidence and hold-up requirement. Compare 100 µF before changing BOM. Then B01. |
+| H01 HOLD | [Power trial](trials/power-review/README.md#h01--keep-procurement-blocked) U60/90/91 | N is the evidence-led candidate only. All three values explicitly held. Obtain written reply to [draft](trials/power-review/manufacturer-question.md), check marking and isolated output, then update symbol and BOM. Neither H nor omission is approved. |
+| P01 HOLD | [Power trial](trials/power-review/README.md) R102/R103 | 34.4 kΩ / 10 kΩ trial covers assumed 5.15 V upper limit statically. Only 58 mV left for transients. Confirm source, ageing and fault response or redesign. 5.25 V operation unproven. |
+| P02 HOLD | [Power trial](trials/power-review/README.md) C117 | 16SVPC100M proposed on C6 pads. Verify effective part curves, load steps, supply-loss margin with H01, U5 loop, VOS, C124 and feedback. Then B01. |
 | P03 OPEN | [ER06](trials/er-06/README.md) and [ER10](trials/er-10/README.md) | Document peak currents, ground loss, U8 thermal pad and current limit, U95 limit, D4/U96 headroom, C113, U6 bypass and R4 standby strap. Demonstrate rail and thermal margins. |
 | H02 HOLD | [ER13](trials/er-13/README.md) bus timing | Obtain target A500 timing and load limits. Check XRDY assertion/release, data setup, turnaround, voltage margins, off-state inputs and reset during split power. Approve bounded wait recovery and address coexistence before relying on firmware. |
-| S01 TESTED COPY | [ER12 diff](trials/er-12/sd-monitor.diff) | Verify R37/R64 array land pattern. Apply proposed R37/R41 pulls and stale monitor note to next coordinated candidate. Rerun parity, ERC, DRC and BOM. ER11 still uses 47 kΩ. |
+| S01 TESTED COPY | [Power trial](trials/power-review/README.md) | ER12 pull-ups and corrected monitor note integrated on separate trial. BOM and native checks pass comparison. Verify array lands at ER15 and retain edits on selected project. |
 | U01 OPEN | [ER11](trials/er-11/README.md) USB | Check actual fab stack and impedance, U1 reference, PC stubs, ESP mismatch, D2 clamp path and D3 CC inductance. Record acceptance or revisions and remeasure. |
 | R01 OPEN | [ER14](trials/er-14/README.md) reference gaps | Review strobe, wait, address, RX enable, reset and flash return paths against timing and immunity. Log local dispositions. |
 | M01 HOLD | [ER14 native checks](trials/er-14/README.md) | ER15 resolve J1 holes, silkscreen and U30 mismatch. Confirm 30 J40 external drivers and unused U9 ST disposition individually. No blanket waiver. |
