@@ -1,0 +1,185 @@
+{
+  "source_sha256": "29ae0da344c90279fe7e727536058dbfac8d4b168a3db08094691b9eb124ea62",
+  "candidate_sha256": "f291a16e822b7f404e408fc57639c782c397ab806a7a883a19a0c9ecb2d3ee81",
+  "before": {
+    "by_net": {
+      "/RX_HI_N": {
+        "vias": 6,
+        "mm": 53.3191
+      },
+      "/Z_A19": {
+        "vias": 6,
+        "mm": 89.3147
+      },
+      "/Z_A23": {
+        "vias": 7,
+        "mm": 89.1209
+      },
+      "/Z_A22": {
+        "vias": 7,
+        "mm": 87.9506
+      },
+      "/Z_A18": {
+        "vias": 2,
+        "mm": 36.568
+      },
+      "/RP2350B and support/RP_SWCLK": {
+        "vias": 8,
+        "mm": 113.9879
+      },
+      "/Z_A21": {
+        "vias": 4,
+        "mm": 34.3878
+      },
+      "/Z_AS_N": {
+        "vias": 2,
+        "mm": 52.8759
+      },
+      "/Z_A20": {
+        "vias": 2,
+        "mm": 27.6591
+      },
+      "/RP2350B and support/RP_SWDIO": {
+        "vias": 8,
+        "mm": 94.1686
+      },
+      "/3V3": {
+        "vias": 34,
+        "mm": 777.1145
+      },
+      "/Hardware bus interlocks/DATA_VALID": {
+        "vias": 4,
+        "mm": 41.3311
+      },
+      "/Z_READ": {
+        "vias": 4,
+        "mm": 31.5678
+      },
+      "/Hardware bus interlocks/AS_ACTIVE": {
+        "vias": 4,
+        "mm": 34.8883
+      }
+    },
+    "vias": 770
+  },
+  "after": {
+    "by_net": {
+      "/RX_HI_N": {
+        "vias": 6,
+        "mm": 53.3396
+      },
+      "/Z_A19": {
+        "vias": 6,
+        "mm": 89.5585
+      },
+      "/Z_A23": {
+        "vias": 7,
+        "mm": 89.456
+      },
+      "/Z_A22": {
+        "vias": 7,
+        "mm": 88.1677
+      },
+      "/Z_A18": {
+        "vias": 2,
+        "mm": 36.6592
+      },
+      "/RP2350B and support/RP_SWCLK": {
+        "vias": 8,
+        "mm": 114.4683
+      },
+      "/Z_A21": {
+        "vias": 9,
+        "mm": 88.7211
+      },
+      "/Z_AS_N": {
+        "vias": 2,
+        "mm": 53.4038
+      },
+      "/Z_A20": {
+        "vias": 5,
+        "mm": 82.6682
+      },
+      "/RP2350B and support/RP_SWDIO": {
+        "vias": 8,
+        "mm": 94.3033
+      },
+      "/3V3": {
+        "vias": 36,
+        "mm": 778.5257
+      },
+      "/Hardware bus interlocks/DATA_VALID": {
+        "vias": 4,
+        "mm": 41.3197
+      },
+      "/Z_READ": {
+        "vias": 4,
+        "mm": 31.7508
+      },
+      "/Hardware bus interlocks/AS_ACTIVE": {
+        "vias": 4,
+        "mm": 35.0757
+      }
+    },
+    "vias": 780
+  },
+  "kicad": "10.0.8",
+  "fixed": {
+    "/Z_A21": 1,
+    "/Z_A20": 1
+  },
+  "added_items": {
+    "/3V3": 9,
+    "/RX_HI_N": 5,
+    "/Z_A23": 11,
+    "/Z_A22": 12,
+    "/Z_A19": 10,
+    "/Hardware bus interlocks/AS_ACTIVE": 5,
+    "/Z_A21": 35,
+    "/Z_AS_N": 7,
+    "/Z_A20": 26,
+    "/Z_A18": 3,
+    "/Z_READ": 6,
+    "/Hardware bus interlocks/DATA_VALID": 9,
+    "/RP2350B and support/RP_SWDIO": 4,
+    "/RP2350B and support/RP_SWCLK": 7
+  },
+  "removed_items": {
+    "/3V3": 3,
+    "/RX_HI_N": 3,
+    "/Z_A23": 5,
+    "/Z_A22": 5,
+    "/Z_A19": 4,
+    "/Hardware bus interlocks/AS_ACTIVE": 3,
+    "/Z_AS_N": 2,
+    "/Z_A18": 1,
+    "/Z_READ": 7,
+    "/Hardware bus interlocks/DATA_VALID": 6,
+    "/RP2350B and support/RP_SWDIO": 3,
+    "/RP2350B and support/RP_SWCLK": 1
+  },
+  "remaining": {
+    "/ACK_REQ_C": 1,
+    "/Hardware bus interlocks/ANY_LANE": 1,
+    "/A500 socket and input buffers/AMIGA_AS_N": 1,
+    "/Z_AS_N": 1,
+    "/Z_LDS_N": 1,
+    "/Z_UDS_N": 1,
+    "/Z_READ": 1,
+    "/WAIT_SINK": 1,
+    "/IRQ_SINK": 1,
+    "/TX_LO_N": 1,
+    "/ACK_REQ": 1,
+    "/A500 socket and input buffers/AMIGA_UDS_N": 1
+  },
+  "joins": 12,
+  "drc_after": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}

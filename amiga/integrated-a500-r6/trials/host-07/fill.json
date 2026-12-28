@@ -1,0 +1,122 @@
+{
+  "/RX_HI_N": {
+    "mm": 3.917,
+    "vias": 1,
+    "outside_mm": 1.048,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_A19_0": {
+    "mm": 10.287,
+    "vias": 0,
+    "outside_mm": 3.128,
+    "outside_beyond_0_8mm": 3.128
+  },
+  "/Z_A19_1": {
+    "mm": 1.228,
+    "vias": 1,
+    "outside_mm": 0.689,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_A23_0": {
+    "mm": 6.948,
+    "vias": 1,
+    "outside_mm": 2.394,
+    "outside_beyond_0_8mm": 1.043
+  },
+  "/Z_A23_1": {
+    "mm": 10.247,
+    "vias": 0,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_A22_0": {
+    "mm": 6.861,
+    "vias": 1,
+    "outside_mm": 2.29,
+    "outside_beyond_0_8mm": 0.85
+  },
+  "/Z_A22_1": {
+    "mm": 10.639,
+    "vias": 0,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Z_A18": {
+    "mm": 2.481,
+    "vias": 0,
+    "outside_mm": 0.349,
+    "outside_beyond_0_8mm": 0.349
+  },
+  "/RP2350B and support/RP_SWCLK": {
+    "mm": 13.903,
+    "vias": 0,
+    "outside_mm": 1.097,
+    "outside_beyond_0_8mm": 1.097
+  },
+  "/Z_A21": {
+    "mm": 54.333,
+    "vias": 5,
+    "outside_mm": 12.643,
+    "outside_beyond_0_8mm": 7.486
+  },
+  "/Z_AS_N_0": {
+    "mm": 28.591,
+    "vias": 0,
+    "outside_mm": 3.222,
+    "outside_beyond_0_8mm": 3.222
+  },
+  "/Z_AS_N_1": {
+    "mm": 9.332,
+    "vias": 0,
+    "outside_mm": 1.024,
+    "outside_beyond_0_8mm": 1.024
+  },
+  "/Z_A20": {
+    "mm": 55.009,
+    "vias": 3,
+    "outside_mm": 9.557,
+    "outside_beyond_0_8mm": 6.079
+  },
+  "/RP2350B and support/RP_SWDIO": {
+    "mm": 12.873,
+    "vias": 1,
+    "outside_mm": 1.596,
+    "outside_beyond_0_8mm": 0.499
+  },
+  "/3V3": {
+    "mm": 8.906,
+    "vias": 2,
+    "outside_mm": 2.253,
+    "outside_beyond_0_8mm": 0.169
+  },
+  "/Hardware bus interlocks/DATA_VALID_0": {
+    "mm": 8.4,
+    "vias": 1,
+    "outside_mm": 2.293,
+    "outside_beyond_0_8mm": 0.972
+  },
+  "/Hardware bus interlocks/DATA_VALID_1": {
+    "mm": 5.366,
+    "vias": 0,
+    "outside_mm": 1.259,
+    "outside_beyond_0_8mm": 1.259
+  },
+  "/Z_READ_0": {
+    "mm": 6.095,
+    "vias": 0,
+    "outside_mm": 1.609,
+    "outside_beyond_0_8mm": 1.609
+  },
+  "/Z_READ_1": {
+    "mm": 0.15,
+    "vias": 1,
+    "outside_mm": 0.15,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/Hardware bus interlocks/AS_ACTIVE": {
+    "mm": 6.587,
+    "vias": 1,
+    "outside_mm": 1.133,
+    "outside_beyond_0_8mm": 0.05
+  }
+}
