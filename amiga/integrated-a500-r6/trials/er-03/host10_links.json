@@ -1,0 +1,27 @@
+{
+  "/ACK_REQ": {
+    "connected": [
+      "R64.3",
+      "U20.55",
+      "U98.6"
+    ],
+    "outstanding": []
+  },
+  "/Z_READ": {
+    "connected": [
+      "U20.53",
+      "U43.16",
+      "U64.11",
+      "U71.2"
+    ],
+    "outstanding": []
+  },
+  "/Z_UDS_N": {
+    "connected": [
+      "U20.49",
+      "U43.18",
+      "U64.9"
+    ],
+    "outstanding": []
+  }
+}

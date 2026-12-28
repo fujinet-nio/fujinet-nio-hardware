@@ -1,0 +1,61 @@
+{
+  "source_sha256": "c81bd6a337612d81dffd4508fdfb7f7407e2865b38edb8c1616a8439663184b4",
+  "candidate_sha256": "c45923b084fe707f5867367ad609aa39627ae5d9760ad4b21287697997ea356c",
+  "before": {
+    "by_net": {
+      "/A500 socket and input buffers/AMIGA_A11": {
+        "vias": 1,
+        "mm": 18.3353
+      },
+      "/A500 socket and input buffers/AMIGA_A22": {
+        "vias": 6,
+        "mm": 59.9715
+      },
+      "/TX_LO_N": {
+        "vias": 10,
+        "mm": 174.0453
+      }
+    },
+    "vias": 894
+  },
+  "after": {
+    "by_net": {
+      "/A500 socket and input buffers/AMIGA_A11": {
+        "vias": 1,
+        "mm": 19.0151
+      },
+      "/A500 socket and input buffers/AMIGA_A22": {
+        "vias": 6,
+        "mm": 59.9916
+      },
+      "/TX_LO_N": {
+        "vias": 12,
+        "mm": 110.7808
+      }
+    },
+    "vias": 896
+  },
+  "kicad": "10.0.8",
+  "fixed": {},
+  "added_items": {
+    "/A500 socket and input buffers/AMIGA_A22": 7,
+    "/TX_LO_N": 40,
+    "/A500 socket and input buffers/AMIGA_A11": 5
+  },
+  "removed_items": {
+    "/A500 socket and input buffers/AMIGA_A22": 7,
+    "/TX_LO_N": 42,
+    "/A500 socket and input buffers/AMIGA_A11": 4
+  },
+  "remaining": {},
+  "joins": 0,
+  "drc_after": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}

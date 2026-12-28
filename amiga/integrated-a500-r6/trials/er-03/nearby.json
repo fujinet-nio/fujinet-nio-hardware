@@ -1,0 +1,244 @@
+{
+  "before": {
+    "/A500 socket and input buffers/AMIGA_A22": {
+      "mm": 59.9715,
+      "vias": 6,
+      "outside_mm": 10.1667
+    },
+    "/A500 socket and input buffers/AMIGA_A11": {
+      "mm": 18.3353,
+      "vias": 1,
+      "outside_mm": 2.8928
+    },
+    "/TX_LO_N": {
+      "mm": 174.0453,
+      "vias": 10,
+      "outside_mm": 15.5186
+    }
+  },
+  "after": {
+    "/A500 socket and input buffers/AMIGA_A22": {
+      "mm": 59.9916,
+      "vias": 6,
+      "outside_mm": 8.7905
+    },
+    "/A500 socket and input buffers/AMIGA_A11": {
+      "mm": 19.0151,
+      "vias": 1,
+      "outside_mm": 2.7578
+    },
+    "/TX_LO_N": {
+      "mm": 110.7808,
+      "vias": 12,
+      "outside_mm": 16.1949
+    }
+  },
+  "nearby": {
+    "/TX_HI_N": {
+      "samples": 344,
+      "lost_mm": 0,
+      "gained_mm": 1.5728
+    },
+    "/AMIGA_D15": {
+      "samples": 51,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/3V3": {
+      "samples": 470,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/ESP32-S3 module and microSD/SD_CS": {
+      "samples": 15,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A2": {
+      "samples": 131,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A5": {
+      "samples": 144,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A19": {
+      "samples": 109,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A21": {
+      "samples": 447,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A23": {
+      "samples": 85,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Z_AS_N": {
+      "samples": 62,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/WAIT_SINK": {
+      "samples": 110,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/ESP32-S3 module and microSD/SD_DAT2": {
+      "samples": 76,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/RP2350B and support/RP_SWDIO": {
+      "samples": 195,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/RP2350B and support/RP_SWCLK": {
+      "samples": 142,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/VBUS_PROTECTED": {
+      "samples": 303,
+      "lost_mm": 0,
+      "gained_mm": 0.4733
+    },
+    "/BUS_ARM": {
+      "samples": 114,
+      "lost_mm": 0,
+      "gained_mm": 0.4748
+    },
+    "/Protected USB input/VBUS_LIMITED": {
+      "samples": 19,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/AMIGA_RESET_N": {
+      "samples": 103,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/AMIGA_D7": {
+      "samples": 356,
+      "lost_mm": 0,
+      "gained_mm": 0.4997
+    },
+    "/AMIGA_D6": {
+      "samples": 170,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/AMIGA_D14": {
+      "samples": 269,
+      "lost_mm": 0,
+      "gained_mm": 0.5733
+    },
+    "/AMIGA_D13": {
+      "samples": 192,
+      "lost_mm": 0,
+      "gained_mm": 0.623
+    },
+    "/AMIGA_D12": {
+      "samples": 111,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/AMIGA_D11": {
+      "samples": 147,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/AMIGA_D10": {
+      "samples": 89,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/AMIGA_D9": {
+      "samples": 61,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/3V3_BUS": {
+      "samples": 111,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/USB routing and physical recovery/PC_DP": {
+      "samples": 99,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/USB routing and physical recovery/PC_DM": {
+      "samples": 113,
+      "lost_mm": 0,
+      "gained_mm": 0.3998
+    },
+    "/A500 socket and input buffers/AMIGA_A3": {
+      "samples": 63,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A4": {
+      "samples": 111,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A6": {
+      "samples": 94,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Hardware bus interlocks/SAFE": {
+      "samples": 114,
+      "lost_mm": 0,
+      "gained_mm": 0.5
+    },
+    "/A500 socket and input buffers/AMIGA_A17": {
+      "samples": 93,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A18": {
+      "samples": 110,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A20": {
+      "samples": 110,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A10": {
+      "samples": 158,
+      "lost_mm": 0,
+      "gained_mm": 0.4495
+    },
+    "/A500 socket and input buffers/AMIGA_A12": {
+      "samples": 100,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A15": {
+      "samples": 20,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/A500 socket and input buffers/AMIGA_A16": {
+      "samples": 122,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/AMIGA_BERR_N": {
+      "samples": 110,
+      "lost_mm": 0,
+      "gained_mm": 0
+    }
+  },
+  "changed_via_sites": 26
+}
