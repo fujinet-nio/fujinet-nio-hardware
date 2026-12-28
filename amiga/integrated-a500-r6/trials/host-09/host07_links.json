@@ -1,0 +1,329 @@
+{
+  "/A500 socket and input buffers/AMIGA_A1": {
+    "connected": [
+      "J40.29",
+      "U40.2"
+    ],
+    "outstanding": []
+  },
+  "/Z_A1": {
+    "connected": [
+      "U20.78",
+      "U40.18"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A2": {
+    "connected": [
+      "J40.27",
+      "U40.3"
+    ],
+    "outstanding": []
+  },
+  "/Z_A2": {
+    "connected": [
+      "U20.79",
+      "U40.17"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A3": {
+    "connected": [
+      "J40.26",
+      "U40.4"
+    ],
+    "outstanding": []
+  },
+  "/Z_A3": {
+    "connected": [
+      "U20.80",
+      "U40.16"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A4": {
+    "connected": [
+      "J40.24",
+      "U40.5"
+    ],
+    "outstanding": []
+  },
+  "/Z_A4": {
+    "connected": [
+      "U20.1",
+      "U40.15"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A5": {
+    "connected": [
+      "J40.21",
+      "U40.6"
+    ],
+    "outstanding": []
+  },
+  "/Z_A5": {
+    "connected": [
+      "U20.2",
+      "U40.14"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A6": {
+    "connected": [
+      "J40.23",
+      "U40.7"
+    ],
+    "outstanding": []
+  },
+  "/Z_A6": {
+    "connected": [
+      "U20.3",
+      "U40.13"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A7": {
+    "connected": [
+      "J40.28",
+      "U40.8"
+    ],
+    "outstanding": []
+  },
+  "/Z_A7": {
+    "connected": [
+      "U20.4",
+      "U40.12"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A8": {
+    "connected": [
+      "J40.30",
+      "U40.9"
+    ],
+    "outstanding": []
+  },
+  "/Z_A8": {
+    "connected": [
+      "U20.6",
+      "U40.11"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A9": {
+    "connected": [
+      "J40.32",
+      "U41.2"
+    ],
+    "outstanding": []
+  },
+  "/Z_A9": {
+    "connected": [
+      "U20.7",
+      "U41.18"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A10": {
+    "connected": [
+      "J40.34",
+      "U41.3"
+    ],
+    "outstanding": []
+  },
+  "/Z_A10": {
+    "connected": [
+      "U20.8",
+      "U41.17"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A11": {
+    "connected": [
+      "J40.36",
+      "U41.4"
+    ],
+    "outstanding": []
+  },
+  "/Z_A11": {
+    "connected": [
+      "U20.9",
+      "U41.16"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A12": {
+    "connected": [
+      "J40.38",
+      "U41.5"
+    ],
+    "outstanding": []
+  },
+  "/Z_A12": {
+    "connected": [
+      "U20.11",
+      "U41.15"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A13": {
+    "connected": [
+      "J40.39",
+      "U41.6"
+    ],
+    "outstanding": []
+  },
+  "/Z_A13": {
+    "connected": [
+      "U20.12",
+      "U41.14"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A14": {
+    "connected": [
+      "J40.41",
+      "U41.7"
+    ],
+    "outstanding": []
+  },
+  "/Z_A14": {
+    "connected": [
+      "U20.13",
+      "U41.13"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A15": {
+    "connected": [
+      "J40.43",
+      "U41.8"
+    ],
+    "outstanding": []
+  },
+  "/Z_A15": {
+    "connected": [
+      "U20.14",
+      "U41.12"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A16": {
+    "connected": [
+      "J40.45",
+      "U41.9"
+    ],
+    "outstanding": []
+  },
+  "/Z_A16": {
+    "connected": [
+      "U20.16",
+      "U41.11"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A17": {
+    "connected": [
+      "J40.47",
+      "U42.2"
+    ],
+    "outstanding": []
+  },
+  "/Z_A17": {
+    "connected": [
+      "U20.17",
+      "U42.18"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A18": {
+    "connected": [
+      "J40.52",
+      "U42.3"
+    ],
+    "outstanding": []
+  },
+  "/Z_A18": {
+    "connected": [
+      "U20.18",
+      "U42.17"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A19": {
+    "connected": [
+      "J40.54",
+      "U42.4"
+    ],
+    "outstanding": []
+  },
+  "/Z_A19": {
+    "connected": [
+      "U20.19",
+      "U42.16",
+      "U66.5"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A20": {
+    "connected": [
+      "J40.56",
+      "U42.5"
+    ],
+    "outstanding": []
+  },
+  "/Z_A20": {
+    "connected": [
+      "U20.20",
+      "U42.15",
+      "U64.3"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A21": {
+    "connected": [
+      "J40.58",
+      "U42.6"
+    ],
+    "outstanding": []
+  },
+  "/Z_A21": {
+    "connected": [
+      "U20.21",
+      "U42.14",
+      "U66.13"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A22": {
+    "connected": [
+      "J40.57",
+      "U42.7"
+    ],
+    "outstanding": []
+  },
+  "/Z_A22": {
+    "connected": [
+      "U20.22",
+      "U42.13",
+      "U66.2"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_A23": {
+    "connected": [
+      "J40.59",
+      "U42.8"
+    ],
+    "outstanding": []
+  },
+  "/Z_A23": {
+    "connected": [
+      "U20.23",
+      "U42.12",
+      "U66.1"
+    ],
+    "outstanding": []
+  }
+}

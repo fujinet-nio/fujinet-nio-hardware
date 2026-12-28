@@ -1,0 +1,216 @@
+{
+  "source_sha256": "d2cbf0ea751e5816654cf3886fa2537f3ad3dbbcfcd2160eb2f5efc126a57022",
+  "candidate_sha256": "d27b303a76c5b079f065d65a58db91f208efa918ba35c91aea07c39fea2e67ea",
+  "before": {
+    "by_net": {
+      "/A500 socket and input buffers/AMIGA_UDS_N": {
+        "vias": 0,
+        "mm": 0.0
+      },
+      "/AMIGA_D1": {
+        "vias": 2,
+        "mm": 139.2026
+      },
+      "/AMIGA_D0": {
+        "vias": 2,
+        "mm": 135.0464
+      },
+      "/A500 socket and input buffers/AMIGA_AS_N": {
+        "vias": 0,
+        "mm": 0.0
+      },
+      "/Hardware bus interlocks/WAIT_PENDING": {
+        "vias": 6,
+        "mm": 23.5428
+      },
+      "/ACK_REQ": {
+        "vias": 2,
+        "mm": 5.8192
+      },
+      "/Hardware bus interlocks/ANY_LANE": {
+        "vias": 0,
+        "mm": 0.0
+      },
+      "/ACK_REQ_C": {
+        "vias": 0,
+        "mm": 0.0
+      },
+      "/Host interface power guard/WAIT_OE_N": {
+        "vias": 4,
+        "mm": 10.3619
+      },
+      "/GND": {
+        "vias": 89,
+        "mm": 1092.108
+      },
+      "/IRQ_SINK": {
+        "vias": 0,
+        "mm": 0.0
+      },
+      "/RP2350B and support/RP_DVDD": {
+        "vias": 5,
+        "mm": 36.884
+      },
+      "/3V3": {
+        "vias": 36,
+        "mm": 778.5257
+      },
+      "/Hardware bus interlocks/WRITE_CYCLE": {
+        "vias": 2,
+        "mm": 18.8787
+      },
+      "/Z_CFGIN_N": {
+        "vias": 4,
+        "mm": 43.1523
+      },
+      "/Hardware bus interlocks/A20_LOW": {
+        "vias": 2,
+        "mm": 19.3801
+      },
+      "/WAIT_SINK": {
+        "vias": 0,
+        "mm": 0.0
+      },
+      "/TX_LO_N": {
+        "vias": 0,
+        "mm": 1.55
+      }
+    },
+    "vias": 814
+  },
+  "after": {
+    "by_net": {
+      "/A500 socket and input buffers/AMIGA_UDS_N": {
+        "vias": 5,
+        "mm": 24.1614
+      },
+      "/AMIGA_D1": {
+        "vias": 2,
+        "mm": 139.0949
+      },
+      "/AMIGA_D0": {
+        "vias": 2,
+        "mm": 135.2784
+      },
+      "/A500 socket and input buffers/AMIGA_AS_N": {
+        "vias": 3,
+        "mm": 78.7847
+      },
+      "/Hardware bus interlocks/WAIT_PENDING": {
+        "vias": 6,
+        "mm": 24.722
+      },
+      "/ACK_REQ": {
+        "vias": 2,
+        "mm": 6.1175
+      },
+      "/Hardware bus interlocks/ANY_LANE": {
+        "vias": 4,
+        "mm": 27.1093
+      },
+      "/ACK_REQ_C": {
+        "vias": 6,
+        "mm": 31.6739
+      },
+      "/Host interface power guard/WAIT_OE_N": {
+        "vias": 4,
+        "mm": 10.7523
+      },
+      "/GND": {
+        "vias": 93,
+        "mm": 1062.0012
+      },
+      "/IRQ_SINK": {
+        "vias": 4,
+        "mm": 56.3708
+      },
+      "/RP2350B and support/RP_DVDD": {
+        "vias": 5,
+        "mm": 36.8403
+      },
+      "/3V3": {
+        "vias": 36,
+        "mm": 779.3462
+      },
+      "/Hardware bus interlocks/WRITE_CYCLE": {
+        "vias": 2,
+        "mm": 19.321
+      },
+      "/Z_CFGIN_N": {
+        "vias": 4,
+        "mm": 43.3594
+      },
+      "/Hardware bus interlocks/A20_LOW": {
+        "vias": 2,
+        "mm": 19.3801
+      },
+      "/WAIT_SINK": {
+        "vias": 14,
+        "mm": 111.8459
+      },
+      "/TX_LO_N": {
+        "vias": 10,
+        "mm": 174.0453
+      }
+    },
+    "vias": 864
+  },
+  "kicad": "10.0.8",
+  "fixed": {
+    "/ACK_REQ_C": 1,
+    "/Hardware bus interlocks/ANY_LANE": 1,
+    "/A500 socket and input buffers/AMIGA_AS_N": 1,
+    "/WAIT_SINK": 1,
+    "/IRQ_SINK": 1,
+    "/TX_LO_N": 1,
+    "/A500 socket and input buffers/AMIGA_UDS_N": 1
+  },
+  "added_items": {
+    "/GND": 16,
+    "/3V3": 5,
+    "/RP2350B and support/RP_DVDD": 3,
+    "/ACK_REQ_C": 18,
+    "/Hardware bus interlocks/ANY_LANE": 16,
+    "/Hardware bus interlocks/WAIT_PENDING": 5,
+    "/Hardware bus interlocks/A20_LOW": 3,
+    "/A500 socket and input buffers/AMIGA_AS_N": 12,
+    "/Hardware bus interlocks/WRITE_CYCLE": 3,
+    "/WAIT_SINK": 52,
+    "/IRQ_SINK": 18,
+    "/Host interface power guard/WAIT_OE_N": 8,
+    "/TX_LO_N": 42,
+    "/ACK_REQ": 6,
+    "/A500 socket and input buffers/AMIGA_UDS_N": 13,
+    "/AMIGA_D0": 5,
+    "/AMIGA_D1": 2,
+    "/Z_CFGIN_N": 5
+  },
+  "removed_items": {
+    "/GND": 30,
+    "/3V3": 2,
+    "/RP2350B and support/RP_DVDD": 4,
+    "/Hardware bus interlocks/WAIT_PENDING": 2,
+    "/Hardware bus interlocks/A20_LOW": 2,
+    "/Hardware bus interlocks/WRITE_CYCLE": 3,
+    "/Host interface power guard/WAIT_OE_N": 6,
+    "/ACK_REQ": 3,
+    "/AMIGA_D0": 1,
+    "/AMIGA_D1": 3,
+    "/Z_CFGIN_N": 3
+  },
+  "remaining": {
+    "/Z_UDS_N": 1,
+    "/Z_READ": 1,
+    "/ACK_REQ": 1
+  },
+  "joins": 3,
+  "drc_after": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}

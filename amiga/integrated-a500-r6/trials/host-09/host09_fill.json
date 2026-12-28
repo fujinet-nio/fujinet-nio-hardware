@@ -1,0 +1,140 @@
+{
+  "/A500 socket and input buffers/AMIGA_UDS_N": {
+    "mm": 24.161,
+    "vias": 5,
+    "outside_mm": 5.231,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/AMIGA_D1": {
+    "mm": 10.387,
+    "vias": 0,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/AMIGA_D0": {
+    "mm": 73.922,
+    "vias": 0,
+    "outside_mm": 1.122,
+    "outside_beyond_0_8mm": 1.122
+  },
+  "/A500 socket and input buffers/AMIGA_AS_N": {
+    "mm": 78.785,
+    "vias": 3,
+    "outside_mm": 5.101,
+    "outside_beyond_0_8mm": 1.912
+  },
+  "/Hardware bus interlocks/WAIT_PENDING": {
+    "mm": 7.147,
+    "vias": 0,
+    "outside_mm": 1.36,
+    "outside_beyond_0_8mm": 1.36
+  },
+  "/ACK_REQ": {
+    "mm": 4.498,
+    "vias": 1,
+    "outside_mm": 2.088,
+    "outside_beyond_0_8mm": 0.693
+  },
+  "/Hardware bus interlocks/ANY_LANE": {
+    "mm": 27.109,
+    "vias": 4,
+    "outside_mm": 5.311,
+    "outside_beyond_0_8mm": 0.621
+  },
+  "/ACK_REQ_C": {
+    "mm": 31.674,
+    "vias": 6,
+    "outside_mm": 8.471,
+    "outside_beyond_0_8mm": 1.981
+  },
+  "/Host interface power guard/WAIT_OE_N": {
+    "mm": 3.011,
+    "vias": 2,
+    "outside_mm": 2.139,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/GND_0": {
+    "mm": 3.905,
+    "vias": 0,
+    "outside_mm": 0.691,
+    "outside_beyond_0_8mm": 0.691
+  },
+  "/GND_1": {
+    "mm": 3.317,
+    "vias": 0,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/GND_2": {
+    "mm": 1.536,
+    "vias": 1,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/GND_3": {
+    "mm": 1.128,
+    "vias": 1,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/GND_4": {
+    "mm": 1.0,
+    "vias": 1,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/GND_5": {
+    "mm": 1.45,
+    "vias": 1,
+    "outside_mm": 0.0,
+    "outside_beyond_0_8mm": 0.0
+  },
+  "/IRQ_SINK": {
+    "mm": 56.371,
+    "vias": 4,
+    "outside_mm": 6.535,
+    "outside_beyond_0_8mm": 1.945
+  },
+  "/RP2350B and support/RP_DVDD": {
+    "mm": 4.421,
+    "vias": 0,
+    "outside_mm": 0.52,
+    "outside_beyond_0_8mm": 0.52
+  },
+  "/3V3": {
+    "mm": 3.374,
+    "vias": 0,
+    "outside_mm": 0.666,
+    "outside_beyond_0_8mm": 0.666
+  },
+  "/Hardware bus interlocks/WRITE_CYCLE": {
+    "mm": 6.701,
+    "vias": 0,
+    "outside_mm": 1.264,
+    "outside_beyond_0_8mm": 1.264
+  },
+  "/Z_CFGIN_N": {
+    "mm": 7.617,
+    "vias": 0,
+    "outside_mm": 1.69,
+    "outside_beyond_0_8mm": 1.69
+  },
+  "/Hardware bus interlocks/A20_LOW": {
+    "mm": 3.844,
+    "vias": 0,
+    "outside_mm": 0.884,
+    "outside_beyond_0_8mm": 0.884
+  },
+  "/WAIT_SINK": {
+    "mm": 111.846,
+    "vias": 14,
+    "outside_mm": 22.641,
+    "outside_beyond_0_8mm": 6.73
+  },
+  "/TX_LO_N": {
+    "mm": 172.495,
+    "vias": 10,
+    "outside_mm": 15.53,
+    "outside_beyond_0_8mm": 4.541
+  }
+}

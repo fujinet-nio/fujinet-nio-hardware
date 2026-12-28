@@ -1,0 +1,203 @@
+{
+  "source_sha256": "d27b303a76c5b079f065d65a58db91f208efa918ba35c91aea07c39fea2e67ea",
+  "candidate_sha256": "fe0dbb512bb4678e2e1c31ec54d8141aac7543cbe16c1e3dda2dea87990acc33",
+  "before": {
+    "by_net": {
+      "/IRQ_REQ": {
+        "vias": 10,
+        "mm": 98.9175
+      },
+      "/Z_CFGIN_N": {
+        "vias": 4,
+        "mm": 43.3594
+      },
+      "/ACK_REQ": {
+        "vias": 2,
+        "mm": 6.1175
+      },
+      "/Hardware bus interlocks/LO_ACTIVE": {
+        "vias": 8,
+        "mm": 72.6063
+      },
+      "/Z_A19": {
+        "vias": 6,
+        "mm": 89.5585
+      },
+      "/Z_A22": {
+        "vias": 7,
+        "mm": 88.1677
+      },
+      "/Z_A23": {
+        "vias": 7,
+        "mm": 89.456
+      },
+      "/Z_A21": {
+        "vias": 9,
+        "mm": 88.7211
+      },
+      "/RX_HI_N": {
+        "vias": 6,
+        "mm": 53.3396
+      },
+      "/Z_READ": {
+        "vias": 4,
+        "mm": 31.7508
+      },
+      "/DATA_DRIVE": {
+        "vias": 2,
+        "mm": 24.2814
+      },
+      "/3V3": {
+        "vias": 36,
+        "mm": 779.3462
+      },
+      "/Z_D12": {
+        "vias": 6,
+        "mm": 29.41
+      },
+      "/Z_D13": {
+        "vias": 4,
+        "mm": 22.8354
+      },
+      "/Z_D14": {
+        "vias": 4,
+        "mm": 22.9449
+      },
+      "/Z_UDS_N": {
+        "vias": 2,
+        "mm": 14.6301
+      },
+      "/Z_D10": {
+        "vias": 4,
+        "mm": 22.5669
+      }
+    },
+    "vias": 864
+  },
+  "after": {
+    "by_net": {
+      "/IRQ_REQ": {
+        "vias": 10,
+        "mm": 98.9825
+      },
+      "/Z_CFGIN_N": {
+        "vias": 4,
+        "mm": 43.492
+      },
+      "/ACK_REQ": {
+        "vias": 5,
+        "mm": 25.0651
+      },
+      "/Hardware bus interlocks/LO_ACTIVE": {
+        "vias": 8,
+        "mm": 73.1282
+      },
+      "/Z_A19": {
+        "vias": 6,
+        "mm": 89.6414
+      },
+      "/Z_A22": {
+        "vias": 7,
+        "mm": 88.2505
+      },
+      "/Z_A23": {
+        "vias": 7,
+        "mm": 89.5389
+      },
+      "/Z_A21": {
+        "vias": 9,
+        "mm": 88.7211
+      },
+      "/RX_HI_N": {
+        "vias": 6,
+        "mm": 53.1302
+      },
+      "/Z_READ": {
+        "vias": 10,
+        "mm": 64.6928
+      },
+      "/DATA_DRIVE": {
+        "vias": 2,
+        "mm": 24.1489
+      },
+      "/3V3": {
+        "vias": 36,
+        "mm": 779.8734
+      },
+      "/Z_D12": {
+        "vias": 6,
+        "mm": 29.4454
+      },
+      "/Z_D13": {
+        "vias": 4,
+        "mm": 23.2759
+      },
+      "/Z_D14": {
+        "vias": 4,
+        "mm": 23.1183
+      },
+      "/Z_UDS_N": {
+        "vias": 20,
+        "mm": 189.3514
+      },
+      "/Z_D10": {
+        "vias": 4,
+        "mm": 22.5254
+      }
+    },
+    "vias": 891
+  },
+  "kicad": "10.0.8",
+  "fixed": {
+    "/Z_UDS_N": 1,
+    "/Z_READ": 1,
+    "/ACK_REQ": 1
+  },
+  "added_items": {
+    "/Z_D10": 4,
+    "/Z_D12": 8,
+    "/Z_D13": 5,
+    "/Z_D14": 5,
+    "/3V3": 7,
+    "/RX_HI_N": 4,
+    "/Hardware bus interlocks/LO_ACTIVE": 4,
+    "/Z_A23": 7,
+    "/Z_A22": 7,
+    "/Z_A19": 7,
+    "/Z_A21": 3,
+    "/Z_UDS_N": 63,
+    "/Z_READ": 41,
+    "/DATA_DRIVE": 5,
+    "/ACK_REQ": 15,
+    "/Z_CFGIN_N": 9,
+    "/IRQ_REQ": 9
+  },
+  "removed_items": {
+    "/Z_D10": 4,
+    "/Z_D12": 4,
+    "/Z_D13": 2,
+    "/Z_D14": 2,
+    "/GND": 1,
+    "/3V3": 5,
+    "/RX_HI_N": 5,
+    "/Hardware bus interlocks/LO_ACTIVE": 1,
+    "/Z_A23": 3,
+    "/Z_A22": 3,
+    "/Z_A19": 3,
+    "/Z_A21": 3,
+    "/DATA_DRIVE": 3,
+    "/Z_CFGIN_N": 5,
+    "/IRQ_REQ": 9
+  },
+  "remaining": {},
+  "joins": 0,
+  "drc_after": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}
