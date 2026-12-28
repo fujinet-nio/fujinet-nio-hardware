@@ -1,8 +1,8 @@
 # Amiga 500 R6 · Electrical review
 
-**Working project** — [ER 11 candidate](trials/er-11/candidate/integrated-a500-r5.kicad_pro). The inherited R5 filename is intentional. Keep the root board, ER 07 and ER 10 unchanged. No manufacturing or promotion yet. Four layers, ordinary through vias and a £100 target. Flag £200 or more for review. No firm quote yet.
+**Working project** — [R6 development](development/integrated-a500-r6.kicad_pro). Use this project for engineering from ER17 onward. The board at the R6 root and prior trials are historical inputs. Keep four layers and ordinary through vias. Require full professional assembly including J40. No owner soldering.
 
-**Resolve [ER16](trials/er-16/README.md) and earlier holds before ER17.** Use the [ER15 J1 trial](trials/er-15/j1-trial/integrated-a500-r5.kicad_pro) for costing only. [Review](trials/er-15/README.md) and [findings register](FINDINGS.md). This copy includes the provisional power changes and HOLD markings. ER11 remains the routed baseline. No promotion, fabrication or purchasing.
+**Manufacturing release on hold.** [ER17 handover](trials/er-17/README.md) · [Findings register](FINDINGS.md). Start with P01 and P02 while H01 awaits evidence. Pricing is deferred and does not constrain the design.
 
 | Milestone | Scope and disposition |
 |---|---|
@@ -18,8 +18,8 @@
 | [ER 13](trials/er-13/README.md) | Static logic checked. Supervisor suffix, electrical margins and timing on hold. |
 | [ER 14](trials/er-14/README.md) | Native regression and reference scan complete. Power and release holds remain. |
 | [ER 15](trials/er-15/README.md) | J1 trial zero DRC, 31 ERC dispositions. Physical and factory checks outstanding. |
-| [ER 16](trials/er-16/README.md) | Cost model and BOM reconciled. C01 held pending quotes. C02 sourcing checks open. |
-| ER 17 | Final native regressions and explicit promotion of the selected project. No automatic transfer. |
+| [ER 16](trials/er-16/README.md) | Cost model and BOM reconciled. Local assembly scenarios superseded. C02 sourcing checks open. |
+| [ER 17](trials/er-17/README.md) | R6 development project established. Native checks passed against ER15. Manufacturing release withheld. |
 
 ## Decisions still needed before fabrication
 
