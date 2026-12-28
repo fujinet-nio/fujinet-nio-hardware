@@ -1,0 +1,14 @@
+{
+  "/Z_LDS_N": {
+    "mm": 66.482,
+    "vias": 17,
+    "outside_mm": 22.395,
+    "outside_beyond_0_8mm": 3.116
+  },
+  "/Z_AS_N": {
+    "mm": 68.163,
+    "vias": 17,
+    "outside_mm": 24.005,
+    "outside_beyond_0_8mm": 4.585
+  }
+}

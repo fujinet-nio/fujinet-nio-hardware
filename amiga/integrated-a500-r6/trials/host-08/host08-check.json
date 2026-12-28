@@ -1,0 +1,62 @@
+{
+  "source_sha256": "f291a16e822b7f404e408fc57639c782c397ab806a7a883a19a0c9ecb2d3ee81",
+  "candidate_sha256": "d2cbf0ea751e5816654cf3886fa2537f3ad3dbbcfcd2160eb2f5efc126a57022",
+  "before": {
+    "by_net": {
+      "/Z_LDS_N": {
+        "vias": 2,
+        "mm": 23.201
+      },
+      "/Z_AS_N": {
+        "vias": 2,
+        "mm": 53.4038
+      }
+    },
+    "vias": 780
+  },
+  "after": {
+    "by_net": {
+      "/Z_LDS_N": {
+        "vias": 19,
+        "mm": 89.6828
+      },
+      "/Z_AS_N": {
+        "vias": 19,
+        "mm": 121.5665
+      }
+    },
+    "vias": 814
+  },
+  "kicad": "10.0.8",
+  "fixed": {
+    "/Z_AS_N": 1,
+    "/Z_LDS_N": 1
+  },
+  "added_items": {
+    "/Z_AS_N": 57,
+    "/Z_LDS_N": 56
+  },
+  "removed_items": {},
+  "remaining": {
+    "/ACK_REQ_C": 1,
+    "/Hardware bus interlocks/ANY_LANE": 1,
+    "/A500 socket and input buffers/AMIGA_AS_N": 1,
+    "/Z_UDS_N": 1,
+    "/Z_READ": 1,
+    "/WAIT_SINK": 1,
+    "/IRQ_SINK": 1,
+    "/TX_LO_N": 1,
+    "/ACK_REQ": 1,
+    "/A500 socket and input buffers/AMIGA_UDS_N": 1
+  },
+  "joins": 10,
+  "drc_after": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}
