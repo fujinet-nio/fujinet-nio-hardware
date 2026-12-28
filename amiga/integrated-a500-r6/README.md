@@ -1,3 +1,14 @@
+# FujiNet A500 R6 • Electrical review
+
+**Start from [Host 10](trials/host-10/README.md).** Open [the routed KiCad project](trials/host-10/candidate/integrated-a500-r5.kicad_pro). The inherited R5 filename preserves project associations. The project at the root of R6 is the earlier placement seed.
+
+Keep Host 10 as the reference for zero open joins. Use a fresh copy of its complete candidate directory for changes. The [verification report](trials/host-10/host10-check.json) records zero schematic parity errors, 891 vias and 128 inherited DRC findings. Fabrication approval remains pending.
+
+See [STATUS.md](STATUS.md) for the next task, validation checks and fabrication gates.
+
+<details>
+<summary>Historical placement and trial notes, superseded by Host 10</summary>
+
 > Current: both routing trials reviewed. Trial 01 remains the recommended development baseline. See [STATUS.md](STATUS.md) and [comparison](trials/02-long-20261227T180726Z-fw6xcblg/REVIEW.md). No copper transferred.
 
 > Current status: the owner-run extended Trial 01 completed with **736 → 75 joins**. See [the latest review](trials/01-long-20261227T170611Z-saboxuhu/REVIEW.md) and STATUS.md. The original ten-minute outcome below is historical.
@@ -34,3 +45,5 @@ Retain this as the provisional R6 floorplan and recoverable electrical baseline.
 
 ## Approved owner-run continuation
 The owner has now approved a duration-only repeat, superseding the recommendation to change tooling first. Run `./run-trial-01-long.sh` from this directory; instructions and resumption procedure are in STATUS.md. It uses the exact pinned Trial 01 placement/scope, retains shove/check settings, allows 12 hours internally and has no external timeout. The agent has not launched routing.
+
+</details>
