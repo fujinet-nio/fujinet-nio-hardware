@@ -1,0 +1,59 @@
+{
+  "before": {
+    "/WAIT_SINK": {
+      "mm": 107.2757,
+      "vias": 12,
+      "outside_mm": 14.9277
+    }
+  },
+  "after": {
+    "/WAIT_SINK": {
+      "mm": 107.2757,
+      "vias": 12,
+      "outside_mm": 14.9277
+    }
+  },
+  "nearby": {
+    "/Z_D9": {
+      "samples": 63,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Z_D10": {
+      "samples": 110,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Z_D12": {
+      "samples": 111,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Z_D13": {
+      "samples": 79,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Z_A7": {
+      "samples": 75,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Z_A6": {
+      "samples": 115,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Z_A5": {
+      "samples": 129,
+      "lost_mm": 0,
+      "gained_mm": 0
+    },
+    "/Z_A4": {
+      "samples": 48,
+      "lost_mm": 0,
+      "gained_mm": 0
+    }
+  },
+  "changed_via_sites": 2
+}

@@ -1,0 +1,39 @@
+{
+  "source_sha256": "469be47eaf42b981ef2f0a562869f3f03aa5afbd4a85105743afe98cecec07fb",
+  "candidate_sha256": "2d16ede3510ce5d3a05a93968bd5e60c8a30a75b15b7a109762d2be95895ec9c",
+  "before": {
+    "by_net": {
+      "/GND": {
+        "vias": 101,
+        "mm": 993.4925
+      }
+    },
+    "vias": 896
+  },
+  "after": {
+    "by_net": {
+      "/GND": {
+        "vias": 103,
+        "mm": 995.6964
+      }
+    },
+    "vias": 898
+  },
+  "kicad": "10.0.8",
+  "fixed": {},
+  "added_items": {
+    "/GND": 4
+  },
+  "removed_items": {},
+  "remaining": {},
+  "joins": 0,
+  "drc_after": {
+    "hole_clearance": 4,
+    "silk_edge_clearance": 1,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 58,
+    "silk_over_copper": 64
+  },
+  "parity_errors": 0,
+  "review_only": true
+}
