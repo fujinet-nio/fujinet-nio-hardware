@@ -1,0 +1,36 @@
+{
+  "/TX_LO_N": {
+    "start": "U72.4",
+    "paths": {
+      "R50.2": {
+        "mm": 174.086,
+        "transitions": 10,
+        "outside_mm": 15.519,
+        "longest_mm": 1.419,
+        "outside_beyond_0_8mm": 4.547,
+        "direct_mm": 76.426
+      },
+      "U44.1": {
+        "mm": 172.536,
+        "transitions": 10,
+        "outside_mm": 15.519,
+        "longest_mm": 1.419,
+        "outside_beyond_0_8mm": 4.547,
+        "direct_mm": 76.637
+      }
+    }
+  },
+  "/WAIT_SINK": {
+    "start": "U71.8",
+    "paths": {
+      "U93.2": {
+        "mm": 111.858,
+        "transitions": 14,
+        "outside_mm": 23.312,
+        "longest_mm": 1.678,
+        "outside_beyond_0_8mm": 7.114,
+        "direct_mm": 72.919
+      }
+    }
+  }
+}

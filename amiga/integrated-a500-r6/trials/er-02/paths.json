@@ -1,0 +1,96 @@
+{
+  "/Z_UDS_N": {
+    "driver": "U43.18",
+    "shared": {
+      "mm": 10.99,
+      "transitions": 1,
+      "outside_mm": 2.024,
+      "longest_mm": 0.975,
+      "outside_beyond_0_8mm": 0.175
+    },
+    "junction_nm_layer": [
+      76612500,
+      88150000,
+      1
+    ],
+    "branches": {
+      "U20.49": {
+        "mm": 96.273,
+        "transitions": 15,
+        "outside_mm": 22.102,
+        "longest_mm": 1.52,
+        "outside_beyond_0_8mm": 4.13
+      },
+      "U64.9": {
+        "mm": 3.641,
+        "transitions": 1,
+        "outside_mm": 0.522,
+        "longest_mm": 0.522,
+        "outside_beyond_0_8mm": 0
+      }
+    },
+    "full": {
+      "U20.49": {
+        "mm": 107.262,
+        "transitions": 16,
+        "outside_mm": 24.126,
+        "longest_mm": 1.52,
+        "outside_beyond_0_8mm": 4.305
+      },
+      "U64.9": {
+        "mm": 14.63,
+        "transitions": 2,
+        "outside_mm": 2.546,
+        "longest_mm": 0.975,
+        "outside_beyond_0_8mm": 0.175
+      }
+    }
+  },
+  "/Z_LDS_N": {
+    "driver": "U43.17",
+    "shared": {
+      "mm": 17.44,
+      "transitions": 1,
+      "outside_mm": 3.367,
+      "longest_mm": 2.193,
+      "outside_beyond_0_8mm": 1.977
+    },
+    "junction_nm_layer": [
+      71750000,
+      89050000,
+      1
+    ],
+    "branches": {
+      "U20.52": {
+        "mm": 66.482,
+        "transitions": 17,
+        "outside_mm": 22.667,
+        "longest_mm": 1.425,
+        "outside_beyond_0_8mm": 3.122
+      },
+      "U64.5": {
+        "mm": 5.761,
+        "transitions": 1,
+        "outside_mm": 1.69,
+        "longest_mm": 0.525,
+        "outside_beyond_0_8mm": 0.648
+      }
+    },
+    "full": {
+      "U20.52": {
+        "mm": 83.922,
+        "transitions": 18,
+        "outside_mm": 26.034,
+        "longest_mm": 2.193,
+        "outside_beyond_0_8mm": 5.099
+      },
+      "U64.5": {
+        "mm": 23.201,
+        "transitions": 2,
+        "outside_mm": 5.057,
+        "longest_mm": 2.193,
+        "outside_beyond_0_8mm": 2.625
+      }
+    }
+  }
+}

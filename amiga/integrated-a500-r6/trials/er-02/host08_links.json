@@ -1,0 +1,18 @@
+{
+  "/Z_AS_N": {
+    "connected": [
+      "U20.77",
+      "U42.11",
+      "U64.1"
+    ],
+    "outstanding": []
+  },
+  "/Z_LDS_N": {
+    "connected": [
+      "U20.52",
+      "U43.17",
+      "U64.5"
+    ],
+    "outstanding": []
+  }
+}

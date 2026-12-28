@@ -1,0 +1,52 @@
+{
+  "/A500 socket and input buffers/AMIGA_AS_N": {
+    "connected": [
+      "J40.74",
+      "U42.9"
+    ],
+    "outstanding": []
+  },
+  "/A500 socket and input buffers/AMIGA_UDS_N": {
+    "connected": [
+      "J40.72",
+      "U43.2"
+    ],
+    "outstanding": []
+  },
+  "/ACK_REQ_C": {
+    "connected": [
+      "U84.1",
+      "U98.2"
+    ],
+    "outstanding": []
+  },
+  "/Hardware bus interlocks/ANY_LANE": {
+    "connected": [
+      "U79.4",
+      "U84.2"
+    ],
+    "outstanding": []
+  },
+  "/IRQ_SINK": {
+    "connected": [
+      "U82.4",
+      "U93.6"
+    ],
+    "outstanding": []
+  },
+  "/TX_LO_N": {
+    "connected": [
+      "R50.2",
+      "U44.1",
+      "U72.4"
+    ],
+    "outstanding": []
+  },
+  "/WAIT_SINK": {
+    "connected": [
+      "U71.8",
+      "U93.2"
+    ],
+    "outstanding": []
+  }
+}
