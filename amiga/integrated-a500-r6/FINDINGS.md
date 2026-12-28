@@ -1,6 +1,6 @@
 # R6 findings and closure tests
 
-[Review index](ELECTRICAL-REVIEW.md) · Baseline ER11 · [ER15](trials/er-15/README.md) after [power trial](trials/power-review/README.md)
+[Review index](ELECTRICAL-REVIEW.md) · [ER16 budget](trials/er-16/README.md) · Baseline ER11 · [ER15](trials/er-15/README.md) after [power trial](trials/power-review/README.md)
 
 Keep IDs stable. For each change, record the candidate revision, evidence link and status here. Keep closed rows. Reopen affected rows after design changes. Review completion never closes an issue by itself. Hold means resolve before ordering. Bench means test on an isolated prototype before host use. A closure test can have separate design and bench stages.
 
@@ -18,7 +18,8 @@ Keep IDs stable. For each change, record the candidate revision, evidence link a
 | R01 OPEN | [ER14](trials/er-14/README.md) reference gaps | Review strobe, wait, address, RX enable, reset and flash return paths against timing and immunity. Log local dispositions. |
 | M01 HOLD | [ER15](trials/er-15/README.md) | Silk and U30 resolved. 31 ERC dispositions recorded. J1 chamfer trial DRC zero. Obtain actual tail overlap, mask, drill registration and stencil acceptance before approving the changed ground lands. |
 | M02 OPEN | [Fit template](trials/er-15/R6-fit-A4.svg) | Verify physical J40 fit and continuity, screw hardware, SD release recess, USB plug, RF clearance, LED options, probes and buttons. Check C117 polarity, L20 dot and thermal-pad paste/holes before assembly. |
-| C01 HOLD | ER16 prototype cost | Price actual four-layer build with ordinary vias and exact parts, assembly assumptions, delivery and tax. Record quantity and total ≤ £100. No purchase authorised. |
+| C01 HOLD | [ER16](trials/er-16/README.md) | One local build estimated £187 with free skilled labour. Confirm quotes, parts, stock, tax and shipping. Aim near £100 and flag £200 or more for review. No purchase authorised. |
+| C02 OPEN | [ER16 sourcing](trials/er-16/README.md) | Verify U3 land overlay, custom passives, exact precision parts, J40 supplier and assembly process. Resolve zero-stock and allowance lines before release. |
 
 ## Isolated bring-up and firmware
 

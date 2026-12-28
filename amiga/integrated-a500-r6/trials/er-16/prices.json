@@ -1,0 +1,730 @@
+[
+  {
+    "p": "SC1510-A4",
+    "tiers": {
+      "1": 0.86
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/raspberry-pi/SC1510-A4/26241109",
+    "stock": "10,931"
+  },
+  {
+    "p": "ESP32-S3-WROOM-1-N16R8",
+    "tiers": {
+      "1": 4.98,
+      "10": 4.308,
+      "25": 4.0768,
+      "100": 3.7595
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/espressif-systems/ESP32-S3-WROOM-1-N16R8/16162642",
+    "stock": "0"
+  },
+  {
+    "p": "TS3USB30EDGSR"
+  },
+  {
+    "p": "74LVC3G17DC,125",
+    "tiers": {
+      "1": 0.32,
+      "10": 0.226,
+      "25": 0.202,
+      "100": 0.1748
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/nexperia-usa-inc/74LVC3G17DC-125/1231649",
+    "stock": "0"
+  },
+  {
+    "p": "W25Q128JVSIQ",
+    "tiers": {
+      "1": 3.1,
+      "10": 2.888,
+      "25": 2.8032,
+      "90": 2.68433
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/winbond-electronics/W25Q128JVSIQ/5803943",
+    "stock": "57,555"
+  },
+  {
+    "p": "FUSB303BTMX",
+    "tiers": {
+      "1": 0.53,
+      "10": 0.377,
+      "25": 0.3388,
+      "100": 0.296
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/onsemi/FUSB303BTMX/13145340",
+    "stock": "11,966"
+  },
+  {
+    "p": "TPS22917DBVR",
+    "tiers": {
+      "1": 0.44,
+      "10": 0.307,
+      "25": 0.2744,
+      "100": 0.2385
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/TPS22917DBVR/8539916",
+    "stock": "74,251"
+  },
+  {
+    "p": "SN74LVC541APWR",
+    "tiers": {
+      "1": 0.73,
+      "10": 0.523,
+      "25": 0.4712,
+      "100": 0.4153
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC541APWR/377513",
+    "stock": "95"
+  },
+  {
+    "p": "TPS62130RGTR",
+    "tiers": {
+      "1": 1.46,
+      "10": 1.08,
+      "25": 0.9832,
+      "100": 0.8768
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/TPS62130RGTR/2833429",
+    "stock": "0"
+  },
+  {
+    "p": "AP2112K-3.3TRG1",
+    "tiers": {
+      "1": 0.21,
+      "10": 0.141,
+      "25": 0.1244,
+      "50": 0.1146,
+      "100": 0.1065
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/diodes-incorporated/AP2112K-3-3TRG1/4470746?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLKAFmTLErQF9ag",
+    "stock": "146,805"
+  },
+  {
+    "p": "MIC2790N-04VD6-TR",
+    "tiers": {
+      "1": 0.96,
+      "25": 0.792,
+      "100": 0.7323
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/microchip-technology/MIC2790N-04VD6-TR/5049074",
+    "stock": "5,536"
+  },
+  {
+    "p": "SN74LVC11APWR",
+    "tiers": {
+      "1": 0.25,
+      "10": 0.174,
+      "25": 0.1548,
+      "100": 0.1334
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC11APWR/22518149",
+    "stock": "5,921"
+  },
+  {
+    "p": "SN74LVC04APWR"
+  },
+  {
+    "p": "SN74LVC1G14DBVR",
+    "tiers": {
+      "1": 0.11,
+      "10": 0.071,
+      "25": 0.0616,
+      "100": 0.0523
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC1G14DBVR/385746",
+    "stock": "6,516"
+  },
+  {
+    "p": "SN74LVC1G10DBVR",
+    "tiers": {
+      "1": 0.16
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC1G10DBVR/863594",
+    "stock": "unknown"
+  },
+  {
+    "p": "SN74LVC1G32DBVR",
+    "tiers": {
+      "1": 0.09,
+      "10": 0.061,
+      "25": 0.0536,
+      "100": 0.045
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC1G32DBVR/381323",
+    "stock": "9,769"
+  },
+  {
+    "p": "TPS259630DDAR",
+    "tiers": {
+      "1": 0.7,
+      "10": 0.5,
+      "25": 0.45,
+      "100": 0.396
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/TPS259630DDAR/10445335",
+    "stock": "3,469"
+  },
+  {
+    "p": "SN74LVC1G08DBVR",
+    "tiers": {
+      "1": 0.09,
+      "10": 0.061,
+      "25": 0.0536,
+      "100": 0.0451
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC1G08DBVR/385718",
+    "stock": "166,755"
+  },
+  {
+    "p": "SN74LVC1G74DCUR",
+    "tiers": {
+      "1": 0.44,
+      "10": 0.311,
+      "25": 0.2784,
+      "100": 0.2427
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC1G74DCUR/2195376",
+    "stock": "36,576"
+  },
+  {
+    "p": "LM66100DCKR",
+    "tiers": {
+      "1": 0.27,
+      "10": 0.188,
+      "25": 0.1672,
+      "100": 0.144
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/LM66100DCKR/10273183",
+    "stock": "386"
+  },
+  {
+    "p": "SN74LVC2G14DBVR",
+    "tiers": {
+      "1": 0.16,
+      "10": 0.113,
+      "25": 0.1,
+      "100": 0.0853
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/umw/SN74LVC2G14DBVR/24889913",
+    "stock": "0"
+  },
+  {
+    "p": "SN74LVC2G132DCUR",
+    "tiers": {
+      "1": 0.35,
+      "10": 0.243,
+      "25": 0.2168,
+      "100": 0.1881
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC2G132DCUR/863636",
+    "stock": "25,841"
+  },
+  {
+    "p": "SN74LVC2G125DCUR",
+    "tiers": {
+      "1": 0.33,
+      "10": 0.232,
+      "25": 0.2064,
+      "100": 0.1791
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC2G125DCUR/484831",
+    "stock": "0"
+  },
+  {
+    "p": "TPS2553DBVR",
+    "tiers": {
+      "1": 0.81,
+      "10": 0.587,
+      "25": 0.5304,
+      "100": 0.4676
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/TPS2553DBVR/2047900",
+    "stock": "0"
+  },
+  {
+    "p": "SN74LVC1G17DBVR",
+    "tiers": {
+      "1": 0.11,
+      "10": 0.076,
+      "25": 0.0664,
+      "100": 0.0564
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC1G17DBVR/389051",
+    "stock": "212,563"
+  },
+  {
+    "p": "6SVPC100M",
+    "tiers": {
+      "1": 1.29,
+      "10": 0.836,
+      "50": 0.647,
+      "100": 0.5872
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/panasonic-electronic-components/6SVPC100M/4204938",
+    "stock": "3,069"
+  },
+  {
+    "p": "16SVPC100M",
+    "tiers": {
+      "1": 1.26,
+      "10": 0.814,
+      "50": 0.6294,
+      "100": 0.5708
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/panasonic-industry/16SVPC100M/4204800",
+    "stock": "33,331"
+  },
+  {
+    "p": "APT1608SGC",
+    "tiers": {
+      "1": 0.14,
+      "10": 0.095,
+      "100": 0.0662
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/kingbright/APT1608SGC/1747519?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLKATgAZKKAWNAX3qA",
+    "stock": "1,838,903"
+  },
+  {
+    "p": "APT1608SYCK",
+    "tiers": {
+      "1": 0.15,
+      "10": 0.102,
+      "100": 0.0707
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/kingbright/APT1608SYCK/1747523",
+    "stock": "412,770"
+  },
+  {
+    "p": "USBLC6-2SC6",
+    "tiers": {
+      "1": 0.14,
+      "10": 0.087,
+      "50": 0.0622,
+      "100": 0.0539
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/shenzhen-slkormicro-semicon-co-ltd/USBLC6-2SC6/28143029?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLKAJgFYKwA2NAFgAYBfZoA",
+    "stock": "32,976"
+  },
+  {
+    "p": "TPD2E2U06DCKR",
+    "tiers": {
+      "1": 0.5,
+      "10": 0.308,
+      "50": 0.2244,
+      "100": 0.197
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/texas-instruments/TPD2E2U06DCKR/11502208",
+    "stock": "0"
+  },
+  {
+    "p": "SS14-13-F"
+  },
+  {
+    "p": "USB4105-GF-A",
+    "tiers": {
+      "1": 0.59,
+      "10": 0.498,
+      "25": 0.4664,
+      "50": 0.4442,
+      "100": 0.4228
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/gct/USB4105-GF-A/11198441",
+    "stock": "139,929"
+  },
+  {
+    "p": "DM3AT-SF-PEJM5",
+    "tiers": {
+      "1": 2.61,
+      "10": 2.222,
+      "25": 2.0824,
+      "50": 1.983,
+      "100": 1.8883
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/hirose-electric-co-ltd/DM3AT-SF-PEJM5/2533565",
+    "stock": "29,970"
+  },
+  {
+    "p": "XAL4020-222MEC"
+  },
+  {
+    "p": "AOTA-B201610S3R3-101-T",
+    "tiers": {
+      "1": 0.15,
+      "10": 0.13,
+      "100": 0.1069
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/abracon-llc/AOTA-B201610S3R3-101-T/25621527",
+    "stock": "22,122"
+  },
+  {
+    "p": "2N7002-7-F",
+    "tiers": {
+      "1": 0.16,
+      "10": 0.097,
+      "25": 0.0796,
+      "50": 0.069,
+      "100": 0.0598
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/diodes-incorporated/2N7002-7-F/717800",
+    "stock": "517,356"
+  },
+  {
+    "p": "MMBT3904-7-F",
+    "tiers": {
+      "1": 0.13,
+      "10": 0.077,
+      "25": 0.0632,
+      "50": 0.0546,
+      "100": 0.0473
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/diodes-incorporated/MMBT3904-7-F/814494",
+    "stock": "344,029"
+  },
+  {
+    "p": "CAT16-1002F4LF",
+    "tiers": {
+      "1": 0.08,
+      "10": 0.039,
+      "25": 0.0332,
+      "50": 0.0292,
+      "100": 0.0256
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/bourns-inc/CAT16-1002F4LF/3593233",
+    "stock": "3,635"
+  },
+  {
+    "p": "ABM8-272-T3",
+    "tiers": {
+      "1": 0.52,
+      "10": 0.453,
+      "25": 0.4288,
+      "50": 0.4112,
+      "100": 0.3941
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/abracon-llc/ABM8-272-T3/22472366?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLKAJjGQFY1kBOAXwaA",
+    "stock": "28,886"
+  },
+  {
+    "p": "RC0603FR-0710KL",
+    "tiers": {
+      "1": 0.07,
+      "10": 0.018,
+      "25": 0.014,
+      "50": 0.011,
+      "100": 0.009
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0710KL/729827",
+    "stock": "2,426,531"
+  },
+  {
+    "p": "RC0603FR-07100KL",
+    "tiers": {
+      "1": 0.07,
+      "10": 0.018,
+      "25": 0.014,
+      "50": 0.011,
+      "100": 0.009
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-07100KL/726889",
+    "stock": "2,080,875"
+  },
+  {
+    "p": "RC0603FR-071KL",
+    "tiers": {
+      "1": 0.07,
+      "10": 0.018,
+      "25": 0.014,
+      "50": 0.011,
+      "100": 0.009
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-071KL/729790",
+    "stock": "4,841,104"
+  },
+  {
+    "p": "RC0603FR-0722KL",
+    "tiers": {
+      "1": 0.07,
+      "10": 0.018,
+      "25": 0.014,
+      "50": 0.011,
+      "100": 0.009
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0722KL/727056",
+    "stock": "0"
+  },
+  {
+    "p": "RC0603FR-07133KL",
+    "tiers": {
+      "1": 0.07,
+      "10": 0.021,
+      "25": 0.0156,
+      "50": 0.0124,
+      "100": 0.0102
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-07133KL/726937",
+    "stock": "11,953"
+  },
+  {
+    "p": "RC0603FR-074K7L",
+    "tiers": {
+      "1": 0.07,
+      "10": 0.018,
+      "25": 0.014,
+      "50": 0.011,
+      "100": 0.009
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-074K7L/727212",
+    "stock": "3,346,683"
+  },
+  {
+    "p": "RC0603FR-0727RL",
+    "tiers": {
+      "1": 0.08,
+      "10": 0.02,
+      "25": 0.0148,
+      "50": 0.0118,
+      "100": 0.0096
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0727RL/727099",
+    "stock": "546,433"
+  },
+  {
+    "p": "RC0603FR-0722RL",
+    "tiers": {
+      "1": 0.07,
+      "10": 0.02
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0722RL/727055",
+    "stock": "0"
+  },
+  {
+    "p": "RC0603FR-0733RL",
+    "tiers": {
+      "1": 0.07,
+      "10": 0.018,
+      "25": 0.014,
+      "50": 0.011,
+      "100": 0.009
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0733RL/727158",
+    "stock": "512,317"
+  },
+  {
+    "p": "RC0402FR-0733RL",
+    "tiers": {
+      "1": 0.07,
+      "10": 0.016,
+      "25": 0.0116,
+      "50": 0.0094,
+      "100": 0.0076
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/RC0402FR-0733RL/726593",
+    "stock": "411,334"
+  },
+  {
+    "p": "RC0603FR-07887KL",
+    "tiers": {
+      "1": 0.07,
+      "10": 0.021,
+      "25": 0.0156,
+      "50": 0.0124,
+      "100": 0.0102
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-07887KL/727417",
+    "stock": "28,107"
+  },
+  {
+    "p": "RT0603BRD0724K9L"
+  },
+  {
+    "p": "RT0603BRD0710KL",
+    "tiers": {
+      "1": 0.07,
+      "10": 0.049,
+      "50": 0.0436,
+      "100": 0.0411
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/RT0603BRD0710KL/1072198",
+    "stock": "145,517"
+  },
+  {
+    "p": "RT0603BRD0734K4L"
+  },
+  {
+    "p": "RT0603BRD07681RL"
+  },
+  {
+    "p": "RT0603BRD0767K5L"
+  },
+  {
+    "p": "RT0603BRD07102KL",
+    "tiers": {
+      "1": 0.08
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/RT0603BRD07102KL/1072189",
+    "stock": "unknown"
+  },
+  {
+    "p": "RT0603BRD07312KL"
+  },
+  {
+    "p": "RT0603BRD07100KL",
+    "tiers": {
+      "1": 0.08,
+      "10": 0.055,
+      "50": 0.0488,
+      "100": 0.046
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/RT0603BRD07100KL/4340588",
+    "stock": "96,195"
+  },
+  {
+    "p": "CC0603KRX7R7BB104",
+    "tiers": {
+      "1": 0.1,
+      "10": 0.06,
+      "50": 0.0414,
+      "100": 0.0357
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/CC0603KRX7R7BB104/302998",
+    "stock": "4,228,039"
+  },
+  {
+    "p": "CC0603KRX7R7BB105",
+    "tiers": {
+      "1": 0.18,
+      "10": 0.101,
+      "50": 0.0716,
+      "100": 0.0625
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/CC0603KRX7R7BB105/2833752",
+    "stock": "3,746,347"
+  },
+  {
+    "p": "CC0603KRX7R9BB105",
+    "tiers": {
+      "1": 0.51,
+      "10": 0.31,
+      "50": 0.2326,
+      "100": 0.2088
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/CC0603KRX7R9BB105/5962184",
+    "stock": "540,942"
+  },
+  {
+    "p": "CC0805JRNPO9BN103"
+  },
+  {
+    "p": "CC0603JRNPO9BN101",
+    "tiers": {
+      "1": 0.08,
+      "10": 0.043,
+      "50": 0.0292,
+      "100": 0.025
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/CC0603JRNPO9BN101/302803",
+    "stock": "2,411,506"
+  },
+  {
+    "p": "CC0603JRNPO9BN150",
+    "tiers": {
+      "1": 0.08,
+      "10": 0.043,
+      "50": 0.0294,
+      "100": 0.0252
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/CC0603JRNPO9BN150/302970",
+    "stock": "161,308"
+  },
+  {
+    "p": "GRM155R60J475ME87D",
+    "tiers": {
+      "1": 0.07,
+      "10": 0.036,
+      "50": 0.0248,
+      "100": 0.0213
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/murata-electronics/GRM155R60J475ME87D/2175194",
+    "stock": "0"
+  },
+  {
+    "p": "GRM188R61A475KE15D"
+  },
+  {
+    "p": "GRM188R61A106KE69D"
+  },
+  {
+    "p": "CC0603JRNPO9BN102",
+    "tiers": {
+      "1": 0.12,
+      "10": 0.066,
+      "50": 0.0454,
+      "100": 0.0393
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/CC0603JRNPO9BN102/2833588",
+    "stock": "109,054"
+  },
+  {
+    "p": "CC1206KRX7R7BB106"
+  },
+  {
+    "p": "CC1206KRX7R7BB226"
+  },
+  {
+    "p": "CC0603KRX7R9BB332",
+    "tiers": {
+      "1": 0.07,
+      "10": 0.041,
+      "50": 0.0278,
+      "100": 0.0238
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/yageo/CC0603KRX7R9BB332/302992",
+    "stock": "311,618"
+  },
+  {
+    "p": "PTS645SL43-2 LFS",
+    "tiers": {
+      "1": 0.2,
+      "10": 0.172,
+      "25": 0.1612,
+      "100": 0.1444
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/c-k/PTS645SL43-2-LFS/1146755",
+    "stock": "36,288"
+  },
+  {
+    "p": "M20-9990545"
+  },
+  {
+    "p": "M20-9990245",
+    "tiers": {
+      "1": 0.09,
+      "10": 0.078,
+      "100": 0.0663
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/harwin-inc/M20-9990245/3728225",
+    "stock": "98,151"
+  },
+  {
+    "p": "M20-9980345",
+    "tiers": {
+      "1": 0.22,
+      "10": 0.183,
+      "100": 0.1557
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/harwin-inc/M20-9980345/3728084",
+    "stock": "18,496"
+  },
+  {
+    "p": "M7567-05",
+    "tiers": {
+      "1": 0.33,
+      "10": 0.277,
+      "25": 0.2596,
+      "50": 0.247,
+      "100": 0.2352
+    },
+    "url": "https://www.digikey.co.uk/en/products/detail/harwin-inc/M7567-05/2345129",
+    "stock": "40,476"
+  }
+]

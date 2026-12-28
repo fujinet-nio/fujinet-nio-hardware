@@ -1,8 +1,8 @@
 # Amiga 500 R6 · Electrical review
 
-**Working project** — [ER 11 candidate](trials/er-11/candidate/integrated-a500-r5.kicad_pro). The inherited R5 filename is intentional. Keep the root board, ER 07 and ER 10 unchanged. No manufacturing or promotion yet. Four layers, ordinary through vias and a £100 hard prototype ceiling. No cost or assembly quote yet.
+**Working project** — [ER 11 candidate](trials/er-11/candidate/integrated-a500-r5.kicad_pro). The inherited R5 filename is intentional. Keep the root board, ER 07 and ER 10 unchanged. No manufacturing or promotion yet. Four layers, ordinary through vias and a £100 target. Flag £200 or more for review. No firm quote yet.
 
-**Resume at ER16** with the [ER15 J1 trial](trials/er-15/j1-trial/integrated-a500-r5.kicad_pro) for costing only. [Review](trials/er-15/README.md) and [findings register](FINDINGS.md). This copy includes the provisional power changes and HOLD markings. ER11 remains the routed baseline. No promotion, fabrication or purchasing.
+**Resolve [ER16](trials/er-16/README.md) and earlier holds before ER17.** Use the [ER15 J1 trial](trials/er-15/j1-trial/integrated-a500-r5.kicad_pro) for costing only. [Review](trials/er-15/README.md) and [findings register](FINDINGS.md). This copy includes the provisional power changes and HOLD markings. ER11 remains the routed baseline. No promotion, fabrication or purchasing.
 
 | Milestone | Scope and disposition |
 |---|---|
@@ -18,7 +18,7 @@
 | [ER 13](trials/er-13/README.md) | Static logic checked. Supervisor suffix, electrical margins and timing on hold. |
 | [ER 14](trials/er-14/README.md) | Native regression and reference scan complete. Power and release holds remain. |
 | [ER 15](trials/er-15/README.md) | J1 trial zero DRC, 31 ERC dispositions. Physical and factory checks outstanding. |
-| ER 16 | BOM, actual component packages, availability, fabrication, shipping, tax and prototype cost. |
+| [ER 16](trials/er-16/README.md) | Cost model and BOM reconciled. C01 held pending quotes. C02 sourcing checks open. |
 | ER 17 | Final native regressions and explicit promotion of the selected project. No automatic transfer. |
 
 ## Decisions still needed before fabrication

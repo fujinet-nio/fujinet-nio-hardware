@@ -1,0 +1,58 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>R6 • Prototype budget</title>
+<style>
+body{max-width:880px;margin:4% auto;padding:0 4%;font:16px/1.45 system-ui;background:#f5f6f3;color:#152e37}h1{font-size:2em;line-height:1.15}small,b{font-weight:650}small{color:#146157}section{background:white;padding:1.3em;border-radius:12px;margin:1em 0}#controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}label{display:grid;gap:4px;font-size:14px}input,button{font:inherit;padding:.48em;border:1px solid #9bb7b3;border-radius:6px;min-width:0}button{cursor:pointer;background:#123e43;color:white}strong{float:right}article{margin-bottom:22px}.bar{height:14px;border-radius:3px;display:flex;overflow:hidden;margin:6px 0}i{display:inline-block;width:12px;height:12px}p{margin:.55em 0}footer{font-size:.88em}#results{font-variant-numeric:tabular-nums}.over{color:#a2370e}</style>
+<small>FUJINET / AMIGA 500 &nbsp; · &nbsp; ER16 &nbsp; / &nbsp; 28 DEC 2026</small>
+<h1>What would the first build cost?</h1>
+<p>Five four-layer PCBs in every case. Totals cover the whole order. £100 target, £200 warning. Estimates only. Procurement on hold.</p>
+<section><div id="results" aria-live="polite"></div><div id="legend"></div></section>
+<button id="base">Base case</button> <button id="high">Precision option</button> <button id="ship">Pay delivery instead of topping up</button>
+<section id="controls"></section>
+<footer>Model uses retail parts as a proxy for factory prices. The last row assumes a single Economic SMT order, with headers, switches, shield stakes and J40 finished locally. Local work assumes existing equipment and free labour. No allowance for new tools, yield loss, customs handling or enclosure. Read the ER16 report for stock gaps, setup assumptions and open holds. Reload to reset.</footer>
+<script>
+const model={
+  "baskets": {
+    "1": [
+      56.952,
+      14.2,
+      11.53,
+      54.282,
+      2.67
+    ],
+    "2": [
+      109.878,
+      28.4,
+      23.06,
+      104.538,
+      5.34
+    ]
+  },
+  "centres": [
+    193,
+    930
+  ]
+}
+,fields=[
+['pcb','Five PCBs · USD',55.48],['fx','GBP per USD',.8],['freight','PCB shipping · £',15],['stencil','Local stencil · £',12],['supplies','Consumables · £',6],['socket','J40 each delivered incl tax · £',16],['delivery','Parts freight below £65 · £',22],['tax','VAT %',20],['ext','Full SMT extended types',35],['xray','X-ray charge per order · USD',13.12],['other','Other charges incl tax · £',0],['mult','Factory parts cost factor',1]]
+const colors=['#26475e','#158474','#b06c18','#665393'],names=['PCB + shipping','Parts + freight','Assembly + supplies','Socket + other']
+const el=id=>document.getElementById(id),money=x=>'£'+x.toFixed(2)
+el('legend').innerHTML=names.map((n,i)=>'<i style="background:'+colors[i]+'"></i> '+n).join(' &nbsp; ')
+el('controls').innerHTML=fields.map(([k,label,v])=>'<label>'+label+'<input type=number min=0 step=any id="'+k+'" value="'+v+'"></label>').join('')
+let topup=true
+function draw(){
+const [pcb,fx,freight,stencil,supplies,socket,delivery,tax,ext,xray,other,mult]=fields.map(([k])=>Math.max(0,+el(k).value)),vat=1+tax/100
+let result=''
+for(const [name,n,mode] of [['Local • 1 built',1,0],['Local • 2 built',2,0],['Factory fits 7 parts each • 2 built',2,1],['Factory fits all SMT • 2 built',2,2]]){
+let [all,,hard,smt]=model.baskets[n],factory=[0,hard,smt][mode],local=all-factory
+if(local<65)local=topup?Math.min(65,local+delivery):local+delivery
+let fee=mode?fx*(8.18+1.53+3.07*(mode===1?6:Math.min(72,Math.floor(ext)))+.0016*n*model.centres[mode-1]+xray):0
+let items=[(pcb*fx+freight)*vat,(local+factory*mult)*vat,(fee+supplies+(mode===0?stencil:0))*vat,n*socket+other],total=items.reduce((a,b)=>a+b)
+result+='<article><strong class="'+(total>=200?'over':'')+'">'+money(total)+'</strong><b>'+name+'</b><div class=bar style="width:'+Math.min(100,total/4)+'%">'+items.map((v,i)=>'<span style="width:'+100*v/total+'%;background:'+colors[i]+'"></span>').join('')+'</div>'+items.map(money).join(' + ')+' · '+(total>=200?'warning':money(200-total)+' to warning')+'</article>'
+}
+el('results').innerHTML=result+'<small>'+(topup?'Cheaper of delivery or adding useful spares to £65':'No parts top-up')+' · VAT included · bars capped at £400</small>'
+}
+el('controls').oninput=draw
+el('base').onclick=()=>{fields.forEach(([k,l,v])=>el(k).value=v);topup=true;el('ship').textContent='Pay delivery instead of topping up';draw()}
+el('high').onclick=()=>{el('pcb').value=94.66;draw()}
+el('ship').onclick=()=>{topup=!topup;el('ship').textContent=topup?'Pay delivery instead of topping up':'Allow spares to reach £65';draw()}
+draw()
+</script></html>

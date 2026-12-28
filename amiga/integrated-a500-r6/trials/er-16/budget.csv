@@ -1,0 +1,79 @@
+refs,KiCad values,footprints,budget search key only,scope,status,indexed stock snapshot,per board,paste centres,buy for one,GBP ex VAT one,buy for two,GBP ex VAT two,source
+U20,RP2350B,RP_Reference_U1,SC1510-A4,hard,check,"10,931",1,80,1,0.86,2,1.72,https://www.digikey.co.uk/en/products/detail/raspberry-pi/SC1510-A4/26241109
+U30,ESP32-S3-WROOM-1-N16R8,ESP32-S3-WROOM-1_R6,ESP32-S3-WROOM-1-N16R8,hard,check,0,1,49,1,4.98,2,9.96,https://www.digikey.co.uk/en/products/detail/espressif-systems/ESP32-S3-WROOM-1-N16R8/16162642
+U1 U2,TS3USB30EDGSR,MSOP-10_3x3mm_P0.5mm,TBD,hard,check / allowance,unknown,2,20,2,3.0,4,6.0,
+U97 U98 U100,"74LVC3G17DC,125",VSSOP-8_2.3x2mm_P0.5mm,"74LVC3G17DC,125",other SMT,check,0,3,24,3,0.96,6,1.92,https://www.digikey.co.uk/en/products/detail/nexperia-usa-inc/74LVC3G17DC-125/1231649
+U21,W25Q128JVSIQ,SOIC-8_5.3x5.3mm_P1.27mm,W25Q128JVSIQ,other SMT,check,"57,555",1,8,1,3.1,2,6.2,https://www.digikey.co.uk/en/products/detail/winbond-electronics/W25Q128JVSIQ/5803943
+U3,FUSB303BTMX,Texas_X2QFN-12_1.6x1.6mm_P0.4mm,FUSB303BTMX,hard,check,"11,966",1,12,1,0.53,2,1.06,https://www.digikey.co.uk/en/products/detail/onsemi/FUSB303BTMX/13145340
+U4,TPS22917DBVR,SOT-23-6,TPS22917DBVR,other SMT,check,"74,251",1,6,1,0.44,2,0.88,https://www.digikey.co.uk/en/products/detail/texas-instruments/TPS22917DBVR/8539916
+U40 U41 U42 U43 U44 U45 U46 U47,SN74LVC541APWR,TSSOP-20_4.4x6.5mm_P0.65mm,SN74LVC541APWR,other SMT,check,95,8,160,10,5.23,16,8.368,https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC541APWR/377513
+U5,TPS62130RGTR,VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias,TPS62130RGTR,hard,check,0,1,20,1,1.46,2,2.92,https://www.digikey.co.uk/en/products/detail/texas-instruments/TPS62130RGTR/2833429
+U6 U96,AP2112K-3.3TRG1,SOT-23-5,AP2112K-3.3TRG1,other SMT,check,"146,805",2,10,2,0.42,4,0.84,https://www.digikey.co.uk/en/products/detail/diodes-incorporated/AP2112K-3-3TRG1/4470746?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLKAFmTLErQF9ag
+U60 U90 U91,HOLD MIC2790N-04VD6-TR,TSOT-23-6,MIC2790N-04VD6-TR,other SMT,H01 HOLD,"5,536",3,18,3,2.88,6,5.76,https://www.digikey.co.uk/en/products/detail/microchip-technology/MIC2790N-04VD6-TR/5049074
+U61 U66 U71,SN74LVC11APWR,TSSOP-14_4.4x5mm_P0.65mm,SN74LVC11APWR,other SMT,check,"5,921",3,42,3,0.75,6,1.5,https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC11APWR/22518149
+U64,SN74LVC04APWR,TSSOP-14_4.4x5mm_P0.65mm,TBD,other SMT,check / allowance,unknown,1,14,1,0.5,2,1.0,
+U7,SN74LVC1G14DBVR,SOT-23-5,SN74LVC1G14DBVR,other SMT,check,"6,516",1,5,1,0.11,2,0.22,https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC1G14DBVR/385746
+U72 U73 U77 U78,SN74LVC1G10DBVR,SOT-23-6,SN74LVC1G10DBVR,other SMT,check,unknown,4,24,4,0.64,8,1.28,https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC1G10DBVR/863594
+U79,SN74LVC1G32DBVR,SOT-23-5,SN74LVC1G32DBVR,other SMT,check,"9,769",1,5,1,0.09,2,0.18,https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC1G32DBVR/381323
+U8,TPS259630DDAR,TI_SO-PowerPAD-8,TPS259630DDAR,hard,check,"3,469",1,12,1,0.7,2,1.4,https://www.digikey.co.uk/en/products/detail/texas-instruments/TPS259630DDAR/10445335
+U82 U85,SN74LVC1G08DBVR,SOT-23-5,SN74LVC1G08DBVR,other SMT,check,"166,755",2,10,2,0.18,4,0.36,https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC1G08DBVR/385718
+U84 U86,SN74LVC1G74DCUR,VSSOP-8_2.3x2mm_P0.5mm,SN74LVC1G74DCUR,other SMT,check,"36,576",2,16,2,0.88,4,1.76,https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC1G74DCUR/2195376
+U9,LM66100DCKR,SOT-363_SC-70-6,LM66100DCKR,other SMT,check,386,1,6,1,0.27,2,0.54,https://www.digikey.co.uk/en/products/detail/texas-instruments/LM66100DCKR/10273183
+U92,SN74LVC2G14DBVR,SOT-23-6,SN74LVC2G14DBVR,other SMT,check,0,1,6,1,0.16,2,0.32,https://www.digikey.co.uk/en/products/detail/umw/SN74LVC2G14DBVR/24889913
+U93,SN74LVC2G132DCUR,VSSOP-8_2.3x2mm_P0.5mm,SN74LVC2G132DCUR,other SMT,check,"25,841",1,8,1,0.35,2,0.7,https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC2G132DCUR/863636
+U94,SN74LVC2G125DCUR,VSSOP-8_2.3x2mm_P0.5mm,SN74LVC2G125DCUR,other SMT,check,0,1,8,1,0.33,2,0.66,https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC2G125DCUR/484831
+U95,TPS2553DBVR,SOT-23-6,TPS2553DBVR,other SMT,check,0,1,6,1,0.81,2,1.62,https://www.digikey.co.uk/en/products/detail/texas-instruments/TPS2553DBVR/2047900
+U99,SN74LVC1G17DBVR,SOT-23-5,SN74LVC1G17DBVR,other SMT,check,"212,563",1,5,1,0.11,2,0.22,https://www.digikey.co.uk/en/products/detail/texas-instruments/SN74LVC1G17DBVR/389051
+C113,100u 6.3V 6SVPC100M,CP_Elec_5x5.9,6SVPC100M,other SMT,check,"3,069",1,2,1,1.29,2,2.58,https://www.digikey.co.uk/en/products/detail/panasonic-electronic-components/6SVPC100M/4204938
+C117,100u 16V 16SVPC100M,CP_Elec_6.3x5.9,16SVPC100M,other SMT,P02 HOLD,"33,331",1,2,1,1.26,2,2.52,https://www.digikey.co.uk/en/products/detail/panasonic-industry/16SVPC100M/4204800
+D130 D131,APT1608SGC NET / APT1608SGC PWR,LED_0603_1608Metric,APT1608SGC,other SMT,check,"1,838,903",2,4,2,0.28,4,0.56,https://www.digikey.co.uk/en/products/detail/kingbright/APT1608SGC/1747519?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLKATgAZKKAWNAX3qA
+D132,APT1608SYCK DISK,LED_0603_1608Metric,APT1608SYCK,other SMT,check,"412,770",1,2,1,0.15,2,0.3,https://www.digikey.co.uk/en/products/detail/kingbright/APT1608SYCK/1747523
+D2,USBLC6-2SC6,SOT-23-6,USBLC6-2SC6,other SMT,check,"32,976",1,6,1,0.14,2,0.28,https://www.digikey.co.uk/en/products/detail/shenzhen-slkormicro-semicon-co-ltd/USBLC6-2SC6/28143029?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLKAJgFYKwA2NAFgAYBfZoA
+D3,TPD2E2U06DCKR,SOT-323_SC-70,TPD2E2U06DCKR,other SMT,check,0,1,3,1,0.5,2,1.0,https://www.digikey.co.uk/en/products/detail/texas-instruments/TPD2E2U06DCKR/11502208
+D4,SS14-13-F,D_SMA,TBD,other SMT,check / allowance,unknown,1,2,1,0.3,2,0.6,
+J1,USB4105-GF-A,USB4105_R6_chamfer_trial,USB4105-GF-A,other SMT,M01 HOLD,"139,929",1,16,1,0.59,2,1.18,https://www.digikey.co.uk/en/products/detail/gct/USB4105-GF-A/11198441
+J30,DM3AT-SF-PEJM5,microSD_HC_Hirose_DM3AT-SF-PEJM5,DM3AT-SF-PEJM5,other SMT,check,"29,970",1,14,1,2.61,2,5.22,https://www.digikey.co.uk/en/products/detail/hirose-electric-co-ltd/DM3AT-SF-PEJM5/2533565
+L1,XAL4020-222MEC 2.2uH,L_Coilcraft_XAL4020-XXX,TBD,other SMT,check / allowance,unknown,1,2,1,2.5,2,5.0,
+L20,AOTA-B201610S3R3-101-T,RP_Reference_L1,AOTA-B201610S3R3-101-T,other SMT,check,"22,122",1,2,1,0.15,2,0.3,https://www.digikey.co.uk/en/products/detail/abracon-llc/AOTA-B201610S3R3-101-T/25621527
+Q1 Q2 Q3 Q4,2N7002,SOT-23,2N7002-7-F,other SMT,check,"517,356",4,12,4,0.64,10,0.97,https://www.digikey.co.uk/en/products/detail/diodes-incorporated/2N7002-7-F/717800
+Q5,MMBT3904-7-F,SOT-23,MMBT3904-7-F,other SMT,check,"344,029",1,3,1,0.13,2,0.26,https://www.digikey.co.uk/en/products/detail/diodes-incorporated/MMBT3904-7-F/814494
+R37 R64,CAT16-1002F4LF,R_Array_Concave_4x0603,CAT16-1002F4LF,other SMT,check,"3,635",2,16,2,0.16,4,0.32,https://www.digikey.co.uk/en/products/detail/bourns-inc/CAT16-1002F4LF/3593233
+Y20,ABM8-272-T3 12MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,ABM8-272-T3,other SMT,check,"28,886",1,4,1,0.52,2,1.04,https://www.digikey.co.uk/en/products/detail/abracon-llc/ABM8-272-T3/22472366?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLKAJjGQFY1kBOAXwaA
+R1 R2 R3 R6 R10 R11 R12 R20 R32 R33 R34 R41 R50 R51 R52 R53 R63 R116 R122,10k / 10k 1%,R_0603_1608Metric,RC0603FR-0710KL,other SMT,check,"2,426,531",19,38,19,0.342,38,0.532,https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0710KL/729827
+R4 R35 R105 R117 R118 R119 R121 R133 R134,100k / 100k 1%,R_0603_1608Metric,RC0603FR-07100KL,other SMT,check,"2,080,875",9,18,10,0.18,18,0.324,https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-07100KL/726889
+R13 R14 R21 R130 R131 R132,1k,R_0603_1608Metric,RC0603FR-071KL,other SMT,check,"4,841,104",6,12,10,0.18,12,0.216,https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-071KL/729790
+R120,22k 1%,R_0603_1608Metric,RC0603FR-0722KL,other SMT,check,0,1,2,1,0.07,2,0.14,https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0722KL/727056
+R110,133k 1%,R_0603_1608Metric,RC0603FR-07133KL,other SMT,check,"11,953",1,2,1,0.07,2,0.14,https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-07133KL/726937
+R111,4.7k 1%,R_0603_1608Metric,RC0603FR-074K7L,other SMT,check,"3,346,683",1,2,1,0.07,2,0.14,https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-074K7L/727212
+R22 R23,27,R_0603_1608Metric,RC0603FR-0727RL,other SMT,check,"546,433",2,4,2,0.16,10,0.2,https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0727RL/727099
+R30 R31,22,R_0603_1608Metric,RC0603FR-0722RL,other SMT,check,0,2,4,2,0.14,10,0.2,https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0722RL/727055
+R36,33,R_0603_1608Metric,RC0603FR-0733RL,other SMT,check,"512,317",1,2,1,0.07,2,0.14,https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0733RL/727158
+R24,33,RP_Reference_R3,RC0402FR-0733RL,other SMT,check,"411,334",1,2,1,0.07,2,0.14,https://www.digikey.co.uk/en/products/detail/yageo/RC0402FR-0733RL/726593
+R5,887k 1%,R_0603_1608Metric,RC0603FR-07887KL,other SMT,check,"28,107",1,2,1,0.07,2,0.14,https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-07887KL/727417
+R100,24.9k 0.1%,R_0603_1608Metric,TBD,other SMT,check / allowance,unknown,1,2,1,0.35,2,0.7,
+R61 R101 R103 R113 R115,10k 0.1% / 10k 0.1% 25ppm/K,R_0603_1608Metric,RT0603BRD0710KL,other SMT,P01 check R103,"145,517",5,10,5,0.35,10,0.49,https://www.digikey.co.uk/en/products/detail/yageo/RT0603BRD0710KL/1072198
+R102,34.4k 0.1% 25ppm/K,R_0603_1608Metric,TBD,other SMT,P01 HOLD / allowance,unknown,1,2,1,0.7,2,1.4,
+R104,681R 0.1%,R_0603_1608Metric,TBD,other SMT,check / allowance,unknown,1,2,1,0.35,2,0.7,
+R112 R114,67.5k 0.1%,R_0603_1608Metric,TBD,other SMT,check / allowance,unknown,2,4,2,1.4,4,2.8,
+R60,102k 0.1%,R_0603_1608Metric,RT0603BRD07102KL,other SMT,check,unknown,1,2,1,0.08,2,0.16,https://www.digikey.co.uk/en/products/detail/yageo/RT0603BRD07102KL/1072189
+R7,312k 0.1%,R_0603_1608Metric,TBD,other SMT,check / allowance,unknown,1,2,1,0.7,2,1.4,
+R8,100k 0.1%,R_0603_1608Metric,RT0603BRD07100KL,other SMT,check,"96,195",1,2,1,0.08,2,0.16,https://www.digikey.co.uk/en/products/detail/yageo/RT0603BRD07100KL/4340588
+C1 C2 C3 C20 C26 C27 C28 C29 C30 C31 C32 C33 C34 C35 C36 C37 C38 C41 C43 C50 C51 C52 C53 C54 C55 C56 C57 C70 C73 C75 C80 C81 C82 C86 C87 C88 C91 C93 C94 C95 C110 C120 C121 C122 C123 C124 C125 C126 C127 C128,100n / 100n 10V X7R,C_0603_1608Metric,CC0603KRX7R7BB104,other SMT,check,"4,228,039",50,100,50,2.07,100,3.57,https://www.digikey.co.uk/en/products/detail/yageo/CC0603KRX7R7BB104/302998
+C4 C5 C10 C60 C102 C111 C112 C118 C119,1u / 1u 10V / 1u 10V X7R,C_0603_1608Metric,CC0603KRX7R7BB105,other SMT,check,"3,746,347",9,18,10,1.01,18,1.818,https://www.digikey.co.uk/en/products/detail/yageo/CC0603KRX7R7BB105/2833752
+C100,1u 25V X7R,C_0603_1608Metric,CC0603KRX7R9BB105,other SMT,check,"540,942",1,2,1,0.51,2,1.02,https://www.digikey.co.uk/en/products/detail/yageo/CC0603KRX7R9BB105/5962184
+C101,10n 25V C0G,C_0805_2012Metric,TBD,other SMT,check / allowance,unknown,1,2,1,0.6,2,1.2,
+C114 C115 C116,100p 25V C0G 5%,C_0603_1608Metric,CC0603JRNPO9BN101,other SMT,check,"2,411,506",3,6,3,0.24,10,0.43,https://www.digikey.co.uk/en/products/detail/yageo/CC0603JRNPO9BN101/302803
+C21 C22,15p C0G,C_0603_1608Metric,CC0603JRNPO9BN150,other SMT,check,"161,308",2,4,2,0.16,4,0.32,https://www.digikey.co.uk/en/products/detail/yageo/CC0603JRNPO9BN150/302970
+C23 C24 C25,4.7u,RP_Reference_C6 / RP_Reference_C7 / RP_Reference_C9,GRM155R60J475ME87D,other SMT,check,0,3,6,3,0.21,10,0.36,https://www.digikey.co.uk/en/products/detail/murata-electronics/GRM155R60J475ME87D/2175194
+C39,4.7u,C_0603_1608Metric,TBD,other SMT,check / allowance,unknown,1,2,1,0.25,2,0.5,
+C40 C42,10u 10V,C_0603_1608Metric,TBD,other SMT,check / allowance,unknown,2,4,2,0.8,4,1.6,
+C6,1n 25V,C_0603_1608Metric,CC0603JRNPO9BN102,other SMT,check,"109,054",1,2,1,0.12,2,0.24,https://www.digikey.co.uk/en/products/detail/yageo/CC0603JRNPO9BN102/2833588
+C7,10u 10V X7R,C_1206_3216Metric,TBD,other SMT,check / allowance,unknown,1,2,1,0.65,2,1.3,
+C8,22u 10V X7R,C_1206_3216Metric,TBD,other SMT,check / allowance,unknown,1,2,1,1.2,2,2.4,
+C9,3.3n,C_0603_1608Metric,CC0603KRX7R9BB332,other SMT,check,"311,618",1,2,1,0.07,2,0.14,https://www.digikey.co.uk/en/products/detail/yageo/CC0603KRX7R9BB332/302992
+SW1 SW2 SW3 SW4,ESP BOOT / ESP RESET / RP BOOTSEL / RP RESET,SW_PUSH_6mm,PTS645SL43-2 LFS,manual,check,"36,288",4,0,4,0.8,8,1.6,https://www.digikey.co.uk/en/products/detail/c-k/PTS645SL43-2-LFS/1146755
+J20 J31,SWD: 3V3 reference only / UART service (3.3V signals),PinHeader_1x05_P2.54mm_Vertical,TBD,manual,check / allowance,unknown,2,0,2,0.9,4,1.8,
+J60,BUS ARM (normally OPEN),PinHeader_1x02_P2.54mm_Vertical,M20-9990245,manual,check,"98,151",1,0,1,0.09,2,0.18,https://www.digikey.co.uk/en/products/detail/harwin-inc/M20-9990245/3728225
+J2,MODE: 1-2 RUN; 3-4 RP; 5-6 ESP,PinHeader_2x03_P2.54mm_Vertical,M20-9980345,manual,check,"18,496",1,0,1,0.22,2,0.44,https://www.digikey.co.uk/en/products/detail/harwin-inc/M20-9980345/3728084
+mode shunt spare shunt,,,M7567-05,manual,check,"40,476",2,0,2,0.66,4,1.32,https://www.digikey.co.uk/en/products/detail/harwin-inc/M7567-05/2345129
+J40,A500 FEMALE mating socket,A500_ED86_EdgeSolder,ED86BGFBK,edge,M02 separate allowance,unknown,1,0,1,separate,2,separate,
