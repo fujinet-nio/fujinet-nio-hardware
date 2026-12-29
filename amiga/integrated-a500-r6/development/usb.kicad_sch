@@ -3549,7 +3549,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RP BOOTSEL"
+		(property "Value" "BUTTON A"
 			(at 101.6 173.736 0.0000)
 			(effects
 				(font
@@ -3653,7 +3653,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESP BOOT"
+		(property "Value" "BUTTON B"
 			(at 335.28 173.736 0.0000)
 			(effects
 				(font
@@ -5556,15 +5556,11 @@
 		)
 		(uuid "00a673db-a940-4d09-8595-f1b9d0b24d43")
 	)
-	(label "RP_BOOT_PULL"
-		(at 76.2 175.26 0.0000)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-			(justify left bottom)
-		)
-		(uuid "c089b2af-8b8e-4add-83b2-2aa31d8295c5")
+	(global_label "BTN_A_N"
+		(shape passive)
+		(at 76.2 175.26 180)
+		(effects (font (size 0.889 0.889)) (justify right))
+		(uuid "4db5be0f-3d2f-589f-9800-86c0bcb2b2a9")
 	)
 	(label "GND"
 		(at 111.76 175.26 0.0000)
@@ -5596,15 +5592,11 @@
 		)
 		(uuid "378a625b-f2e2-4ac5-b264-4f28ef81f758")
 	)
-	(label "ESP_BOOT_N"
-		(at 309.88 175.26 0.0000)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-			(justify left bottom)
-		)
-		(uuid "d7c49552-5519-4fd5-a9bb-c330d6c99abb")
+	(global_label "BTN_B_N"
+		(shape passive)
+		(at 309.88 175.26 180)
+		(effects (font (size 0.889 0.889)) (justify right))
+		(uuid "45a4c2d5-3306-54f8-b312-0fb651b4c86b")
 	)
 	(label "GND"
 		(at 345.44 175.26 0.0000)

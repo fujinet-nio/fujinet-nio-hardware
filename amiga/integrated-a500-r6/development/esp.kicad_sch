@@ -6449,13 +6449,17 @@
 		)
 		(uuid "ea06453d-28e0-4f47-b478-368df0b95708")
 	)
-	(no_connect
-		(at 91.44 93.98)
-		(uuid "bf516bdf-bd57-4362-9193-4a9026e450d4")
+	(global_label "BTN_A_N"
+		(shape passive)
+		(at 91.44 93.98 180)
+		(effects (font (size 0.889 0.889)) (justify right))
+		(uuid "670a34dd-4446-5b4f-93a8-4b9c0ed4e7b8")
 	)
-	(no_connect
-		(at 91.44 96.52)
-		(uuid "2b8c9324-d4b5-426d-bb0a-f74e97cf256a")
+	(global_label "BTN_B_N"
+		(shape passive)
+		(at 91.44 96.52 180)
+		(effects (font (size 0.889 0.889)) (justify right))
+		(uuid "cb5c26ae-2a4a-53e9-bc13-44f0fb142431")
 	)
 	(no_connect
 		(at 91.44 116.84)
