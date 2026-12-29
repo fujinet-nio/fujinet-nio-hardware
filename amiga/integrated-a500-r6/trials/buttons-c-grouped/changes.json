@@ -1,0 +1,60 @@
+{
+  "baseline": "6d0bb993d35f7b0c55bff5e8c5fc2d1833f78163a2aef64205c1b7f304bb39c7",
+  "candidate": "f93f99bcb6e67e9489acc865af4261f48bfec571a1fb476f6af4c0a0622053f4",
+  "changed_pins": {
+    "SW2.1": [
+      "/USB routing and physical recovery/RP_BOOT_PULL",
+      "BTN_A_N"
+    ],
+    "SW4.1": [
+      "/ESP_BOOT_N",
+      "BTN_B_N"
+    ],
+    "U30.6": [
+      "unconnected-(U30-IO6-Pad6)",
+      "BTN_A_N"
+    ],
+    "U30.7": [
+      "unconnected-(U30-IO7-Pad7)",
+      "BTN_B_N"
+    ]
+  },
+  "unchanged_placements": 212,
+  "unchanged_other_tracks_and_vias": 5705,
+  "before": {
+    "/ESP_BOOT_N": {
+      "copper_mm": 171.75,
+      "vias": 4
+    },
+    "/ESP_EN": {
+      "copper_mm": 124.56,
+      "vias": 6
+    },
+    "/USB routing and physical recovery/RP_BOOT_PULL": {
+      "copper_mm": 116.98,
+      "vias": 10
+    }
+  },
+  "after": {
+    "/ESP_BOOT_N": {
+      "copper_mm": 108.26,
+      "vias": 4
+    },
+    "/ESP_EN": {
+      "copper_mm": 111.55,
+      "vias": 6
+    },
+    "/USB routing and physical recovery/RP_BOOT_PULL": {
+      "copper_mm": 50.89,
+      "vias": 6
+    },
+    "BTN_A_N": {
+      "copper_mm": 107.62,
+      "vias": 5
+    },
+    "BTN_B_N": {
+      "copper_mm": 149.04,
+      "vias": 2
+    }
+  }
+}
