@@ -1,0 +1,360 @@
+{
+  "nets": {
+    "/3V3": [
+      "U100.8",
+      "U42.20",
+      "U43.20",
+      "U61.14",
+      "U64.14",
+      "U66.14",
+      "U71.11",
+      "U71.14",
+      "U79.5",
+      "U84.7",
+      "U84.8",
+      "U85.5",
+      "U86.2",
+      "U86.7",
+      "U86.8",
+      "U98.8"
+    ],
+    "/3V3_BUS": [
+      "U93.8",
+      "U94.8"
+    ],
+    "/A500 socket and input buffers/AMIGA_A17": [
+      "J40.47",
+      "U42.2"
+    ],
+    "/A500 socket and input buffers/AMIGA_A18": [
+      "J40.52",
+      "U42.3"
+    ],
+    "/A500 socket and input buffers/AMIGA_A19": [
+      "J40.54",
+      "U42.4"
+    ],
+    "/A500 socket and input buffers/AMIGA_A20": [
+      "J40.56",
+      "U42.5"
+    ],
+    "/A500 socket and input buffers/AMIGA_A21": [
+      "J40.58",
+      "U42.6"
+    ],
+    "/A500 socket and input buffers/AMIGA_A22": [
+      "J40.57",
+      "U42.7"
+    ],
+    "/A500 socket and input buffers/AMIGA_A23": [
+      "J40.59",
+      "U42.8"
+    ],
+    "/A500 socket and input buffers/AMIGA_AS_N": [
+      "J40.74",
+      "U42.9"
+    ],
+    "/A500 socket and input buffers/AMIGA_LDS_N": [
+      "J40.70",
+      "U43.3"
+    ],
+    "/A500 socket and input buffers/AMIGA_READ": [
+      "J40.68",
+      "U43.4"
+    ],
+    "/A500 socket and input buffers/AMIGA_UDS_N": [
+      "J40.72",
+      "U43.2"
+    ],
+    "/ACK_REQ": [
+      "R64.3",
+      "U20.55",
+      "U98.6"
+    ],
+    "/ACK_REQ_C": [
+      "U84.1",
+      "U98.2"
+    ],
+    "/AMIGA_BERR_N": [
+      "J40.46",
+      "U100.3"
+    ],
+    "/AMIGA_BERR_N_C": [
+      "U100.5",
+      "U43.8"
+    ],
+    "/AMIGA_DTACK_N": [
+      "J40.66",
+      "U100.6"
+    ],
+    "/AMIGA_DTACK_N_C": [
+      "U100.2",
+      "U43.7"
+    ],
+    "/AMIGA_INT2_N": [
+      "J40.19",
+      "U94.3"
+    ],
+    "/AMIGA_RESET_N": [
+      "J40.53",
+      "U100.1"
+    ],
+    "/AMIGA_RESET_N_C": [
+      "U100.7",
+      "U43.6"
+    ],
+    "/AMIGA_XRDY": [
+      "J40.18",
+      "U94.6"
+    ],
+    "/BUS_ARM_C": [
+      "U61.5",
+      "U97.2"
+    ],
+    "/BUS_PERMIT": [
+      "R122.1",
+      "U61.1",
+      "U61.2",
+      "U92.4",
+      "U93.1",
+      "U93.5"
+    ],
+    "/BUS_READY": [
+      "R64.1",
+      "U20.57",
+      "U98.1"
+    ],
+    "/BUS_READY_C": [
+      "U61.11",
+      "U98.7"
+    ],
+    "/DATA_DRIVE": [
+      "R64.2",
+      "U20.58",
+      "U98.3"
+    ],
+    "/DATA_DRIVE_C": [
+      "U86.1",
+      "U98.5"
+    ],
+    "/GND": [
+      "U100.4",
+      "U42.1",
+      "U42.10",
+      "U42.19",
+      "U43.1",
+      "U43.10",
+      "U43.19",
+      "U43.5",
+      "U43.9",
+      "U61.7",
+      "U64.7",
+      "U66.7",
+      "U71.7",
+      "U79.3",
+      "U84.4",
+      "U85.3",
+      "U86.4",
+      "U93.4",
+      "U94.2",
+      "U94.4",
+      "U94.5",
+      "U98.4"
+    ],
+    "/HOST_BERR_N": [
+      "U43.12",
+      "U85.2"
+    ],
+    "/HOST_RESET_N": [
+      "U43.14",
+      "U61.13"
+    ],
+    "/Hardware bus interlocks/A20_LOW": [
+      "U64.4",
+      "U66.4"
+    ],
+    "/Hardware bus interlocks/ANY_LANE": [
+      "U79.4",
+      "U84.2"
+    ],
+    "/Hardware bus interlocks/AS_ACTIVE": [
+      "U64.2",
+      "U66.10"
+    ],
+    "/Hardware bus interlocks/CYCLE_OK": [
+      "U66.8",
+      "U71.1",
+      "U71.3",
+      "U71.9",
+      "U84.6",
+      "U86.6"
+    ],
+    "/Hardware bus interlocks/DATA_RECEIVE": [
+      "U64.12",
+      "U71.5"
+    ],
+    "/Hardware bus interlocks/DATA_VALID": [
+      "U64.13",
+      "U71.13",
+      "U86.5"
+    ],
+    "/Hardware bus interlocks/HI_ACTIVE": [
+      "U64.8",
+      "U73.3",
+      "U78.3",
+      "U79.2"
+    ],
+    "/Hardware bus interlocks/IO_TOP": [
+      "U66.12",
+      "U66.3"
+    ],
+    "/Hardware bus interlocks/IO_WINDOW": [
+      "U66.11",
+      "U66.6"
+    ],
+    "/Hardware bus interlocks/LO_ACTIVE": [
+      "U64.6",
+      "U72.3",
+      "U77.3",
+      "U79.1"
+    ],
+    "/Hardware bus interlocks/READ_DRIVE": [
+      "U71.12",
+      "U72.1",
+      "U73.1"
+    ],
+    "/Hardware bus interlocks/SAFE": [
+      "U66.9",
+      "U82.1",
+      "U85.4"
+    ],
+    "/Hardware bus interlocks/SAFE_BASE": [
+      "U61.8",
+      "U85.1"
+    ],
+    "/Hardware bus interlocks/SAFE_MODE": [
+      "U61.10",
+      "U61.6"
+    ],
+    "/Hardware bus interlocks/SAFE_POWER": [
+      "U61.12",
+      "U61.9"
+    ],
+    "/Hardware bus interlocks/WAIT_PENDING": [
+      "U71.10",
+      "U84.3"
+    ],
+    "/Hardware bus interlocks/WRITE_CYCLE": [
+      "U64.10",
+      "U71.4"
+    ],
+    "/Hardware bus interlocks/WRITE_RECEIVE": [
+      "U71.6",
+      "U77.1",
+      "U78.1"
+    ],
+    "/Host interface power guard/IRQ_OE_N": [
+      "R119.2",
+      "U93.3",
+      "U94.7"
+    ],
+    "/Host interface power guard/WAIT_OE_N": [
+      "R118.2",
+      "U93.7",
+      "U94.1"
+    ],
+    "/IRQ_SINK": [
+      "U82.4",
+      "U93.6"
+    ],
+    "/RP_RUN_C": [
+      "U61.3",
+      "U97.7"
+    ],
+    "/RUN_MODE_C": [
+      "U61.4",
+      "U97.5"
+    ],
+    "/WAIT_SINK": [
+      "U71.8",
+      "U93.2"
+    ],
+    "/Z_A17": [
+      "U20.17",
+      "U42.18"
+    ],
+    "/Z_A18": [
+      "U20.18",
+      "U42.17"
+    ],
+    "/Z_A19": [
+      "U20.19",
+      "U42.16",
+      "U66.5"
+    ],
+    "/Z_A20": [
+      "U20.20",
+      "U42.15",
+      "U64.3"
+    ],
+    "/Z_A21": [
+      "U20.21",
+      "U42.14",
+      "U66.13"
+    ],
+    "/Z_A22": [
+      "U20.22",
+      "U42.13",
+      "U66.2"
+    ],
+    "/Z_A23": [
+      "U20.23",
+      "U42.12",
+      "U66.1"
+    ],
+    "/Z_AS_N": [
+      "U20.77",
+      "U42.11",
+      "U64.1"
+    ],
+    "/Z_CFGIN_N": [
+      "U20.54",
+      "U43.15"
+    ],
+    "/Z_LDS_N": [
+      "U20.52",
+      "U43.17",
+      "U64.5"
+    ],
+    "/Z_READ": [
+      "U20.53",
+      "U43.16",
+      "U64.11",
+      "U71.2"
+    ],
+    "/Z_UDS_N": [
+      "U20.49",
+      "U43.18",
+      "U64.9"
+    ]
+  },
+  "parts": {
+    "R118": "100k 1%",
+    "R64": "CAT16-1002F4LF",
+    "U100": "74LVC3G17DC,125",
+    "U20": "RP2350B",
+    "U42": "SN74LVC541APWR",
+    "U43": "SN74LVC541APWR",
+    "U61": "SN74LVC11APWR",
+    "U64": "SN74LVC04APWR",
+    "U66": "SN74LVC11APWR",
+    "U71": "SN74LVC11APWR",
+    "U79": "SN74LVC1G32DBVR",
+    "U84": "SN74LVC1G74DCUR",
+    "U85": "SN74LVC1G08DBVR",
+    "U86": "SN74LVC1G74DCUR",
+    "U93": "SN74LVC2G132DCUR",
+    "U94": "SN74LVC2G125DCUR",
+    "U98": "74LVC3G17DC,125"
+  }
+}

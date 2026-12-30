@@ -1,0 +1,31 @@
+PASS KiCad netlist matches 17 parts and 68 reviewed nets
+Parts only (ns)                         min     max
+AS to GP0 / strobes to GP40,41          1.5     5.1
+AS to CYCLE_OK                            ?    13.7
+A23:21 to CYCLE_OK                        ?    17.4
+A20 to CYCLE_OK                           ?    17.8
+A19 to CYCLE_OK                           ?    13.3
+UDS or LDS to ANY_LANE                  3.6    14.1
+BERR to CYCLE_OK                          ?    19.4
+RESET to CYCLE_OK                         ?    27.6
+BERR to XRDY sink disabled                ?    34.1
+RESET to XRDY sink disabled               ?    42.3
+GP44 to U84 CLK                         1.0     5.7
+GP47 to U86 CLK                         1.0     5.7
+AS to XRDY sink enabled                   ?    28.5
+GP44 to XRDY sink disabled                ?    26.6
+AS end to XRDY sink disabled              ?    28.4
+GP44 rise earliest after lane assertion (setup only) 14.4 ns
+GP44 rise earliest after AS assertion (window stable) 13.9 ns
+GP44 high and low screening target 7.4 ns before extra margin
+PASS conditional 125 MHz 1 period pulse slack +0.60 ns
+PASS conditional 125 MHz 2 period pulse slack +8.60 ns
+Illustrative 125 MHz  7 intervals + U42/U98 66.80 ns, unused from 150 ns 83.20 ns
+Illustrative 125 MHz  4 intervals + U42/U98 42.80 ns, unused from 150 ns 107.20 ns
+Illustrative 125 MHz 11 intervals + U42/U98 98.80 ns, unused from 150 ns 51.20 ns
+FAIL conditional 150 MHz 1 period pulse slack -0.73 ns
+PASS conditional 150 MHz 2 period pulse slack +5.93 ns
+Illustrative 150 MHz  7 intervals + U42/U98 57.47 ns, unused from 150 ns 92.53 ns
+Illustrative 150 MHz  4 intervals + U42/U98 37.47 ns, unused from 150 ns 112.53 ns
+Illustrative 150 MHz 11 intervals + U42/U98 84.13 ns, unused from 150 ns 65.87 ns
+UNVERIFIED host gap, RP timing, electrical loads, pulse shape, XRDY rise and abort safety
