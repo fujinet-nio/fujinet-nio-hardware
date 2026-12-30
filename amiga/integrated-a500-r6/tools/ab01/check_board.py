@@ -39,11 +39,23 @@ def check(actual):
         raise ValueError("Review model assumptions before proceeding\n" + "\n".join(diff))
 
 
-if __name__ == "__main__":
+def verified_pins():
     with tempfile.TemporaryDirectory() as tmp:
         xml = Path(tmp) / "actual.xml"
         subprocess.run(["kicad-cli", "sch", "export", "netlist", "--format",
                         "kicadxml", "-o", str(xml), str(SCH)], check=True)
         pins = extract(xml)
         check(pins)
-        print(f"Matched {len(pins)} reviewed part and pin entries")
+        return pins
+
+def reset_wired(pins):
+    if pins["U43.15"] != pins["U20.54/GPIO43"] or pins["U43.6"] != "/AMIGA_RESET_N_C":
+        raise ValueError("Unsupported reset path. Review GPIO43 and U43 first.")
+    source = pins["U43.5"]
+    if source not in ("/GND", "/AMIGA_RESET_N_C"):
+        raise ValueError("Unsupported U43.5 source " + source)
+    return source == "/AMIGA_RESET_N_C"
+
+
+if __name__ == "__main__":
+    print(f"Matched {len(verified_pins())} reviewed part and pin entries")

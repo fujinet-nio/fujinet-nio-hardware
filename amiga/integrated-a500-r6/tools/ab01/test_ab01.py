@@ -1,3 +1,4 @@
+"""Fixed model fixtures. For live acceptance use sh run.sh."""
 import json
 import unittest
 from dataclasses import replace
@@ -15,7 +16,7 @@ class ResetTests(unittest.TestCase):
     def test_pin_guard_detects_changed_reset_source(self):
         pins = json.loads((HERE / 'pins.json').read_text())
         check(pins)
-        pins['U43.5'] = '/AMIGA_RESET_N_C'
+        pins['U43.5'] = '/unexpected'
         with self.assertRaisesRegex(ValueError, 'U43.5'):
             check(pins)
 

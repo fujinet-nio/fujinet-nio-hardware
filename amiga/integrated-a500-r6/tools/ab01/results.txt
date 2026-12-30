@@ -1,24 +1,18 @@
-Matched 209 reviewed part and pin entries
-test_cold_ready_and_no_early_access (test_ab01.ResetTests.test_cold_ready_and_no_early_access) ... ok
-test_held_requests_require_fresh_edges (test_ab01.ResetTests.test_held_requests_require_fresh_edges) ... ok
-test_indistinguishable_idle_and_warm_reset (test_ab01.ResetTests.test_indistinguishable_idle_and_warm_reset) ... ok
-test_missed_pulse (test_ab01.ResetTests.test_missed_pulse) ... ok
-test_pin_guard_detects_changed_reset_source (test_ab01.ResetTests.test_pin_guard_detects_changed_reset_source) ... ok
-test_rescan_and_old_address (test_ab01.ResetTests.test_rescan_and_old_address) ... ok
-test_reset_mid_transfer (test_ab01.ResetTests.test_reset_mid_transfer) ... ok
-test_silenced_device (test_ab01.ResetTests.test_silenced_device) ... ok
-test_unowned_wait_and_early_ack (test_ab01.ResetTests.test_unowned_wait_and_early_ack) ... ok
-test_window_and_inhibits (test_ab01.ResetTests.test_window_and_inhibits) ... ok
+Verified 209 schematic entries. U43.5 = /GND
+13 framework checks passed. These check the simulator only.
 
-----------------------------------------------------------------------
-Ran 10 tests in 0.005s
+A500 R6 | Warm reset acceptance | reference model
+PASS  AB01-01  Cold discovery when ready
+PASS  AB01-02  Release XRDY during reset
+PASS  AB01-03  Disable read drive during reset
+PASS  AB01-04  Inhibit IRQ during reset
+FAIL  AB01-05  RP can distinguish reset from idle  (expected True, got False)
+FAIL  AB01-06  Stop responding at old base  (expected ignore, got read)
+FAIL  AB01-07  Keep stale IRQ off after release  (expected False, got True)
+FAIL  AB01-08  Rejoin warm discovery  (expected config, got ignore)
+FAIL  AB01-09  Respond at reassigned base  (expected read, got ignore)
+FAIL  AB01-10  Rejoin discovery after shut-up  (expected config, got ignore)
+FAIL  AB01-11  Recover from reset between polls  (expected config, got ignore)
 
-OK
-A500 reference model | GPIO43 reset cases are hypothetical
-Observation                  R6           Captured     Missed
-Cold scan when ready         config       config       config
-IRQ during reset             False        False        False
-IRQ after reset              True         False        True
-Warm scan                    ignore       config       ignore
-Old address $E90000          read         ignore       read
-New address $EA0000          ignore       read         ignore
+4/11 passed, 7 unmet
+REQUIREMENTS UNMET
