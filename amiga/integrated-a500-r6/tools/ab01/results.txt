@@ -1,0 +1,24 @@
+Matched 209 reviewed part and pin entries
+test_cold_ready_and_no_early_access (test_ab01.ResetTests.test_cold_ready_and_no_early_access) ... ok
+test_held_requests_require_fresh_edges (test_ab01.ResetTests.test_held_requests_require_fresh_edges) ... ok
+test_indistinguishable_idle_and_warm_reset (test_ab01.ResetTests.test_indistinguishable_idle_and_warm_reset) ... ok
+test_missed_pulse (test_ab01.ResetTests.test_missed_pulse) ... ok
+test_pin_guard_detects_changed_reset_source (test_ab01.ResetTests.test_pin_guard_detects_changed_reset_source) ... ok
+test_rescan_and_old_address (test_ab01.ResetTests.test_rescan_and_old_address) ... ok
+test_reset_mid_transfer (test_ab01.ResetTests.test_reset_mid_transfer) ... ok
+test_silenced_device (test_ab01.ResetTests.test_silenced_device) ... ok
+test_unowned_wait_and_early_ack (test_ab01.ResetTests.test_unowned_wait_and_early_ack) ... ok
+test_window_and_inhibits (test_ab01.ResetTests.test_window_and_inhibits) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.005s
+
+OK
+A500 reference model | GPIO43 reset cases are hypothetical
+Observation                  R6           Captured     Missed
+Cold scan when ready         config       config       config
+IRQ during reset             False        False        False
+IRQ after reset              True         False        True
+Warm scan                    ignore       config       ignore
+Old address $E90000          read         ignore       read
+New address $EA0000          ignore       read         ignore
