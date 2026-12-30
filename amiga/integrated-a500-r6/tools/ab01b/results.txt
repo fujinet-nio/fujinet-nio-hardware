@@ -1,0 +1,20 @@
+R6 acceptance: REQUIREMENTS UNMET | U43.5 = /GND
+Unmet: AB01-05, AB01-06, AB01-07, AB01-08, AB01-09, AB01-10, AB01-11
+Checked 209 schematic entries and 10 timing model tests
+
+Synthetic schedules only. Counts are not probabilities.
+Mode               Total   Seen   Exposed   Missed scan   All checks
+fixed                320      0       320           320            0
+poll                 320    160       160           172          148
+edge                 320    320       160           100          148
+pio_flag/4           320    220       188           160          122
+pio_inhibit/4        320    220       100           160          160
+pio_flag/1           320    320       160           100          148
+pio_inhibit/1        320    320         0           100          220
+
+Example: falling edge 0, release 4, first CPU service 6, scan 12
+edge          detect=0, stale IRQ=True, rearm=8, scan=True
+pio_flag      detect=1, stale IRQ=True, rearm=8, scan=True
+pio_inhibit   detect=1, stale IRQ=False, rearm=8, scan=True
+
+Development verdict (AB01): REQUIREMENTS UNMET
